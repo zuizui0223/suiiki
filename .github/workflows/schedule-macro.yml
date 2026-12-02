@@ -1,0 +1,73 @@
+name: EOG temporal schedule first wave
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/schedule_macro.py
+      - .github/workflows/schedule-macro.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/schedule_macro.py --self-test
+  wave:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,pilot]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-lake-frame
+          run-id: 46815913200
+          github-token: ${{ github.token }}
+          path: frame
+      - run: pip install -r requirements.txt
+      - run: python scripts/schedule_macro.py --sample frame/lake_sample.csv --shard ${{ matrix.shard }} --out schedule
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schedule-wave-${{ matrix.shard }}
+          path: schedule/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    if: always()
+    needs: wave
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: schedule-wave-*
+          path: schedule
+          merge-multiple: true
+      - run: python scripts/schedule_macro.py --summarize --out schedule
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schedule-summary
+          path: schedule/schedule_summary.json
+          if-no-files-found: error
+          retention-days: 90
