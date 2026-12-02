@@ -4,7 +4,6 @@ on:
     branches: [main]
     paths:
       - scripts/order_holdout.py
-      - .github/workflows/order-holdout.yml
   workflow_dispatch:
 permissions:
   contents: read
@@ -63,6 +62,7 @@ jobs:
           pattern: holdout-wave-*
           path: holdout
           merge-multiple: true
+      - run: pip install -r requirements.txt
       - run: python scripts/order_holdout.py --summarize --out holdout
       - uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,43 @@
+name: Recover frozen holdout summary
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/holdout-recover.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c72e15bb63c2515791cb04ecbb27c68976915cb7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: holdout-wave-*
+          run-id: 46825548207
+          github-token: ${{ github.token }}
+          path: holdout
+          merge-multiple: true
+      - run: python scripts/order_holdout.py --summarize --out holdout
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path('holdout/holdout_summary.json').read_text())
+          assert s['reported_sites']==s['expected_sites']==126
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-holdout-summary
+          path: holdout/holdout_summary.json
+          if-no-files-found: error
+          retention-days: 90
