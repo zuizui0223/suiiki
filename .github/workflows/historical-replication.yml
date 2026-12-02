@@ -2,7 +2,7 @@ name: Historical temporal replication 2018–2020
 on:
   push:
     branches: [main]
-    paths: [scripts/historical_replication.py, .github/workflows/historical-replication.yml]
+    paths: [scripts/historical_replication.py, scripts/legacy_monthly.py, .github/workflows/historical-replication.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,20 @@ jobs:
           python-version: '3.11'
       - run: pip install -r requirements.txt pyshp==2.3.1
       - run: python scripts/historical_replication.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: spatial-replication-frame
+          run-id: 46856797165
+          github-token: ${{ github.token }}
+          path: frame
+      - run: python scripts/historical_replication.py --mode probe --sample frame/replication_sample.csv --out probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-access-probe
+          path: probe/
+          if-no-files-found: warn
+          retention-days: 90
   wave:
     needs: verify
     runs-on: ubuntu-latest
@@ -69,6 +83,7 @@ jobs:
           merge-multiple: true
       - run: python scripts/historical_replication.py --mode summary --sample frame/replication_sample.csv --modern evidence/spatial_replication_summary_20261202.json --input wave --out results
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: historical-replication-summary
           path: results/

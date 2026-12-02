@@ -1,0 +1,9 @@
+# Historical data acquisition correction — 2026-12-02
+
+Initial run [46864719601](https://github.com/zuizui0223/suiiki/actions/runs/46864719601), frozen code f8c52db, reported all 90 intended IDs but 0 successful sites and 0 windows. All 90 were HTTP 404 acquisition errors, NOT negative ecological outcomes. The workflow incorrectly completed green and printed false gates/zero recurrence; interpret these as NOT EVALUABLE. Original run retained.
+
+Source documentation: https://source.coop/epoch/jrc-global-surface-water-monthly (accessed 2026-12-02). Mirrored v1.5 COG files cover 2022–24; 2017–21 files are VER5-0 (Landsat Collection 1) under tiles/ with zero-padded native pixel offsets from (-180,80). 2017–20 filenames have YYYY_MM prefix; 2021 does not. Same nominal 30 m, EPSG:4326 and codes 0 unknown,1 dry,2 water. Actual historical access requires successful probe.
+
+Correction: legacy filenames; validate 40000x40000 uint8 one-band geometry and codes, preserve native windows and cross-tile integer mosaic, record product/URL/hash. Require real raster probe at first outlet in each continent plus first multi-tile outlet at January 2018, July 2019, February 2020 before running original 90 IDs. No change to years, sites, training rules, windows, capacity grid, matching or gates. Preserve failures and mark zero-success summary not evaluable, fail job, retain summary artifact.
+
+**Interpretation amendment before historical outcomes:** different processing editions (Collection 1 versus Collection 2), so recurrence is cross-era/cross-product consistency, not a clean temporal-change estimate or independent sensor validation. A discrepancy cannot be attributed to ecology rather than processing. No within-series mixing across 2021/22 seam. Modern matched gate remains failed. No evidence of historical recurrence until successful acquisition and analysis.
