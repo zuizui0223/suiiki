@@ -1,0 +1,110 @@
+{
+  "run_id": 46895146189,
+  "summary": {
+    "frame": {
+      "events": 324,
+      "pairs": 3230,
+      "target_intervals": 274,
+      "events_sha256": "69a5ee37bcdf9c3d4d88e2660d36d4fd3bad0e0c23cd5498a527fae4df8ca01b",
+      "pairs_sha256": "cace745f4f78bddf180dbff30cca80f52467d335e3c509cd7eb90b0dc8c5814c",
+      "by_study": {
+        "644": 194,
+        "667": 130
+      }
+    },
+    "reported": 324,
+    "success": 324,
+    "studies": {
+      "644": {
+        "events": 194,
+        "success": 194,
+        "exact_class_counts": {
+          "0": 66,
+          "1": 60,
+          "2": 68
+        },
+        "candidate_pairs": 2194,
+        "target_intervals": 98,
+        "radius": {
+          "0": {
+            "events_known_water": 68,
+            "events_possible_water": 134,
+            "pairs_all_three_known": 178,
+            "pairs_all_three_possible": 759,
+            "target_intervals_any_source_all_three_known": 19,
+            "target_intervals_any_source_all_three_possible": 52
+          },
+          "30": {
+            "events_known_water": 106,
+            "events_possible_water": 171,
+            "pairs_all_three_known": 346,
+            "pairs_all_three_possible": 1665,
+            "target_intervals_any_source_all_three_known": 29,
+            "target_intervals_any_source_all_three_possible": 79
+          },
+          "100": {
+            "events_known_water": 133,
+            "events_possible_water": 193,
+            "pairs_all_three_known": 480,
+            "pairs_all_three_possible": 2184,
+            "target_intervals_any_source_all_three_known": 37,
+            "target_intervals_any_source_all_three_possible": 96
+          },
+          "250": {
+            "events_known_water": 136,
+            "events_possible_water": 193,
+            "pairs_all_three_known": 537,
+            "pairs_all_three_possible": 2184,
+            "target_intervals_any_source_all_three_known": 41,
+            "target_intervals_any_source_all_three_possible": 96
+          }
+        }
+      },
+      "667": {
+        "events": 130,
+        "success": 130,
+        "exact_class_counts": {
+          "0": 20,
+          "1": 49,
+          "2": 61
+        },
+        "candidate_pairs": 1036,
+        "target_intervals": 176,
+        "radius": {
+          "0": {
+            "events_known_water": 61,
+            "events_possible_water": 81,
+            "pairs_all_three_known": 274,
+            "pairs_all_three_possible": 451,
+            "target_intervals_any_source_all_three_known": 66,
+            "target_intervals_any_source_all_three_possible": 99
+          },
+          "30": {
+            "events_known_water": 84,
+            "events_possible_water": 105,
+            "pairs_all_three_known": 478,
+            "pairs_all_three_possible": 741,
+            "target_intervals_any_source_all_three_known": 87,
+            "target_intervals_any_source_all_three_possible": 131
+          },
+          "100": {
+            "events_known_water": 95,
+            "events_possible_water": 116,
+            "pairs_all_three_known": 592,
+            "pairs_all_three_possible": 887,
+            "target_intervals_any_source_all_three_known": 104,
+            "target_intervals_any_source_all_three_possible": 152
+          },
+          "250": {
+            "events_known_water": 97,
+            "events_possible_water": 117,
+            "pairs_all_three_known": 640,
+            "pairs_all_three_possible": 887,
+            "target_intervals_any_source_all_three_known": 111,
+            "target_intervals_any_source_all_three_possible": 152
+          }
+        }
+      }
+    }
+  }
+}

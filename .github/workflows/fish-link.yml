@@ -1,0 +1,121 @@
+name: Fish community chronological linkage
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_link.py, .github/workflows/fish-link.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt scikit-learn==1.6.1 pandas==2.2.3
+      - run: python scripts/fish_link.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-summary
+          run-id: 46895146189
+          github-token: ${{ github.token }}
+          path: station
+      - run: python scripts/fish_link.py --mode frame --input station --out frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-link-frame
+          path: frame/
+          if-no-files-found: error
+          retention-days: 90
+  species:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-frame
+          path: frame
+      - run: |
+          mkdir -p source extracted
+          curl -fL --retry 2 --max-time 240 -o source/metadata.csv 'https://zenodo.org/records/15222193/files/biotime_v2_metadata_15April25.csv?download=1'
+          curl -fL --retry 2 --max-time 480 -o source/raw.rds 'https://zenodo.org/records/15222193/files/biotime_v2_query_15April25.rds?download=1'
+          echo '3daed71ed554888309f9f2443a847bea  source/metadata.csv' | md5sum -c
+          echo '2fed9f6c8028d4c44d80769c594be056  source/raw.rds' | md5sum -c
+          Rscript scripts/fish_extract.R source extracted
+          python scripts/fish_link.py --mode species --frame frame --fish extracted --out derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-link-species
+          path: derived/species_panel.json
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-frame
+          path: frame
+      - run: python scripts/fish_link.py --mode run --frame frame --shard ${{ matrix.shard }} --out cases
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-link-wave-${{ matrix.shard }}
+          path: cases/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: [prepare,species,wave]
+    if: always() && needs.prepare.result == 'success' && needs.species.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt scikit-learn==1.6.1 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-frame
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-species
+          path: species
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-link-wave-*
+          path: cases
+          merge-multiple: true
+      - run: python scripts/fish_link.py --mode summary --frame frame --input cases --species species --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-link-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
