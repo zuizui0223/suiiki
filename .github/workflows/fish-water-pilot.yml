@@ -1,0 +1,89 @@
+name: Fish stations native-water exposure pilot
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_water_pilot.py, .github/workflows/fish-water-pilot.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/fish_water_pilot.py --mode test
+      - name: Require exact corrected BioTIME run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run watch 46893270693 --repo ${{ github.repository }} --exit-status --interval 10
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-feasibility
+          run-id: 46893270693
+          github-token: ${{ github.token }}
+          path: fish
+      - run: python scripts/fish_water_pilot.py --mode prepare --input fish --out frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-water-frame
+          path: frame/
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-water-frame
+          path: frame
+      - run: python scripts/fish_water_pilot.py --mode run --frame frame --shard ${{ matrix.shard }} --out cases
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-water-cases-${{ matrix.shard }}
+          path: cases/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: [prepare,wave]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-water-frame
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-water-cases-*
+          path: cases
+          merge-multiple: true
+      - run: python scripts/fish_water_pilot.py --mode summary --frame frame --input cases --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-water-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
