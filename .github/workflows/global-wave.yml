@@ -1,0 +1,63 @@
+name: Global dynamic-water first wave
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/global_wave.py
+      - .github/workflows/global-wave.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,pilot]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-lake-frame
+          run-id: 46815913200
+          github-token: ${{ github.token }}
+          path: frame
+      - run: pip install -r requirements.txt
+      - run: python scripts/global_wave.py --sample frame/lake_sample.csv --shard ${{ matrix.shard }} --out wave
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-wave-${{ matrix.shard }}
+          path: wave/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    if: always()
+    needs: wave
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: global-wave-*
+          path: wave
+          merge-multiple: true
+      - run: python scripts/global_wave.py --summarize --out wave
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-wave-summary
+          path: wave/wave_summary.json
+          if-no-files-found: error
+          retention-days: 90
