@@ -1,0 +1,94 @@
+name: Continuous capacity interval audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capacity_intervals.py
+      - .github/workflows/capacity-intervals.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/capacity_intervals.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: holdout-wave-*
+          run-id: 46825548207
+          github-token: ${{ github.token }}
+          path: holdout
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: rewiring-audit
+          run-id: 46835045595
+          github-token: ${{ github.token }}
+          path: certificates
+      - run: python scripts/capacity_intervals.py --mode prepare --raw holdout --cert certificates --out targets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interval-targets
+          path: targets/
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ["10196","10363","118091","1525","1614","1628","940"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: interval-targets
+          path: targets
+      - run: python scripts/capacity_intervals.py --mode site --site ${{ matrix.site }} --targets targets --out interval
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interval-site-${{ matrix.site }}
+          path: interval/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    if: always() && needs.prepare.result == 'success'
+    needs: [prepare,wave]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: interval-targets
+          path: targets
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: interval-site-*
+          path: interval
+          merge-multiple: true
+      - run: python scripts/capacity_intervals.py --mode summary --input interval --targets targets --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interval-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

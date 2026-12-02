@@ -1,0 +1,18 @@
+# Continuous constant-capacity reversal intervals — post-holdout audit
+
+Reference: [EOG MACRO_DESIGN](https://github.com/zuizui0223/eog/blob/82ca3e5e12c36f82c8c366ea141c05ac947426ec/validation/continuous_schedule_theory_v1/MACRO_DESIGN.md), [frozen holdout](order_holdout_contract.md), [directional results](rewiring_results_20261202.md). This is a new sensitivity analysis of previously opened data, NOT a new independent test, and NOT the EOG continuous-duration allocation envelope. Time layers stay equal.
+
+## Fixed panel and estimand
+All reciprocal reversals certified at the 4 km budget in original all-23 comparisons: 7 lake-outlet windows by site ID, 9 six-month periods, 72 observed-vs-alternative comparisons, every reversed directed pair within them. Reconstruct from all 126 original holdout artifacts and verify against archived rewiring certificates; no selecting strongest witnesses or replacing failures. Track original descriptor-matched and two-month block subsets and capacity-only witnesses (both directions known unlimited-reachable in both schedules). Reacquire the same 36 monthly windows for each selected site, verify all original mosaic SHA-256s and anchor coordinates; stop on changes.
+
+Let L_{o,ij} and H_{o,ij} denote minimum constant distance capacities v* in known-water and permissive-unknown-water graphs, respectively. H <= L; infinity denotes disconnected even at unlimited capacity. Given a frozen reversal i->j under observed o, j->i under alternative a, the sufficient reversal certificate is
+
+    max(L_{o,ij}, L_{a,ji}) <= v < min(H_{o,ji}, H_{a,ij}).
+
+This is a continuous interval of **distance capacity per abstract equal-duration layer**, not an organism's swimming speed, nor a time-allocation parameter. The certificate holds in every binary unknown-water completion under the declared coarse-cell graph, not in every possible physical hydrological system. Bounds on the endpoints are calculated by monotone distance-budget decisions, bisection tolerance <=0.005 km; start from directly verified 4 km, search finite upper bound by doubling or identify disconnected unlimited case. Use upper success brackets for lower interval boundary and lower failed brackets for upper interval boundary; recheck both boundaries and 4 km. The reported inner interval is closed at the last failed budget, conservative relative to the exact half-open interval. An outer bracket describes the certificate endpoints, not a guarantee that real movement occurs. Full precision and floating tolerance stated.
+
+## Reporting
+All target comparisons/pairs must be present. Report finite width distribution, site-level medians, number of sites with a witness width >=0.5 or >=1 km, conservative grid counts at 1,2,3,3.5,4,4.5,5,6,8,12,16 km, and fixed previously published witness ID 1628 July-Dec 2023 vs block alternative. Use each unique witness once; counts across orders are not independent replicates. Because panel is conditioned on reversals at 4 km, counts at other budgets are persistence of known witnesses, NOT frequency of reversals in 125 sites nor a comparison of population frequencies across capacities. This analysis cannot discover events outside the original 4-km panel. A later separate all-site predeclared multi-budget study would be required. No adaptive/fixed continuous-duration envelope, actual organism movement, ice/salinity correction, hydrological flow direction, or global prevalence claim.
+
+## Verification
+Synthetic monotone decisions (including an exact 4-km threshold, unbounded case), interval arithmetic and actual constant-water graph with known split-distance capacity. Recompute every archived 4 km condition. Compare raw hash/anchor coordinates. Any incomplete site or target set prevents summary.
