@@ -1,0 +1,158 @@
+{
+  "run_id": 46856797165,
+  "frame": {
+    "n": 90,
+    "source_sha256": "587df22034639230899498775d6272966c93adcfbda831fc704bb36b6cc9d681",
+    "sample_sha256": "c0955c1c26ff1372de2b946db61a2d5035ec3b924a264bb399dadefa7601521e",
+    "salt": "suiiki-independent-spatial-replication-20261202-v1",
+    "min_km_to_previous_sample_or_pilot": 50.308195207055746,
+    "min_km_within_new_sample": 53.10308203891211,
+    "strata": [
+      {
+        "continent": "Africa",
+        "area_class": "1_10",
+        "eligible_before_separation": 2349,
+        "excluded_near_prior": 256,
+        "remaining_candidates": 2093,
+        "selected": 5
+      },
+      {
+        "continent": "Africa",
+        "area_class": "10_100",
+        "eligible_before_separation": 395,
+        "excluded_near_prior": 48,
+        "remaining_candidates": 347,
+        "selected": 5
+      },
+      {
+        "continent": "Africa",
+        "area_class": "100_plus",
+        "eligible_before_separation": 115,
+        "excluded_near_prior": 6,
+        "remaining_candidates": 109,
+        "selected": 5
+      },
+      {
+        "continent": "Asia",
+        "area_class": "1_10",
+        "eligible_before_separation": 12210,
+        "excluded_near_prior": 343,
+        "remaining_candidates": 11867,
+        "selected": 5
+      },
+      {
+        "continent": "Asia",
+        "area_class": "10_100",
+        "eligible_before_separation": 1906,
+        "excluded_near_prior": 68,
+        "remaining_candidates": 1838,
+        "selected": 5
+      },
+      {
+        "continent": "Asia",
+        "area_class": "100_plus",
+        "eligible_before_separation": 309,
+        "excluded_near_prior": 10,
+        "remaining_candidates": 299,
+        "selected": 5
+      },
+      {
+        "continent": "Europe",
+        "area_class": "1_10",
+        "eligible_before_separation": 44222,
+        "excluded_near_prior": 2776,
+        "remaining_candidates": 41446,
+        "selected": 5
+      },
+      {
+        "continent": "Europe",
+        "area_class": "10_100",
+        "eligible_before_separation": 3230,
+        "excluded_near_prior": 241,
+        "remaining_candidates": 2989,
+        "selected": 5
+      },
+      {
+        "continent": "Europe",
+        "area_class": "100_plus",
+        "eligible_before_separation": 273,
+        "excluded_near_prior": 13,
+        "remaining_candidates": 260,
+        "selected": 5
+      },
+      {
+        "continent": "North America",
+        "area_class": "1_10",
+        "eligible_before_separation": 98693,
+        "excluded_near_prior": 2773,
+        "remaining_candidates": 95920,
+        "selected": 5
+      },
+      {
+        "continent": "North America",
+        "area_class": "10_100",
+        "eligible_before_separation": 8070,
+        "excluded_near_prior": 231,
+        "remaining_candidates": 7839,
+        "selected": 5
+      },
+      {
+        "continent": "North America",
+        "area_class": "100_plus",
+        "eligible_before_separation": 743,
+        "excluded_near_prior": 16,
+        "remaining_candidates": 727,
+        "selected": 5
+      },
+      {
+        "continent": "Oceania",
+        "area_class": "1_10",
+        "eligible_before_separation": 2605,
+        "excluded_near_prior": 336,
+        "remaining_candidates": 2269,
+        "selected": 5
+      },
+      {
+        "continent": "Oceania",
+        "area_class": "10_100",
+        "eligible_before_separation": 429,
+        "excluded_near_prior": 63,
+        "remaining_candidates": 366,
+        "selected": 5
+      },
+      {
+        "continent": "Oceania",
+        "area_class": "100_plus",
+        "eligible_before_separation": 63,
+        "excluded_near_prior": 7,
+        "remaining_candidates": 56,
+        "selected": 5
+      },
+      {
+        "continent": "South America",
+        "area_class": "1_10",
+        "eligible_before_separation": 8048,
+        "excluded_near_prior": 553,
+        "remaining_candidates": 7495,
+        "selected": 5
+      },
+      {
+        "continent": "South America",
+        "area_class": "10_100",
+        "eligible_before_separation": 850,
+        "excluded_near_prior": 46,
+        "remaining_candidates": 804,
+        "selected": 5
+      },
+      {
+        "continent": "South America",
+        "area_class": "100_plus",
+        "eligible_before_separation": 142,
+        "excluded_near_prior": 10,
+        "remaining_candidates": 132,
+        "selected": 5
+      }
+    ],
+    "scope": "geographically separated stratified sample; no equal inclusion probabilities claimed"
+  }
+}
