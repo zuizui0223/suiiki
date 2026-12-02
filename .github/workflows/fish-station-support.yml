@@ -1,0 +1,85 @@
+name: Broad-water fish survey endpoint audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_station_support.py, .github/workflows/fish-station-support.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/fish_station_support.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-feasibility
+          run-id: 46893270693
+          github-token: ${{ github.token }}
+          path: source
+      - run: python scripts/fish_station_support.py --mode prepare --input source --out frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-station-frame
+          path: frame/
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-frame
+          path: frame
+      - run: python scripts/fish_station_support.py --mode run --frame frame --shard ${{ matrix.shard }} --out cases
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-station-shard-${{ matrix.shard }}
+          path: cases/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: [prepare,wave]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-frame
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-station-shard-*
+          path: cases
+          merge-multiple: true
+      - run: python scripts/fish_station_support.py --mode summary --frame frame --input cases --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-station-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

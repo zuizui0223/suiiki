@@ -1,0 +1,50 @@
+{
+  "run_id": 46894295282,
+  "summary": {
+    "status": "FEASIBILITY_ONLY",
+    "intended": 31,
+    "reported": 31,
+    "successful": 31,
+    "studies": 10,
+    "failures": [],
+    "grains": {
+      "1": {
+        "known_wet_observed_endpoints": 1,
+        "studies": 1,
+        "static_known": 1,
+        "ordered_known": 1,
+        "ordered_possible": 1,
+        "static_gap_certified": 0,
+        "has_interior_order_alternatives": 1,
+        "order_facilitation": 0,
+        "order_inhibition": 0,
+        "by_study": {
+          "667": 1
+        },
+        "baseline_candidate_species_count": 3,
+        "later_new_detection_count": 2
+      },
+      "2": {
+        "known_wet_observed_endpoints": 1,
+        "studies": 1,
+        "static_known": 1,
+        "ordered_known": 1,
+        "ordered_possible": 1,
+        "static_gap_certified": 0,
+        "has_interior_order_alternatives": 1,
+        "order_facilitation": 0,
+        "order_inhibition": 0,
+        "by_study": {
+          "667": 1
+        },
+        "baseline_candidate_species_count": 3,
+        "later_new_detection_count": 2,
+        "capacity_4_known": 1,
+        "capacity_4_possible": 1,
+        "capacity_4_order_facilitation": 0,
+        "capacity_4_order_inhibition": 0
+      }
+    },
+    "known_endpoint_support_both_grains": 1
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "run_id": 46894620677,
+  "summary": {
+    "source_run": 46893270693,
+    "studies": 10,
+    "candidate_pairs": 9271,
+    "unique_target_intervals": 496,
+    "eligible_target_intervals": 491,
+    "studies_detail": {
+      "611": {
+        "source_pairs": 438,
+        "target_intervals": 54,
+        "eligible_source_pairs": 204,
+        "eligible_target_intervals": 54,
+        "distinct_target_coordinates": 10,
+        "sources_per_target_interval_median": 4,
+        "source_target_distance_km_median": 5.222608770871499,
+        "lag_months_counts": {
+          "2": 135,
+          "4": 69
+        },
+        "target_intervals_equal_sample_id_count": 54,
+        "target_intervals_single_sample_id_both": 54,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Longâ€term observation of fish community in streams inside and outside road construction of Teshio River system, northern Hokkaido, Japan",
+        "habitat": "Freshwater stream",
+        "location_added": "N"
+      },
+      "641": {
+        "source_pairs": 4,
+        "target_intervals": 1,
+        "eligible_source_pairs": 4,
+        "eligible_target_intervals": 1,
+        "distinct_target_coordinates": 1,
+        "sources_per_target_interval_median": 4,
+        "source_target_distance_km_median": 18.117382879626724,
+        "lag_months_counts": {
+          "3": 4
+        },
+        "target_intervals_equal_sample_id_count": 1,
+        "target_intervals_single_sample_id_both": 1,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Regional Watershed Monitoring Program Fish Community Data (2018-2021)",
+        "habitat": "small rivers",
+        "location_added": "Y"
+      },
+      "644": {
+        "source_pairs": 2384,
+        "target_intervals": 99,
+        "eligible_source_pairs": 2194,
+        "eligible_target_intervals": 98,
+        "distinct_target_coordinates": 51,
+        "sources_per_target_interval_median": 11,
+        "source_target_distance_km_median": 8.919854875066179,
+        "lag_months_counts": {
+          "2": 653,
+          "3": 1438,
+          "4": 41,
+          "5": 62
+        },
+        "target_intervals_equal_sample_id_count": 83,
+        "target_intervals_single_sample_id_both": 81,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 3,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "TRCA Waterfront Fish Data 2000 - 2018",
+        "habitat": "Lake shoreline",
+        "location_added": "Y"
+      },
+      "667": {
+        "source_pairs": 1045,
+        "target_intervals": 176,
+        "eligible_source_pairs": 1036,
+        "eligible_target_intervals": 176,
+        "distinct_target_coordinates": 10,
+        "sources_per_target_interval_median": 6,
+        "source_target_distance_km_median": 13.3291525348309,
+        "lag_months_counts": {
+          "2": 411,
+          "3": 128,
+          "4": 471,
+          "5": 26
+        },
+        "target_intervals_equal_sample_id_count": 109,
+        "target_intervals_single_sample_id_both": 6,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 2,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Fish assemblage distribution along free-flowing rivers entering a reservoir cascade",
+        "habitat": "Reservoir",
+        "location_added": "N"
+      },
+      "783": {
+        "source_pairs": 78,
+        "target_intervals": 12,
+        "eligible_source_pairs": 53,
+        "eligible_target_intervals": 12,
+        "distinct_target_coordinates": 6,
+        "sources_per_target_interval_median": 4,
+        "source_target_distance_km_median": 8.013029671079869,
+        "lag_months_counts": {
+          "3": 53
+        },
+        "target_intervals_equal_sample_id_count": 12,
+        "target_intervals_single_sample_id_both": 12,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Long-term fish monitoring of the Tordera stream",
+        "habitat": "Mediterranean stream with dry summers and occasional flash floods",
+        "location_added": "N"
+      },
+      "784": {
+        "source_pairs": 7,
+        "target_intervals": 1,
+        "eligible_source_pairs": 2,
+        "eligible_target_intervals": 1,
+        "distinct_target_coordinates": 1,
+        "sources_per_target_interval_median": 2,
+        "source_target_distance_km_median": 15.006481415184211,
+        "lag_months_counts": {
+          "2": 2
+        },
+        "target_intervals_equal_sample_id_count": 0,
+        "target_intervals_single_sample_id_both": 0,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 2,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Finnish electrofishing register Hertta (2019)",
+        "habitat": "River / Riffle",
+        "location_added": "N"
+      },
+      "831": {
+        "source_pairs": 6,
+        "target_intervals": 5,
+        "eligible_source_pairs": 5,
+        "eligible_target_intervals": 4,
+        "distinct_target_coordinates": 4,
+        "sources_per_target_interval_median": 1,
+        "source_target_distance_km_median": 16.897239273058467,
+        "lag_months_counts": {
+          "2": 1,
+          "4": 2,
+          "5": 2
+        },
+        "target_intervals_equal_sample_id_count": 4,
+        "target_intervals_single_sample_id_both": 4,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "A long-term monitoring database on fish and crayfish species in French rivers (Complete sampling single or multi pass-On foot)",
+        "habitat": "Rivers",
+        "location_added": "N"
+      },
+      "833": {
+        "source_pairs": 1,
+        "target_intervals": 1,
+        "eligible_source_pairs": 1,
+        "eligible_target_intervals": 1,
+        "distinct_target_coordinates": 1,
+        "sources_per_target_interval_median": 1,
+        "source_target_distance_km_median": 14.697489742019021,
+        "lag_months_counts": {
+          "4": 1
+        },
+        "target_intervals_equal_sample_id_count": 1,
+        "target_intervals_single_sample_id_both": 1,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "A long-term monitoring database on fish and crayfish species in French rivers (Systematic point sampling-On boat)",
+        "habitat": "Rivers",
+        "location_added": "N"
+      },
+      "848": {
+        "source_pairs": 5296,
+        "target_intervals": 141,
+        "eligible_source_pairs": 2631,
+        "eligible_target_intervals": 138,
+        "distinct_target_coordinates": 66,
+        "sources_per_target_interval_median": 16.5,
+        "source_target_distance_km_median": 10.469243713316187,
+        "lag_months_counts": {
+          "2": 1863,
+          "3": 768
+        },
+        "target_intervals_equal_sample_id_count": 137,
+        "target_intervals_single_sample_id_both": 136,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 2,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Freshwater fish surveys (NFPD) (Electrofishing Single Catch)",
+        "habitat": "Freshwaters",
+        "location_added": "N"
+      },
+      "860": {
+        "source_pairs": 12,
+        "target_intervals": 6,
+        "eligible_source_pairs": 9,
+        "eligible_target_intervals": 6,
+        "distinct_target_coordinates": 3,
+        "sources_per_target_interval_median": 1.5,
+        "source_target_distance_km_median": 11.127038685955862,
+        "lag_months_counts": {
+          "2": 9
+        },
+        "target_intervals_equal_sample_id_count": 6,
+        "target_intervals_single_sample_id_both": 6,
+        "target_intervals_min_sample_id_count": 1,
+        "target_intervals_max_sample_id_count": 1,
+        "interpretation": "Sample ID counts are proxies only, not actual gear effort. Metadata field values require study-specific interpretation.",
+        "title": "Freshwater fish surveys (NFPD) (Seine Netting Single Catch)",
+        "habitat": "Freshwaters",
+        "location_added": "N"
+      }
+    },
+    "scope": "metadata and repeated-event feasibility; no inference or automatic inclusion"
+  }
+}
