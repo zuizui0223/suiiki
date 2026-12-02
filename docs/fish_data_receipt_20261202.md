@@ -1,0 +1,9 @@
+# Executed fish data receipt — 2026-12-02
+
+Corrected [BioTIME/FISHMORPH run 46893270693](https://github.com/zuizui0223/suiiki/actions/runs/46893270693), commit 943d1d7, completed successfully. All 130,281 filtered raw records have valid_name values, taxonomic resolutions: species 127,661, genus 1,586, family 1,034. Excluded 1,730 missing-month rows and 2,554 non-binomial rows under frozen parser. 32 studies with valid positive month-level data, 271 species, 240 exact-name FISHMORPH matches (88.56%). FISHMORPH names are exact text matches, not taxonomic reconciliation or validation of locomotor proxies.
+
+10 studies have candidate source-target-month pairs (9,271), 496 distinct target-coordinate/baseline-month/follow-up-month combinations within studies. Candidate species pair-intervals 21,146, of which 3,989 newly detected at target follow-up; these are correlated pair-level counts, NOT independent fish observations or proven colonizations. Candidate rows concentrate in IDs 644, 667 and 848 (8,725 / 9,271). Inference must respect study-level replication and target-species intervals, not count source duplicates as separate outcome units.
+
+The native-water pilot preparation [run 46894295282](https://github.com/zuizui0223/suiiki/actions/runs/46894295282) passed tests and froze 31 cases across 10 studies before reading any graph outcomes. Excluded 3,132 candidate source pairs with no baseline candidate species; 6,139 remaining. Target interval hash-ranked independently of follow-up detection. Water exposure results not yet retrieved at this receipt. A separate metadata/event audit inspects published study methods and coordinates/date provenance and counts repeated sampling events. No ecological regression or trait effect established.
+
+Source: BioTIME 2.0 DOI 10.5281/zenodo.15222193; FISHMORPH DOI 10.14278/rodare.1316. Preserve source terms. Only aggregate receipts in Git. Raw observations and metadata not republished in Git.

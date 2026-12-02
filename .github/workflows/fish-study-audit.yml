@@ -1,0 +1,31 @@
+name: Fish survey methods and event audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_study_audit.py, .github/workflows/fish-study-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-feasibility
+          run-id: 46893270693
+          github-token: ${{ github.token }}
+          path: fish
+      - run: python scripts/fish_study_audit.py --input fish --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-study-audit
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,66 @@
+{
+  "run_id": 46894295282,
+  "frame": {
+    "source_run": 46893270693,
+    "candidate_rows": 9271,
+    "eligible_studies": 10,
+    "selected_cases": 31,
+    "study_counts": {
+      "611": {
+        "eligible_source_pairs": 204,
+        "eligible_target_intervals": 54,
+        "pilot_cases": 4
+      },
+      "641": {
+        "eligible_source_pairs": 4,
+        "eligible_target_intervals": 1,
+        "pilot_cases": 1
+      },
+      "644": {
+        "eligible_source_pairs": 2194,
+        "eligible_target_intervals": 98,
+        "pilot_cases": 4
+      },
+      "667": {
+        "eligible_source_pairs": 1036,
+        "eligible_target_intervals": 176,
+        "pilot_cases": 4
+      },
+      "783": {
+        "eligible_source_pairs": 53,
+        "eligible_target_intervals": 12,
+        "pilot_cases": 4
+      },
+      "784": {
+        "eligible_source_pairs": 2,
+        "eligible_target_intervals": 1,
+        "pilot_cases": 1
+      },
+      "831": {
+        "eligible_source_pairs": 5,
+        "eligible_target_intervals": 4,
+        "pilot_cases": 4
+      },
+      "833": {
+        "eligible_source_pairs": 1,
+        "eligible_target_intervals": 1,
+        "pilot_cases": 1
+      },
+      "848": {
+        "eligible_source_pairs": 2631,
+        "eligible_target_intervals": 138,
+        "pilot_cases": 4
+      },
+      "860": {
+        "eligible_source_pairs": 9,
+        "eligible_target_intervals": 6,
+        "pilot_cases": 4
+      }
+    },
+    "exclusions": {
+      "no_baseline_candidate_species": 3132
+    },
+    "sample_sha256": "ad5593b21b3bba3f1a4104a221b70542baac14f3f509b6a663d35c8b21c2ccfd",
+    "scope": "fixed outcome-blind feasibility subset, not biological inference"
+  }
+}
