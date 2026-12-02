@@ -1,0 +1,35 @@
+name: Frozen holdout rewiring decomposition
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/rewiring_audit.py
+      - .github/workflows/rewiring-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  decompose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/rewiring_audit.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: holdout-wave-*
+          run-id: 46825548207
+          github-token: ${{ github.token }}
+          path: holdout
+          merge-multiple: true
+      - run: python scripts/rewiring_audit.py --input holdout --out audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rewiring-audit
+          path: audit/
+          if-no-files-found: error
+          retention-days: 90
