@@ -1,0 +1,815 @@
+{
+  "run_id": 46844250139,
+  "code_commit": "045442d68dd655c627efa8f8aa10fa8784706afc",
+  "summary": {
+    "scope": "post-holdout full-panel fixed-budget grid; not independent confirmation",
+    "intended": 126,
+    "success": 125,
+    "windows": 500,
+    "complete_original_panel": true,
+    "failures": [
+      {
+        "site": "955",
+        "status": "insufficient_anchors",
+        "reason": null
+      }
+    ],
+    "grid": [
+      "0.0",
+      "0.5",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "6.0",
+      "8.0",
+      "12.0",
+      "16.0",
+      "24.0",
+      "unlimited"
+    ],
+    "references": {
+      "all_23": {
+        "eligible_sites": 125,
+        "eligible_windows": 500,
+        "eligible_comparisons": 11500,
+        "any_budget_certified_sites": 14,
+        "any_budget_capacity_only_sites": 12,
+        "new_certified_sites_not_at_4km": 7,
+        "new_certified_ids_not_at_4km": [
+          "116614",
+          "117537",
+          "15470",
+          "16319",
+          "174",
+          "902",
+          "9977"
+        ],
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 28,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 3,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_upper": 93,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_upper": 17,
+            "reverse_windows_lower": 1,
+            "reverse_pair_comparisons_lower": 6,
+            "capacity_only_pair_comparisons_lower": 6,
+            "swap_sites_lower": 1,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_ids_lower": [
+              "116614"
+            ],
+            "capacity_only_ids_lower": [
+              "116614"
+            ],
+            "reverse_continents_lower": [
+              "South America"
+            ]
+          },
+          "2.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 4,
+            "capacity_only_sites_upper": 22,
+            "reverse_windows_lower": 6,
+            "reverse_pair_comparisons_lower": 65,
+            "capacity_only_pair_comparisons_lower": 65,
+            "swap_sites_lower": 5,
+            "equal_count_swap_sites_lower": 4,
+            "reverse_ids_lower": [
+              "1525",
+              "16319",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "1525",
+              "16319",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "South America"
+            ]
+          },
+          "3.0": {
+            "reverse_sites_lower": 7,
+            "reverse_sites_upper": 105,
+            "capacity_only_sites_lower": 7,
+            "capacity_only_sites_upper": 22,
+            "reverse_windows_lower": 9,
+            "reverse_pair_comparisons_lower": 84,
+            "capacity_only_pair_comparisons_lower": 84,
+            "swap_sites_lower": 10,
+            "equal_count_swap_sites_lower": 7,
+            "reverse_ids_lower": [
+              "117537",
+              "118091",
+              "1525",
+              "1628",
+              "902",
+              "940",
+              "9977"
+            ],
+            "capacity_only_ids_lower": [
+              "117537",
+              "118091",
+              "1525",
+              "1628",
+              "902",
+              "940",
+              "9977"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "Oceania",
+              "South America"
+            ]
+          },
+          "4.0": {
+            "reverse_sites_lower": 7,
+            "reverse_sites_upper": 105,
+            "capacity_only_sites_lower": 6,
+            "capacity_only_sites_upper": 20,
+            "reverse_windows_lower": 9,
+            "reverse_pair_comparisons_lower": 136,
+            "capacity_only_pair_comparisons_lower": 134,
+            "swap_sites_lower": 8,
+            "equal_count_swap_sites_lower": 3,
+            "reverse_ids_lower": [
+              "10196",
+              "10363",
+              "118091",
+              "1525",
+              "1614",
+              "1628",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "118091",
+              "1525",
+              "1614",
+              "1628",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "Oceania",
+              "South America"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 6,
+            "reverse_sites_upper": 104,
+            "capacity_only_sites_lower": 6,
+            "capacity_only_sites_upper": 14,
+            "reverse_windows_lower": 7,
+            "reverse_pair_comparisons_lower": 102,
+            "capacity_only_pair_comparisons_lower": 102,
+            "swap_sites_lower": 8,
+            "equal_count_swap_sites_lower": 3,
+            "reverse_ids_lower": [
+              "10196",
+              "1525",
+              "15470",
+              "1614",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "1525",
+              "15470",
+              "1614",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "Asia",
+              "South America"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 105,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_upper": 12,
+            "reverse_windows_lower": 5,
+            "reverse_pair_comparisons_lower": 50,
+            "capacity_only_pair_comparisons_lower": 46,
+            "swap_sites_lower": 6,
+            "equal_count_swap_sites_lower": 4,
+            "reverse_ids_lower": [
+              "1525",
+              "174",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "1525",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "South America"
+            ]
+          },
+          "12.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_upper": 8,
+            "reverse_windows_lower": 1,
+            "reverse_pair_comparisons_lower": 6,
+            "capacity_only_pair_comparisons_lower": 6,
+            "swap_sites_lower": 1,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_ids_lower": [
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "South America"
+            ]
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 2,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 2,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          }
+        }
+      },
+      "block_1": {
+        "eligible_sites": 125,
+        "eligible_windows": 500,
+        "eligible_comparisons": 500,
+        "any_budget_certified_sites": 10,
+        "any_budget_capacity_only_sites": 10,
+        "new_certified_sites_not_at_4km": 6,
+        "new_certified_ids_not_at_4km": [
+          "118091",
+          "1525",
+          "15470",
+          "16319",
+          "902",
+          "9977"
+        ],
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 27,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 3,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 87,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 15,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 1,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "2.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_upper": 103,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_upper": 17,
+            "reverse_windows_lower": 3,
+            "reverse_pair_comparisons_lower": 5,
+            "capacity_only_pair_comparisons_lower": 5,
+            "swap_sites_lower": 5,
+            "equal_count_swap_sites_lower": 3,
+            "reverse_ids_lower": [
+              "16319",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "16319",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "South America"
+            ]
+          },
+          "3.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 102,
+            "capacity_only_sites_lower": 4,
+            "capacity_only_sites_upper": 18,
+            "reverse_windows_lower": 5,
+            "reverse_pair_comparisons_lower": 9,
+            "capacity_only_pair_comparisons_lower": 9,
+            "swap_sites_lower": 8,
+            "equal_count_swap_sites_lower": 3,
+            "reverse_ids_lower": [
+              "118091",
+              "1628",
+              "902",
+              "9977"
+            ],
+            "capacity_only_ids_lower": [
+              "118091",
+              "1628",
+              "902",
+              "9977"
+            ],
+            "reverse_continents_lower": [
+              "Oceania",
+              "South America"
+            ]
+          },
+          "4.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 105,
+            "capacity_only_sites_lower": 4,
+            "capacity_only_sites_upper": 18,
+            "reverse_windows_lower": 6,
+            "reverse_pair_comparisons_lower": 11,
+            "capacity_only_pair_comparisons_lower": 11,
+            "swap_sites_lower": 6,
+            "equal_count_swap_sites_lower": 2,
+            "reverse_ids_lower": [
+              "10196",
+              "1614",
+              "1628",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "1614",
+              "1628",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "Oceania",
+              "South America"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 6,
+            "reverse_sites_upper": 104,
+            "capacity_only_sites_lower": 6,
+            "capacity_only_sites_upper": 11,
+            "reverse_windows_lower": 7,
+            "reverse_pair_comparisons_lower": 11,
+            "capacity_only_pair_comparisons_lower": 11,
+            "swap_sites_lower": 6,
+            "equal_count_swap_sites_lower": 2,
+            "reverse_ids_lower": [
+              "10196",
+              "1525",
+              "15470",
+              "1614",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "1525",
+              "15470",
+              "1614",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "Asia",
+              "South America"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_upper": 104,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_upper": 8,
+            "reverse_windows_lower": 4,
+            "reverse_pair_comparisons_lower": 6,
+            "capacity_only_pair_comparisons_lower": 6,
+            "swap_sites_lower": 4,
+            "equal_count_swap_sites_lower": 2,
+            "reverse_ids_lower": [
+              "1525",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "1525",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "South America"
+            ]
+          },
+          "12.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 3,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 106,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          }
+        }
+      },
+      "matched": {
+        "eligible_sites": 44,
+        "eligible_windows": 129,
+        "eligible_comparisons": 2153,
+        "any_budget_certified_sites": 8,
+        "any_budget_capacity_only_sites": 7,
+        "new_certified_sites_not_at_4km": 4,
+        "new_certified_ids_not_at_4km": [
+          "117537",
+          "15470",
+          "16319",
+          "902"
+        ],
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 4,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 3,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 25,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 15,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "2.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_upper": 29,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_upper": 18,
+            "reverse_windows_lower": 3,
+            "reverse_pair_comparisons_lower": 34,
+            "capacity_only_pair_comparisons_lower": 34,
+            "swap_sites_lower": 3,
+            "equal_count_swap_sites_lower": 3,
+            "reverse_ids_lower": [
+              "16319",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "16319",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Africa",
+              "South America"
+            ]
+          },
+          "3.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 28,
+            "capacity_only_sites_lower": 4,
+            "capacity_only_sites_upper": 16,
+            "reverse_windows_lower": 5,
+            "reverse_pair_comparisons_lower": 46,
+            "capacity_only_pair_comparisons_lower": 46,
+            "swap_sites_lower": 6,
+            "equal_count_swap_sites_lower": 4,
+            "reverse_ids_lower": [
+              "117537",
+              "1628",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "117537",
+              "1628",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Oceania",
+              "South America"
+            ]
+          },
+          "4.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 29,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_upper": 16,
+            "reverse_windows_lower": 6,
+            "reverse_pair_comparisons_lower": 75,
+            "capacity_only_pair_comparisons_lower": 73,
+            "swap_sites_lower": 5,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_ids_lower": [
+              "10196",
+              "10363",
+              "1628",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "1628",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Oceania",
+              "South America"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 4,
+            "reverse_sites_upper": 30,
+            "capacity_only_sites_lower": 4,
+            "capacity_only_sites_upper": 11,
+            "reverse_windows_lower": 4,
+            "reverse_pair_comparisons_lower": 58,
+            "capacity_only_pair_comparisons_lower": 58,
+            "swap_sites_lower": 4,
+            "equal_count_swap_sites_lower": 2,
+            "reverse_ids_lower": [
+              "10196",
+              "15470",
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "10196",
+              "15470",
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "Asia",
+              "South America"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 2,
+            "reverse_sites_upper": 32,
+            "capacity_only_sites_lower": 2,
+            "capacity_only_sites_upper": 10,
+            "reverse_windows_lower": 2,
+            "reverse_pair_comparisons_lower": 22,
+            "capacity_only_pair_comparisons_lower": 22,
+            "swap_sites_lower": 2,
+            "equal_count_swap_sites_lower": 2,
+            "reverse_ids_lower": [
+              "902",
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "902",
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "South America"
+            ]
+          },
+          "12.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_upper": 33,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_upper": 7,
+            "reverse_windows_lower": 1,
+            "reverse_pair_comparisons_lower": 4,
+            "capacity_only_pair_comparisons_lower": 4,
+            "swap_sites_lower": 1,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_ids_lower": [
+              "940"
+            ],
+            "capacity_only_ids_lower": [
+              "940"
+            ],
+            "reverse_continents_lower": [
+              "South America"
+            ]
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 33,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 2,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 33,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 2,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_upper": 33,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_upper": 0,
+            "reverse_windows_lower": 0,
+            "reverse_pair_comparisons_lower": 0,
+            "capacity_only_pair_comparisons_lower": 0,
+            "swap_sites_lower": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_ids_lower": [],
+            "capacity_only_ids_lower": [],
+            "reverse_continents_lower": []
+          }
+        }
+      }
+    }
+  }
+}

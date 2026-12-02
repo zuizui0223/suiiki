@@ -1,0 +1,90 @@
+name: Spatial replication of mobility spectrum
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/spatial_replication.py
+      - .github/workflows/spatial-replication.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - run: python scripts/spatial_replication.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-lake-frame
+          run-id: 46815913200
+          github-token: ${{ github.token }}
+          path: original
+      - run: |
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 450 -o hydrolakes.zip https://97dc600d3ccc765f840c-d5a4231de41cd7a15e06ac00b0bcc552.ssl.cf5.rackcdn.com/HydroLAKES_points_v10_shp.zip
+          python scripts/spatial_replication.py --mode prepare --zip hydrolakes.zip --old original/lake_sample.csv --out frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spatial-replication-frame
+          path: frame/
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: spatial-replication-frame
+          path: frame
+      - run: python scripts/spatial_replication.py --mode run --sample frame/replication_sample.csv --shard ${{ matrix.shard }} --out wave
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spatial-replication-wave-${{ matrix.shard }}
+          path: wave/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    if: always() && needs.prepare.result == 'success'
+    needs: [prepare,wave]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: spatial-replication-frame
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-replication-wave-*
+          path: wave
+          merge-multiple: true
+      - run: python scripts/spatial_replication.py --mode summary --sample frame/replication_sample.csv --input wave --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spatial-replication-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
