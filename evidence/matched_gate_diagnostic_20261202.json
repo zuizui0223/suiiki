@@ -1,0 +1,181 @@
+{
+  "run_id": 46864719557,
+  "code_commit": "f8c52dbd1e95b86f7a19b474910601508a101063",
+  "summary": {
+    "scope": "post-outcome eligibility and certificate audit; not a changed gate",
+    "intended_sites": 90,
+    "eligible_matched_sites": 28,
+    "eligible_matched_windows": 79,
+    "all_capacity_only_certified_sites": 8,
+    "all_certified_sites_with_any_eligible_matched_window": 7,
+    "all_certified_sites_with_same_window_and_alt_matched": 2,
+    "matched_capacity_only_outer_sites": 13,
+    "matched_eligible_but_unresolved_sites": 11,
+    "matched_eligible_sites_without_outer_candidate": 15,
+    "categories": {
+      "alt_matches_but_window_ineligible": {
+        "site_count": 2,
+        "site_window_alternative_count": 5,
+        "ids": [
+          "116148",
+          "907"
+        ]
+      },
+      "eligible_and_matched": {
+        "site_count": 2,
+        "site_window_alternative_count": 9,
+        "ids": [
+          "1632",
+          "1650"
+        ]
+      },
+      "eligible_window_alt_unmatched": {
+        "site_count": 3,
+        "site_window_alternative_count": 13,
+        "ids": [
+          "118329",
+          "1497",
+          "1650"
+        ]
+      },
+      "ineligible_window_alt_unmatched": {
+        "site_count": 5,
+        "site_window_alternative_count": 64,
+        "ids": [
+          "10043",
+          "116148",
+          "118329",
+          "16220",
+          "907"
+        ]
+      }
+    },
+    "failed_descriptor_counts_nonexclusive": {
+      "jaccard": 66,
+      "net_change": 77
+    },
+    "certified_site_details": {
+      "907": {
+        "eligible_windows": 2,
+        "all_certified_windows": 2,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 2,
+        "categories": {
+          "ineligible_window_alt_unmatched": 31,
+          "alt_matches_but_window_ineligible": 2
+        }
+      },
+      "1497": {
+        "eligible_windows": 2,
+        "all_certified_windows": 1,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 0,
+        "categories": {
+          "eligible_window_alt_unmatched": 6
+        }
+      },
+      "1632": {
+        "eligible_windows": 4,
+        "all_certified_windows": 1,
+        "matched_certified_windows": 1,
+        "matched_possible_windows": 2,
+        "categories": {
+          "eligible_and_matched": 6
+        }
+      },
+      "1650": {
+        "eligible_windows": 4,
+        "all_certified_windows": 1,
+        "matched_certified_windows": 1,
+        "matched_possible_windows": 1,
+        "categories": {
+          "eligible_and_matched": 3,
+          "eligible_window_alt_unmatched": 5
+        }
+      },
+      "10043": {
+        "eligible_windows": 2,
+        "all_certified_windows": 1,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 1,
+        "categories": {
+          "ineligible_window_alt_unmatched": 8
+        }
+      },
+      "16220": {
+        "eligible_windows": 2,
+        "all_certified_windows": 1,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 0,
+        "categories": {
+          "ineligible_window_alt_unmatched": 2
+        }
+      },
+      "116148": {
+        "eligible_windows": 0,
+        "all_certified_windows": 2,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 0,
+        "categories": {
+          "alt_matches_but_window_ineligible": 3,
+          "ineligible_window_alt_unmatched": 15
+        }
+      },
+      "118329": {
+        "eligible_windows": 2,
+        "all_certified_windows": 2,
+        "matched_certified_windows": 0,
+        "matched_possible_windows": 2,
+        "categories": {
+          "ineligible_window_alt_unmatched": 8,
+          "eligible_window_alt_unmatched": 2
+        }
+      }
+    },
+    "geography": {
+      "Africa": {
+        "sites": 15,
+        "matched_sites": 13,
+        "all_cap_sites": 0,
+        "matched_cap_sites": 0,
+        "matched_outer_sites": 4
+      },
+      "Asia": {
+        "sites": 15,
+        "matched_sites": 2,
+        "all_cap_sites": 1,
+        "matched_cap_sites": 0,
+        "matched_outer_sites": 0
+      },
+      "Europe": {
+        "sites": 15,
+        "matched_sites": 0,
+        "all_cap_sites": 0,
+        "matched_cap_sites": 0,
+        "matched_outer_sites": 0
+      },
+      "North America": {
+        "sites": 15,
+        "matched_sites": 0,
+        "all_cap_sites": 0,
+        "matched_cap_sites": 0,
+        "matched_outer_sites": 0
+      },
+      "Oceania": {
+        "sites": 15,
+        "matched_sites": 4,
+        "all_cap_sites": 3,
+        "matched_cap_sites": 2,
+        "matched_outer_sites": 3
+      },
+      "South America": {
+        "sites": 15,
+        "matched_sites": 9,
+        "all_cap_sites": 4,
+        "matched_cap_sites": 0,
+        "matched_outer_sites": 6
+      }
+    },
+    "note": "Outer bound is a necessary condition for reversal in the fixed common known unlimited-reachable pair panel, not proof of a feasible common completion. Matched ineligibility does not establish absence. Categories may overlap at site level."
+  }
+}
