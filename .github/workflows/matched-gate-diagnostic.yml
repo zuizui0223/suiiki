@@ -1,0 +1,33 @@
+name: Audit matched replication gate
+on:
+  push:
+    branches: [main]
+    paths: [scripts/matched_gate_diagnostic.py, .github/workflows/matched-gate-diagnostic.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/matched_gate_diagnostic.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-replication-wave-*
+          run-id: 46856797165
+          github-token: ${{ github.token }}
+          path: original
+          merge-multiple: true
+      - run: python scripts/matched_gate_diagnostic.py --input original --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-gate-diagnostic
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

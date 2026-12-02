@@ -1,0 +1,568 @@
+{
+  "intended": 90,
+  "reported": 90,
+  "success": 90,
+  "windows": 360,
+  "failures": [],
+  "references": {
+    "all_23": {
+      "eligible_sites": 90,
+      "eligible_windows": 360,
+      "any_budget_reversal_sites": 8,
+      "any_budget_reversal_outer_upper_sites": 80,
+      "any_budget_capacity_only_sites": 8,
+      "any_budget_capacity_only_continents": [
+        "Asia",
+        "Oceania",
+        "South America"
+      ],
+      "any_budget_capacity_only_ids": [
+        "10043",
+        "116148",
+        "118329",
+        "1497",
+        "16220",
+        "1632",
+        "1650",
+        "907"
+      ],
+      "any_budget_equal_count_swap_sites": 5,
+      "table": {
+        "0.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 0,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "0.5": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 21,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 1,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "1.0": {
+          "reverse_sites_lower": 3,
+          "reverse_sites_outer_upper": 63,
+          "capacity_only_sites_lower": 3,
+          "capacity_only_sites_outer_upper": 11,
+          "equal_count_swap_sites_lower": 3,
+          "reverse_pairs_lower": 18,
+          "capacity_only_pairs_lower": 18,
+          "reverse_ids": [
+            "10043",
+            "1497",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "10043",
+            "1497",
+            "907"
+          ]
+        },
+        "2.0": {
+          "reverse_sites_lower": 4,
+          "reverse_sites_outer_upper": 74,
+          "capacity_only_sites_lower": 4,
+          "capacity_only_sites_outer_upper": 12,
+          "equal_count_swap_sites_lower": 3,
+          "reverse_pairs_lower": 84,
+          "capacity_only_pairs_lower": 84,
+          "reverse_ids": [
+            "118329",
+            "1632",
+            "1650",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "118329",
+            "1632",
+            "1650",
+            "907"
+          ]
+        },
+        "3.0": {
+          "reverse_sites_lower": 3,
+          "reverse_sites_outer_upper": 75,
+          "capacity_only_sites_lower": 3,
+          "capacity_only_sites_outer_upper": 13,
+          "equal_count_swap_sites_lower": 1,
+          "reverse_pairs_lower": 27,
+          "capacity_only_pairs_lower": 27,
+          "reverse_ids": [
+            "116148",
+            "1497",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "116148",
+            "1497",
+            "907"
+          ]
+        },
+        "4.0": {
+          "reverse_sites_lower": 5,
+          "reverse_sites_outer_upper": 74,
+          "capacity_only_sites_lower": 4,
+          "capacity_only_sites_outer_upper": 8,
+          "equal_count_swap_sites_lower": 1,
+          "reverse_pairs_lower": 118,
+          "capacity_only_pairs_lower": 112,
+          "reverse_ids": [
+            "116148",
+            "118329",
+            "16220",
+            "1632",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "116148",
+            "118329",
+            "1632",
+            "907"
+          ]
+        },
+        "6.0": {
+          "reverse_sites_lower": 5,
+          "reverse_sites_outer_upper": 76,
+          "capacity_only_sites_lower": 4,
+          "capacity_only_sites_outer_upper": 7,
+          "equal_count_swap_sites_lower": 2,
+          "reverse_pairs_lower": 77,
+          "capacity_only_pairs_lower": 55,
+          "reverse_ids": [
+            "116148",
+            "118329",
+            "16220",
+            "1632",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "116148",
+            "118329",
+            "1632",
+            "907"
+          ]
+        },
+        "8.0": {
+          "reverse_sites_lower": 2,
+          "reverse_sites_outer_upper": 77,
+          "capacity_only_sites_lower": 1,
+          "capacity_only_sites_outer_upper": 3,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 29,
+          "capacity_only_pairs_lower": 2,
+          "reverse_ids": [
+            "118329",
+            "16220"
+          ],
+          "capacity_only_ids": [
+            "16220"
+          ]
+        },
+        "12.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 3,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 3,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [
+            "16220"
+          ],
+          "capacity_only_ids": []
+        },
+        "16.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "24.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "unlimited": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        }
+      }
+    },
+    "block_1": {
+      "eligible_sites": 90,
+      "eligible_windows": 360,
+      "any_budget_reversal_sites": 5,
+      "any_budget_reversal_outer_upper_sites": 80,
+      "any_budget_capacity_only_sites": 4,
+      "any_budget_capacity_only_continents": [
+        "Oceania",
+        "South America"
+      ],
+      "any_budget_capacity_only_ids": [
+        "10043",
+        "118329",
+        "1650",
+        "907"
+      ],
+      "any_budget_equal_count_swap_sites": 4,
+      "table": {
+        "0.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 0,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "0.5": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 20,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 1,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "1.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 62,
+          "capacity_only_sites_lower": 1,
+          "capacity_only_sites_outer_upper": 8,
+          "equal_count_swap_sites_lower": 3,
+          "reverse_pairs_lower": 1,
+          "capacity_only_pairs_lower": 1,
+          "reverse_ids": [
+            "10043"
+          ],
+          "capacity_only_ids": [
+            "10043"
+          ]
+        },
+        "2.0": {
+          "reverse_sites_lower": 3,
+          "reverse_sites_outer_upper": 72,
+          "capacity_only_sites_lower": 3,
+          "capacity_only_sites_outer_upper": 9,
+          "equal_count_swap_sites_lower": 1,
+          "reverse_pairs_lower": 7,
+          "capacity_only_pairs_lower": 7,
+          "reverse_ids": [
+            "118329",
+            "1650",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "118329",
+            "1650",
+            "907"
+          ]
+        },
+        "3.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 70,
+          "capacity_only_sites_lower": 1,
+          "capacity_only_sites_outer_upper": 8,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 2,
+          "capacity_only_pairs_lower": 2,
+          "reverse_ids": [
+            "907"
+          ],
+          "capacity_only_ids": [
+            "907"
+          ]
+        },
+        "4.0": {
+          "reverse_sites_lower": 3,
+          "reverse_sites_outer_upper": 73,
+          "capacity_only_sites_lower": 2,
+          "capacity_only_sites_outer_upper": 4,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 9,
+          "capacity_only_pairs_lower": 7,
+          "reverse_ids": [
+            "118329",
+            "16220",
+            "907"
+          ],
+          "capacity_only_ids": [
+            "118329",
+            "907"
+          ]
+        },
+        "6.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 75,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 4,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 3,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [
+            "16220"
+          ],
+          "capacity_only_ids": []
+        },
+        "8.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 76,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 2,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 3,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [
+            "16220"
+          ],
+          "capacity_only_ids": []
+        },
+        "12.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 77,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 1,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "16.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 77,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "24.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "unlimited": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 78,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        }
+      }
+    },
+    "matched": {
+      "eligible_sites": 28,
+      "eligible_windows": 79,
+      "any_budget_reversal_sites": 2,
+      "any_budget_reversal_outer_upper_sites": 20,
+      "any_budget_capacity_only_sites": 2,
+      "any_budget_capacity_only_continents": [
+        "Oceania"
+      ],
+      "any_budget_capacity_only_ids": [
+        "1632",
+        "1650"
+      ],
+      "any_budget_equal_count_swap_sites": 2,
+      "table": {
+        "0.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 0,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "0.5": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 3,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 1,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "1.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 15,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 8,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "2.0": {
+          "reverse_sites_lower": 2,
+          "reverse_sites_outer_upper": 18,
+          "capacity_only_sites_lower": 2,
+          "capacity_only_sites_outer_upper": 11,
+          "equal_count_swap_sites_lower": 1,
+          "reverse_pairs_lower": 9,
+          "capacity_only_pairs_lower": 9,
+          "reverse_ids": [
+            "1632",
+            "1650"
+          ],
+          "capacity_only_ids": [
+            "1632",
+            "1650"
+          ]
+        },
+        "3.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 17,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 9,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "4.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 17,
+          "capacity_only_sites_lower": 1,
+          "capacity_only_sites_outer_upper": 6,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 12,
+          "capacity_only_pairs_lower": 12,
+          "reverse_ids": [
+            "1632"
+          ],
+          "capacity_only_ids": [
+            "1632"
+          ]
+        },
+        "6.0": {
+          "reverse_sites_lower": 1,
+          "reverse_sites_outer_upper": 17,
+          "capacity_only_sites_lower": 1,
+          "capacity_only_sites_outer_upper": 4,
+          "equal_count_swap_sites_lower": 1,
+          "reverse_pairs_lower": 6,
+          "capacity_only_pairs_lower": 6,
+          "reverse_ids": [
+            "1632"
+          ],
+          "capacity_only_ids": [
+            "1632"
+          ]
+        },
+        "8.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 17,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 2,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "12.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 18,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 2,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "16.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 18,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "24.0": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 18,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        },
+        "unlimited": {
+          "reverse_sites_lower": 0,
+          "reverse_sites_outer_upper": 18,
+          "capacity_only_sites_lower": 0,
+          "capacity_only_sites_outer_upper": 0,
+          "equal_count_swap_sites_lower": 0,
+          "reverse_pairs_lower": 0,
+          "capacity_only_pairs_lower": 0,
+          "reverse_ids": [],
+          "capacity_only_ids": []
+        }
+      }
+    }
+  },
+  "predeclared_gate": {
+    "matched_capacity_only_ge3_and_ge2_continents": false,
+    "block_capacity_only_ge3_and_ge2_continents": true,
+    "interpretation": "Descriptive replication gate, not p-value or population inference"
+  }
+}

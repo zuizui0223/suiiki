@@ -1,0 +1,76 @@
+name: Historical temporal replication 2018–2020
+on:
+  push:
+    branches: [main]
+    paths: [scripts/historical_replication.py, .github/workflows/historical-replication.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - run: python scripts/historical_replication.py --mode test
+  wave:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: spatial-replication-frame
+          run-id: 46856797165
+          github-token: ${{ github.token }}
+          path: frame
+      - run: python scripts/historical_replication.py --mode run --sample frame/replication_sample.csv --shard ${{ matrix.shard }} --out wave
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-wave-${{ matrix.shard }}
+          path: wave/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: [verify,wave]
+    if: always() && needs.verify.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: spatial-replication-frame
+          run-id: 46856797165
+          github-token: ${{ github.token }}
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: historical-wave-*
+          path: wave
+          merge-multiple: true
+      - run: python scripts/historical_replication.py --mode summary --sample frame/replication_sample.csv --modern evidence/spatial_replication_summary_20261202.json --input wave --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-replication-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
