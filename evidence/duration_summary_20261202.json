@@ -1,0 +1,241 @@
+{
+  "run_id": 46857472639,
+  "code_commit": "6090801fb8e47f4e1a3a2fd319f6a018ecb69f79",
+  "summary": {
+    "scope": "sufficient continuous-duration boxes on selected 4-km reversal panel; not exact EOG envelopes",
+    "nominal_capacity": 4,
+    "fixed_total_duration": 6,
+    "results": {
+      "all": {
+        "witnesses": 136,
+        "sites": 7,
+        "fixed4_epsilon_lower_median": 0.072265625,
+        "optimized_epsilon_lower_median": 0.13193116634799235,
+        "calendar_certified_witnesses": 128,
+        "calendar_certified_sites": 7,
+        "boxes": {
+          "0.025": {
+            "fixed4_witnesses": 132,
+            "fixed4_sites": 7,
+            "any_capacity_witnesses": 136,
+            "any_capacity_sites": 7
+          },
+          "0.05": {
+            "fixed4_witnesses": 103,
+            "fixed4_sites": 5,
+            "any_capacity_witnesses": 131,
+            "any_capacity_sites": 7
+          },
+          "0.1": {
+            "fixed4_witnesses": 60,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 105,
+            "any_capacity_sites": 6
+          },
+          "0.15": {
+            "fixed4_witnesses": 32,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 60,
+            "any_capacity_sites": 5
+          },
+          "0.2": {
+            "fixed4_witnesses": 8,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 48,
+            "any_capacity_sites": 4
+          },
+          "0.25": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 20,
+            "any_capacity_sites": 2
+          }
+        }
+      },
+      "capacity_only": {
+        "witnesses": 134,
+        "sites": 6,
+        "fixed4_epsilon_lower_median": 0.072265625,
+        "optimized_epsilon_lower_median": 0.13193116634799235,
+        "calendar_certified_witnesses": 126,
+        "calendar_certified_sites": 6,
+        "boxes": {
+          "0.025": {
+            "fixed4_witnesses": 130,
+            "fixed4_sites": 6,
+            "any_capacity_witnesses": 134,
+            "any_capacity_sites": 6
+          },
+          "0.05": {
+            "fixed4_witnesses": 101,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 129,
+            "any_capacity_sites": 6
+          },
+          "0.1": {
+            "fixed4_witnesses": 60,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 103,
+            "any_capacity_sites": 5
+          },
+          "0.15": {
+            "fixed4_witnesses": 32,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 60,
+            "any_capacity_sites": 5
+          },
+          "0.2": {
+            "fixed4_witnesses": 8,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 48,
+            "any_capacity_sites": 4
+          },
+          "0.25": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 20,
+            "any_capacity_sites": 2
+          }
+        }
+      },
+      "matched": {
+        "witnesses": 75,
+        "sites": 4,
+        "fixed4_epsilon_lower_median": 0.072265625,
+        "optimized_epsilon_lower_median": 0.13193116634799235,
+        "calendar_certified_witnesses": 71,
+        "calendar_certified_sites": 4,
+        "boxes": {
+          "0.025": {
+            "fixed4_witnesses": 71,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 75,
+            "any_capacity_sites": 4
+          },
+          "0.05": {
+            "fixed4_witnesses": 60,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 75,
+            "any_capacity_sites": 4
+          },
+          "0.1": {
+            "fixed4_witnesses": 32,
+            "fixed4_sites": 3,
+            "any_capacity_witnesses": 59,
+            "any_capacity_sites": 4
+          },
+          "0.15": {
+            "fixed4_witnesses": 16,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 32,
+            "any_capacity_sites": 3
+          },
+          "0.2": {
+            "fixed4_witnesses": 4,
+            "fixed4_sites": 1,
+            "any_capacity_witnesses": 28,
+            "any_capacity_sites": 3
+          },
+          "0.25": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 12,
+            "any_capacity_sites": 1
+          }
+        }
+      },
+      "matched_capacity_only": {
+        "witnesses": 73,
+        "sites": 3,
+        "fixed4_epsilon_lower_median": 0.072265625,
+        "optimized_epsilon_lower_median": 0.13193116634799235,
+        "calendar_certified_witnesses": 69,
+        "calendar_certified_sites": 3,
+        "boxes": {
+          "0.025": {
+            "fixed4_witnesses": 69,
+            "fixed4_sites": 3,
+            "any_capacity_witnesses": 73,
+            "any_capacity_sites": 3
+          },
+          "0.05": {
+            "fixed4_witnesses": 58,
+            "fixed4_sites": 3,
+            "any_capacity_witnesses": 73,
+            "any_capacity_sites": 3
+          },
+          "0.1": {
+            "fixed4_witnesses": 32,
+            "fixed4_sites": 3,
+            "any_capacity_witnesses": 57,
+            "any_capacity_sites": 3
+          },
+          "0.15": {
+            "fixed4_witnesses": 16,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 32,
+            "any_capacity_sites": 3
+          },
+          "0.2": {
+            "fixed4_witnesses": 4,
+            "fixed4_sites": 1,
+            "any_capacity_witnesses": 28,
+            "any_capacity_sites": 3
+          },
+          "0.25": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 12,
+            "any_capacity_sites": 1
+          }
+        }
+      },
+      "block": {
+        "witnesses": 11,
+        "sites": 4,
+        "fixed4_epsilon_lower_median": 0.072265625,
+        "optimized_epsilon_lower_median": 0.12822796081923418,
+        "calendar_certified_witnesses": 10,
+        "calendar_certified_sites": 4,
+        "boxes": {
+          "0.025": {
+            "fixed4_witnesses": 11,
+            "fixed4_sites": 4,
+            "any_capacity_witnesses": 11,
+            "any_capacity_sites": 4
+          },
+          "0.05": {
+            "fixed4_witnesses": 8,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 10,
+            "any_capacity_sites": 4
+          },
+          "0.1": {
+            "fixed4_witnesses": 5,
+            "fixed4_sites": 2,
+            "any_capacity_witnesses": 9,
+            "any_capacity_sites": 3
+          },
+          "0.15": {
+            "fixed4_witnesses": 1,
+            "fixed4_sites": 1,
+            "any_capacity_witnesses": 3,
+            "any_capacity_sites": 2
+          },
+          "0.2": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 3,
+            "any_capacity_sites": 2
+          },
+          "0.25": {
+            "fixed4_witnesses": 0,
+            "fixed4_sites": 0,
+            "any_capacity_witnesses": 0,
+            "any_capacity_sites": 0
+          }
+        }
+      }
+    }
+  }
+}
