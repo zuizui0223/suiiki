@@ -1,0 +1,569 @@
+{
+  "run_id": 46866320480,
+  "code_commit": "0ee826bbaafbe510cca6d0348d5247c53717740a",
+  "summary": {
+    "intended": 90,
+    "reported": 90,
+    "success": 89,
+    "windows": 356,
+    "failures": [
+      {
+        "site": "16439",
+        "status": "insufficient_anchors",
+        "reason": null
+      }
+    ],
+    "references": {
+      "all_23": {
+        "eligible_sites": 89,
+        "eligible_windows": 356,
+        "any_budget_reversal_sites": 3,
+        "any_budget_reversal_outer_upper_sites": 79,
+        "any_budget_capacity_only_sites": 3,
+        "any_budget_capacity_only_continents": [
+          "Africa",
+          "Oceania"
+        ],
+        "any_budget_capacity_only_ids": [
+          "1611",
+          "16220",
+          "182427"
+        ],
+        "any_budget_equal_count_swap_sites": 1,
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 15,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 1,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 66,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 6,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "2.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 74,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 6,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "3.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 77,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 9,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 18,
+            "capacity_only_pairs_lower": 18,
+            "reverse_ids": [
+              "1611"
+            ],
+            "capacity_only_ids": [
+              "1611"
+            ]
+          },
+          "4.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_outer_upper": 78,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_outer_upper": 9,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_pairs_lower": 64,
+            "capacity_only_pairs_lower": 64,
+            "reverse_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_outer_upper": 78,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_outer_upper": 7,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_pairs_lower": 28,
+            "capacity_only_pairs_lower": 28,
+            "reverse_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 77,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 6,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 12,
+            "capacity_only_pairs_lower": 12,
+            "reverse_ids": [
+              "16220"
+            ],
+            "capacity_only_ids": [
+              "16220"
+            ]
+          },
+          "12.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 76,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 3,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 18,
+            "capacity_only_pairs_lower": 18,
+            "reverse_ids": [
+              "16220"
+            ],
+            "capacity_only_ids": [
+              "16220"
+            ]
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 76,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 1,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 12,
+            "capacity_only_pairs_lower": 12,
+            "reverse_ids": [
+              "16220"
+            ],
+            "capacity_only_ids": [
+              "16220"
+            ]
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          }
+        }
+      },
+      "block_1": {
+        "eligible_sites": 89,
+        "eligible_windows": 356,
+        "any_budget_reversal_sites": 3,
+        "any_budget_reversal_outer_upper_sites": 79,
+        "any_budget_capacity_only_sites": 3,
+        "any_budget_capacity_only_continents": [
+          "Africa",
+          "Oceania"
+        ],
+        "any_budget_capacity_only_ids": [
+          "1611",
+          "16220",
+          "182427"
+        ],
+        "any_budget_equal_count_swap_sites": 1,
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 15,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 1,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 63,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "2.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 73,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 6,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "3.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 77,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 8,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "4.0": {
+            "reverse_sites_lower": 3,
+            "reverse_sites_outer_upper": 77,
+            "capacity_only_sites_lower": 3,
+            "capacity_only_sites_outer_upper": 8,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_pairs_lower": 5,
+            "capacity_only_pairs_lower": 5,
+            "reverse_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "1611",
+              "16220",
+              "182427"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 77,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 1,
+            "reverse_pairs_lower": 1,
+            "capacity_only_pairs_lower": 1,
+            "reverse_ids": [
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "182427"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 76,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "12.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 75,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          }
+        }
+      },
+      "matched": {
+        "eligible_sites": 25,
+        "eligible_windows": 71,
+        "any_budget_reversal_sites": 1,
+        "any_budget_reversal_outer_upper_sites": 16,
+        "any_budget_capacity_only_sites": 1,
+        "any_budget_capacity_only_continents": [
+          "Africa"
+        ],
+        "any_budget_capacity_only_ids": [
+          "182427"
+        ],
+        "any_budget_equal_count_swap_sites": 0,
+        "table": {
+          "0.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 0,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "0.5": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 1,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 1,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "1.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "2.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "3.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 14,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 7,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "4.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 15,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 16,
+            "capacity_only_pairs_lower": 16,
+            "reverse_ids": [
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "182427"
+            ]
+          },
+          "6.0": {
+            "reverse_sites_lower": 1,
+            "reverse_sites_outer_upper": 13,
+            "capacity_only_sites_lower": 1,
+            "capacity_only_sites_outer_upper": 5,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 10,
+            "capacity_only_pairs_lower": 10,
+            "reverse_ids": [
+              "182427"
+            ],
+            "capacity_only_ids": [
+              "182427"
+            ]
+          },
+          "8.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 13,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 4,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "12.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 2,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "16.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "24.0": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          },
+          "unlimited": {
+            "reverse_sites_lower": 0,
+            "reverse_sites_outer_upper": 12,
+            "capacity_only_sites_lower": 0,
+            "capacity_only_sites_outer_upper": 0,
+            "equal_count_swap_sites_lower": 0,
+            "reverse_pairs_lower": 0,
+            "capacity_only_pairs_lower": 0,
+            "reverse_ids": [],
+            "capacity_only_ids": []
+          }
+        }
+      }
+    },
+    "predeclared_gate": {
+      "matched_capacity_only_ge3_and_ge2_continents": false,
+      "block_capacity_only_ge3_and_ge2_continents": true,
+      "interpretation": "Descriptive replication gate, not p-value or population inference"
+    },
+    "scope": "same outlets, 2019–2020 VER5-0 versus 2023–2024 v1.5; period AND processing edition differ; new 2018 anchors; no spatial or sensor independence",
+    "product": "JRC Monthly History VER5-0 (Landsat Collection 1)",
+    "modern_product": "JRC Monthly History v1.5 (Landsat Collection 2)",
+    "scientific_status": "PARTIAL_DATA",
+    "training_year": 2018,
+    "evaluation_years": [
+      2019,
+      2020
+    ],
+    "cross_period_site_recurrence": {
+      "all_23": {
+        "historical": 3,
+        "modern": 8,
+        "both": 1,
+        "both_ids": [
+          "16220"
+        ],
+        "historical_only": [
+          "1611",
+          "182427"
+        ]
+      },
+      "block_1": {
+        "historical": 3,
+        "modern": 4,
+        "both": 0,
+        "both_ids": [],
+        "historical_only": [
+          "1611",
+          "16220",
+          "182427"
+        ]
+      },
+      "matched": {
+        "historical": 1,
+        "modern": 2,
+        "both": 0,
+        "both_ids": [],
+        "historical_only": [
+          "182427"
+        ]
+      }
+    }
+  }
+}

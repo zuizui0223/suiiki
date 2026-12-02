@@ -1,0 +1,94 @@
+name: Spatial grain reversal sensitivity
+on:
+  push:
+    branches: [main]
+    paths: [scripts/grain_audit.py, .github/workflows/grain-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/grain_audit.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-replication-wave-*
+          run-id: 46856797165
+          github-token: ${{ github.token }}
+          path: modern
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: historical-wave-*
+          run-id: 46866320480
+          github-token: ${{ github.token }}
+          path: historical
+          merge-multiple: true
+      - run: python scripts/grain_audit.py --mode prepare --modern modern --historical historical --out targets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grain-targets
+          path: targets/
+          if-no-files-found: error
+          retention-days: 90
+  wave:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        cohort: [modern_10043,modern_116148,modern_118329,modern_1497,modern_16220,modern_1632,modern_1650,modern_907,historical_1611,historical_16220,historical_182427]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: grain-targets
+          path: targets
+      - run: python scripts/grain_audit.py --mode site --target targets/target_${{ matrix.cohort }}.json --out grain
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grain-${{ matrix.cohort }}
+          path: grain/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: [prepare,wave]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: grain-targets
+          path: targets
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: grain-*
+          path: grain
+          merge-multiple: true
+      - run: python scripts/grain_audit.py --mode summary --input grain --target targets --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grain-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
