@@ -1,0 +1,44 @@
+name: Fish community and trait data feasibility
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_extract.R, scripts/fish_feasibility.py, .github/workflows/fish-feasibility.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - run: |
+          mkdir -p source results
+          curl -fL --retry 2 --max-time 240 -o source/metadata.csv 'https://zenodo.org/records/15222193/files/biotime_v2_metadata_15April25.csv?download=1'
+          curl -fL --retry 2 --max-time 480 -o source/raw.rds 'https://zenodo.org/records/15222193/files/biotime_v2_query_15April25.rds?download=1'
+          echo '3daed71ed554888309f9f2443a847bea  source/metadata.csv' | md5sum -c
+          echo '2fed9f6c8028d4c44d80769c594be056  source/raw.rds' | md5sum -c
+          curl -fL --retry 2 --max-time 120 -o source/FISHMORPH_Database.csv 'https://rodare.hzdr.de/api/files/e751e174-235b-4ab3-89a6-682be3d30bc8/FISHMORPH_Database.csv'
+          curl -fL --retry 2 --max-time 120 -o source/FISHMORPH_Readme.csv 'https://rodare.hzdr.de/api/files/e751e174-235b-4ab3-89a6-682be3d30bc8/FISHMORPH_Readme.csv'
+          echo '5de12601b765ceac938bbb5f240a4e99  source/FISHMORPH_Readme.csv' | md5sum -c
+      - run: Rscript scripts/fish_extract.R source results
+      - run: |
+          cp source/FISHMORPH_Database.csv results/
+          python scripts/fish_feasibility.py --input results --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-feasibility
+          path: |
+            results/fish_feasibility.json
+            results/candidate_pairs.csv
+            results/fish_study_metadata.csv
+          if-no-files-found: warn
+          retention-days: 90
