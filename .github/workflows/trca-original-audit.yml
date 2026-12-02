@@ -1,0 +1,33 @@
+name: Audit original TRCA survey effort
+on:
+  push:
+    branches: [main]
+    paths: [scripts/trca_original_audit.py, .github/workflows/trca-original-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 requests==2.32.5 openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-frame
+          run-id: 46895146189
+          github-token: ${{ github.token }}
+          path: frame
+      - run: python scripts/trca_original_audit.py --frame frame --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trca-original-audit
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
