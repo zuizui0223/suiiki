@@ -17,10 +17,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pyshp==2.3.1
+      - run: pip install pyshp==2.3.1 pyarrow==19.0.1 fsspec==2025.3.0 aiohttp==3.11.18
       - run: |
-          curl --fail --location --retry 3 --connect-timeout 30 --max-time 450 -o hydrolakes.zip https://data.hydrosheds.org/file/hydrolakes/HydroLAKES_points_v10_shp.zip
-          python scripts/global_lake_frame.py --zip hydrolakes.zip --out results/global_frame
+          set -euo pipefail
+          source_url=https://data.hydrosheds.org/file/hydrolakes/HydroLAKES_points_v10_shp.zip
+          legacy_url=https://97dc600d3ccc765f840c-d5a4231de41cd7a15e06ac00b0bcc552.ssl.cf5.rackcdn.com/HydroLAKES_points_v10_shp.zip
+          if curl --fail --location --connect-timeout 15 --max-time 90 -o hydrolakes.zip "$source_url"; then
+            python scripts/global_lake_frame.py --zip hydrolakes.zip --source "$source_url" --out results/global_frame
+          elif curl --fail --location --connect-timeout 15 --max-time 90 -o hydrolakes.zip "$legacy_url"; then
+            python scripts/global_lake_frame.py --zip hydrolakes.zip --source "$legacy_url" --out results/global_frame
+          else
+            echo "ZIP access failed; using column-projected HydroLAKES v1 polygon attribute mirror (original pour coordinates)."
+            python scripts/global_lake_frame.py --out results/global_frame
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: global-lake-frame
