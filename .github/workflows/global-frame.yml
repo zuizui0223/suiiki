@@ -1,0 +1,28 @@
+name: Global HydroLAKES sampling frame
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/global_lake_frame.py
+      - .github/workflows/global-frame.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pyshp==2.3.1
+      - run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 450 -o hydrolakes.zip https://data.hydrosheds.org/file/hydrolakes/HydroLAKES_points_v10_shp.zip
+          python scripts/global_lake_frame.py --zip hydrolakes.zip --out results/global_frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-lake-frame
+          path: results/global_frame/
+          if-no-files-found: error
