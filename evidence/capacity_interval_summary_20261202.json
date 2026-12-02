@@ -1,0 +1,336 @@
+{
+  "run_id": 46842101160,
+  "code_commit": "0368116378ec5983597615a0d72e0278ddbc9aa0",
+  "summary": {
+    "scope": "post-hoc sensitivity conditional on 4-km reversal; no new population inference",
+    "sites": 7,
+    "witnesses": 136,
+    "tolerance_km": 0.005,
+    "results": {
+      "all": {
+        "witnesses": 136,
+        "sites": 7,
+        "comparisons": 72,
+        "unbounded_witnesses": 0,
+        "finite_width_median_km": 1.103515625,
+        "finite_width_range_km": [
+          0.2734375,
+          5.3671875
+        ],
+        "site_median_finite_width_km": {
+          "940": 4.869140625,
+          "1525": 0.484375,
+          "1614": 0.416015625,
+          "1628": 0.84765625,
+          "10196": 1.63671875,
+          "10363": 0.85546875,
+          "118091": 1.384765625
+        },
+        "sites_with_interval_width_ge_0_5km": 7,
+        "sites_with_interval_width_ge_1km": 5,
+        "grid_sites": {
+          "1.0": 0,
+          "2.0": 0,
+          "3.0": 1,
+          "3.5": 5,
+          "4.0": 7,
+          "4.5": 5,
+          "5.0": 3,
+          "6.0": 1,
+          "8.0": 1,
+          "12.0": 0,
+          "16.0": 0
+        }
+      },
+      "capacity_only": {
+        "witnesses": 134,
+        "sites": 6,
+        "comparisons": 70,
+        "unbounded_witnesses": 0,
+        "finite_width_median_km": 1.107421875,
+        "finite_width_range_km": [
+          0.2734375,
+          5.3671875
+        ],
+        "site_median_finite_width_km": {
+          "940": 4.869140625,
+          "1525": 0.484375,
+          "1614": 0.416015625,
+          "1628": 0.84765625,
+          "10196": 1.63671875,
+          "118091": 1.384765625
+        },
+        "sites_with_interval_width_ge_0_5km": 6,
+        "sites_with_interval_width_ge_1km": 5,
+        "grid_sites": {
+          "1.0": 0,
+          "2.0": 0,
+          "3.0": 1,
+          "3.5": 4,
+          "4.0": 6,
+          "4.5": 5,
+          "5.0": 3,
+          "6.0": 1,
+          "8.0": 1,
+          "12.0": 0,
+          "16.0": 0
+        }
+      },
+      "block": {
+        "witnesses": 11,
+        "sites": 4,
+        "comparisons": 6,
+        "unbounded_witnesses": 0,
+        "finite_width_median_km": 1.078125,
+        "finite_width_range_km": [
+          0.29296875,
+          1.63671875
+        ],
+        "site_median_finite_width_km": {
+          "940": 1.125,
+          "1614": 0.416015625,
+          "1628": 1.078125,
+          "10196": 1.63671875
+        },
+        "sites_with_interval_width_ge_0_5km": 4,
+        "sites_with_interval_width_ge_1km": 3,
+        "grid_sites": {
+          "1.0": 0,
+          "2.0": 0,
+          "3.0": 1,
+          "3.5": 2,
+          "4.0": 4,
+          "4.5": 3,
+          "5.0": 0,
+          "6.0": 0,
+          "8.0": 0,
+          "12.0": 0,
+          "16.0": 0
+        }
+      },
+      "matched": {
+        "witnesses": 75,
+        "sites": 4,
+        "comparisons": 38,
+        "unbounded_witnesses": 0,
+        "finite_width_median_km": 1.125,
+        "finite_width_range_km": [
+          0.4921875,
+          5.3671875
+        ],
+        "site_median_finite_width_km": {
+          "940": 4.375,
+          "1628": 0.84765625,
+          "10196": 1.63671875,
+          "10363": 0.85546875
+        },
+        "sites_with_interval_width_ge_0_5km": 4,
+        "sites_with_interval_width_ge_1km": 3,
+        "grid_sites": {
+          "1.0": 0,
+          "2.0": 0,
+          "3.0": 1,
+          "3.5": 4,
+          "4.0": 4,
+          "4.5": 3,
+          "5.0": 1,
+          "6.0": 1,
+          "8.0": 1,
+          "12.0": 0,
+          "16.0": 0
+        }
+      },
+      "matched_capacity_only": {
+        "witnesses": 73,
+        "sites": 3,
+        "comparisons": 36,
+        "unbounded_witnesses": 0,
+        "finite_width_median_km": 1.125,
+        "finite_width_range_km": [
+          0.4921875,
+          5.3671875
+        ],
+        "site_median_finite_width_km": {
+          "940": 4.375,
+          "1628": 0.84765625,
+          "10196": 1.63671875
+        },
+        "sites_with_interval_width_ge_0_5km": 3,
+        "sites_with_interval_width_ge_1km": 3,
+        "grid_sites": {
+          "1.0": 0,
+          "2.0": 0,
+          "3.0": 1,
+          "3.5": 3,
+          "4.0": 3,
+          "4.5": 3,
+          "5.0": 1,
+          "6.0": 1,
+          "8.0": 1,
+          "12.0": 0,
+          "16.0": 0
+        }
+      }
+    }
+  },
+  "fixed_witness": [
+    {
+      "site": "1628",
+      "continent": "Oceania",
+      "window": "2023-07",
+      "alternative": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "pair": [
+        4,
+        6
+      ],
+      "capacity_only": true,
+      "block": true,
+      "matched": true,
+      "observed_i_to_j_known_vstar": [
+        2.99609375,
+        3
+      ],
+      "alternative_j_to_i_known_vstar": [
+        2.99609375,
+        3
+      ],
+      "observed_j_to_i_permissive_vstar": [
+        4.6171875,
+        4.62109375
+      ],
+      "alternative_i_to_j_permissive_vstar": [
+        4.578125,
+        4.58203125
+      ],
+      "inner_start_km": 3,
+      "inner_end_km": 4.578125,
+      "lower_endpoint_bracket_km": [
+        2.99609375,
+        3
+      ],
+      "upper_endpoint_bracket_km": [
+        4.578125,
+        4.58203125
+      ],
+      "certified_width_km": 1.578125,
+      "enclosing_width_km": 1.5859375,
+      "grid_certified": [
+        3,
+        3.5,
+        4,
+        4.5
+      ]
+    },
+    {
+      "site": "1628",
+      "continent": "Oceania",
+      "window": "2023-07",
+      "alternative": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "pair": [
+        4,
+        7
+      ],
+      "capacity_only": true,
+      "block": true,
+      "matched": true,
+      "observed_i_to_j_known_vstar": [
+        3.54296875,
+        3.546875
+      ],
+      "alternative_j_to_i_known_vstar": [
+        3.54296875,
+        3.546875
+      ],
+      "observed_j_to_i_permissive_vstar": [
+        4.625,
+        4.62890625
+      ],
+      "alternative_i_to_j_permissive_vstar": [
+        4.625,
+        4.62890625
+      ],
+      "inner_start_km": 3.546875,
+      "inner_end_km": 4.625,
+      "lower_endpoint_bracket_km": [
+        3.54296875,
+        3.546875
+      ],
+      "upper_endpoint_bracket_km": [
+        4.625,
+        4.62890625
+      ],
+      "certified_width_km": 1.078125,
+      "enclosing_width_km": 1.0859375,
+      "grid_certified": [
+        4,
+        4.5
+      ]
+    },
+    {
+      "site": "1628",
+      "continent": "Oceania",
+      "window": "2023-07",
+      "alternative": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "pair": [
+        4,
+        10
+      ],
+      "capacity_only": true,
+      "block": true,
+      "matched": true,
+      "observed_i_to_j_known_vstar": [
+        3.7734375,
+        3.77734375
+      ],
+      "alternative_j_to_i_known_vstar": [
+        3.7734375,
+        3.77734375
+      ],
+      "observed_j_to_i_permissive_vstar": [
+        4.625,
+        4.62890625
+      ],
+      "alternative_i_to_j_permissive_vstar": [
+        4.625,
+        4.62890625
+      ],
+      "inner_start_km": 3.77734375,
+      "inner_end_km": 4.625,
+      "lower_endpoint_bracket_km": [
+        3.7734375,
+        3.77734375
+      ],
+      "upper_endpoint_bracket_km": [
+        4.625,
+        4.62890625
+      ],
+      "certified_width_km": 0.84765625,
+      "enclosing_width_km": 0.85546875,
+      "grid_certified": [
+        4,
+        4.5
+      ]
+    }
+  ]
+}
