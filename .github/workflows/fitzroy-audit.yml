@@ -1,0 +1,32 @@
+name: Fitzroy mainstem and floodplain fish data audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/fitzroy_audit.py
+      - .github/workflows/fitzroy-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: [floodplain, river]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 openpyxl==3.1.5
+      - run: python scripts/fitzroy_audit.py --dataset ${{ matrix.dataset }} --out audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fitzroy-schema-${{ matrix.dataset }}
+          path: audit/schema.json
+          if-no-files-found: warn
+          retention-days: 90

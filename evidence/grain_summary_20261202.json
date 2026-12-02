@@ -1,0 +1,294 @@
+{
+  "run_id": 46890400559,
+  "code_commit": "6e4b3047a138d02999ec3dda4c6b53d0dbeb7fb1",
+  "summary": {
+    "scope": "selected previously positive site-era-pair-order-budget comparisons; not new replication or prevalence",
+    "site_era_cohorts": 11,
+    "unique_sites": 10,
+    "certificates_per_grain": 450,
+    "results": {
+      "all": {
+        "2": {
+          "witnesses": 450,
+          "retained_capacity_only": 46,
+          "retained_reversal_any": 46,
+          "unresolved": 6,
+          "excluded_at_same_budget": 398,
+          "endpoints_known_wet": 448,
+          "common_known_unlimited": 448,
+          "retained_cohorts": 3,
+          "retained_sites": 3,
+          "retained_ids": [
+            "historical_1611",
+            "modern_1497",
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "5": {
+          "witnesses": 450,
+          "retained_capacity_only": 151,
+          "retained_reversal_any": 151,
+          "unresolved": 40,
+          "excluded_at_same_budget": 259,
+          "endpoints_known_wet": 348,
+          "common_known_unlimited": 346,
+          "retained_cohorts": 4,
+          "retained_sites": 4,
+          "retained_ids": [
+            "historical_1611",
+            "modern_10043",
+            "modern_1497",
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "10": {
+          "witnesses": 450,
+          "retained_capacity_only": 450,
+          "retained_reversal_any": 450,
+          "unresolved": 0,
+          "excluded_at_same_budget": 0,
+          "endpoints_known_wet": 450,
+          "common_known_unlimited": 450,
+          "retained_cohorts": 11,
+          "retained_sites": 10,
+          "retained_ids": [
+            "historical_1611",
+            "historical_16220",
+            "historical_182427",
+            "modern_10043",
+            "modern_116148",
+            "modern_118329",
+            "modern_1497",
+            "modern_16220",
+            "modern_1632",
+            "modern_1650",
+            "modern_907"
+          ],
+          "retained_grain_matched": 53,
+          "retained_grain_matched_sites": 3
+        }
+      },
+      "modern": {
+        "2": {
+          "witnesses": 298,
+          "retained_capacity_only": 16,
+          "retained_reversal_any": 16,
+          "unresolved": 0,
+          "excluded_at_same_budget": 282,
+          "endpoints_known_wet": 296,
+          "common_known_unlimited": 296,
+          "retained_cohorts": 2,
+          "retained_sites": 2,
+          "retained_ids": [
+            "modern_1497",
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "5": {
+          "witnesses": 298,
+          "retained_capacity_only": 127,
+          "retained_reversal_any": 127,
+          "unresolved": 2,
+          "excluded_at_same_budget": 169,
+          "endpoints_known_wet": 250,
+          "common_known_unlimited": 248,
+          "retained_cohorts": 3,
+          "retained_sites": 3,
+          "retained_ids": [
+            "modern_10043",
+            "modern_1497",
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "10": {
+          "witnesses": 298,
+          "retained_capacity_only": 298,
+          "retained_reversal_any": 298,
+          "unresolved": 0,
+          "excluded_at_same_budget": 0,
+          "endpoints_known_wet": 298,
+          "common_known_unlimited": 298,
+          "retained_cohorts": 8,
+          "retained_sites": 8,
+          "retained_ids": [
+            "modern_10043",
+            "modern_116148",
+            "modern_118329",
+            "modern_1497",
+            "modern_16220",
+            "modern_1632",
+            "modern_1650",
+            "modern_907"
+          ],
+          "retained_grain_matched": 27,
+          "retained_grain_matched_sites": 2
+        }
+      },
+      "historical": {
+        "2": {
+          "witnesses": 152,
+          "retained_capacity_only": 30,
+          "retained_reversal_any": 30,
+          "unresolved": 6,
+          "excluded_at_same_budget": 116,
+          "endpoints_known_wet": 152,
+          "common_known_unlimited": 152,
+          "retained_cohorts": 1,
+          "retained_sites": 1,
+          "retained_ids": [
+            "historical_1611"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "5": {
+          "witnesses": 152,
+          "retained_capacity_only": 24,
+          "retained_reversal_any": 24,
+          "unresolved": 38,
+          "excluded_at_same_budget": 90,
+          "endpoints_known_wet": 98,
+          "common_known_unlimited": 98,
+          "retained_cohorts": 1,
+          "retained_sites": 1,
+          "retained_ids": [
+            "historical_1611"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "10": {
+          "witnesses": 152,
+          "retained_capacity_only": 152,
+          "retained_reversal_any": 152,
+          "unresolved": 0,
+          "excluded_at_same_budget": 0,
+          "endpoints_known_wet": 152,
+          "common_known_unlimited": 152,
+          "retained_cohorts": 3,
+          "retained_sites": 3,
+          "retained_ids": [
+            "historical_1611",
+            "historical_16220",
+            "historical_182427"
+          ],
+          "retained_grain_matched": 26,
+          "retained_grain_matched_sites": 1
+        }
+      },
+      "block": {
+        "2": {
+          "witnesses": 23,
+          "retained_capacity_only": 3,
+          "retained_reversal_any": 3,
+          "unresolved": 0,
+          "excluded_at_same_budget": 20,
+          "endpoints_known_wet": 23,
+          "common_known_unlimited": 23,
+          "retained_cohorts": 2,
+          "retained_sites": 2,
+          "retained_ids": [
+            "historical_1611",
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "5": {
+          "witnesses": 23,
+          "retained_capacity_only": 7,
+          "retained_reversal_any": 7,
+          "unresolved": 2,
+          "excluded_at_same_budget": 14,
+          "endpoints_known_wet": 18,
+          "common_known_unlimited": 18,
+          "retained_cohorts": 1,
+          "retained_sites": 1,
+          "retained_ids": [
+            "modern_907"
+          ],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "10": {
+          "witnesses": 23,
+          "retained_capacity_only": 23,
+          "retained_reversal_any": 23,
+          "unresolved": 0,
+          "excluded_at_same_budget": 0,
+          "endpoints_known_wet": 23,
+          "common_known_unlimited": 23,
+          "retained_cohorts": 7,
+          "retained_sites": 7,
+          "retained_ids": [
+            "historical_1611",
+            "historical_16220",
+            "historical_182427",
+            "modern_10043",
+            "modern_118329",
+            "modern_1650",
+            "modern_907"
+          ],
+          "retained_grain_matched": 3,
+          "retained_grain_matched_sites": 1
+        }
+      },
+      "coarse_matched": {
+        "2": {
+          "witnesses": 53,
+          "retained_capacity_only": 0,
+          "retained_reversal_any": 0,
+          "unresolved": 0,
+          "excluded_at_same_budget": 53,
+          "endpoints_known_wet": 53,
+          "common_known_unlimited": 53,
+          "retained_cohorts": 0,
+          "retained_sites": 0,
+          "retained_ids": [],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "5": {
+          "witnesses": 53,
+          "retained_capacity_only": 0,
+          "retained_reversal_any": 0,
+          "unresolved": 0,
+          "excluded_at_same_budget": 53,
+          "endpoints_known_wet": 53,
+          "common_known_unlimited": 53,
+          "retained_cohorts": 0,
+          "retained_sites": 0,
+          "retained_ids": [],
+          "retained_grain_matched": 0,
+          "retained_grain_matched_sites": 0
+        },
+        "10": {
+          "witnesses": 53,
+          "retained_capacity_only": 53,
+          "retained_reversal_any": 53,
+          "unresolved": 0,
+          "excluded_at_same_budget": 0,
+          "endpoints_known_wet": 53,
+          "common_known_unlimited": 53,
+          "retained_cohorts": 3,
+          "retained_sites": 3,
+          "retained_ids": [
+            "historical_182427",
+            "modern_1632",
+            "modern_1650"
+          ],
+          "retained_grain_matched": 53,
+          "retained_grain_matched_sites": 3
+        }
+      }
+    }
+  }
+}
