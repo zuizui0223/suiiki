@@ -71,48 +71,48 @@ def run(src, out, source):
     selected_digest = hashlib.sha256()
     for r, lon, lat in records(src):
         selected_digest.update((json.dumps(r, sort_keys=True, default=str)+"\n").encode())
-    lake_id = int(r["hylak_id"])
-    if lake_id in ids:
-        raise ValueError(f"Duplicate lake ID {lake_id}")
-    ids.add(lake_id)
-    if lon is None or lat is None:
-        exclusion["missing_geometry"] += 1
-        continue
-    lon, lat = float(lon), float(lat)
-    area = float(r["lake_area"] or 0)
-    if not (math.isfinite(lon) and math.isfinite(lat) and math.isfinite(area)):
-        exclusion["nonfinite"] += 1
-        continue
-    if area < 1:
-        exclusion["area_below_1km2"] += 1
-        continue
-    if not (-180 <= lon < 180 and -60 < lat < 80):
-        exclusion["outside_jrc_nominal_domain"] += 1
-        continue
-    bbox = window(lon, lat)
-    if not (-60 <= bbox[1] and bbox[3] <= 80):
-        exclusion["window_outside_latitude_domain"] += 1
-        continue
-    cont = str(r["continent"]).strip()
-    lake_type = str(r["lake_type"]).strip()
-    if not cont:
-        exclusion["missing_continent"] += 1
-        continue
-    stratum = (cont, size_class(area))
-    counts[stratum] += 1
-    rank = int(hashlib.sha256(f"{SALT}:{lake_id}".encode()).hexdigest(), 16)
-    tile_ids = sorted({tile(x,y) for x in (bbox[0],bbox[2]) for y in (bbox[1],bbox[3])}) if bbox[0] >= -180 and bbox[2] < 180 else []
-    rec = {"lake_id": lake_id, "continent": cont, "area_class": stratum[1],
-           "lake_type": lake_type, "lake_area_km2": area, "lon": lon, "lat": lat,
-           "west": bbox[0], "south": bbox[1], "east": bbox[2], "north": bbox[3],
-           "tiles": ";".join(tile_ids), "single_tile_ready": len(tile_ids)==1,
-           "rank_sha256": f"{rank:064x}"}
-    q = heaps[stratum]
-    item = (-rank, lake_id, rec)
-    if len(q) < N_MAX:
-        heapq.heappush(q, item)
-    elif item > q[0]:
-        heapq.heapreplace(q, item)
+        lake_id = int(r["hylak_id"])
+        if lake_id in ids:
+            raise ValueError(f"Duplicate lake ID {lake_id}")
+        ids.add(lake_id)
+        if lon is None or lat is None:
+            exclusion["missing_geometry"] += 1
+            continue
+        lon, lat = float(lon), float(lat)
+        area = float(r["lake_area"] or 0)
+        if not (math.isfinite(lon) and math.isfinite(lat) and math.isfinite(area)):
+            exclusion["nonfinite"] += 1
+            continue
+        if area < 1:
+            exclusion["area_below_1km2"] += 1
+            continue
+        if not (-180 <= lon < 180 and -60 < lat < 80):
+            exclusion["outside_jrc_nominal_domain"] += 1
+            continue
+        bbox = window(lon, lat)
+        if not (-60 <= bbox[1] and bbox[3] <= 80):
+            exclusion["window_outside_latitude_domain"] += 1
+            continue
+        cont = str(r["continent"]).strip()
+        lake_type = str(r["lake_type"]).strip()
+        if not cont:
+            exclusion["missing_continent"] += 1
+            continue
+        stratum = (cont, size_class(area))
+        counts[stratum] += 1
+        rank = int(hashlib.sha256(f"{SALT}:{lake_id}".encode()).hexdigest(), 16)
+        tile_ids = sorted({tile(x,y) for x in (bbox[0],bbox[2]) for y in (bbox[1],bbox[3])}) if bbox[0] >= -180 and bbox[2] < 180 else []
+        rec = {"lake_id": lake_id, "continent": cont, "area_class": stratum[1],
+               "lake_type": lake_type, "lake_area_km2": area, "lon": lon, "lat": lat,
+               "west": bbox[0], "south": bbox[1], "east": bbox[2], "north": bbox[3],
+               "tiles": ";".join(tile_ids), "single_tile_ready": len(tile_ids)==1,
+               "rank_sha256": f"{rank:064x}"}
+        q = heaps[stratum]
+        item = (-rank, lake_id, rec)
+        if len(q) < N_MAX:
+            heapq.heappush(q, item)
+        elif item > q[0]:
+            heapq.heapreplace(q, item)
     rows = []
     strata = []
     for s in sorted(counts):
