@@ -31,7 +31,9 @@ if(!length(ii))stop("No fish records in JRC-covered years")
 y <- x[ii,,drop=FALSE];rm(x);gc()
 # Explicit field mapping with fail-closed behavior. Never silently infer dates or abundance.
 get <- function(keys,required=TRUE) {k <- pick(y,keys,required);if(is.null(k))rep(NA,nrow(y))else y[[k]]}
-sp <- get(c("genusspecies","scientificname","taxonname","speciesname"),FALSE)
+sp <- get(c("validname","genusspecies","scientificname","taxonname","speciesname"),FALSE)
+cat("BIO_TAXON_RESOLUTION",paste(names(table(get(c("resolution"),FALSE))),as.integer(table(get(c("resolution"),FALSE))),sep=":",collapse="|"),"\n")
+cat("BIO_VALIDNAME_NONMISSING",sum(!is.na(sp)&nzchar(trimws(sp))),"\n")
 gen <- get(c("genus"),FALSE);spe <- get(c("species"),FALSE)
 if(all(is.na(sp))) {
   sp <- ifelse(!is.na(gen)&!is.na(spe),paste(gen,spe),NA)
@@ -45,6 +47,7 @@ z <- data.frame(study=get(c("studyid","study")),year=get(c("year","sampleyear"))
   species=sp,abundance=get(c("abundance","abund","individuals","count"),FALSE),
   biomass=get(c("biomass"),FALSE),
   sample=get(c("sampleid","sampledesc","samplename","sample"),FALSE),
+  resolution=get(c("resolution"),FALSE),
   stringsAsFactors=FALSE)
 write.csv(z,gzfile(file.path(out,"fish_records.csv.gz")),row.names=FALSE)
 cat("BIO_FISH_EXTRACT",nrow(z),length(unique(z$study)),"\n")

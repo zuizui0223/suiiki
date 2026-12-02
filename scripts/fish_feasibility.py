@@ -47,10 +47,11 @@ def run(src,out):
     out.mkdir(parents=True,exist_ok=True);traits,trait_species=trait_panel(src)
     result={"status":"feasibility_only","source":"BioTIME v2.0 frozen release 2025-04-15","traits":traits,"exclusions":Counter()}
     groups=defaultdict(lambda:defaultdict(lambda:defaultdict(lambda:{"species":set(),"samples":set()})))
-    total=0;species=set()
+    total=0;species=set();resolution=Counter();month_counts=Counter()
     with open_csv(src/"fish_records.csv.gz") as f:
         for r in csv.DictReader(f):
             total+=1
+            resolution[r.get("resolution","")]+=1
             st=r["study"];year=integer(r["year"]);month=integer(r["month"])
             lat=number(r["lat"]);lon=number(r["lon"]);sp=canon(r["species"])
             if year is None or month is None or not 1<=month<=12:
@@ -66,13 +67,16 @@ def run(src,out):
             monthidx=12*year+month-1;site=(lat,lon)
             z=groups[st][site][monthidx];z["species"].add(sp)
             if r["sample"] not in ("","NA"):z["samples"].add(r["sample"])
-            species.add(sp)
+            species.add(sp);month_counts[str(year)]+=1
     candidates=[];by_study={}
     for st,ss in sorted(groups.items()):
         sites=sorted(ss);sp={x for m in ss.values() for v in m.values() for x in v["species"]}
         nmonths=sum(len(m) for m in ss.values())
         z={"sites":len(sites),"site_months_positive":nmonths,"species":len(sp),
-           "trait_species_exact":len(sp&trait_species),"candidate_ordered_site_time_pairs":0}
+           "trait_species_exact":len(sp&trait_species),"candidate_ordered_site_time_pairs":0,
+           "unique_target_intervals":0,"candidate_species_pair_intervals":0,"candidate_species_new_detections":0,
+           "candidate_species_not_redetected":0}
+        intervals=set()
         if len(sites)>=2:
             coords=np.asarray([xyz(lon,lat) for lat,lon in sites]);tree=cKDTree(coords)
             pairs=sorted(tree.query_pairs(2*math.sin(25/(2*R))))
@@ -88,19 +92,32 @@ def run(src,out):
                         for t1 in sorted(ss[t]):
                             if not 2<=t1-t0<=5:continue
                             if t0//12<=2021<t1//12:continue
+                            eligible_species=ss[s][t0]["species"]-ss[t][t0]["species"]
+                            gained=eligible_species&ss[t][t1]["species"]
+                            intervals.add((t,t0,t1))
+                            z["candidate_species_pair_intervals"]+=len(eligible_species)
+                            z["candidate_species_new_detections"]+=len(gained)
+                            z["candidate_species_not_redetected"]+=len(eligible_species-gained)
                             rec={"study":st,"source_lat":s[0],"source_lon":s[1],"target_lat":t[0],"target_lon":t[1],
                                  "t0_year":t0//12,"t0_month":t0%12+1,"t1_year":t1//12,"t1_month":t1%12+1,
                                  "distance_km":distance,
                                  "source_t0_species":len(ss[s][t0]["species"]),
                                  "target_t0_species":len(ss[t][t0]["species"]),
                                  "target_t1_species":len(ss[t][t1]["species"]),
+                                 "source_candidate_species":len(eligible_species),
+                                 "newly_detected_at_target":len(gained),
                                  "source_t0_sample_ids":len(ss[s][t0]["samples"]),
                                  "target_t0_sample_ids":len(ss[t][t0]["samples"]),
                                  "target_t1_sample_ids":len(ss[t][t1]["samples"])}
                             candidates.append(rec);z["candidate_ordered_site_time_pairs"]+=1
+        z["unique_target_intervals"]=len(intervals)
         by_study[st]=z
     result.update({"input_rows":total,"studies_with_valid_positive_month_records":len(groups),
                    "valid_species":len(species),"trait_exact_name_overlap":len(species&trait_species),
+                   "taxonomy_resolution_counts":dict(resolution),"valid_records_by_year":dict(month_counts),
+                   "candidate_species_pair_intervals":sum(z["candidate_species_pair_intervals"] for z in by_study.values()),
+                   "candidate_species_new_detections":sum(z["candidate_species_new_detections"] for z in by_study.values()),
+                   "unique_target_intervals_within_study":sum(z["unique_target_intervals"] for z in by_study.values()),
                    "candidate_ordered_site_time_pairs":len(candidates),
                    "candidate_studies":sum(z["candidate_ordered_site_time_pairs"]>0 for z in by_study.values()),
                    "by_study":by_study,
@@ -111,6 +128,7 @@ def run(src,out):
             w=csv.DictWriter(f,fieldnames=list(candidates[0]));w.writeheader();w.writerows(candidates)
     print("FISH_FEASIBILITY "+json.dumps({k:v for k,v in result.items() if k!="by_study"},allow_nan=False),flush=True)
     print("FISH_STUDIES "+json.dumps(by_study,allow_nan=False),flush=True)
+    if total>0 and not species:raise RuntimeError("Taxonomic extraction produced no valid binomials; not evaluable")
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--input",type=Path,required=True);p.add_argument("--out",type=Path,required=True)
