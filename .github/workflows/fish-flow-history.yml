@@ -1,0 +1,27 @@
+name: Fish movement hydrograph history
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_flow_history.py, .github/workflows/fish-flow-history.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1
+      - run: python scripts/fish_flow_history.py --self-test
+      - run: python scripts/fish_flow_history.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-flow-history-summary
+          path: results/flow_history_summary.json
+          if-no-files-found: warn
+          retention-days: 90

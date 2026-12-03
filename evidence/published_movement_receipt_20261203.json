@@ -1,0 +1,147 @@
+{
+  "run_id": 47002100610,
+  "summary": {
+    "source": "Tonkin et al. 2022 Ecosphere doi:10.1002/ecs2.3916",
+    "datasets": {
+      "fish": {
+        "article_id": 16945750,
+        "title": "Tonkin etal_2021 fish locations.csv",
+        "doi": "10.6084/m9.figshare.16945750.v1",
+        "version": 1,
+        "license": {
+          "value": 1,
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "files": [
+          {
+            "file_id": 31355758,
+            "name": "Tonkin etal_2021 fish locations.csv",
+            "url": "https://api.figshare.com/v2/file/download/31355758",
+            "bytes": 2493643,
+            "md5": "2904110c42fc60b388d1eced16cf862c",
+            "sha256": "474cb86562343f742ff2a8fad787b06864438bccc0afdbe3e82835e59213cc5c",
+            "rows": 87369,
+            "columns": [
+              "",
+              "Date",
+              "FishID",
+              "CaptureLoc",
+              "Location"
+            ],
+            "profiles": {
+              "": {
+                "nonmissing": 87369,
+                "unique": 87369,
+                "numeric_min": 1,
+                "numeric_max": 87369
+              },
+              "Date": {
+                "nonmissing": 87369,
+                "unique": 2683
+              },
+              "FishID": {
+                "nonmissing": 87369,
+                "unique": 149
+              },
+              "CaptureLoc": {
+                "nonmissing": 87369,
+                "unique": 6,
+                "numeric_min": 1,
+                "numeric_max": 9
+              },
+              "Location": {
+                "nonmissing": 86983,
+                "unique": 13
+              }
+            },
+            "date_field_candidate": "Date",
+            "unambiguously_parsed_date_rows": 55883,
+            "date_range": [
+              "2004-09-09",
+              "2019-03-30"
+            ],
+            "individual_field_candidate": "FishID",
+            "coarse_state_field_candidate": null,
+            "individual_count": 149
+          }
+        ]
+      },
+      "hydrology": {
+        "article_id": 16945771,
+        "title": "Tonkin etal_2021 lock_7_8_Mullaroo_discharge_and_levels.csv",
+        "doi": "10.6084/m9.figshare.16945771.v1",
+        "version": 1,
+        "license": {
+          "value": 1,
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "files": [
+          {
+            "file_id": 31355818,
+            "name": "Tonkin etal_2021 lock_7_8_Mullaroo_discharge_and_levels.csv",
+            "url": "https://api.figshare.com/v2/file/download/31355818",
+            "bytes": 90904,
+            "md5": "09d970d9307b0aa6609d4658286da2d1",
+            "sha256": "b1e08f73548fb18a0681a4c20bcf8fdfa10c10c992bf8813af7bfa31599a8b2e",
+            "rows": 3055,
+            "columns": [
+              "date",
+              "Lock_8_discharge",
+              "Mullaroo_discharge",
+              "Lock_8_US_Level",
+              "Lock_7_US_Level"
+            ],
+            "profiles": {
+              "date": {
+                "nonmissing": 3055,
+                "unique": 3055
+              },
+              "Lock_8_discharge": {
+                "nonmissing": 2140,
+                "unique": 1669,
+                "numeric_min": 675,
+                "numeric_max": 83020
+              },
+              "Mullaroo_discharge": {
+                "nonmissing": 3055,
+                "unique": 432,
+                "numeric_min": 340,
+                "numeric_max": 10465.94
+              },
+              "Lock_8_US_Level": {
+                "nonmissing": 2168,
+                "unique": 411,
+                "numeric_min": 23.59,
+                "numeric_max": 34.2
+              },
+              "Lock_7_US_Level": {
+                "nonmissing": 2127,
+                "unique": 793,
+                "numeric_min": 21.15,
+                "numeric_max": 27.568
+              }
+            },
+            "date_field_candidate": "date",
+            "unambiguously_parsed_date_rows": 3055,
+            "date_range": [
+              "2004-08-31",
+              "2020-04-03"
+            ],
+            "flow_column_candidates": [
+              "Lock_8_discharge",
+              "Mullaroo_discharge"
+            ],
+            "stage_column_candidates": [
+              "Lock_8_US_Level",
+              "Lock_7_US_Level"
+            ]
+          }
+        ]
+      }
+    },
+    "status": "ACQUIRED",
+    "scope": "public anonymized observation and hydrology feasibility only; no restored locations, no inferred path or new effect"
+  }
+}
