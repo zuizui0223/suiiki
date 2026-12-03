@@ -1,0 +1,89 @@
+{
+  "run_id": 47000595983,
+  "summary": {
+    "scope": "diagnostic on opened panel; no causal effect or new predictive fit",
+    "studies": {
+      "1": {
+        "644": {
+          "supported_pairs": 175,
+          "pair_categories": {
+            "both_guaranteed": 125,
+            "both_unresolved": 22,
+            "both_excluded_in_AOI": 28
+          },
+          "target_intervals": 19,
+          "intervals_any_certified_gap": 0,
+          "intervals_any_uncertified_gap": 0,
+          "alternative_eligible_pairs": 15,
+          "certified_actual_vs_alternative_pairs": 0,
+          "alternative_bound_difference_without_certificate": 0,
+          "unique_species_intervals": 194,
+          "species_intervals_differing_static_ordered_bounds": 0,
+          "target_intervals_differing_static_ordered_bounds": 0,
+          "later_detections_on_differing_bound_rows": 0
+        },
+        "667": {
+          "supported_pairs": 274,
+          "pair_categories": {
+            "both_guaranteed": 169,
+            "both_excluded_in_AOI": 68,
+            "gap_not_certified": 12,
+            "both_unresolved": 25
+          },
+          "target_intervals": 66,
+          "intervals_any_certified_gap": 0,
+          "intervals_any_uncertified_gap": 8,
+          "alternative_eligible_pairs": 158,
+          "certified_actual_vs_alternative_pairs": 0,
+          "alternative_bound_difference_without_certificate": 5,
+          "unique_species_intervals": 869,
+          "species_intervals_differing_static_ordered_bounds": 38,
+          "target_intervals_differing_static_ordered_bounds": 8,
+          "later_detections_on_differing_bound_rows": 11
+        }
+      },
+      "2": {
+        "644": {
+          "supported_pairs": 108,
+          "pair_categories": {
+            "both_guaranteed": 33,
+            "both_excluded_in_AOI": 66,
+            "both_unresolved": 4,
+            "gap_not_certified": 5
+          },
+          "target_intervals": 11,
+          "intervals_any_certified_gap": 0,
+          "intervals_any_uncertified_gap": 3,
+          "alternative_eligible_pairs": 5,
+          "certified_actual_vs_alternative_pairs": 0,
+          "alternative_bound_difference_without_certificate": 0,
+          "unique_species_intervals": 113,
+          "species_intervals_differing_static_ordered_bounds": 13,
+          "target_intervals_differing_static_ordered_bounds": 3,
+          "later_detections_on_differing_bound_rows": 1
+        },
+        "667": {
+          "supported_pairs": 273,
+          "pair_categories": {
+            "both_excluded_in_AOI": 212,
+            "both_guaranteed": 37,
+            "both_unresolved": 8,
+            "gap_not_certified": 15,
+            "certified_static_gap": 1
+          },
+          "target_intervals": 66,
+          "intervals_any_certified_gap": 1,
+          "intervals_any_uncertified_gap": 12,
+          "alternative_eligible_pairs": 157,
+          "certified_actual_vs_alternative_pairs": 0,
+          "alternative_bound_difference_without_certificate": 13,
+          "unique_species_intervals": 864,
+          "species_intervals_differing_static_ordered_bounds": 80,
+          "target_intervals_differing_static_ordered_bounds": 13,
+          "later_detections_on_differing_bound_rows": 33
+        }
+      }
+    }
+  },
+  "telemetry_acquisition": "403 all three official files; not acquired"
+}

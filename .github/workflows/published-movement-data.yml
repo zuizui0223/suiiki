@@ -1,0 +1,27 @@
+name: Published fish movement and flow data
+on:
+  push:
+    branches: [main]
+    paths: [scripts/published_movement_data.py, .github/workflows/published-movement-data.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5
+      - run: python scripts/published_movement_data.py --self-test
+      - run: python scripts/published_movement_data.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: published-movement-receipt
+          path: results/movement_data_receipt.json
+          if-no-files-found: warn
+          retention-days: 90
