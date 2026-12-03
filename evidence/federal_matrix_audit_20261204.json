@@ -1,0 +1,177 @@
+{
+  "run_id": 47142549933,
+  "summary": {
+    "matrix_sha256": "6446bdb85b44d85f0882abe356f014db6c43adbe3e158175c69e1098d367c8d8",
+    "matrix_rows": 6044,
+    "matrix_columns": 708,
+    "taxa_lexically_selected": 685,
+    "lexically_ambiguous_selected": [],
+    "taxon_columns_not_selected": [],
+    "missing_required_by_field": {
+      "Agency": 0,
+      "SampleID": 0,
+      "ProjectLabel": 0,
+      "SiteNumber": 0,
+      "StudyReachName": 3461,
+      "CollectionDate": 0,
+      "COMID": 23,
+      "SampleTypeCode": 0,
+      "SampleMethod": 0,
+      "MethodEffort": 0,
+      "MethodEffort_units": 0,
+      "FishCollection": 8
+    },
+    "sample_method": {
+      "Shocking": 5351,
+      "Seine": 691,
+      "Snorkel": 2
+    },
+    "sample_type": {
+      "Small Wadeable": 4791,
+      "Large Wadeable": 1253
+    },
+    "collection_status": {
+      "Fish Collected": 6036,
+      "<NA>": 8
+    },
+    "attrition": [
+      {
+        "stage": "species_matrix_valid",
+        "before": 6044,
+        "after": 6037,
+        "excluded": 7,
+        "by_agency": {
+          "EPA": 3353,
+          "USGS": 2684
+        }
+      },
+      {
+        "stage": "integer_comid",
+        "before": 6037,
+        "after": 6014,
+        "excluded": 23,
+        "by_agency": {
+          "EPA": 3353,
+          "USGS": 2661
+        }
+      },
+      {
+        "stage": "iso_sampling_date",
+        "before": 6014,
+        "after": 6014,
+        "excluded": 0,
+        "by_agency": {
+          "EPA": 3353,
+          "USGS": 2661
+        }
+      },
+      {
+        "stage": "positive_effort",
+        "before": 6014,
+        "after": 6014,
+        "excluded": 0,
+        "by_agency": {
+          "EPA": 3353,
+          "USGS": 2661
+        }
+      },
+      {
+        "stage": "shocking",
+        "before": 6014,
+        "after": 5322,
+        "excluded": 692,
+        "by_agency": {
+          "EPA": 3294,
+          "USGS": 2028
+        }
+      },
+      {
+        "stage": "all_required_metadata_nonmissing",
+        "before": 5322,
+        "after": 1930,
+        "excluded": 3392,
+        "by_agency": {
+          "USGS": 1930
+        }
+      },
+      {
+        "stage": "documented_collection_status",
+        "before": 1930,
+        "after": 1930,
+        "excluded": 0,
+        "by_agency": {
+          "USGS": 1930
+        }
+      }
+    ],
+    "sampleid_duplicate_rows_after_filter": 0,
+    "agency_sampleid_duplicate_rows_after_filter": 0,
+    "eligible_events": 1930,
+    "eligible_comids": 836,
+    "eligible_reaches_by_agency": {
+      "USGS": 836
+    },
+    "eligible_date_range": [
+      "1993-05-24",
+      "2019-10-01"
+    ],
+    "eligible_sampled_length_available": 1930,
+    "eligible_predicted_width_available": 1684,
+    "fish_status_inconsistent_rows": 0,
+    "nationwide_original_pair_rules": {
+      "groups_with_repeat_events": 271,
+      "candidate_intervals": 535,
+      "candidate_comids": 157,
+      "candidate_ecoregions": {
+        "CPL": 18,
+        "SAP": 90,
+        "XER": 55,
+        "WMT": 94,
+        "SPL": 154,
+        "TPL": 66,
+        "NAP": 48,
+        "UMW": 9,
+        "NPL": 1
+      },
+      "candidate_project_count": 69,
+      "both_sampled_lengths_available": 535,
+      "sampled_length_ratio_le2": 531,
+      "exclusions_and_denominators": {
+        "same_date_ambiguous_events": 0,
+        "adjacent_pairs": 884,
+        "different_season": 167,
+        "lag_outside_180_1827": 72,
+        "effort_ratio_over_2": 110
+      }
+    },
+    "by_agency": {
+      "USGS": {
+        "groups_with_repeat_events": 271,
+        "candidate_intervals": 535,
+        "candidate_comids": 157,
+        "candidate_ecoregions": {
+          "CPL": 18,
+          "SAP": 90,
+          "XER": 55,
+          "WMT": 94,
+          "SPL": 154,
+          "TPL": 66,
+          "NAP": 48,
+          "UMW": 9,
+          "NPL": 1
+        },
+        "candidate_project_count": 69,
+        "both_sampled_lengths_available": 535,
+        "sampled_length_ratio_le2": 531,
+        "exclusions_and_denominators": {
+          "same_date_ambiguous_events": 0,
+          "adjacent_pairs": 884,
+          "different_season": 167,
+          "lag_outside_180_1827": 72,
+          "effort_ratio_over_2": 110
+        }
+      }
+    },
+    "scope": "nationwide pre-hydrology feasibility; no biological regression; exact lexical taxonomy and original strict project/reach grouping, not proof of survey comparability"
+  }
+}
