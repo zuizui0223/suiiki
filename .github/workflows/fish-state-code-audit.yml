@@ -1,0 +1,25 @@
+name: Fish public state code audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_state_code_audit.py, .github/workflows/fish-state-code-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1
+      - run: python scripts/fish_state_code_audit.py --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-state-code-audit
+          path: results/state_code_audit.json
+          if-no-files-found: error
+          retention-days: 90
