@@ -1,0 +1,3919 @@
+{
+  "run_id": 47132417246,
+  "code_commit": "f829689d488580e59dd3850203021d66559ca429",
+  "results": {
+    "cod": {
+      "species": "cod",
+      "source": "10.6084/m9.figshare.16945750.v1",
+      "panels": {
+        "released_states_24h": {
+          "fish": {
+            "rows": 68665,
+            "fish": 148,
+            "dates": 2256,
+            "changes": 1683,
+            "contrast_rows": 1840,
+            "contrast_changes": 696,
+            "status": "EVALUATED",
+            "split": "fish",
+            "scores": {
+              "current": {
+                "log_loss": 0.12373149375300688,
+                "brier": 0.024080116680203805
+              },
+              "inventory": {
+                "log_loss": 0.09098899490751665,
+                "brier": 0.02124052398193155
+              },
+              "residence": {
+                "log_loss": 0.08223486247519653,
+                "brier": 0.02021485425720132
+              },
+              "earlier": {
+                "log_loss": 0.0797059592995696,
+                "brier": 0.019733715917382245
+              },
+              "reference": {
+                "log_loss": 0.08039031031193256,
+                "brier": 0.019897459753974164
+              }
+            },
+            "contrasts": {
+              "inventory": {
+                "new": "inventory",
+                "reference": "current",
+                "delta_log_loss": -0.03274249884549023,
+                "relative_improvement_pct": 26.46254227791906,
+                "delta_brier": -0.0028395926982722544,
+                "descriptive_gate": true,
+                "folds_improved": 5,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.017981072297653063,
+                  "2": -0.03756059382742383,
+                  "3": -0.02045806360478098,
+                  "4": -0.027891797293639886,
+                  "5": -0.05937670710412199
+                }
+              },
+              "residence": {
+                "new": "residence",
+                "reference": "inventory",
+                "delta_log_loss": -0.008754132432320122,
+                "relative_improvement_pct": 9.621089277025236,
+                "delta_brier": -0.0010256697247302306,
+                "descriptive_gate": true,
+                "folds_improved": 5,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.005186403040456311,
+                  "2": -0.0027391316935414106,
+                  "3": -0.00410247951650624,
+                  "4": -0.004972874241249398,
+                  "5": -0.02678561808035651
+                }
+              },
+              "earlier_vs_residence": {
+                "new": "earlier",
+                "reference": "residence",
+                "delta_log_loss": -0.0025289031756269287,
+                "relative_improvement_pct": 3.0752202891926648,
+                "delta_brier": -0.00048113833981907467,
+                "descriptive_gate": false,
+                "folds_improved": 3,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.00015212634436513606,
+                  "2": 0.0004383248562495612,
+                  "3": -0.0018182125185007975,
+                  "4": 0.0003806393016354548,
+                  "5": -0.011472482075091023
+                }
+              },
+              "earlier_vs_reference": {
+                "new": "earlier",
+                "reference": "reference",
+                "delta_log_loss": -0.0006843510123629576,
+                "relative_improvement_pct": 0.8512854468499016,
+                "delta_brier": -0.00016374383659191818,
+                "descriptive_gate": true,
+                "folds_improved": 4,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.0003198782325025268,
+                  "2": -0.0001306360943187368,
+                  "3": -0.0004683567537008479,
+                  "4": 0.0004342064878425922,
+                  "5": -0.002965623281830615
+                }
+              }
+            },
+            "residence_gate": true,
+            "earlier_order_gate": false
+          },
+          "date": {
+            "rows": 68665,
+            "fish": 148,
+            "dates": 2256,
+            "changes": 1683,
+            "contrast_rows": 1840,
+            "contrast_changes": 696,
+            "status": "EVALUATED",
+            "split": "date",
+            "scores": {
+              "current": {
+                "log_loss": 0.10251698504430154,
+                "brier": 0.024159767352345998
+              },
+              "inventory": {
+                "log_loss": 0.07519554117682227,
+                "brier": 0.018883335700112566
+              },
+              "residence": {
+                "log_loss": 0.06974438422010862,
+                "brier": 0.01749051565695055
+              },
+              "earlier": {
+                "log_loss": 0.06834706937118819,
+                "brier": 0.017063251893868363
+              },
+              "reference": {
+                "log_loss": 0.06862546396017456,
+                "brier": 0.0171722973378552
+              }
+            },
+            "contrasts": {
+              "inventory": {
+                "new": "inventory",
+                "reference": "current",
+                "delta_log_loss": -0.02732144386747927,
+                "relative_improvement_pct": 26.650650968395745,
+                "delta_brier": -0.005276431652233432,
+                "descriptive_gate": true,
+                "folds_improved": 5,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.01485270717591846,
+                  "2": -0.02490936081299254,
+                  "3": -0.04703475001736676,
+                  "4": -0.0329601793346358,
+                  "5": -0.016877868862761124
+                }
+              },
+              "residence": {
+                "new": "residence",
+                "reference": "inventory",
+                "delta_log_loss": -0.005451156956713651,
+                "relative_improvement_pct": 7.249308764059906,
+                "delta_brier": -0.001392820043162015,
+                "descriptive_gate": true,
+                "folds_improved": 5,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.0030820960426719765,
+                  "2": -0.0034873622210832983,
+                  "3": -0.011101272538986254,
+                  "4": -0.005630870003903554,
+                  "5": -0.003959436883606247
+                }
+              },
+              "earlier_vs_residence": {
+                "new": "earlier",
+                "reference": "residence",
+                "delta_log_loss": -0.0013973148489204307,
+                "relative_improvement_pct": 2.0034800859530115,
+                "delta_brier": -0.00042726376308218836,
+                "descriptive_gate": true,
+                "folds_improved": 5,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.0007142344921238428,
+                  "2": -0.002062967975763594,
+                  "3": -0.002575502466239332,
+                  "4": -0.0011105269190116313,
+                  "5": -0.000524856982055337
+                }
+              },
+              "earlier_vs_reference": {
+                "new": "earlier",
+                "reference": "reference",
+                "delta_log_loss": -0.0002783945889863748,
+                "relative_improvement_pct": 0.4056724325360272,
+                "delta_brier": -0.00010904544398683894,
+                "descriptive_gate": false,
+                "folds_improved": 4,
+                "folds": 5,
+                "by_fold_delta": {
+                  "1": -0.000289104099919682,
+                  "2": -0.00020823571369360527,
+                  "3": -0.0007762077194122946,
+                  "4": 0.000011759950792403218,
+                  "5": -0.00013016161655472758
+                }
+              }
+            },
+            "residence_gate": true,
+            "earlier_order_gate": false
+          }
+        }
+      },
+      "scope": "conditional observed-position-state prediction; not migration, cognition, or causal environment effect; German species share one experimental lake"
+    },
+    "carp": {
+      "species": "carp",
+      "source": "10.5061/dryad.4pr3r",
+      "file": {
+        "url": "https://zenodo.org/records/5025223/files/carp%20positions.csv?download=1",
+        "bytes": 333121271,
+        "md5": "b37e02fc5acf387fdb50d0c9ab2eb833",
+        "sha256": "af54fad0d13f54433f38594372160a101b9d1a9ff9a10aaa4c3925b5c4c25827"
+      },
+      "metadata_file": {
+        "url": "https://zenodo.org/records/5025223/files/carp%20meta%20data.csv?download=1",
+        "bytes": 11755,
+        "md5": "9cc54b3f3300b7c2ee510e54546a6a47",
+        "sha256": "72848d6ae36b350c6d02e6e77cd2e1e1e5f1667384d98bba3802be3f19404f52",
+        "columns": [
+          "Unnamed: 0",
+          "ID",
+          "Genotype",
+          "Surgery Date",
+          "Total Length mm",
+          "Standard Length mm",
+          "Weight g",
+          "Fat Meter Right 1 %",
+          "Fat Meter Right 2 %",
+          "Fat Meter Right 3 %",
+          "Fat Meter Left 1 %",
+          "Fat Meter Left 2 %",
+          "Fat Meter Left 3 %",
+          "Surgery Duration",
+          "Number of Sutures"
+        ],
+        "encoding": "utf-8-sig"
+      },
+      "position_receipt": {
+        "schema": {
+          "id": "ID",
+          "x": "x",
+          "y": "y",
+          "stamp": "time"
+        },
+        "delimiter": ",",
+        "time_format": "ISO8601",
+        "source_rows": 2955596,
+        "invalid_rows": 0,
+        "common_period_rows": 1654578,
+        "common_period_tags": 49,
+        "date_range": [
+          "2015-06-12 10:48:45",
+          "2015-10-15 21:59:57"
+        ],
+        "clock_note": "source timestamps; exact timezone provenance not assumed",
+        "metric_extent": {
+          "x_span_m": 688.7905595502816,
+          "y_span_m": 448.9683659207076,
+          "conventional_absolute_utm_range_rows": 0,
+          "common_period_rows": 1654578,
+          "unit_basis": "published dataset usage notes: UTM x and y in metres; no coordinate rescaling"
+        },
+        "selected_observations": {
+          "6": 3734,
+          "24": 839
+        }
+      },
+      "panels": {
+        "24h_50m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 91,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            },
+            "date": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 91,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 91,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          }
+        },
+        "24h_50m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 87,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            },
+            "date": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 87,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 87,
+              "contrast_rows": 79,
+              "contrast_changes": 68,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          }
+        },
+        "24h_100m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 67,
+              "contrast_rows": 76,
+              "contrast_changes": 47,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.8424913964258337,
+                  "brier": 0.3029954658770131
+                },
+                "inventory": {
+                  "log_loss": 0.8093616457625127,
+                  "brier": 0.2916585521894827
+                },
+                "residence": {
+                  "log_loss": 0.8559841258893278,
+                  "brier": 0.3076538861710206
+                },
+                "earlier": {
+                  "log_loss": 0.8773041715386988,
+                  "brier": 0.314886864662059
+                },
+                "reference": {
+                  "log_loss": 0.881186290217459,
+                  "brier": 0.31678858763770307
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.03312975066332102,
+                  "relative_improvement_pct": 3.9323547758315303,
+                  "delta_brier": -0.01133691368753037,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.058857695708595115,
+                    "2": 0.03370742724797038,
+                    "3": 0.012534365667922431,
+                    "4": -0.04692143885225408,
+                    "5": -0.008767749995982288
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.046622480126815136,
+                  "relative_improvement_pct": -5.7604014683561315,
+                  "delta_brier": 0.01599533398153785,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.04919804432707087,
+                    "2": 0.15364610684013047,
+                    "3": 0.08515572220513179,
+                    "4": -0.16246652203640666,
+                    "5": 0.10779738488974155
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.021320045649370956,
+                  "relative_improvement_pct": -2.4907057274246083,
+                  "delta_brier": 0.007232978491038433,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.031669468515147514,
+                    "2": 0.009131227072783243,
+                    "3": -0.0014604685021141206,
+                    "4": 0.022157017498755427,
+                    "5": 0.006356222067646744
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0038821186787602047,
+                  "relative_improvement_pct": 0.4405559552909268,
+                  "delta_brier": -0.0019017229756440601,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.009726988795943359,
+                    "2": -0.001011496014177382,
+                    "3": 0.0034777443973492694,
+                    "4": 0.005831335966722473,
+                    "5": 0.003388572248680055
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 67,
+              "contrast_rows": 76,
+              "contrast_changes": 47,
+              "status": "NOT_EVALUABLE_PURGED_DATES"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 100,
+              "fish": 19,
+              "dates": 19,
+              "changes": 64,
+              "contrast_rows": 76,
+              "contrast_changes": 47,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7448368389372358,
+                  "brier": 0.2677684348419773
+                },
+                "inventory": {
+                  "log_loss": 0.7106862115259874,
+                  "brier": 0.25656203279146966
+                },
+                "residence": {
+                  "log_loss": 0.7469557467659058,
+                  "brier": 0.27188491169888634
+                },
+                "earlier": {
+                  "log_loss": 0.7523738828913682,
+                  "brier": 0.2739404430575901
+                },
+                "reference": {
+                  "log_loss": 0.7532543751952009,
+                  "brier": 0.2742783323123284
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.03415062741124841,
+                  "relative_improvement_pct": 4.584980981871943,
+                  "delta_brier": -0.011206402050507658,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.06831425348708797,
+                    "2": 0.03691812749556955,
+                    "3": 0.010354144897880446,
+                    "4": -0.04493741519212202,
+                    "5": 0.003552240191503686
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.03626953523991838,
+                  "relative_improvement_pct": -5.1034527829153085,
+                  "delta_brier": 0.015322878907416682,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0647381896328928,
+                    "2": 0.06148254701100353,
+                    "3": -0.027206451827718303,
+                    "4": 0.002621452213519615,
+                    "5": -0.0036008387659270946
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.0054181361254623805,
+                  "relative_improvement_pct": -0.7253623991677263,
+                  "delta_brier": 0.0020555313587037327,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.00914290589763278,
+                    "2": 0.001941134767296071,
+                    "3": 0.006091582820285657,
+                    "4": -0.0026601565267303506,
+                    "5": -0.0011990895595149764
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0008804923038326917,
+                  "relative_improvement_pct": 0.11689176098107866,
+                  "delta_brier": -0.00033788925473832165,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0012278224586576014,
+                    "2": 0.004215472786973318,
+                    "3": -0.008812573793533729,
+                    "4": -0.0012030056505143438,
+                    "5": -0.005070216842478548
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "24h_100m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 84,
+              "contrast_rows": 86,
+              "contrast_changes": 69,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            },
+            "date": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 84,
+              "contrast_rows": 86,
+              "contrast_changes": 69,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 106,
+              "fish": 20,
+              "dates": 19,
+              "changes": 84,
+              "contrast_rows": 86,
+              "contrast_changes": 69,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          }
+        },
+        "6h_50m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 552,
+              "contrast_rows": 378,
+              "contrast_changes": 301,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.5333274265527239,
+                  "brier": 0.17064212583966107
+                },
+                "inventory": {
+                  "log_loss": 0.535108888866673,
+                  "brier": 0.16850008794277666
+                },
+                "residence": {
+                  "log_loss": 0.5499207097178399,
+                  "brier": 0.16935297961306978
+                },
+                "earlier": {
+                  "log_loss": 0.5589561171927203,
+                  "brier": 0.17072946615390716
+                },
+                "reference": {
+                  "log_loss": 0.560002086237795,
+                  "brier": 0.1712928512878376
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": 0.0017814623139490449,
+                  "relative_improvement_pct": -0.334027883295616,
+                  "delta_brier": -0.0021420378968844134,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.051236109340320524,
+                    "2": 0.016986944097940437,
+                    "3": -0.025756992452455663,
+                    "4": -0.010130491752322501,
+                    "5": -0.02884027324330979
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.014811820851166946,
+                  "relative_improvement_pct": -2.7680012721406015,
+                  "delta_brier": 0.0008528916702931211,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.044671124992471944,
+                    "2": 0.04452572576065911,
+                    "3": 0.04326161832326325,
+                    "4": 0.02719847106490625,
+                    "5": 0.016905393239367295
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.009035407474880408,
+                  "relative_improvement_pct": -1.6430382262774585,
+                  "delta_brier": 0.001376486540837385,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.012354479888357028,
+                    "2": 0.0026811635784977916,
+                    "3": 0.045442090160139004,
+                    "4": -0.00021791416135885644,
+                    "5": 0.0005693092846283943
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0010459690450747017,
+                  "relative_improvement_pct": 0.18677949078756634,
+                  "delta_brier": -0.0005633851339304496,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.016721598205952204,
+                    "2": -0.0007675692602533424,
+                    "3": 0.020028687681417745,
+                    "4": -0.0027285000701544604,
+                    "5": 0.002383633583265987
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 552,
+              "contrast_rows": 378,
+              "contrast_changes": 301,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.5747114294303084,
+                  "brier": 0.17657000522273528
+                },
+                "inventory": {
+                  "log_loss": 0.5788043276094915,
+                  "brier": 0.17374831071892582
+                },
+                "residence": {
+                  "log_loss": 0.5876260019700033,
+                  "brier": 0.17521378784134173
+                },
+                "earlier": {
+                  "log_loss": 0.5949342864028355,
+                  "brier": 0.17729376786688622
+                },
+                "reference": {
+                  "log_loss": 0.5958147570813358,
+                  "brier": 0.1763945306876422
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": 0.004092898179183124,
+                  "relative_improvement_pct": -0.7121657878355182,
+                  "delta_brier": -0.002821694503809452,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.018575935116684317,
+                    "2": 0.020158636442134892,
+                    "3": -0.023362083255033417,
+                    "4": -0.019319388836295748,
+                    "5": 0.06156326166179438
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.008821674360511733,
+                  "relative_improvement_pct": -1.5241203183372796,
+                  "delta_brier": 0.0014654771224159036,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.006821678475366744,
+                    "2": 0.028441996249430113,
+                    "3": -0.023471435084886583,
+                    "4": 0.03667237104547699,
+                    "5": -0.0043562388828291
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.007308284432832268,
+                  "relative_improvement_pct": -1.2436965703238805,
+                  "delta_brier": 0.0020799800255444922,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.013333994161890184,
+                    "2": -0.00002421438953459365,
+                    "3": 0.0012463440785210889,
+                    "4": 0.002187676998624377,
+                    "5": 0.019797621314660674
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.000880470678500278,
+                  "relative_improvement_pct": 0.14777590988403186,
+                  "delta_brier": 0.0008992371792440335,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.010165699604974432,
+                    "2": -0.0031373715913621814,
+                    "3": -0.0024571285637585705,
+                    "4": 0.0021128273437525658,
+                    "5": -0.011086380186107636
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 687,
+              "fish": 35,
+              "dates": 30,
+              "changes": 551,
+              "contrast_rows": 378,
+              "contrast_changes": 301,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.541797077883643,
+                  "brier": 0.1728300886678033
+                },
+                "inventory": {
+                  "log_loss": 0.5422376041128073,
+                  "brier": 0.1703670689031515
+                },
+                "residence": {
+                  "log_loss": 0.5593383910287176,
+                  "brier": 0.17295066541102322
+                },
+                "earlier": {
+                  "log_loss": 0.5634260934942533,
+                  "brier": 0.17337823181473688
+                },
+                "reference": {
+                  "log_loss": 0.566837750061583,
+                  "brier": 0.1741505552357399
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": 0.0004405262291643508,
+                  "relative_improvement_pct": -0.08130834350106236,
+                  "delta_brier": -0.002463019764651797,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.026937359223535018,
+                    "2": 0.026127483680117358,
+                    "3": -0.01326979977897591,
+                    "4": 0.000870299446634526,
+                    "5": -0.0342058703634433
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.017100786915910327,
+                  "relative_improvement_pct": -3.153744186349841,
+                  "delta_brier": 0.0025835965078717105,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.06795719348494444,
+                    "2": 0.041431157825085996,
+                    "3": 0.039462275747254805,
+                    "4": 0.06641544507235442,
+                    "5": 0.018251135645439565
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.004087702465535692,
+                  "relative_improvement_pct": -0.7308102806992594,
+                  "delta_brier": 0.00042756640371366395,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.005722464967227836,
+                    "2": 0.010192069426955719,
+                    "3": 0.008478576952298478,
+                    "4": -0.0011291097777952341,
+                    "5": -0.0014169197745763085
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0034116565673296684,
+                  "relative_improvement_pct": 0.6018753279856565,
+                  "delta_brier": -0.0007723234210030294,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.019217374229050566,
+                    "2": -0.0020954728640607545,
+                    "3": 0.004196539203936478,
+                    "4": -0.0013214942458432688,
+                    "5": 0.0019773298290639008
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_50m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 532,
+              "contrast_rows": 332,
+              "contrast_changes": 257,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.42570913084878775,
+                  "brier": 0.1325693387036425
+                },
+                "inventory": {
+                  "log_loss": 0.4053398704669026,
+                  "brier": 0.12279724390339596
+                },
+                "residence": {
+                  "log_loss": 0.4605322959434955,
+                  "brier": 0.13659239302998114
+                },
+                "earlier": {
+                  "log_loss": 0.4625018767565838,
+                  "brier": 0.13701765433094437
+                },
+                "reference": {
+                  "log_loss": 0.465295621442822,
+                  "brier": 0.13812733406428626
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.020369260381885135,
+                  "relative_improvement_pct": 4.784783530781329,
+                  "delta_brier": -0.00977209480024653,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.006253641166745427,
+                    "2": -0.036091257104089836,
+                    "3": -0.11788232080149164,
+                    "4": 0.017317099863757512,
+                    "5": -0.0077279112586773335
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.055192425476592866,
+                  "relative_improvement_pct": -13.616332736529928,
+                  "delta_brier": 0.01379514912658518,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0508406132710057,
+                    "2": 0.069621892232067,
+                    "3": 0.028252934356139514,
+                    "4": 0.08223051475835985,
+                    "5": 0.04241499550679839
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.0019695808130882897,
+                  "relative_improvement_pct": -0.4276748515656642,
+                  "delta_brier": 0.00042526130096323667,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.003329543878697938,
+                    "2": 0.0004391114415888686,
+                    "3": 0.01052292360320728,
+                    "4": 0.006040086960802382,
+                    "5": 0.0008186465466080706
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.00279374468623822,
+                  "relative_improvement_pct": 0.6004235925485772,
+                  "delta_brier": -0.0011096797333418895,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.00024295077221786476,
+                    "2": -0.009408282533836743,
+                    "3": -0.020080208455918735,
+                    "4": 0.004533485514956914,
+                    "5": 0.003777953144469992
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 532,
+              "contrast_rows": 332,
+              "contrast_changes": 257,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.4576400920965787,
+                  "brier": 0.13828709841815393
+                },
+                "inventory": {
+                  "log_loss": 0.4329925441952213,
+                  "brier": 0.1306080130052342
+                },
+                "residence": {
+                  "log_loss": 0.4602842261245236,
+                  "brier": 0.1367553524145812
+                },
+                "earlier": {
+                  "log_loss": 0.46337529206666256,
+                  "brier": 0.13730605792494727
+                },
+                "reference": {
+                  "log_loss": 0.4645148366436503,
+                  "brier": 0.13765982391406667
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.02464754790135737,
+                  "relative_improvement_pct": 5.385792968539969,
+                  "delta_brier": -0.007679085412919728,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.04726273594042674,
+                    "2": -0.023054282374981694,
+                    "3": -0.023038788990015435,
+                    "4": -0.057686578594987936,
+                    "5": 0.0278046463936254
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.02729168192930226,
+                  "relative_improvement_pct": -6.303037383710096,
+                  "delta_brier": 0.006147339409347002,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.029059579911609845,
+                    "2": 0.0044219769492648275,
+                    "3": 0.0505715912914545,
+                    "4": -0.002699150151578067,
+                    "5": 0.055104411645759854
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.003091065942138982,
+                  "relative_improvement_pct": -0.6715559140848629,
+                  "delta_brier": 0.0005507055103660674,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0035680760421197277,
+                    "2": 0.0025749936236647564,
+                    "3": -0.0012956405632744694,
+                    "4": 0.0021177817516042086,
+                    "5": 0.008490118856580908
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0011395445769877277,
+                  "relative_improvement_pct": 0.2453193067462606,
+                  "delta_brier": -0.0003537659891194034,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.00031370732135843626,
+                    "2": -0.00974941043324784,
+                    "3": 0.0029193692525619763,
+                    "4": -0.007768084951876031,
+                    "5": 0.008586695926265153
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 663,
+              "fish": 35,
+              "dates": 30,
+              "changes": 523,
+              "contrast_rows": 332,
+              "contrast_changes": 257,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.41988471640306174,
+                  "brier": 0.1287503219317008
+                },
+                "inventory": {
+                  "log_loss": 0.4085837599512812,
+                  "brier": 0.12350084748127757
+                },
+                "residence": {
+                  "log_loss": 0.45212215781079124,
+                  "brier": 0.13465462970424652
+                },
+                "earlier": {
+                  "log_loss": 0.4527496524843836,
+                  "brier": 0.13473254451716618
+                },
+                "reference": {
+                  "log_loss": 0.45327076501570324,
+                  "brier": 0.1351033408684029
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.01130095645178053,
+                  "relative_improvement_pct": 2.691442677073379,
+                  "delta_brier": -0.0052494744504232305,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.02457529950304116,
+                    "2": -0.015169128207799587,
+                    "3": 0.009555318176749705,
+                    "4": -0.012046604788294446,
+                    "5": -0.0074979813211702995
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.043538397859510025,
+                  "relative_improvement_pct": -10.655929610296177,
+                  "delta_brier": 0.01115378222296895,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.06102355933730069,
+                    "2": 0.02197974431970029,
+                    "3": 0.060311328046546486,
+                    "4": 0.02384507778802364,
+                    "5": 0.046105595578461944
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.0006274946735923548,
+                  "relative_improvement_pct": -0.1387887460837421,
+                  "delta_brier": 0.00007791481291966051,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0019176650335010481,
+                    "2": 0.0013073580715807775,
+                    "3": -0.003219565939533764,
+                    "4": 0.00956767771848216,
+                    "5": -0.0025850209692345194
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0005211125313196452,
+                  "relative_improvement_pct": 0.11496716125108833,
+                  "delta_brier": -0.00037079635123671295,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.005988166459640287,
+                    "2": 0.001933832567770133,
+                    "3": 0.0033591199361455715,
+                    "4": -0.003305655382444317,
+                    "5": 0.0039016504837986465
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_100m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 434,
+              "contrast_rows": 442,
+              "contrast_changes": 304,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6291640230040846,
+                  "brier": 0.2189919346556852
+                },
+                "inventory": {
+                  "log_loss": 0.6238442775409854,
+                  "brier": 0.211747529337486
+                },
+                "residence": {
+                  "log_loss": 0.6625550761673902,
+                  "brier": 0.22307528392503678
+                },
+                "earlier": {
+                  "log_loss": 0.6757545213467602,
+                  "brier": 0.227967809783206
+                },
+                "reference": {
+                  "log_loss": 0.6792334142665887,
+                  "brier": 0.22711105056270262
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.0053197454630992125,
+                  "relative_improvement_pct": 0.8455260104827508,
+                  "delta_brier": -0.0072444053181991985,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.059168228960950864,
+                    "2": 0.001659233657559045,
+                    "3": -0.08909302032928901,
+                    "4": 0.009277702262198262,
+                    "5": -0.032096392973853305
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.03871079862640481,
+                  "relative_improvement_pct": -6.2052021666355,
+                  "delta_brier": 0.011327754587550781,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.06246503571247397,
+                    "2": -0.025142436534042023,
+                    "3": 0.01454081984496769,
+                    "4": -0.0013572586829965205,
+                    "5": 0.10733482169506742
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.013199445179369995,
+                  "relative_improvement_pct": -1.9922034641592938,
+                  "delta_brier": 0.004892525858169211,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.01041499828359671,
+                    "2": 0.013695417297364676,
+                    "3": 0.03725532253890951,
+                    "4": 0.013186574926519756,
+                    "5": 0.003912351185109464
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0034788929198285024,
+                  "relative_improvement_pct": 0.5121792960649445,
+                  "delta_brier": 0.000856759220503378,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.04219910622786338,
+                    "2": 0.00945193528163768,
+                    "3": 0.018590579357001036,
+                    "4": 0.013714713621476138,
+                    "5": -0.004450483408366512
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 434,
+              "contrast_rows": 442,
+              "contrast_changes": 304,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6366996953285005,
+                  "brier": 0.21688068024284385
+                },
+                "inventory": {
+                  "log_loss": 0.6451201812615975,
+                  "brier": 0.21387098332524213
+                },
+                "residence": {
+                  "log_loss": 0.6708284948548301,
+                  "brier": 0.22252013341648755
+                },
+                "earlier": {
+                  "log_loss": 0.6805613034358835,
+                  "brier": 0.22522103321721285
+                },
+                "reference": {
+                  "log_loss": 0.6933580563323934,
+                  "brier": 0.2250272557469753
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": 0.008420485933097077,
+                  "relative_improvement_pct": -1.3225208045297698,
+                  "delta_brier": -0.003009696917601723,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.03324740959341099,
+                    "2": -0.00832995584322882,
+                    "3": -0.0012272892848026462,
+                    "4": -0.024009401741499903,
+                    "5": 0.10891648612842719
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.025708313593232557,
+                  "relative_improvement_pct": -3.985042530053448,
+                  "delta_brier": 0.008649150091245422,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0392508392853943,
+                    "2": -0.012431164139429018,
+                    "3": 0.047442673875201735,
+                    "4": -0.0012554562128581637,
+                    "5": 0.055534675157854485
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.00973280858105341,
+                  "relative_improvement_pct": -1.4508639176336162,
+                  "delta_brier": 0.0027008998007252982,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.02619848407101888,
+                    "2": 0.015609517104867798,
+                    "3": -0.008255330286217832,
+                    "4": -0.001098937752560425,
+                    "5": 0.016210309768159403
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.012796752896509944,
+                  "relative_improvement_pct": 1.8456197024954197,
+                  "delta_brier": 0.00019377747023754943,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.013941301393282202,
+                    "2": 0.009049645433599374,
+                    "3": -0.004705951654981888,
+                    "4": 0.0021452649254692924,
+                    "5": -0.08441402457991787
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 641,
+              "fish": 34,
+              "dates": 30,
+              "changes": 424,
+              "contrast_rows": 442,
+              "contrast_changes": 304,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6000435722622542,
+                  "brier": 0.2076220498887375
+                },
+                "inventory": {
+                  "log_loss": 0.6062799449571313,
+                  "brier": 0.20683182630209124
+                },
+                "residence": {
+                  "log_loss": 0.6559379572652879,
+                  "brier": 0.2249011513615308
+                },
+                "earlier": {
+                  "log_loss": 0.6668051481398591,
+                  "brier": 0.2291803464554894
+                },
+                "reference": {
+                  "log_loss": 0.6750518611135422,
+                  "brier": 0.2298191564401388
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": 0.00623637269487709,
+                  "relative_improvement_pct": -1.0393199732754457,
+                  "delta_brier": -0.0007902235866462659,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.02137208837449789,
+                    "2": 0.02608792105955493,
+                    "3": 0.0074683842319236415,
+                    "4": -0.011464601257135332,
+                    "5": 0.02141308076213061
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.049658012308156585,
+                  "relative_improvement_pct": -8.190607774708397,
+                  "delta_brier": 0.01806932505943956,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.000038151637244854264,
+                    "2": 0.017199321243934973,
+                    "3": 0.055193071337198196,
+                    "4": 0.10783489467103957,
+                    "5": 0.05079979250126376
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.01086719087457122,
+                  "relative_improvement_pct": -1.6567406649065266,
+                  "delta_brier": 0.004279195093958604,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.019606217662663905,
+                    "2": 0.022977174311181958,
+                    "3": 0.001899269265832948,
+                    "4": 0.005319445860115568,
+                    "5": 0.01060842441475529
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.008246712973683068,
+                  "relative_improvement_pct": 1.2216413950891973,
+                  "delta_brier": -0.0006388099846494077,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.018448742420288156,
+                    "2": -0.05794464511533726,
+                    "3": 0.0016164905558314624,
+                    "4": -0.0028949429951702355,
+                    "5": 0.002000878226812386
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_100m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 510,
+              "contrast_rows": 458,
+              "contrast_changes": 332,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6852500420902528,
+                  "brier": 0.2300293795059454
+                },
+                "inventory": {
+                  "log_loss": 0.6767708914684164,
+                  "brier": 0.22666520136666138
+                },
+                "residence": {
+                  "log_loss": 0.732449595772131,
+                  "brier": 0.24271251830022544
+                },
+                "earlier": {
+                  "log_loss": 0.7431439383803067,
+                  "brier": 0.2433138709744115
+                },
+                "reference": {
+                  "log_loss": 0.7410207599424459,
+                  "brier": 0.2426251033267249
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.008479150621836351,
+                  "relative_improvement_pct": 1.237380532801132,
+                  "delta_brier": -0.003364178139284024,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.03865762248187776,
+                    "2": -0.006622363853658775,
+                    "3": -0.027853176188601614,
+                    "4": -0.008220018622605574,
+                    "5": -0.03816232389065233
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.05567870430371458,
+                  "relative_improvement_pct": -8.227112750506498,
+                  "delta_brier": 0.016047316933564065,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.07867199850708606,
+                    "2": -0.006932935392304995,
+                    "3": 0.1118871050175484,
+                    "4": 0.045733190963561876,
+                    "5": 0.06777200668339911
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.0106943426081757,
+                  "relative_improvement_pct": -1.4600789828960146,
+                  "delta_brier": 0.0006013526741860675,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.009051654401501796,
+                    "2": 0.0028147085203669153,
+                    "3": 0.08464373361054123,
+                    "4": -0.008370459201900937,
+                    "5": -0.0037471176213388357
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0021231784378608065,
+                  "relative_improvement_pct": -0.2865207768302889,
+                  "delta_brier": 0.0006887676476866056,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.014591758528824106,
+                    "2": -0.0052836995537624,
+                    "3": 0.049397453752918374,
+                    "4": -0.005911479186563762,
+                    "5": 0.00442611957518857
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 691,
+              "fish": 35,
+              "dates": 30,
+              "changes": 510,
+              "contrast_rows": 458,
+              "contrast_changes": 332,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7180958494716686,
+                  "brier": 0.23321209016495328
+                },
+                "inventory": {
+                  "log_loss": 0.7064409529829556,
+                  "brier": 0.2270080404755842
+                },
+                "residence": {
+                  "log_loss": 0.7762213560198986,
+                  "brier": 0.23844629119516217
+                },
+                "earlier": {
+                  "log_loss": 0.7804166420984432,
+                  "brier": 0.23887638308604725
+                },
+                "reference": {
+                  "log_loss": 0.7856761337273154,
+                  "brier": 0.23817763839790132
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.011654896488712985,
+                  "relative_improvement_pct": 1.6230279700527375,
+                  "delta_brier": -0.006204049689369079,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.052086134074639134,
+                    "2": -0.0016284737492433532,
+                    "3": -0.013398281063240702,
+                    "4": -0.026752007577186376,
+                    "5": 0.035590414020744365
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.069780403036943,
+                  "relative_improvement_pct": -9.877740346492427,
+                  "delta_brier": 0.011438250719577964,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.027284865007359493,
+                    "2": 0.09260890433964786,
+                    "3": 0.0394818880562795,
+                    "4": 0.035307476644588165,
+                    "5": 0.20878861115155845
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.00419528607854458,
+                  "relative_improvement_pct": -0.5404754772602562,
+                  "delta_brier": 0.0004300918908850815,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0042571813913838685,
+                    "2": 0.006153302700565022,
+                    "3": -0.011759897526121721,
+                    "4": 0.005774793051100513,
+                    "5": 0.025065413558563066
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.005259491628872182,
+                  "relative_improvement_pct": 0.6694223488653905,
+                  "delta_brier": 0.0006987446881459303,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.00988638857851698,
+                    "2": -0.014050853032849253,
+                    "3": -0.0024424553343500577,
+                    "4": -0.0066933557651607245,
+                    "5": -0.012997182590517964
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 687,
+              "fish": 35,
+              "dates": 30,
+              "changes": 509,
+              "contrast_rows": 458,
+              "contrast_changes": 332,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6965492045894057,
+                  "brier": 0.2332242357201238
+                },
+                "inventory": {
+                  "log_loss": 0.691232729069703,
+                  "brier": 0.2300959835372099
+                },
+                "residence": {
+                  "log_loss": 0.7462684002344555,
+                  "brier": 0.24802943890534163
+                },
+                "earlier": {
+                  "log_loss": 0.7523256543991181,
+                  "brier": 0.24784734768407687
+                },
+                "reference": {
+                  "log_loss": 0.7517831400171274,
+                  "brier": 0.24715605250539646
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.0053164755197027125,
+                  "relative_improvement_pct": 0.7632591473328307,
+                  "delta_brier": -0.0031282521829139043,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.03398432229584947,
+                    "2": -0.003375354657616736,
+                    "3": 0.011920916487468736,
+                    "4": -0.015587496010967206,
+                    "5": -0.03808531748677724
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.0550356711647525,
+                  "relative_improvement_pct": -7.961959677288771,
+                  "delta_brier": 0.017933455368131734,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.045738396427400185,
+                    "2": -0.0006671605263250946,
+                    "3": 0.08711889644202242,
+                    "4": 0.07103997071231971,
+                    "5": 0.08399926187424234
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.006057254164662629,
+                  "relative_improvement_pct": -0.8116723370250728,
+                  "delta_brier": -0.00018209122126475186,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.021193363840780854,
+                    "2": 0.00404924998295586,
+                    "3": 0.02759805522371428,
+                    "4": -0.008387370441473085,
+                    "5": -0.005435357496112236
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0005425143819907108,
+                  "relative_improvement_pct": -0.07216368033717156,
+                  "delta_brier": 0.0006912951786804122,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.00628864382540939,
+                    "2": -0.007887893638413024,
+                    "3": 0.021791328972437518,
+                    "4": -0.005609301057238669,
+                    "5": 0.0057907414668961765
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        }
+      },
+      "scope": "conditional observed-position-state prediction; not migration, cognition, or causal environment effect; German species share one experimental lake"
+    },
+    "tench": {
+      "species": "tench",
+      "source": "10.5061/dryad.4pr3r",
+      "file": {
+        "url": "https://zenodo.org/records/5025223/files/tench%20positions.csv?download=1",
+        "bytes": 280453894,
+        "md5": "606810f6f75ba616092568418d10a6be",
+        "sha256": "b3c8299f4862fa1c87f639f3e47cf1c9d7f33a93be5d899a4d5856d8b73cf8cc"
+      },
+      "metadata_file": {
+        "url": "https://zenodo.org/records/5025223/files/tench%20metadata.csv?download=1",
+        "bytes": 2611,
+        "md5": "0230cb03163d4696ac1278b4beb15e21",
+        "sha256": "34d5614e3d2c2c4ed23c729b3964420fa4e0eb47f057ea3d604a74c1f2908353",
+        "columns": [
+          "Unnamed: 0",
+          "ID",
+          "Source",
+          "Total Length mm",
+          "Standard Length mm",
+          "Weight g",
+          "Number of Sutures",
+          "Surgery Duration",
+          "Surgery Date"
+        ],
+        "encoding": "cp1252"
+      },
+      "position_receipt": {
+        "schema": {
+          "id": "ID",
+          "x": "x",
+          "y": "y",
+          "stamp": "time"
+        },
+        "delimiter": ",",
+        "time_format": "ISO8601",
+        "source_rows": 2693593,
+        "invalid_rows": 0,
+        "common_period_rows": 221647,
+        "common_period_tags": 32,
+        "date_range": [
+          "2015-01-01 00:00:04",
+          "2015-12-31 23:59:57"
+        ],
+        "clock_note": "source timestamps; exact timezone provenance not assumed",
+        "metric_extent": {
+          "x_span_m": 661.7604053900577,
+          "y_span_m": 459.9372178800404,
+          "conventional_absolute_utm_range_rows": 0,
+          "common_period_rows": 221647,
+          "unit_basis": "published dataset usage notes: UTM x and y in metres; no coordinate rescaling"
+        },
+        "selected_observations": {
+          "6": 2599,
+          "24": 750
+        }
+      },
+      "panels": {
+        "24h_50m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 48,
+              "contrast_rows": 44,
+              "contrast_changes": 31,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.727146553813236,
+                  "brier": 0.24951205874661836
+                },
+                "inventory": {
+                  "log_loss": 0.6974322003324862,
+                  "brier": 0.24028813006076494
+                },
+                "residence": {
+                  "log_loss": 0.866138848753044,
+                  "brier": 0.2928390910692195
+                },
+                "earlier": {
+                  "log_loss": 0.8625598877329562,
+                  "brier": 0.29236466754860446
+                },
+                "reference": {
+                  "log_loss": 0.8589184918402589,
+                  "brier": 0.29043415140747675
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.0297143534807498,
+                  "relative_improvement_pct": 4.086432552684804,
+                  "delta_brier": -0.009223928685853422,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.013031959234274915,
+                    "2": -0.04712771393012927,
+                    "3": -0.06841500698403968,
+                    "4": -0.05721568026438978,
+                    "5": -0.007990538516597367
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.16870664842055783,
+                  "relative_improvement_pct": -24.189684436728108,
+                  "delta_brier": 0.05255096100845458,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.2150745483708395,
+                    "2": -0.04047312755404986,
+                    "3": 0.19278855089311553,
+                    "4": 0.09895814781090823,
+                    "5": 0.23084126823115458
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.003578961020087812,
+                  "relative_improvement_pct": 0.4132086934144961,
+                  "delta_brier": -0.00047442352061505266,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.007641240740470234,
+                    "2": -0.0019881664102867624,
+                    "3": -0.0015049063492694748,
+                    "4": -0.0005851033621967483,
+                    "5": 0.004159020809432756
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0036413958926972967,
+                  "relative_improvement_pct": -0.4239512744562637,
+                  "delta_brier": 0.0019305161411277139,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.004183309092615106,
+                    "2": 0.002127626501128743,
+                    "3": 0.006789112305632394,
+                    "4": 0.0036451151460892284,
+                    "5": -0.0000864034438681216
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 48,
+              "contrast_rows": 44,
+              "contrast_changes": 31,
+              "status": "NOT_EVALUABLE_PURGED_DATES"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 76,
+              "fish": 16,
+              "dates": 21,
+              "changes": 48,
+              "contrast_rows": 44,
+              "contrast_changes": 31,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          }
+        },
+        "24h_50m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 48,
+              "contrast_rows": 33,
+              "contrast_changes": 27,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7080515259887029,
+                  "brier": 0.24499679899470395
+                },
+                "inventory": {
+                  "log_loss": 0.6658595522475088,
+                  "brier": 0.2271181385049046
+                },
+                "residence": {
+                  "log_loss": 0.7710872733938414,
+                  "brier": 0.2709039908578082
+                },
+                "earlier": {
+                  "log_loss": 0.770723421924291,
+                  "brier": 0.26916831186676676
+                },
+                "reference": {
+                  "log_loss": 0.7728688762485605,
+                  "brier": 0.2706010896427859
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.0421919737411941,
+                  "relative_improvement_pct": 5.958884656350177,
+                  "delta_brier": -0.01787866048979936,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.03743081325678843,
+                    "2": -0.03736079864838604,
+                    "3": -0.05322370231425666,
+                    "4": -0.09035806937058821,
+                    "5": -0.010080357778454563
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.10522772114633261,
+                  "relative_improvement_pct": -15.803290767723052,
+                  "delta_brier": 0.04378585235290361,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0581608066628857,
+                    "2": 0.13502047795969474,
+                    "3": 0.14541818659860928,
+                    "4": 0.11882992415459837,
+                    "5": 0.18641868091131636
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.0003638514695504247,
+                  "relative_improvement_pct": 0.04718680778493195,
+                  "delta_brier": -0.0017356789910414339,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0037504954074932817,
+                    "2": -0.0001701900368120679,
+                    "3": -0.0024195428415724196,
+                    "4": -0.00814659884112412,
+                    "5": -0.005766406908597643
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0021454543242694912,
+                  "relative_improvement_pct": 0.2775961602546791,
+                  "delta_brier": -0.001432777776019134,
+                  "descriptive_gate": false,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0001253765781947802,
+                    "2": -0.004769723065362164,
+                    "3": -0.0008014014469497344,
+                    "4": -0.0075563869374072334,
+                    "5": -0.0034371590911735916
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 48,
+              "contrast_rows": 33,
+              "contrast_changes": 27,
+              "status": "NOT_EVALUABLE_PURGED_DATES"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 70,
+              "fish": 15,
+              "dates": 21,
+              "changes": 46,
+              "contrast_rows": 33,
+              "contrast_changes": 27,
+              "status": "NOT_EVALUABLE_SAMPLE_GATE"
+            }
+          }
+        },
+        "24h_100m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 37,
+              "contrast_rows": 40,
+              "contrast_changes": 21,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7649843202521547,
+                  "brier": 0.2755446565917434
+                },
+                "inventory": {
+                  "log_loss": 0.7460305074611535,
+                  "brier": 0.26704849737956543
+                },
+                "residence": {
+                  "log_loss": 0.9016812211151182,
+                  "brier": 0.31714306955512483
+                },
+                "earlier": {
+                  "log_loss": 0.904355009805378,
+                  "brier": 0.31840155159485384
+                },
+                "reference": {
+                  "log_loss": 0.9008488709586713,
+                  "brier": 0.31530061263046866
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.018953812791001168,
+                  "relative_improvement_pct": 2.477673370449423,
+                  "delta_brier": -0.008496159212177945,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.030554289529261536,
+                    "2": -0.018916433207701755,
+                    "3": -0.04363873874837332,
+                    "4": -0.02140458153708502,
+                    "5": 0.04783826074884756
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.15565071365396466,
+                  "relative_improvement_pct": -20.863853702667722,
+                  "delta_brier": 0.050094572175559404,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.2164379296773027,
+                    "2": -0.06326866923106955,
+                    "3": 0.025996075960398546,
+                    "4": 0.16721790296920347,
+                    "5": 0.2646542620031589
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.002673788690259804,
+                  "relative_improvement_pct": -0.2965337003418018,
+                  "delta_brier": 0.001258482039729003,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0008955586588093034,
+                    "2": 0.00447358354683558,
+                    "3": 0.0019791253741741066,
+                    "4": -0.0037424365007047156,
+                    "5": 0.019450114183041656
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0035061388467066967,
+                  "relative_improvement_pct": -0.3892038897684926,
+                  "delta_brier": 0.0031009389643851804,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.006413291618574846,
+                    "2": -0.0035260919485119446,
+                    "3": -0.001787974228178335,
+                    "4": -0.004391445755724477,
+                    "5": 0.012004932894814413
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 37,
+              "contrast_rows": 40,
+              "contrast_changes": 21,
+              "status": "NOT_EVALUABLE_PURGED_DATES"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 66,
+              "fish": 15,
+              "dates": 21,
+              "changes": 34,
+              "contrast_rows": 40,
+              "contrast_changes": 21,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7562159495260408,
+                  "brier": 0.27158331441612305
+                },
+                "inventory": {
+                  "log_loss": 0.7399031989502687,
+                  "brier": 0.26452102042369935
+                },
+                "residence": {
+                  "log_loss": 0.8998910690422731,
+                  "brier": 0.3144581123763426
+                },
+                "earlier": {
+                  "log_loss": 0.9123977138245907,
+                  "brier": 0.3194353367699851
+                },
+                "reference": {
+                  "log_loss": 0.9009959771956828,
+                  "brier": 0.3137685915656317
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.016312750575772084,
+                  "relative_improvement_pct": 2.157155054187381,
+                  "delta_brier": -0.007062293992423696,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.01829754601018918,
+                    "2": 0.0023217138390013714,
+                    "3": -0.004152912644375895,
+                    "4": -0.027911688806445567,
+                    "5": -0.028188367634045752
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.15998787009200444,
+                  "relative_improvement_pct": -21.622810972974012,
+                  "delta_brier": 0.04993709195264323,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.24578618864321256,
+                    "2": -0.025210811460742777,
+                    "3": 0.05135832078940583,
+                    "4": 0.051993152162108314,
+                    "5": 0.27932062521092293
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.012506644782317555,
+                  "relative_improvement_pct": -1.389795411085477,
+                  "delta_brier": 0.00497722439364251,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0018318080210266707,
+                    "2": -0.003958583827830653,
+                    "3": -0.005915422928596814,
+                    "4": 0.006350626418453742,
+                    "5": 0.09133378537271497
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.011401736628907866,
+                  "relative_improvement_pct": -1.2654592159662417,
+                  "delta_brier": 0.005666745204353396,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.005152654581589644,
+                    "2": -0.007400076482811824,
+                    "3": -0.013679806885552148,
+                    "4": 0.014496128177874712,
+                    "5": 0.07383095160446773
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "24h_100m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 41,
+              "contrast_rows": 50,
+              "contrast_changes": 27,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.8025620087715175,
+                  "brier": 0.2920860759903256
+                },
+                "inventory": {
+                  "log_loss": 0.7579727491235436,
+                  "brier": 0.27368797851208204
+                },
+                "residence": {
+                  "log_loss": 0.9949741631468468,
+                  "brier": 0.3623377840660192
+                },
+                "earlier": {
+                  "log_loss": 0.9910961937109315,
+                  "brier": 0.3609749873763663
+                },
+                "reference": {
+                  "log_loss": 0.9897941597152544,
+                  "brier": 0.36122445471562115
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.04458925964797389,
+                  "relative_improvement_pct": 5.555864738255766,
+                  "delta_brier": -0.018398097478243558,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.04201554580401623,
+                    "2": -0.0673122782543697,
+                    "3": -0.04776391940755509,
+                    "4": -0.07302055016656628,
+                    "5": -0.005646790029168347
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.23700141402330321,
+                  "relative_improvement_pct": -31.267801421271656,
+                  "delta_brier": 0.08864980555393714,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.30189692224304654,
+                    "2": 0.18484054388715299,
+                    "3": 0.19991438096471204,
+                    "4": 0.07535563686851177,
+                    "5": 0.23868625433979362
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.0038779694359153405,
+                  "relative_improvement_pct": 0.3897557926178025,
+                  "delta_brier": -0.0013627966896528898,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.010770984932360506,
+                    "2": 0.01964863473619005,
+                    "3": 0.012435548123367668,
+                    "4": -0.01835479240965776,
+                    "5": -0.005445699622617428
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0013020339956770766,
+                  "relative_improvement_pct": -0.13154593638455572,
+                  "delta_brier": -0.00024946733925484965,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0008800247176619092,
+                    "2": 0.012488604490134336,
+                    "3": 0.004067628601664874,
+                    "4": -0.005708048766475793,
+                    "5": 0.002036158327637816
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 78,
+              "fish": 17,
+              "dates": 21,
+              "changes": 41,
+              "contrast_rows": 50,
+              "contrast_changes": 27,
+              "status": "NOT_EVALUABLE_PURGED_DATES"
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 76,
+              "fish": 16,
+              "dates": 21,
+              "changes": 41,
+              "contrast_rows": 50,
+              "contrast_changes": 27,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.797129202921905,
+                  "brier": 0.2889612542324373
+                },
+                "inventory": {
+                  "log_loss": 0.7683169131160209,
+                  "brier": 0.2778308002206226
+                },
+                "residence": {
+                  "log_loss": 1.0257350923536332,
+                  "brier": 0.37042425629819087
+                },
+                "earlier": {
+                  "log_loss": 1.0256424679500307,
+                  "brier": 0.3699863578918231
+                },
+                "reference": {
+                  "log_loss": 1.0223071237857304,
+                  "brier": 0.3698216442535392
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.028812289805884128,
+                  "relative_improvement_pct": 3.6145068704385275,
+                  "delta_brier": -0.011130454011814672,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.027051859294420333,
+                    "2": -0.06016081076791835,
+                    "3": -0.015650649869929367,
+                    "4": -0.0405322961377671,
+                    "5": -0.005599995926097612
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.25741817923761234,
+                  "relative_improvement_pct": -33.504166684762346,
+                  "delta_brier": 0.09259345607756825,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.32080292140486544,
+                    "2": 0.20949213595943728,
+                    "3": 0.2366130758600049,
+                    "4": 0.12818244484352026,
+                    "5": 0.21821954226562956
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.0000926244036025814,
+                  "relative_improvement_pct": 0.009030051159705095,
+                  "delta_brier": -0.0004378984063677649,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.005843337801673343,
+                    "2": 0.027655971793338896,
+                    "3": -0.001859381888076883,
+                    "4": -0.01434552013680257,
+                    "5": 0.006019277792003175
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.003335344164300258,
+                  "relative_improvement_pct": -0.3262565707210436,
+                  "delta_brier": 0.00016471363828390873,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0017969308058269906,
+                    "2": 0.01809779878941653,
+                    "3": 0.009499380367886667,
+                    "4": -0.002287996347058896,
+                    "5": -0.00897087223328763
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_50m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 239,
+              "contrast_rows": 254,
+              "contrast_changes": 164,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.909946974814925,
+                  "brier": 0.33030317546227816
+                },
+                "inventory": {
+                  "log_loss": 0.6215821163611475,
+                  "brier": 0.21610270584081398
+                },
+                "residence": {
+                  "log_loss": 0.6362461401335342,
+                  "brier": 0.22239565413476783
+                },
+                "earlier": {
+                  "log_loss": 0.6285913253246627,
+                  "brier": 0.21866281319809275
+                },
+                "reference": {
+                  "log_loss": 0.6460390149014172,
+                  "brier": 0.2266000027447061
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.2883648584537776,
+                  "relative_improvement_pct": 31.690292559347032,
+                  "delta_brier": -0.11420046962146418,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.7967310062665963,
+                    "2": -0.03412889093340954,
+                    "3": -0.03663661110657046,
+                    "4": -0.08523231359068795,
+                    "5": -0.25108481800444515
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.014664023772386736,
+                  "relative_improvement_pct": -2.359145056848248,
+                  "delta_brier": 0.006292948293953854,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.015714584027410883,
+                    "2": 0.030366985498518684,
+                    "3": -0.007646676673054187,
+                    "4": 0.01364219833843916,
+                    "5": 0.017902334063991887
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.007654814808871535,
+                  "relative_improvement_pct": 1.2031216106497646,
+                  "delta_brier": -0.003732840936675086,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.029287999633345496,
+                    "2": -0.0010829996926587926,
+                    "3": -0.0028538369650307205,
+                    "4": -0.005116435698749977,
+                    "5": 0.006871956635328802
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.017447689576754577,
+                  "relative_improvement_pct": 2.700717630717244,
+                  "delta_brier": -0.007937189546613349,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.05754372910957428,
+                    "2": -0.000625480248597321,
+                    "3": -0.00776156355657498,
+                    "4": -0.003175308412793787,
+                    "5": -0.003389864100174611
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": true
+            },
+            "date": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 239,
+              "contrast_rows": 254,
+              "contrast_changes": 164,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.5307168232904714,
+                  "brier": 0.18128013956130057
+                },
+                "inventory": {
+                  "log_loss": 0.4877553040224053,
+                  "brier": 0.16276664392001886
+                },
+                "residence": {
+                  "log_loss": 0.5135143472973885,
+                  "brier": 0.17153399437270636
+                },
+                "earlier": {
+                  "log_loss": 0.5178418193774876,
+                  "brier": 0.1728368369501155
+                },
+                "reference": {
+                  "log_loss": 0.5161342612936238,
+                  "brier": 0.17246546299839308
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.04296151926806613,
+                  "relative_improvement_pct": 8.094998572252244,
+                  "delta_brier": -0.018513495641281713,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.03939408043608006,
+                    "2": -0.028306508750448767,
+                    "3": -0.06875930171452438,
+                    "4": -0.02148423302420588,
+                    "5": -0.05534840579570072
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.02575904327498324,
+                  "relative_improvement_pct": -5.281140576546141,
+                  "delta_brier": 0.008767350452687506,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.015122582736261436,
+                    "2": 0.01579092124524939,
+                    "3": 0.06205998019192238,
+                    "4": 0.00829970899368615,
+                    "5": 0.02438275233810011
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.004327472080099093,
+                  "relative_improvement_pct": -0.8427168788709519,
+                  "delta_brier": 0.0013028425774091468,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0050251532273442034,
+                    "2": -0.000612044598636674,
+                    "3": 0.006282481280739494,
+                    "4": 0.002937673772044014,
+                    "5": 0.008461461985174779
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.0017075580838638027,
+                  "relative_improvement_pct": -0.3308360269639975,
+                  "delta_brier": 0.00037137395172243126,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.005059481497551976,
+                    "2": -0.002262516597661357,
+                    "3": 0.004508771128703737,
+                    "4": -0.00042177051563907497,
+                    "5": 0.0012172125509636866
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 362,
+              "fish": 24,
+              "dates": 25,
+              "changes": 231,
+              "contrast_rows": 254,
+              "contrast_changes": 164,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7089951257030522,
+                  "brier": 0.2537274643172105
+                },
+                "inventory": {
+                  "log_loss": 0.6451444085399796,
+                  "brier": 0.22484994997116797
+                },
+                "residence": {
+                  "log_loss": 0.7016831304408839,
+                  "brier": 0.24768020722666087
+                },
+                "earlier": {
+                  "log_loss": 0.7086253965712488,
+                  "brier": 0.2500296226465728
+                },
+                "reference": {
+                  "log_loss": 0.7139666297986303,
+                  "brier": 0.25283513330657603
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.06385071716307267,
+                  "relative_improvement_pct": 9.005804814209005,
+                  "delta_brier": -0.02887751434604252,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.01972266722595184,
+                    "2": 0.0013328744217352417,
+                    "3": -0.02107215227314785,
+                    "4": -0.15657133406048007,
+                    "5": -0.08483105691522907
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.056538721900904365,
+                  "relative_improvement_pct": -8.763731213118104,
+                  "delta_brier": 0.022830257255492897,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.09771025442637604,
+                    "2": -0.005908653594121516,
+                    "3": -0.009140646756856774,
+                    "4": 0.05790076463585758,
+                    "5": 0.10572660387229427
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.00694226613036486,
+                  "relative_improvement_pct": -0.9893733836814449,
+                  "delta_brier": 0.002349415419911932,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0035267373824168224,
+                    "2": 0.010234195647297328,
+                    "3": 0.01622005914088198,
+                    "4": 0.014101522911958209,
+                    "5": -0.006050826180554747
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.005341233227381559,
+                  "relative_improvement_pct": 0.748106844837835,
+                  "delta_brier": -0.00280551066000323,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.003822232963025418,
+                    "2": 0.010883257733554919,
+                    "3": 0.010390375652429507,
+                    "4": -0.021040510893543085,
+                    "5": -0.020046436015970337
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_50m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 267,
+              "contrast_rows": 229,
+              "contrast_changes": 163,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.9118063292986335,
+                  "brier": 0.31944276612862094
+                },
+                "inventory": {
+                  "log_loss": 0.6450784895408608,
+                  "brier": 0.22133973469098045
+                },
+                "residence": {
+                  "log_loss": 0.6047140113813264,
+                  "brier": 0.20148856191529113
+                },
+                "earlier": {
+                  "log_loss": 0.6156485982961273,
+                  "brier": 0.2085769070925216
+                },
+                "reference": {
+                  "log_loss": 0.600700618385056,
+                  "brier": 0.20253259164301676
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.2667278397577727,
+                  "relative_improvement_pct": 29.25268570606888,
+                  "delta_brier": -0.09810303143764049,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.8306969051489655,
+                    "2": -0.10789142343789526,
+                    "3": -0.05318766190953006,
+                    "4": -0.095496328773373,
+                    "5": -0.036308435838445785
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": -0.04036447815953437,
+                  "relative_improvement_pct": 6.257297183830153,
+                  "delta_brier": -0.01985117277568932,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.2527259618968727,
+                    "2": -0.0014694077007477713,
+                    "3": 0.0389936324544673,
+                    "4": 0.007490137891629112,
+                    "5": 0.07831291420557873
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.01093458691480087,
+                  "relative_improvement_pct": -1.8082245010039353,
+                  "delta_brier": 0.007088345177230476,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.11170362010376711,
+                    "2": -0.007871301633449457,
+                    "3": -0.024614648189227983,
+                    "4": -0.024704997563243514,
+                    "5": -0.03469783819992256
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.01494797991107133,
+                  "relative_improvement_pct": -2.48842425886925,
+                  "delta_brier": 0.0060443154495048446,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.07774532996198125,
+                    "2": -0.009692431289902104,
+                    "3": -0.00942510564045973,
+                    "4": -0.011579622511865617,
+                    "5": 0.0018498292432249652
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 267,
+              "contrast_rows": 229,
+              "contrast_changes": 163,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.6033219894395235,
+                  "brier": 0.20513234205179812
+                },
+                "inventory": {
+                  "log_loss": 0.5485217729375869,
+                  "brier": 0.18287438110084286
+                },
+                "residence": {
+                  "log_loss": 0.5880933557543442,
+                  "brier": 0.19550469531480216
+                },
+                "earlier": {
+                  "log_loss": 0.5729586497358401,
+                  "brier": 0.19163356002121823
+                },
+                "reference": {
+                  "log_loss": 0.5821235319914361,
+                  "brier": 0.1949223693717705
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.05480021650193667,
+                  "relative_improvement_pct": 9.083079592846465,
+                  "delta_brier": -0.022257960950955252,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.04933768666300664,
+                    "2": -0.07142678397726315,
+                    "3": 0.024364926291390976,
+                    "4": -0.16671395071786332,
+                    "5": -0.024487808474327077
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.03957158281675732,
+                  "relative_improvement_pct": -7.21422280191965,
+                  "delta_brier": 0.012630314213959298,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.0011567461857112105,
+                    "2": 0.04303532920843672,
+                    "3": 0.044979422630146426,
+                    "4": 0.0789911227292932,
+                    "5": 0.03838013426110187
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.015134706018504085,
+                  "relative_improvement_pct": 2.5735210014557772,
+                  "delta_brier": -0.0038711352935839327,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.026853497524481018,
+                    "2": 0.0010854544946534705,
+                    "3": -0.03415113748224341,
+                    "4": 0.004517666694024203,
+                    "5": -0.017369003783162307
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.009164882255595974,
+                  "relative_improvement_pct": 1.5743878664796536,
+                  "delta_brier": -0.0032888093505522575,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.01863073994637593,
+                    "2": 0.0026567351493393954,
+                    "3": -0.019837654270488447,
+                    "4": -0.0003258769533606154,
+                    "5": -0.008023472796947262
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 382,
+              "fish": 24,
+              "dates": 27,
+              "changes": 257,
+              "contrast_rows": 229,
+              "contrast_changes": 163,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7449821698441974,
+                  "brier": 0.2626668930399635
+                },
+                "inventory": {
+                  "log_loss": 0.6347972297593938,
+                  "brier": 0.21762574026233003
+                },
+                "residence": {
+                  "log_loss": 0.709650476783146,
+                  "brier": 0.24722634891466358
+                },
+                "earlier": {
+                  "log_loss": 0.7130640973080444,
+                  "brier": 0.24958440918354205
+                },
+                "reference": {
+                  "log_loss": 0.7067427907479098,
+                  "brier": 0.24809110570673412
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.11018494008480362,
+                  "relative_improvement_pct": 14.790278820746442,
+                  "delta_brier": -0.04504115277763346,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.09959440459968205,
+                    "2": -0.044152960825572074,
+                    "3": -0.2798458472975276,
+                    "4": -0.03972299220169451,
+                    "5": -0.08180257547998881
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.07485324702375218,
+                  "relative_improvement_pct": -11.791678273725877,
+                  "delta_brier": 0.02960060865233355,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.007238705632186204,
+                    "2": 0.04526627044187026,
+                    "3": 0.09499054523917305,
+                    "4": 0.08510353449082964,
+                    "5": 0.12053530850443239
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.003413620524898464,
+                  "relative_improvement_pct": -0.4810284268915659,
+                  "delta_brier": 0.00235806026887847,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.011707263695196146,
+                    "2": -0.027052343424730285,
+                    "3": 0.09483337404541436,
+                    "4": -0.025389829457743374,
+                    "5": -0.015146602675351173
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.006321306560134632,
+                  "relative_improvement_pct": -0.894428162959415,
+                  "delta_brier": 0.0014933034768079279,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.005940009744158092,
+                    "2": -0.00543994913395196,
+                    "3": 0.04231465922411437,
+                    "4": -0.01704293848397742,
+                    "5": 0.012113788009518678
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_100m_offset0.0": {
+          "all": {
+            "fish": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 178,
+              "contrast_rows": 228,
+              "contrast_changes": 126,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 1.007921084699224,
+                  "brier": 0.3699756426516262
+                },
+                "inventory": {
+                  "log_loss": 0.5812025128398485,
+                  "brier": 0.1964338935691685
+                },
+                "residence": {
+                  "log_loss": 0.5833651452614553,
+                  "brier": 0.19551465220822498
+                },
+                "earlier": {
+                  "log_loss": 0.5804454705733179,
+                  "brier": 0.1938447282218019
+                },
+                "reference": {
+                  "log_loss": 0.5830150363965686,
+                  "brier": 0.19506158721419847
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.42671857185937545,
+                  "relative_improvement_pct": 42.33650613497321,
+                  "delta_brier": -0.1735417490824577,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -1.1382911384907022,
+                    "2": -0.1452409044934645,
+                    "3": -0.12228792634789276,
+                    "4": -0.15766941547461544,
+                    "5": -0.2706537940591973
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.002162632421606858,
+                  "relative_improvement_pct": -0.372096192605894,
+                  "delta_brier": -0.0009192413609435124,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.060842146116180884,
+                    "2": 0.10914088565481261,
+                    "3": 0.026431995354756488,
+                    "4": -0.0018159294118866853,
+                    "5": -0.01907259785803317
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.0029196746881374747,
+                  "relative_improvement_pct": 0.5004883668236506,
+                  "delta_brier": -0.001669923986423072,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.012916884191685463,
+                    "2": 0.0022941873004694857,
+                    "3": -0.006315235214435555,
+                    "4": 0.00039527296983543625,
+                    "5": 0.004063330687036459
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0025695658232507412,
+                  "relative_improvement_pct": 0.44073748751531594,
+                  "delta_brier": -0.001216858992396569,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.00827731315023833,
+                    "2": 0.002343920104922903,
+                    "3": -0.006667110656136788,
+                    "4": 0.0018539865218740736,
+                    "5": -0.000883985288187561
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 178,
+              "contrast_rows": 228,
+              "contrast_changes": 126,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.5588527579084032,
+                  "brier": 0.19778718148211588
+                },
+                "inventory": {
+                  "log_loss": 0.47193395114199493,
+                  "brier": 0.16069449487050544
+                },
+                "residence": {
+                  "log_loss": 0.49732333252842265,
+                  "brier": 0.16959399861445448
+                },
+                "earlier": {
+                  "log_loss": 0.4975382530231802,
+                  "brier": 0.16935734191861654
+                },
+                "reference": {
+                  "log_loss": 0.4993221942075258,
+                  "brier": 0.1706277222630558
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.08691880676640823,
+                  "relative_improvement_pct": 15.553078254765337,
+                  "delta_brier": -0.03709268661161044,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.11246494109466543,
+                    "2": -0.05711192016298938,
+                    "3": -0.10138289858171312,
+                    "4": -0.06820830689097757,
+                    "5": -0.09338529919366673
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.025389381386427712,
+                  "relative_improvement_pct": -5.379859051248589,
+                  "delta_brier": 0.008899503743949044,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.04121381284017356,
+                    "2": 0.018549337414737244,
+                    "3": 0.049470515447125885,
+                    "4": 0.002133812521901479,
+                    "5": 0.008966324399649728
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.00021492049475757558,
+                  "relative_improvement_pct": -0.04321544570710296,
+                  "delta_brier": -0.00023665669583794458,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0007646294575673895,
+                    "2": 0.0013007736476053355,
+                    "3": -0.0010604719321999356,
+                    "4": -0.0019804441581974253,
+                    "5": 0.0019780815212729896
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0017839411843456054,
+                  "relative_improvement_pct": 0.35727255969002103,
+                  "delta_brier": -0.0012703803444392703,
+                  "descriptive_gate": false,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.002946217615510116,
+                    "2": 0.00014862798448639358,
+                    "3": -0.0017727909852519597,
+                    "4": -0.004265129834415515,
+                    "5": -0.00024048405838883458
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 325,
+              "fish": 23,
+              "dates": 24,
+              "changes": 166,
+              "contrast_rows": 228,
+              "contrast_changes": 126,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7147077980605342,
+                  "brier": 0.2601999553979825
+                },
+                "inventory": {
+                  "log_loss": 0.6172925268047633,
+                  "brier": 0.21737174989623098
+                },
+                "residence": {
+                  "log_loss": 0.6694933183669667,
+                  "brier": 0.23457189263570785
+                },
+                "earlier": {
+                  "log_loss": 0.6687561508281661,
+                  "brier": 0.23392117986733638
+                },
+                "reference": {
+                  "log_loss": 0.6691696889510026,
+                  "brier": 0.234296143079837
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.09741527125577087,
+                  "relative_improvement_pct": 13.630083723743002,
+                  "delta_brier": -0.04282820550175154,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.07822850098892697,
+                    "2": -0.06267929688457785,
+                    "3": -0.058463604899146815,
+                    "4": -0.11778034508441693,
+                    "5": -0.15375966813654052
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.052200791562203364,
+                  "relative_improvement_pct": -8.45641074457935,
+                  "delta_brier": 0.01720014273947687,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.15257116492877487,
+                    "2": 0.052179759367949385,
+                    "3": 0.01712475978671979,
+                    "4": -0.009414334497077625,
+                    "5": 0.04366707727336239
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": -0.0007371675388005983,
+                  "relative_improvement_pct": 0.11010827420932341,
+                  "delta_brier": -0.0006507127683714753,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.003839974700946991,
+                    "2": 0.0008323420408364868,
+                    "3": -0.003961305270208326,
+                    "4": 0.0022781556402208247,
+                    "5": -0.0060957551206353155
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": -0.0004135381228365098,
+                  "relative_improvement_pct": 0.06179869316626946,
+                  "delta_brier": -0.00037496321250063414,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.0020248731017549204,
+                    "2": 0.0031060586488583786,
+                    "3": 0.0005618145552640508,
+                    "4": -0.000999508426623108,
+                    "5": -0.005399990034257507
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        },
+        "6h_100m_offset0.5": {
+          "all": {
+            "fish": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 189,
+              "contrast_rows": 266,
+              "contrast_changes": 141,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.8730862820090106,
+                  "brier": 0.32230011178499296
+                },
+                "inventory": {
+                  "log_loss": 0.7606258236274461,
+                  "brier": 0.27429267061046386
+                },
+                "residence": {
+                  "log_loss": 0.7290043208123087,
+                  "brier": 0.26205951305081593
+                },
+                "earlier": {
+                  "log_loss": 0.7747430729268567,
+                  "brier": 0.28056082157495327
+                },
+                "reference": {
+                  "log_loss": 0.7644505700916218,
+                  "brier": 0.27633337451076634
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.11246045838156449,
+                  "relative_improvement_pct": 12.880795483670632,
+                  "delta_brier": -0.0480074411745291,
+                  "descriptive_gate": true,
+                  "folds_improved": 5,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.16577697659199053,
+                    "2": -0.03982939838073818,
+                    "3": -0.0901408723769499,
+                    "4": -0.05225862011973237,
+                    "5": -0.17643203549635866
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": -0.031621502815137426,
+                  "relative_improvement_pct": 4.157300716446042,
+                  "delta_brier": -0.012233157559647934,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.13903120728641682,
+                    "2": 0.0021886324539526214,
+                    "3": -0.007155695480527413,
+                    "4": 0.01328926719482193,
+                    "5": 0.009495675756693966
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.04573875211454803,
+                  "relative_improvement_pct": -6.274140057713601,
+                  "delta_brier": 0.01850130852413734,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.1463024477439392,
+                    "2": -0.004558590398497819,
+                    "3": -0.0005576136964063894,
+                    "4": 0.006260930581348245,
+                    "5": 0.03529262785672582
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.010292502835234973,
+                  "relative_improvement_pct": -1.3463921982557205,
+                  "delta_brier": 0.004227447064186929,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.01498742723321711,
+                    "2": 0.007959215013513488,
+                    "3": 0.008725198470087014,
+                    "4": 0.007653116655941039,
+                    "5": 0.010112832834817898
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            },
+            "date": {
+              "rows": 449,
+              "fish": 25,
+              "dates": 28,
+              "changes": 189,
+              "contrast_rows": 266,
+              "contrast_changes": 141,
+              "status": "EVALUATED",
+              "split": "date",
+              "scores": {
+                "current": {
+                  "log_loss": 0.5466699097904008,
+                  "brier": 0.18803695663525738
+                },
+                "inventory": {
+                  "log_loss": 0.5189583364531589,
+                  "brier": 0.17391076578468484
+                },
+                "residence": {
+                  "log_loss": 0.5348254193791055,
+                  "brier": 0.1796925078359597
+                },
+                "earlier": {
+                  "log_loss": 0.5423779041704578,
+                  "brier": 0.18373856476617448
+                },
+                "reference": {
+                  "log_loss": 0.5312208622207127,
+                  "brier": 0.1788942013546118
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.027711573337241835,
+                  "relative_improvement_pct": 5.069160171604608,
+                  "delta_brier": -0.01412619085057254,
+                  "descriptive_gate": true,
+                  "folds_improved": 4,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.025464049985619797,
+                    "2": -0.010392847792831006,
+                    "3": 0.0061099599596013965,
+                    "4": -0.1038448216779091,
+                    "5": -0.01564366362802555
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.01586708292594663,
+                  "relative_improvement_pct": -3.057486856149345,
+                  "delta_brier": 0.005781742051274852,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.021288394216838702,
+                    "2": 0.017588938705167867,
+                    "3": 0.05772313234057347,
+                    "4": -0.034155940766045334,
+                    "5": 0.0070910468362504475
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.0075524847913522875,
+                  "relative_improvement_pct": -1.4121402083169845,
+                  "delta_brier": 0.004046056930214786,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.006628277694592177,
+                    "2": 0.00020170166154320768,
+                    "3": 0.03930886589305249,
+                    "4": 0.004136347199777957,
+                    "5": -0.0013011802002098616
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.011157041949745095,
+                  "relative_improvement_pct": -2.1002642673151537,
+                  "delta_brier": 0.004844363411562691,
+                  "descriptive_gate": false,
+                  "folds_improved": 0,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.006562003889716561,
+                    "2": 0.002602565806680668,
+                    "3": 0.023400656311675316,
+                    "4": 0.018829628325283454,
+                    "5": 0.004571535383602554
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          },
+          "prior_active": {
+            "fish": {
+              "rows": 350,
+              "fish": 23,
+              "dates": 25,
+              "changes": 181,
+              "contrast_rows": 266,
+              "contrast_changes": 141,
+              "status": "EVALUATED",
+              "split": "fish",
+              "scores": {
+                "current": {
+                  "log_loss": 0.7012204292384164,
+                  "brier": 0.24868629736644252
+                },
+                "inventory": {
+                  "log_loss": 0.6815191021840638,
+                  "brier": 0.23910392877225164
+                },
+                "residence": {
+                  "log_loss": 0.7431481542898581,
+                  "brier": 0.2666207601443886
+                },
+                "earlier": {
+                  "log_loss": 0.7759047011307257,
+                  "brier": 0.2801044707465321
+                },
+                "reference": {
+                  "log_loss": 0.7620384013054106,
+                  "brier": 0.2740456516740492
+                }
+              },
+              "contrasts": {
+                "inventory": {
+                  "new": "inventory",
+                  "reference": "current",
+                  "delta_log_loss": -0.01970132705435268,
+                  "relative_improvement_pct": 2.80957687951989,
+                  "delta_brier": -0.009582368594190871,
+                  "descriptive_gate": false,
+                  "folds_improved": 3,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.006570092763232505,
+                    "2": -0.12265319903568428,
+                    "3": -0.01213883984255859,
+                    "4": 0.016203432378383398,
+                    "5": 0.021420591558474533
+                  }
+                },
+                "residence": {
+                  "new": "residence",
+                  "reference": "inventory",
+                  "delta_log_loss": 0.06162905210579439,
+                  "relative_improvement_pct": -9.042894308947734,
+                  "delta_brier": 0.02751683137213698,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.003218127222164413,
+                    "2": 0.10841214122260256,
+                    "3": -0.013438916304466364,
+                    "4": 0.059883715298278184,
+                    "5": 0.1436122676531444
+                  }
+                },
+                "earlier_vs_residence": {
+                  "new": "earlier",
+                  "reference": "residence",
+                  "delta_log_loss": 0.032756546840867595,
+                  "relative_improvement_pct": -4.407808409639299,
+                  "delta_brier": 0.013483710602143484,
+                  "descriptive_gate": false,
+                  "folds_improved": 2,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": -0.009305436778071163,
+                    "2": 0.060579046613515874,
+                    "3": -0.01255350747249906,
+                    "4": 0.04954253491357896,
+                    "5": 0.07007039273765814
+                  }
+                },
+                "earlier_vs_reference": {
+                  "new": "earlier",
+                  "reference": "reference",
+                  "delta_log_loss": 0.013866299825315176,
+                  "relative_improvement_pct": -1.8196326853819307,
+                  "delta_brier": 0.006058819072482902,
+                  "descriptive_gate": false,
+                  "folds_improved": 1,
+                  "folds": 5,
+                  "by_fold_delta": {
+                    "1": 0.013912570144299807,
+                    "2": -0.01500367717770923,
+                    "3": 0.01973704214194305,
+                    "4": 0.029903294866904462,
+                    "5": 0.020711424731516326
+                  }
+                }
+              },
+              "residence_gate": false,
+              "earlier_order_gate": false
+            }
+          }
+        }
+      },
+      "scope": "conditional observed-position-state prediction; not migration, cognition, or causal environment effect; German species share one experimental lake"
+    }
+  }
+}
