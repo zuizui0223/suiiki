@@ -16,10 +16,23 @@ TRAITS={
 FIELDS=("MBl","BEl","VEp","REs","OGp","RMl","BLs","PFv","PFs","CPt")
 def read(p):return json.loads(p.read_text())
 def parse_csv(p):
-    with p.open(encoding="utf-8-sig",newline="") as f:
-        sample=f.read(8192);f.seek(0)
-        rr=csv.DictReader(f,dialect=csv.Sniffer().sniff(sample,delimiters=",;\t"))
-        return list(rr),list(rr.fieldnames)
+    import io
+    raw=p.read_bytes()
+    for enc in ("utf-8-sig","cp1252","latin-1"):
+        try:
+            decoded=raw.decode(enc,errors="strict")
+        except UnicodeDecodeError:
+            continue
+        # Preserve all bytes, including non-ASCII taxon-reference text.
+        if decoded.encode(enc)!=raw and not (enc=="utf-8-sig" and decoded.encode("utf-8")==raw):
+            continue
+        f=io.StringIO(decoded,newline="")
+        rr=csv.DictReader(f,dialect=csv.Sniffer().sniff(decoded[:8192],delimiters=",;\t"))
+        rows=list(rr)
+        if any(None in r for r in rows) or not rr.fieldnames:raise ValueError("Malformed CSV rows")
+        print("TRAIT_CSV_ENCODING "+json.dumps({"file":p.name,"encoding":enc,"rows":len(rows),"columns":rr.fieldnames}),flush=True)
+        return rows,list(rr.fieldnames),enc
+    raise ValueError("CSV encoding unresolved")
 def finite(x):
     try:return math.isfinite(float(x))
     except (ValueError,TypeError):return False
@@ -89,7 +102,12 @@ def traits(src,out):
         b=r.content
         if hashlib.md5(b).hexdigest()!=md5:raise ValueError("FISHMORPH fingerprint mismatch: "+name)
         (out/name).write_bytes(b);hashes[name]={"md5":md5,"sha256":hashlib.sha256(b).hexdigest(),"bytes":len(b)}
-    data,cols=parse_csv(out/"FISHMORPH_Database.csv")
+    data,cols,enc=parse_csv(out/"FISHMORPH_Database.csv")
+    hashes["FISHMORPH_Database.csv"]["encoding"]=enc
+    cb,cbcols,cbenc=parse_csv(out/"FISHMORPH_Readme.csv")
+    hashes["FISHMORPH_Readme.csv"]["encoding"]=cbenc
+    print("FISHMORPH_CODEBOOK "+json.dumps({"columns":cbcols,"rows":cb},ensure_ascii=True),flush=True)
+    write(out/"fishmorph_codebook.json",{"columns":cbcols,"rows":cb})
     if len(data)!=8342 or not {"Genus species","SpecCode",*FIELDS}<=set(cols):raise ValueError("FISHMORPH schema mismatch")
     # Keep only unambiguous exact binomial name entries. Duplicate names
     # remain unresolved, even if trait values happen to agree.

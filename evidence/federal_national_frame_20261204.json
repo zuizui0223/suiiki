@@ -1,0 +1,84 @@
+{
+  "run_id": 47195068880,
+  "frame": {
+    "matrix_sha256": "6446bdb85b44d85f0882abe356f014db6c43adbe3e158175c69e1098d367c8d8",
+    "national_intervals": 535,
+    "national_reaches": 157,
+    "national_events": 790,
+    "previous_western_intervals": 86,
+    "previous_western_reaches": 24,
+    "unopened_reach_intervals": 449,
+    "unopened_reaches": 133,
+    "ecoregions": {
+      "CPL": 18,
+      "SAP": 90,
+      "XER": 55,
+      "WMT": 94,
+      "SPL": 154,
+      "TPL": 66,
+      "NAP": 48,
+      "UMW": 9,
+      "NPL": 1
+    },
+    "observed_species": 289,
+    "finite_source_frame": {
+      "source_rows": 6037,
+      "species_columns": 685,
+      "eligible_fish_rows": 1930,
+      "exact_regional_comid_events": 1930,
+      "exact_regional_comids": 836,
+      "same_site_reach_project_method_candidate_intervals": 535,
+      "candidate_comids": 157,
+      "candidate_sites": 158,
+      "exclusions": {
+        "different_season": 167,
+        "lag_outside_180_1827": 72,
+        "effort_ratio_over_2": 110
+      },
+      "by_agency": {
+        "USGS": 535
+      },
+      "zero_union_intervals": 0
+    },
+    "scope": "frozen fish matrix only, not a national hydrograph join"
+  },
+  "conus": {
+    "source": {
+      "root": "s3://noaa-nwm-retrospective-3-0-pds/CONUS/zarr/chrtout.zarr",
+      "metadata_sha256": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6",
+      "shape": {
+        "feature_id": 2776734,
+        "time": 385704
+      },
+      "dims": [
+        "time",
+        "feature_id"
+      ],
+      "units": "m3 s-1",
+      "chunk_shape": [
+        672,
+        30000
+      ],
+      "raw_dtype": "int32",
+      "estimated_uncompressed_chunk_bytes": 161280000,
+      "time_range": [
+        "1979-02-01 01:00:00",
+        "2023-02-01 00:00:00"
+      ]
+    },
+    "national_exact_id_intervals": 534,
+    "national_exact_id_reaches": 156,
+    "selected_intervals": 8,
+    "completed_intervals": 0,
+    "completed_new_reaches": 0,
+    "western_parity_windows": 0,
+    "western_close_windows": 0,
+    "western_order_equal_windows": 0,
+    "status_counts": {
+      "BUDGET_GATE": 16
+    },
+    "estimated_uncompressed_bytes_requested": 0,
+    "scope": "exact-ID and data transfer feasibility; no ecological model or independent validation of hydrology"
+  },
+  "traits": "UTF-8 decoding failure; no trait result"
+}
