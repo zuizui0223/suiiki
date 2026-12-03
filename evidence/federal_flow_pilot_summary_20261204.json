@@ -1,0 +1,60 @@
+{
+  "run_id": 47141239066,
+  "summary": {
+    "fish_source": {
+      "article": 24938607,
+      "version": 1,
+      "doi": "10.6084/m9.figshare.24938607.v1",
+      "file_id": 44641630,
+      "package_md5": "225741ac5ca5017ba4cefc8ae8cbb66a",
+      "package_sha256": "012cd24573e7915c2d98193cf43b265c0bc6dafc829b5ffb339422e393c0bb32",
+      "package_bytes": 30990913,
+      "function": "getFishData(dataType='abun', taxonLevel='Species', agency=c('USGS','EPA'), standardize='CPUE', hybrids=FALSE, sharedTaxa=FALSE, boatableStreams=FALSE)",
+      "source_note": "official package may download EPA source tables at run time; fingerprint of package does not pin every live upstream file",
+      "rows": 6044,
+      "columns": 708,
+      "csv_sha256": "6446bdb85b44d85f0882abe356f014db6c43adbe3e158175c69e1098d367c8d8"
+    },
+    "flow_source": {
+      "zarr": "gs://nmfs_odp_nwfsc/CB/nwm_daily_means/wr1718/streamflow/zarr",
+      "metadata_sha256": "44300607ad3d783a428fe0e0a7c5c09c4f429f64f6e93f43ee8dbef40634b29c",
+      "features": 332880,
+      "dates": 16072,
+      "range": [
+        "1979-02-01",
+        "2023-02-01"
+      ],
+      "units": "m3 s-1",
+      "chunks": [
+        365,
+        5000
+      ]
+    },
+    "frame": {
+      "source_rows": 6044,
+      "species_columns": 685,
+      "eligible_fish_rows": 1937,
+      "exact_regional_comid_events": 299,
+      "exact_regional_comids": 120,
+      "same_site_reach_project_method_candidate_intervals": 86,
+      "candidate_comids": 24,
+      "candidate_sites": 24,
+      "exclusions": {
+        "lag_outside_180_1827": 17,
+        "different_season": 19,
+        "effort_ratio_over_2": 16
+      },
+      "by_agency": {
+        "USGS": 86
+      },
+      "zero_union_intervals": 0
+    },
+    "pilot_selected": 12,
+    "pilot_success": 12,
+    "pilot_failures": [],
+    "unique_reaches": 12,
+    "windows_with_different_recency": 0,
+    "windows_with_different_last30": 9,
+    "scope": "real sampled fish communities joined to modeled daily hydrographs; outcome-blind pilot, no ecological regression or causal effect"
+  }
+}
