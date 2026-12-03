@@ -1,0 +1,81 @@
+name: Nationwide fish frame, morphology and CONUS hydrograph feasibility
+on:
+  push:
+    branches: [main]
+    paths: [scripts/federal_national_frame.py, scripts/federal_conus_pilot.py, .github/workflows/federal-conus-pilot.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-matrix
+          run-id: 47141239066
+          github-token: ${{ github.token }}
+          path: fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-flow-pilot
+          run-id: 47141239066
+          github-token: ${{ github.token }}
+          path: west
+      - run: python scripts/federal_national_frame.py --mode frame --fish fish --west west --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-national-frame
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
+  traits:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          path: source
+      - run: python scripts/federal_national_frame.py --mode traits --source source --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-national-trait-receipt
+          path: results/national_trait_receipt.json
+          if-no-files-found: error
+          retention-days: 90
+  conus:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1
+      - run: python scripts/federal_conus_pilot.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          path: source
+      - run: python scripts/federal_conus_pilot.py --source source --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-conus-pilot
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
