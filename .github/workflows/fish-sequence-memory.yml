@@ -1,0 +1,65 @@
+name: Environmental and individual sequence memory
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_sequence_memory.py, .github/workflows/fish-sequence-memory.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1
+      - run: python scripts/fish_sequence_memory.py --mode test
+  analysis:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        panel: [all, complete_current, complete_gauges]
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1
+      - run: python scripts/fish_sequence_memory.py --mode run --panel ${{ matrix.panel }} --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sequence-${{ matrix.panel }}
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: analysis
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sequence-*
+          path: panels
+          merge-multiple: true
+      - run: python scripts/fish_sequence_memory.py --mode summary --input panels --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sequence-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

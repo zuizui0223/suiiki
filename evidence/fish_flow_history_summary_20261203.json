@@ -1,0 +1,1010 @@
+{
+  "run_id": 47024665807,
+  "code_commit": "f852faa66bbc28084d4abd85f71cc28f0d2a463d",
+  "summary": {
+    "scope": "A-L restricted code-transition analysis plus explicit handling of undocumented M; not verified physical zone mapping, true movement paths or causal inference",
+    "code_policy_primary": "exclude_extra_individual",
+    "policies": {
+      "exclude_extra_individual": {
+        "scope": "conditional recorded code transitions; not verified physical routes or dispersal",
+        "receipt": {
+          "state_policy": "exclude_extra_individual",
+          "fish_rows": 87369,
+          "gauge_rows": 3055,
+          "fish_date_format": "%d/%m/%Y",
+          "gauge_date_format": "%Y-%m-%d",
+          "fish_date_range": [
+            "2004-09-01",
+            "2019-03-30"
+          ],
+          "individuals": 148,
+          "released_nonmissing_states": 12,
+          "individual_days": 86287,
+          "single_valid_state_days": 85901,
+          "days_only_missing": 386,
+          "days_conflicting_or_missing_and_valid": 0,
+          "consecutive_valid_state_pairs_before_flow_filters": 85748,
+          "exclusions": {
+            "excluded_regime_or_boundary": 16033,
+            "no_valid_next_day_state": 153,
+            "missing_or_nonpositive_antecedent_flow": 290
+          },
+          "invalid": {
+            "extra_state_individual_excluded": 1082
+          },
+          "eligible_rows": 69425
+        },
+        "overall": {
+          "rows": 69425,
+          "fish": 148,
+          "dates": 2258,
+          "water_years": 9,
+          "changed": 1687,
+          "recorded_change_fraction": 0.024299603889088944
+        },
+        "phase": {
+          "rising": {
+            "rows": 22396,
+            "fish": 148,
+            "dates": 726,
+            "water_years": 9,
+            "changed": 536,
+            "recorded_change_fraction": 0.023932845150919806
+          },
+          "falling": {
+            "rows": 22497,
+            "fish": 148,
+            "dates": 724,
+            "water_years": 9,
+            "changed": 553,
+            "recorded_change_fraction": 0.024581055251811354
+          },
+          "neutral": {
+            "rows": 24532,
+            "fish": 148,
+            "dates": 808,
+            "water_years": 9,
+            "changed": 598,
+            "recorded_change_fraction": 0.024376324800260883
+          }
+        },
+        "regime": {
+          "pre": {
+            "rows": 42194,
+            "fish": 104,
+            "dates": 1239,
+            "water_years": 5,
+            "changed": 1084,
+            "recorded_change_fraction": 0.025690856519884345
+          },
+          "post": {
+            "rows": 27231,
+            "fish": 76,
+            "dates": 1019,
+            "water_years": 4,
+            "changed": 603,
+            "recorded_change_fraction": 0.022143880136609013
+          }
+        },
+        "same_individual_origin_year_month_flow_matches": {
+          "pairs": 8462,
+          "fish": 148,
+          "distinct_dates": 647,
+          "rising_changes": 172,
+          "falling_changes": 149,
+          "rising_rate": 0.020326164027416688,
+          "falling_rate": 0.017608130465610966,
+          "difference": 0.0027180335618057195,
+          "rise_only": 105,
+          "fall_only": 82,
+          "by_water_year": {
+            "2005": {
+              "pairs": 940,
+              "fish": 32,
+              "distinct_dates": 73,
+              "rising_changes": 4,
+              "falling_changes": 4,
+              "rising_rate": 0.00425531914893617,
+              "falling_rate": 0.00425531914893617,
+              "difference": 0,
+              "rise_only": 3,
+              "fall_only": 3
+            },
+            "2006": {
+              "pairs": 2349,
+              "fish": 61,
+              "distinct_dates": 153,
+              "rising_changes": 48,
+              "falling_changes": 36,
+              "rising_rate": 0.020434227330779056,
+              "falling_rate": 0.01532567049808429,
+              "difference": 0.005108556832694764,
+              "rise_only": 38,
+              "fall_only": 26
+            },
+            "2007": {
+              "pairs": 538,
+              "fish": 31,
+              "distinct_dates": 52,
+              "rising_changes": 14,
+              "falling_changes": 17,
+              "rising_rate": 0.026022304832713755,
+              "falling_rate": 0.031598513011152414,
+              "difference": -0.0055762081784386614,
+              "rise_only": 11,
+              "fall_only": 14
+            },
+            "2014": {
+              "pairs": 322,
+              "fish": 33,
+              "distinct_dates": 23,
+              "rising_changes": 3,
+              "falling_changes": 3,
+              "rising_rate": 0.009316770186335404,
+              "falling_rate": 0.009316770186335404,
+              "difference": 0,
+              "rise_only": 2,
+              "fall_only": 2
+            },
+            "2015": {
+              "pairs": 1274,
+              "fish": 33,
+              "distinct_dates": 97,
+              "rising_changes": 48,
+              "falling_changes": 38,
+              "rising_rate": 0.03767660910518053,
+              "falling_rate": 0.029827315541601257,
+              "difference": 0.007849293563579277,
+              "rise_only": 23,
+              "fall_only": 13
+            },
+            "2016": {
+              "pairs": 1791,
+              "fish": 66,
+              "distinct_dates": 97,
+              "rising_changes": 31,
+              "falling_changes": 33,
+              "rising_rate": 0.017308766052484645,
+              "falling_rate": 0.018425460636515914,
+              "difference": -0.0011166945840312675,
+              "rise_only": 13,
+              "fall_only": 15
+            },
+            "2017": {
+              "pairs": 88,
+              "fish": 18,
+              "distinct_dates": 11,
+              "rising_changes": 0,
+              "falling_changes": 0,
+              "rising_rate": 0,
+              "falling_rate": 0,
+              "difference": 0,
+              "rise_only": 0,
+              "fall_only": 0
+            },
+            "2018": {
+              "pairs": 828,
+              "fish": 26,
+              "distinct_dates": 102,
+              "rising_changes": 20,
+              "falling_changes": 15,
+              "rising_rate": 0.024154589371980676,
+              "falling_rate": 0.018115942028985508,
+              "difference": 0.006038647342995169,
+              "rise_only": 12,
+              "fall_only": 7
+            },
+            "2019": {
+              "pairs": 332,
+              "fish": 23,
+              "distinct_dates": 39,
+              "rising_changes": 4,
+              "falling_changes": 3,
+              "rising_rate": 0.012048192771084338,
+              "falling_rate": 0.009036144578313253,
+              "difference": 0.0030120481927710845,
+              "rise_only": 3,
+              "fall_only": 2
+            }
+          },
+          "by_regime": {
+            "pre": {
+              "pairs": 5423,
+              "fish": 104,
+              "distinct_dates": 398,
+              "rising_changes": 117,
+              "falling_changes": 98,
+              "rising_rate": 0.021574774110271068,
+              "falling_rate": 0.018071178314586024,
+              "difference": 0.003503595795685045,
+              "rise_only": 77,
+              "fall_only": 58
+            },
+            "post": {
+              "pairs": 3039,
+              "fish": 76,
+              "distinct_dates": 249,
+              "rising_changes": 55,
+              "falling_changes": 51,
+              "rising_rate": 0.01809805857189865,
+              "falling_rate": 0.01678183613030602,
+              "difference": 0.0013162224415926291,
+              "rise_only": 28,
+              "fall_only": 24
+            }
+          },
+          "mean_absolute_log_flow_difference": 0.0332887835817893
+        },
+        "models": {
+          "creek_flow_all_eligible": {
+            "rows": 69425,
+            "fish": 148,
+            "dates": 2258,
+            "water_years": 9,
+            "changed": 1687,
+            "recorded_change_fraction": 0.024299603889088944,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.09713100557586744,
+                "date_weighted_brier": 0.023299009336378327,
+                "year_log_loss": {
+                  "2005": 0.05464608105283109,
+                  "2006": 0.09536698345176235,
+                  "2007": 0.17379340888209,
+                  "2014": 0.09987068121353451,
+                  "2015": 0.12506791629208922,
+                  "2016": 0.10233953261622317,
+                  "2017": 0.04741336285104827,
+                  "2018": 0.1058224747841533,
+                  "2019": 0.054198821753947274
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.09711445424269285,
+                "date_weighted_brier": 0.02329626267969431,
+                "year_log_loss": {
+                  "2005": 0.05371978864027092,
+                  "2006": 0.09553304044155787,
+                  "2007": 0.17439272556582353,
+                  "2014": 0.09963627642946665,
+                  "2015": 0.12479258961629022,
+                  "2016": 0.10329311990474861,
+                  "2017": 0.04719837324514832,
+                  "2018": 0.10519546813058615,
+                  "2019": 0.054566083653120455
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": -0.000016551333174588678,
+            "history_minus_current_by_year": {
+              "2005": -0.0009262924125601757,
+              "2006": 0.00016605698979552108,
+              "2007": 0.0005993166837335306,
+              "2014": -0.0002344047840678598,
+              "2015": -0.0002753266757989925,
+              "2016": 0.0009535872885254454,
+              "2017": -0.00021498960589994703,
+              "2018": -0.0006270066535671442,
+              "2019": 0.00036726189917318103
+            },
+            "years_improved": 5,
+            "mean_year_delta": -0.000021310807851826793
+          },
+          "additional_gauges_complete_case": {
+            "rows": 39946,
+            "fish": 77,
+            "dates": 1411,
+            "water_years": 6,
+            "changed": 1029,
+            "recorded_change_fraction": 0.02575977569719121,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.10297906256003152,
+                "date_weighted_brier": 0.025650829627373972,
+                "year_log_loss": {
+                  "2014": 0.08153366678819546,
+                  "2015": 0.12558234520908096,
+                  "2016": 0.10245729935863428,
+                  "2017": 0.041302077363797124,
+                  "2018": 0.13468736854242874,
+                  "2019": 0.05541320506898754
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.10315321002596066,
+                "date_weighted_brier": 0.025705330313685288,
+                "year_log_loss": {
+                  "2014": 0.08188334153026247,
+                  "2015": 0.1253256389247528,
+                  "2016": 0.10268177338019242,
+                  "2017": 0.04148454649067633,
+                  "2018": 0.13504769042067122,
+                  "2019": 0.05569728659644391
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": 0.000174147465929142,
+            "history_minus_current_by_year": {
+              "2014": 0.0003496747420670132,
+              "2015": -0.00025670628432816756,
+              "2016": 0.00022447402155814644,
+              "2017": 0.00018246912687920613,
+              "2018": 0.0003603218782424755,
+              "2019": 0.0002840815274563688
+            },
+            "years_improved": 1,
+            "mean_year_delta": 0.00019071916864584043
+          }
+        }
+      },
+      "mask_extra_days": {
+        "scope": "conditional recorded code transitions; not verified physical routes or dispersal",
+        "receipt": {
+          "state_policy": "mask_extra_days",
+          "fish_rows": 87369,
+          "gauge_rows": 3055,
+          "fish_date_format": "%d/%m/%Y",
+          "gauge_date_format": "%Y-%m-%d",
+          "fish_date_range": [
+            "2004-09-01",
+            "2019-03-30"
+          ],
+          "individuals": 149,
+          "released_nonmissing_states": 12,
+          "individual_days": 87369,
+          "single_valid_state_days": 86731,
+          "days_only_missing": 638,
+          "days_conflicting_or_missing_and_valid": 0,
+          "consecutive_valid_state_pairs_before_flow_filters": 86576,
+          "exclusions": {
+            "excluded_regime_or_boundary": 16375,
+            "no_valid_next_day_state": 155,
+            "missing_or_nonpositive_antecedent_flow": 290
+          },
+          "invalid": {
+            "extra_state_day_masked": 252
+          },
+          "eligible_rows": 69911
+        },
+        "overall": {
+          "rows": 69911,
+          "fish": 149,
+          "dates": 2258,
+          "water_years": 9,
+          "changed": 1709,
+          "recorded_change_fraction": 0.02444536625137675
+        },
+        "phase": {
+          "rising": {
+            "rows": 22550,
+            "fish": 149,
+            "dates": 726,
+            "water_years": 9,
+            "changed": 544,
+            "recorded_change_fraction": 0.024124168514412417
+          },
+          "falling": {
+            "rows": 22663,
+            "fish": 149,
+            "dates": 724,
+            "water_years": 9,
+            "changed": 561,
+            "recorded_change_fraction": 0.02475400432422892
+          },
+          "neutral": {
+            "rows": 24698,
+            "fish": 149,
+            "dates": 808,
+            "water_years": 9,
+            "changed": 604,
+            "recorded_change_fraction": 0.024455421491618754
+          }
+        },
+        "regime": {
+          "pre": {
+            "rows": 42194,
+            "fish": 104,
+            "dates": 1239,
+            "water_years": 5,
+            "changed": 1084,
+            "recorded_change_fraction": 0.025690856519884345
+          },
+          "post": {
+            "rows": 27717,
+            "fish": 77,
+            "dates": 1019,
+            "water_years": 4,
+            "changed": 625,
+            "recorded_change_fraction": 0.022549337951437747
+          }
+        },
+        "same_individual_origin_year_month_flow_matches": {
+          "pairs": 8504,
+          "fish": 149,
+          "distinct_dates": 650,
+          "rising_changes": 173,
+          "falling_changes": 151,
+          "rising_rate": 0.020343367826904987,
+          "falling_rate": 0.01775634995296331,
+          "difference": 0.0025870178739416747,
+          "rise_only": 106,
+          "fall_only": 84,
+          "by_water_year": {
+            "2005": {
+              "pairs": 940,
+              "fish": 32,
+              "distinct_dates": 73,
+              "rising_changes": 4,
+              "falling_changes": 4,
+              "rising_rate": 0.00425531914893617,
+              "falling_rate": 0.00425531914893617,
+              "difference": 0,
+              "rise_only": 3,
+              "fall_only": 3
+            },
+            "2006": {
+              "pairs": 2349,
+              "fish": 61,
+              "distinct_dates": 153,
+              "rising_changes": 48,
+              "falling_changes": 36,
+              "rising_rate": 0.020434227330779056,
+              "falling_rate": 0.01532567049808429,
+              "difference": 0.005108556832694764,
+              "rise_only": 38,
+              "fall_only": 26
+            },
+            "2007": {
+              "pairs": 538,
+              "fish": 31,
+              "distinct_dates": 52,
+              "rising_changes": 14,
+              "falling_changes": 17,
+              "rising_rate": 0.026022304832713755,
+              "falling_rate": 0.031598513011152414,
+              "difference": -0.0055762081784386614,
+              "rise_only": 11,
+              "fall_only": 14
+            },
+            "2014": {
+              "pairs": 322,
+              "fish": 33,
+              "distinct_dates": 23,
+              "rising_changes": 3,
+              "falling_changes": 3,
+              "rising_rate": 0.009316770186335404,
+              "falling_rate": 0.009316770186335404,
+              "difference": 0,
+              "rise_only": 2,
+              "fall_only": 2
+            },
+            "2015": {
+              "pairs": 1274,
+              "fish": 33,
+              "distinct_dates": 97,
+              "rising_changes": 48,
+              "falling_changes": 38,
+              "rising_rate": 0.03767660910518053,
+              "falling_rate": 0.029827315541601257,
+              "difference": 0.007849293563579277,
+              "rise_only": 23,
+              "fall_only": 13
+            },
+            "2016": {
+              "pairs": 1801,
+              "fish": 67,
+              "distinct_dates": 97,
+              "rising_changes": 31,
+              "falling_changes": 33,
+              "rising_rate": 0.017212659633536923,
+              "falling_rate": 0.018323153803442533,
+              "difference": -0.001110494169905608,
+              "rise_only": 13,
+              "fall_only": 15
+            },
+            "2017": {
+              "pairs": 91,
+              "fish": 19,
+              "distinct_dates": 12,
+              "rising_changes": 0,
+              "falling_changes": 2,
+              "rising_rate": 0,
+              "falling_rate": 0.02197802197802198,
+              "difference": -0.02197802197802198,
+              "rise_only": 0,
+              "fall_only": 2
+            },
+            "2018": {
+              "pairs": 842,
+              "fish": 27,
+              "distinct_dates": 103,
+              "rising_changes": 21,
+              "falling_changes": 15,
+              "rising_rate": 0.02494061757719715,
+              "falling_rate": 0.017814726840855107,
+              "difference": 0.007125890736342043,
+              "rise_only": 13,
+              "fall_only": 7
+            },
+            "2019": {
+              "pairs": 347,
+              "fish": 24,
+              "distinct_dates": 40,
+              "rising_changes": 4,
+              "falling_changes": 3,
+              "rising_rate": 0.011527377521613832,
+              "falling_rate": 0.008645533141210375,
+              "difference": 0.002881844380403458,
+              "rise_only": 3,
+              "fall_only": 2
+            }
+          },
+          "by_regime": {
+            "pre": {
+              "pairs": 5423,
+              "fish": 104,
+              "distinct_dates": 398,
+              "rising_changes": 117,
+              "falling_changes": 98,
+              "rising_rate": 0.021574774110271068,
+              "falling_rate": 0.018071178314586024,
+              "difference": 0.003503595795685045,
+              "rise_only": 77,
+              "fall_only": 58
+            },
+            "post": {
+              "pairs": 3081,
+              "fish": 77,
+              "distinct_dates": 252,
+              "rising_changes": 56,
+              "falling_changes": 53,
+              "rising_rate": 0.018175916910094125,
+              "falling_rate": 0.0172022070756248,
+              "difference": 0.0009737098344693282,
+              "rise_only": 29,
+              "fall_only": 26
+            }
+          },
+          "mean_absolute_log_flow_difference": 0.03324989836516234
+        },
+        "models": {
+          "creek_flow_all_eligible": {
+            "rows": 69911,
+            "fish": 149,
+            "dates": 2258,
+            "water_years": 9,
+            "changed": 1709,
+            "recorded_change_fraction": 0.02444536625137675,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.09816132166501096,
+                "date_weighted_brier": 0.023648576647453304,
+                "year_log_loss": {
+                  "2005": 0.05390084278021895,
+                  "2006": 0.09528626145501413,
+                  "2007": 0.17326229706725227,
+                  "2014": 0.10000041833114015,
+                  "2015": 0.12535074643494648,
+                  "2016": 0.10086322419718147,
+                  "2017": 0.06996364114290805,
+                  "2018": 0.10886572619140046,
+                  "2019": 0.056892462365095896
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.09793446512518751,
+                "date_weighted_brier": 0.023576533982393802,
+                "year_log_loss": {
+                  "2005": 0.053717783256468025,
+                  "2006": 0.09510517849194124,
+                  "2007": 0.17326275874431085,
+                  "2014": 0.10046989870643425,
+                  "2015": 0.12560774743460276,
+                  "2016": 0.10104250861777903,
+                  "2017": 0.0695997201093708,
+                  "2018": 0.10747812625140656,
+                  "2019": 0.0567265205017053
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": -0.00022685653982344733,
+            "history_minus_current_by_year": {
+              "2005": -0.00018305952375092388,
+              "2006": -0.00018108296307289828,
+              "2007": 4.61677058583021e-7,
+              "2014": 0.0004694803752940957,
+              "2015": 0.00025700099965628165,
+              "2016": 0.00017928442059755856,
+              "2017": -0.00036392103353725946,
+              "2018": -0.0013875999399939054,
+              "2019": -0.0001659418633905979
+            },
+            "years_improved": 5,
+            "mean_year_delta": -0.000152819761237674
+          },
+          "additional_gauges_complete_case": {
+            "rows": 40432,
+            "fish": 78,
+            "dates": 1411,
+            "water_years": 6,
+            "changed": 1051,
+            "recorded_change_fraction": 0.025994261970716265,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.10409367516579397,
+                "date_weighted_brier": 0.02634098482209532,
+                "year_log_loss": {
+                  "2014": 0.08190935123351753,
+                  "2015": 0.12615646779986173,
+                  "2016": 0.09978027422721376,
+                  "2017": 0.0694064661761214,
+                  "2018": 0.13571595224101263,
+                  "2019": 0.0566923143080478
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.10452318219909139,
+                "date_weighted_brier": 0.026453977623148415,
+                "year_log_loss": {
+                  "2014": 0.08230340883056775,
+                  "2015": 0.12600711468433012,
+                  "2016": 0.09999386849815153,
+                  "2017": 0.06898438593785122,
+                  "2018": 0.13713435879355343,
+                  "2019": 0.05688377091761503
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": 0.000429507033297416,
+            "history_minus_current_by_year": {
+              "2014": 0.00039405759705021803,
+              "2015": -0.00014935311553160302,
+              "2016": 0.00021359427093776973,
+              "2017": -0.0004220802382701727,
+              "2018": 0.0014184065525408018,
+              "2019": 0.0001914566095672296
+            },
+            "years_improved": 2,
+            "mean_year_delta": 0.00027434694604904056
+          }
+        }
+      },
+      "all_released_codes": {
+        "scope": "conditional recorded code transitions; not verified physical routes or dispersal",
+        "receipt": {
+          "state_policy": "all_released_codes",
+          "fish_rows": 87369,
+          "gauge_rows": 3055,
+          "fish_date_format": "%d/%m/%Y",
+          "gauge_date_format": "%Y-%m-%d",
+          "fish_date_range": [
+            "2004-09-01",
+            "2019-03-30"
+          ],
+          "individuals": 149,
+          "released_nonmissing_states": 13,
+          "individual_days": 87369,
+          "single_valid_state_days": 86983,
+          "days_only_missing": 386,
+          "days_conflicting_or_missing_and_valid": 0,
+          "consecutive_valid_state_pairs_before_flow_filters": 86829,
+          "exclusions": {
+            "excluded_regime_or_boundary": 16375,
+            "no_valid_next_day_state": 154,
+            "missing_or_nonpositive_antecedent_flow": 290
+          },
+          "invalid": {},
+          "eligible_rows": 70164
+        },
+        "overall": {
+          "rows": 70164,
+          "fish": 149,
+          "dates": 2258,
+          "water_years": 9,
+          "changed": 1711,
+          "recorded_change_fraction": 0.024385724873154324
+        },
+        "phase": {
+          "rising": {
+            "rows": 22633,
+            "fish": 149,
+            "dates": 726,
+            "water_years": 9,
+            "changed": 544,
+            "recorded_change_fraction": 0.024035700083948217
+          },
+          "falling": {
+            "rows": 22736,
+            "fish": 149,
+            "dates": 724,
+            "water_years": 9,
+            "changed": 562,
+            "recorded_change_fraction": 0.02471850809289233
+          },
+          "neutral": {
+            "rows": 24795,
+            "fish": 149,
+            "dates": 808,
+            "water_years": 9,
+            "changed": 605,
+            "recorded_change_fraction": 0.024400080661423674
+          }
+        },
+        "regime": {
+          "pre": {
+            "rows": 42194,
+            "fish": 104,
+            "dates": 1239,
+            "water_years": 5,
+            "changed": 1084,
+            "recorded_change_fraction": 0.025690856519884345
+          },
+          "post": {
+            "rows": 27970,
+            "fish": 77,
+            "dates": 1019,
+            "water_years": 4,
+            "changed": 627,
+            "recorded_change_fraction": 0.0224168752234537
+          }
+        },
+        "same_individual_origin_year_month_flow_matches": {
+          "pairs": 8531,
+          "fish": 149,
+          "distinct_dates": 650,
+          "rising_changes": 173,
+          "falling_changes": 151,
+          "rising_rate": 0.02027898253428672,
+          "falling_rate": 0.01770015238541789,
+          "difference": 0.002578830148868831,
+          "rise_only": 106,
+          "fall_only": 84,
+          "by_water_year": {
+            "2005": {
+              "pairs": 940,
+              "fish": 32,
+              "distinct_dates": 73,
+              "rising_changes": 4,
+              "falling_changes": 4,
+              "rising_rate": 0.00425531914893617,
+              "falling_rate": 0.00425531914893617,
+              "difference": 0,
+              "rise_only": 3,
+              "fall_only": 3
+            },
+            "2006": {
+              "pairs": 2349,
+              "fish": 61,
+              "distinct_dates": 153,
+              "rising_changes": 48,
+              "falling_changes": 36,
+              "rising_rate": 0.020434227330779056,
+              "falling_rate": 0.01532567049808429,
+              "difference": 0.005108556832694764,
+              "rise_only": 38,
+              "fall_only": 26
+            },
+            "2007": {
+              "pairs": 538,
+              "fish": 31,
+              "distinct_dates": 52,
+              "rising_changes": 14,
+              "falling_changes": 17,
+              "rising_rate": 0.026022304832713755,
+              "falling_rate": 0.031598513011152414,
+              "difference": -0.0055762081784386614,
+              "rise_only": 11,
+              "fall_only": 14
+            },
+            "2014": {
+              "pairs": 322,
+              "fish": 33,
+              "distinct_dates": 23,
+              "rising_changes": 3,
+              "falling_changes": 3,
+              "rising_rate": 0.009316770186335404,
+              "falling_rate": 0.009316770186335404,
+              "difference": 0,
+              "rise_only": 2,
+              "fall_only": 2
+            },
+            "2015": {
+              "pairs": 1274,
+              "fish": 33,
+              "distinct_dates": 97,
+              "rising_changes": 48,
+              "falling_changes": 38,
+              "rising_rate": 0.03767660910518053,
+              "falling_rate": 0.029827315541601257,
+              "difference": 0.007849293563579277,
+              "rise_only": 23,
+              "fall_only": 13
+            },
+            "2016": {
+              "pairs": 1801,
+              "fish": 67,
+              "distinct_dates": 97,
+              "rising_changes": 31,
+              "falling_changes": 33,
+              "rising_rate": 0.017212659633536923,
+              "falling_rate": 0.018323153803442533,
+              "difference": -0.001110494169905608,
+              "rise_only": 13,
+              "fall_only": 15
+            },
+            "2017": {
+              "pairs": 91,
+              "fish": 19,
+              "distinct_dates": 12,
+              "rising_changes": 0,
+              "falling_changes": 2,
+              "rising_rate": 0,
+              "falling_rate": 0.02197802197802198,
+              "difference": -0.02197802197802198,
+              "rise_only": 0,
+              "fall_only": 2
+            },
+            "2018": {
+              "pairs": 869,
+              "fish": 27,
+              "distinct_dates": 103,
+              "rising_changes": 21,
+              "falling_changes": 15,
+              "rising_rate": 0.024165707710011506,
+              "falling_rate": 0.01726121979286536,
+              "difference": 0.006904487917146145,
+              "rise_only": 13,
+              "fall_only": 7
+            },
+            "2019": {
+              "pairs": 347,
+              "fish": 24,
+              "distinct_dates": 40,
+              "rising_changes": 4,
+              "falling_changes": 3,
+              "rising_rate": 0.011527377521613832,
+              "falling_rate": 0.008645533141210375,
+              "difference": 0.002881844380403458,
+              "rise_only": 3,
+              "fall_only": 2
+            }
+          },
+          "by_regime": {
+            "pre": {
+              "pairs": 5423,
+              "fish": 104,
+              "distinct_dates": 398,
+              "rising_changes": 117,
+              "falling_changes": 98,
+              "rising_rate": 0.021574774110271068,
+              "falling_rate": 0.018071178314586024,
+              "difference": 0.003503595795685045,
+              "rise_only": 77,
+              "fall_only": 58
+            },
+            "post": {
+              "pairs": 3108,
+              "fish": 77,
+              "distinct_dates": 252,
+              "rising_changes": 56,
+              "falling_changes": 53,
+              "rising_rate": 0.018018018018018018,
+              "falling_rate": 0.01705276705276705,
+              "difference": 0.0009652509652509653,
+              "rise_only": 29,
+              "fall_only": 26
+            }
+          },
+          "mean_absolute_log_flow_difference": 0.033235592412479115
+        },
+        "models": {
+          "creek_flow_all_eligible": {
+            "rows": 70164,
+            "fish": 149,
+            "dates": 2258,
+            "water_years": 9,
+            "changed": 1711,
+            "recorded_change_fraction": 0.024385724873154324,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.09802812103037437,
+                "date_weighted_brier": 0.02352927822840227,
+                "year_log_loss": {
+                  "2005": 0.05405068066252877,
+                  "2006": 0.09546929196475801,
+                  "2007": 0.17446369003161205,
+                  "2014": 0.1001658713991385,
+                  "2015": 0.12569859158474814,
+                  "2016": 0.10089831510576887,
+                  "2017": 0.07045538150595305,
+                  "2018": 0.10797662973884,
+                  "2019": 0.05517949606140459
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.09769005748121776,
+                "date_weighted_brier": 0.023455828600338867,
+                "year_log_loss": {
+                  "2005": 0.05376775673859056,
+                  "2006": 0.09511915491803007,
+                  "2007": 0.17403413763547904,
+                  "2014": 0.09995429414534363,
+                  "2015": 0.12516422031993532,
+                  "2016": 0.10102877751788918,
+                  "2017": 0.06955072008110937,
+                  "2018": 0.10676023269628601,
+                  "2019": 0.05576148875108816
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": -0.00033806354915660863,
+            "history_minus_current_by_year": {
+              "2005": -0.00028292392393821503,
+              "2006": -0.0003501370467279413,
+              "2007": -0.000429552396133015,
+              "2014": -0.00021157725379487846,
+              "2015": -0.0005343712648128163,
+              "2016": 0.00013046241212030796,
+              "2017": -0.0009046614248436891,
+              "2018": -0.0012163970425539822,
+              "2019": 0.0005819926896835706
+            },
+            "years_improved": 7,
+            "mean_year_delta": -0.0003574628056667399
+          },
+          "additional_gauges_complete_case": {
+            "rows": 40684,
+            "fish": 78,
+            "dates": 1411,
+            "water_years": 6,
+            "changed": 1053,
+            "recorded_change_fraction": 0.025882410775734933,
+            "status": "EXPLORATORY_LEAVE_WATER_YEAR_OUT",
+            "scores": {
+              "current": {
+                "date_weighted_log_loss": 0.10392527847845072,
+                "date_weighted_brier": 0.026174219362878847,
+                "year_log_loss": {
+                  "2014": 0.08216159585760535,
+                  "2015": 0.12534060622748275,
+                  "2016": 0.0994695736075893,
+                  "2017": 0.06915790552974566,
+                  "2018": 0.1367084422220897,
+                  "2019": 0.055737899213220345
+                }
+              },
+              "history": {
+                "date_weighted_log_loss": 0.10458923579473164,
+                "date_weighted_brier": 0.026310092965504944,
+                "year_log_loss": {
+                  "2014": 0.08239998111651692,
+                  "2015": 0.12562796113747599,
+                  "2016": 0.09985331524601072,
+                  "2017": 0.06859026647207396,
+                  "2018": 0.1385428850355217,
+                  "2019": 0.05597875945676706
+                }
+              }
+            },
+            "history_minus_current_date_weighted_logloss": 0.0006639573162809248,
+            "history_minus_current_by_year": {
+              "2014": 0.00023838525891156648,
+              "2015": 0.0002873549099932371,
+              "2016": 0.00038374163842141984,
+              "2017": -0.0005676390576716955,
+              "2018": 0.0018344428134320079,
+              "2019": 0.00024086024354671304
+            },
+            "years_improved": 1,
+            "mean_year_delta": 0.0004028576344388748
+          }
+        }
+      }
+    }
+  }
+}
