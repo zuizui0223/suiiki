@@ -87,12 +87,13 @@ def run(out):
             record={"article_id":id,"title":meta.get("title"),"doi":meta.get("doi"),
                  "version":meta.get("version"),"license":meta.get("license",{}),"files":[]}
             for f in files:
-                r=session.get(f["downloadUrl"],timeout=(20,90));r.raise_for_status();body=r.content
+                url=f"https://api.figshare.com/v2/file/download/{int(f['id'])}"
+                r=session.get(url,timeout=(20,90));r.raise_for_status();body=r.content
                 if f.get("size") is not None and len(body)!=f["size"]:raise ValueError("Published byte count mismatch")
                 md5=hashlib.md5(body).hexdigest()
                 expected=f.get("computed_md5") or f.get("supplied_md5")
                 if expected and md5!=expected:raise ValueError("Published fingerprint mismatch")
-                q={"file_id":f["id"],"name":f["name"],"url":f["downloadUrl"],"bytes":len(body),
+                q={"file_id":f["id"],"name":f["name"],"url":url,"bytes":len(body),
                    "md5":md5,"sha256":hashlib.sha256(body).hexdigest(),**inspect(body,name)}
                 record["files"].append(q)
             summary["datasets"][name]=record
