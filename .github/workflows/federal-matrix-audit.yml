@@ -1,0 +1,32 @@
+name: Nationwide fish matrix repeat-survey audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/federal_matrix_audit.py, .github/workflows/federal-matrix-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-matrix
+          run-id: 47141239066
+          github-token: ${{ github.token }}
+          path: source
+      - run: python scripts/federal_matrix_audit.py --input source --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-matrix-audit
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

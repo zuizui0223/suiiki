@@ -1,0 +1,22 @@
+{
+  "run_id": 47141239066,
+  "job_id": 144377015277,
+  "summary": {
+    "article": 24938607,
+    "version": 1,
+    "doi": "10.6084/m9.figshare.24938607.v1",
+    "file_id": 44641630,
+    "package_md5": "225741ac5ca5017ba4cefc8ae8cbb66a",
+    "package_sha256": "012cd24573e7915c2d98193cf43b265c0bc6dafc829b5ffb339422e393c0bb32",
+    "package_bytes": 30990913,
+    "function": "getFishData(dataType='abun', taxonLevel='Species', agency=c('USGS','EPA'), standardize='CPUE', hybrids=FALSE, sharedTaxa=FALSE, boatableStreams=FALSE)",
+    "source_note": "official package may download EPA source tables at run time; fingerprint of package does not pin every live upstream file",
+    "rows": 6044,
+    "columns": 708,
+    "csv_sha256": "6446bdb85b44d85f0882abe356f014db6c43adbe3e158175c69e1098d367c8d8"
+  },
+  "agency_counts": {
+    "EPA": 3353,
+    "USGS": 2691
+  }
+}
