@@ -1,0 +1,214 @@
+{
+  "run_id": 46896285625,
+  "code_commit": "4e373330d035fae58b60c6be5cd118f4caa93529",
+  "summary": {
+    "intended_pairs": 452,
+    "graph_success": 452,
+    "failures": [],
+    "grains": {
+      "1": {
+        "failed_target_intervals": 0,
+        "studies": {
+          "644": {
+            "supported_pairs": 175,
+            "target_intervals": 19,
+            "static_known": 125,
+            "ordered_known": 125,
+            "certified_unlimited_static_gap": 0,
+            "certified_unlimited_order_facilitation": 0,
+            "certified_unlimited_order_inhibition": 0,
+            "unique_species_intervals": 194,
+            "later_detections": 24,
+            "model_static_vs_order": {
+              "rows": 194,
+              "stations": 13,
+              "intervals": 19,
+              "detections": 24,
+              "nondetections": 170,
+              "intervals_static_vs_ordered_differ": 0,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "NOT_EVALUABLE_VARIATION_OR_SAMPLE_GATE"
+            },
+            "model_matched_order_reference": {
+              "rows": 27,
+              "stations": 3,
+              "intervals": 4,
+              "detections": 5,
+              "nondetections": 22,
+              "intervals_static_vs_ordered_differ": 0,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "NOT_EVALUABLE_VARIATION_OR_SAMPLE_GATE"
+            }
+          },
+          "667": {
+            "supported_pairs": 274,
+            "target_intervals": 66,
+            "static_known": 169,
+            "ordered_known": 169,
+            "certified_unlimited_static_gap": 0,
+            "certified_unlimited_order_facilitation": 0,
+            "certified_unlimited_order_inhibition": 0,
+            "unique_species_intervals": 869,
+            "later_detections": 197,
+            "model_static_vs_order": {
+              "rows": 869,
+              "stations": 6,
+              "intervals": 66,
+              "detections": 197,
+              "nondetections": 672,
+              "intervals_static_vs_ordered_differ": 8,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "EXPLORATORY_STATION_BLOCKED_HINDCAST",
+              "folds": 5,
+              "scores": {
+                "baseline": {
+                  "interval_weighted_log_loss": 0.48126676303010624,
+                  "interval_weighted_brier": 0.15584181839634154
+                },
+                "static": {
+                  "interval_weighted_log_loss": 0.5053545713628029,
+                  "interval_weighted_brier": 0.16441234387290682
+                },
+                "ordered": {
+                  "interval_weighted_log_loss": 0.5069821714181709,
+                  "interval_weighted_brier": 0.16501010343581923
+                }
+              },
+              "ordered_minus_static_log_loss": 0.0016276000553679948,
+              "ordered_minus_shuffled_log_loss": null,
+              "interpretation": "Negative difference favors observed-order features. Detection changes, not colonization; effort proxies and only within-study validation."
+            },
+            "model_matched_order_reference": {
+              "rows": 495,
+              "stations": 6,
+              "intervals": 39,
+              "detections": 121,
+              "nondetections": 374,
+              "intervals_static_vs_ordered_differ": 5,
+              "intervals_reference_vs_ordered_differ": 4,
+              "status": "NOT_EVALUABLE_VARIATION_OR_SAMPLE_GATE"
+            }
+          }
+        }
+      },
+      "2": {
+        "failed_target_intervals": 0,
+        "studies": {
+          "644": {
+            "supported_pairs": 108,
+            "target_intervals": 11,
+            "static_known": 78,
+            "ordered_known": 78,
+            "certified_unlimited_static_gap": 0,
+            "certified_unlimited_order_facilitation": 0,
+            "certified_unlimited_order_inhibition": 0,
+            "unique_species_intervals": 113,
+            "later_detections": 12,
+            "model_static_vs_order": {
+              "rows": 113,
+              "stations": 10,
+              "intervals": 11,
+              "detections": 12,
+              "nondetections": 101,
+              "intervals_static_vs_ordered_differ": 3,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "NOT_EVALUABLE_VARIATION_OR_SAMPLE_GATE"
+            },
+            "model_matched_order_reference": {
+              "rows": 11,
+              "stations": 2,
+              "intervals": 2,
+              "detections": 3,
+              "nondetections": 8,
+              "intervals_static_vs_ordered_differ": 0,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "NOT_EVALUABLE_VARIATION_OR_SAMPLE_GATE"
+            },
+            "static_cap4_known": 33,
+            "ordered_cap4_known": 33,
+            "certified_cap4_static_gap": 0,
+            "certified_cap4_order_facilitation": 0,
+            "certified_cap4_order_inhibition": 0
+          },
+          "667": {
+            "supported_pairs": 273,
+            "target_intervals": 66,
+            "static_known": 151,
+            "ordered_known": 151,
+            "certified_unlimited_static_gap": 0,
+            "certified_unlimited_order_facilitation": 0,
+            "certified_unlimited_order_inhibition": 0,
+            "unique_species_intervals": 864,
+            "later_detections": 195,
+            "model_static_vs_order": {
+              "rows": 864,
+              "stations": 6,
+              "intervals": 66,
+              "detections": 195,
+              "nondetections": 669,
+              "intervals_static_vs_ordered_differ": 13,
+              "intervals_reference_vs_ordered_differ": 0,
+              "status": "EXPLORATORY_STATION_BLOCKED_HINDCAST",
+              "folds": 5,
+              "scores": {
+                "baseline": {
+                  "interval_weighted_log_loss": 0.48666943308845273,
+                  "interval_weighted_brier": 0.1576352545133364
+                },
+                "static": {
+                  "interval_weighted_log_loss": 0.49332824742524284,
+                  "interval_weighted_brier": 0.15922767360629209
+                },
+                "ordered": {
+                  "interval_weighted_log_loss": 0.5030339769636936,
+                  "interval_weighted_brier": 0.16254993014107236
+                }
+              },
+              "ordered_minus_static_log_loss": 0.009705729538450725,
+              "ordered_minus_shuffled_log_loss": null,
+              "interpretation": "Negative difference favors observed-order features. Detection changes, not colonization; effort proxies and only within-study validation."
+            },
+            "model_matched_order_reference": {
+              "rows": 490,
+              "stations": 6,
+              "intervals": 39,
+              "detections": 119,
+              "nondetections": 371,
+              "intervals_static_vs_ordered_differ": 10,
+              "intervals_reference_vs_ordered_differ": 12,
+              "status": "EXPLORATORY_STATION_BLOCKED_HINDCAST",
+              "folds": 5,
+              "scores": {
+                "baseline": {
+                  "interval_weighted_log_loss": 0.5108295143505571,
+                  "interval_weighted_brier": 0.16874447036184728
+                },
+                "static": {
+                  "interval_weighted_log_loss": 0.5216458508884039,
+                  "interval_weighted_brier": 0.17027395673235232
+                },
+                "ordered": {
+                  "interval_weighted_log_loss": 0.5418774979063283,
+                  "interval_weighted_brier": 0.17750884524921204
+                },
+                "shuffled": {
+                  "interval_weighted_log_loss": 0.5362932833602986,
+                  "interval_weighted_brier": 0.17518726959298664
+                }
+              },
+              "ordered_minus_static_log_loss": 0.02023164701792446,
+              "ordered_minus_shuffled_log_loss": 0.005584214546029753,
+              "interpretation": "Negative difference favors observed-order features. Detection changes, not colonization; effort proxies and only within-study validation."
+            },
+            "static_cap4_known": 43,
+            "ordered_cap4_known": 37,
+            "certified_cap4_static_gap": 1,
+            "certified_cap4_order_facilitation": 0,
+            "certified_cap4_order_inhibition": 0
+          }
+        }
+      }
+    },
+    "scope": "post-feasibility two-study retrospective analysis; fixed reported coordinates; not realized movement or population-level generalization"
+  }
+}

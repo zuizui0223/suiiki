@@ -1,0 +1,61 @@
+name: Diagnose fish contrast and acquire direct movement data
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fish_contrast_diagnostic.py, scripts/telemetry_receipt.py, .github/workflows/fish-contrast-telemetry.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-frame
+          run-id: 46896285625
+          github-token: ${{ github.token }}
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-link-wave-*
+          run-id: 46896285625
+          github-token: ${{ github.token }}
+          path: cases
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-link-summary
+          run-id: 46896285625
+          github-token: ${{ github.token }}
+          path: species
+      - run: python scripts/fish_contrast_diagnostic.py --frame frame --cases cases --species species --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-contrast-diagnosis
+          path: results/diagnosis.json
+          if-no-files-found: error
+          retention-days: 90
+  telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5
+      - run: python scripts/telemetry_receipt.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: direct-movement-receipt
+          path: results/telemetry_receipt.json
+          if-no-files-found: warn
+          retention-days: 90
