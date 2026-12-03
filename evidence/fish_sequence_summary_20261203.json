@@ -1,0 +1,581 @@
+{
+  "run_id": 47025433082,
+  "code_commit": "ed28f153b95db18b8ae222d21f4ade596703537b",
+  "summary": {
+    "all": {
+      "receipt": {
+        "original_rows": 69425,
+        "excluded_missing_prior_states": 760,
+        "complete_prior_history": {
+          "rows": 68665,
+          "fish": 148,
+          "dates": 2256,
+          "water_years": 9,
+          "changed": 1683,
+          "recorded_change_fraction": 0.0245103036481468
+        }
+      },
+      "analysis": {
+        "rows": 68665,
+        "fish": 148,
+        "dates": 2256,
+        "water_years": 9,
+        "changed": 1683,
+        "recorded_change_fraction": 0.0245103036481468,
+        "status": "EXPLORATORY_PURGED_WATER_YEAR_HINDCAST",
+        "folds": [
+          {
+            "water_year": 2005,
+            "training_rows": 59646,
+            "test_rows": 8531
+          },
+          {
+            "water_year": 2006,
+            "training_rows": 52761,
+            "test_rows": 15443
+          },
+          {
+            "water_year": 2007,
+            "training_rows": 63288,
+            "test_rows": 5145
+          },
+          {
+            "water_year": 2014,
+            "training_rows": 65536,
+            "test_rows": 2865
+          },
+          {
+            "water_year": 2015,
+            "training_rows": 58596,
+            "test_rows": 9772
+          },
+          {
+            "water_year": 2016,
+            "training_rows": 55402,
+            "test_rows": 13263
+          },
+          {
+            "water_year": 2017,
+            "training_rows": 67541,
+            "test_rows": 980
+          },
+          {
+            "water_year": 2018,
+            "training_rows": 61409,
+            "test_rows": 6928
+          },
+          {
+            "water_year": 2019,
+            "training_rows": 62745,
+            "test_rows": 5738
+          }
+        ],
+        "contrasts": {
+          "environment_inventory": {
+            "new": "environment_inventory",
+            "reference": "current",
+            "delta_log_loss": 0.00008547243257162052,
+            "relative_improvement_pct": -0.0871432500384313,
+            "delta_brier": 0.000040046134088110585,
+            "years_improved": 4,
+            "years": 9,
+            "by_year_delta": {
+              "2005": 0.0002472011441790045,
+              "2006": -0.0009503017377414102,
+              "2007": -0.00022406457114043654,
+              "2014": 0.00033449535460836066,
+              "2015": -0.00012041599677879711,
+              "2016": 0.0007433004165126877,
+              "2017": 0.00014511881678451466,
+              "2018": -0.00002169748554158024,
+              "2019": 0.0009933099801774717
+            },
+            "descriptive_gate": false
+          },
+          "environment_order_vs_inventory": {
+            "new": "environment_order",
+            "reference": "environment_inventory",
+            "delta_log_loss": 0.00008285114736983346,
+            "relative_improvement_pct": -0.08439717743793904,
+            "delta_brier": 0.000011607305616227054,
+            "years_improved": 5,
+            "years": 9,
+            "by_year_delta": {
+              "2005": -0.0002322255983064625,
+              "2006": 0.0006360910176887447,
+              "2007": -0.0000058001240831051515,
+              "2014": -0.00002175046210352305,
+              "2015": 0.0002836315285026092,
+              "2016": -0.000022431761054847454,
+              "2017": 0.00019018184101978614,
+              "2018": -0.00024479355325603136,
+              "2019": 0.00009924191330232951
+            },
+            "descriptive_gate": false
+          },
+          "environment_order_vs_block": {
+            "new": "environment_order",
+            "reference": "environment_block_reference",
+            "delta_log_loss": 0.000020718967858088244,
+            "relative_improvement_pct": -0.02109224110086152,
+            "delta_brier": 0.000010962075284597778,
+            "years_improved": 4,
+            "years": 9,
+            "by_year_delta": {
+              "2005": 0.00029281851832511224,
+              "2006": 0.000294785007768833,
+              "2007": 0.0002560689244019698,
+              "2014": -0.00013769894005216665,
+              "2015": 0.00023516859047108263,
+              "2016": -0.0003722450038205066,
+              "2017": 0.00030750216518665024,
+              "2018": -0.00017272651673648498,
+              "2019": -0.00031145656729331117
+            },
+            "descriptive_gate": false
+          },
+          "individual_inventory": {
+            "new": "individual_inventory",
+            "reference": "environment_order",
+            "delta_log_loss": -0.024137886515214868,
+            "relative_improvement_pct": 24.567573197191912,
+            "delta_brier": -0.004530955872066221,
+            "years_improved": 8,
+            "years": 9,
+            "by_year_delta": {
+              "2005": -0.012555667188655,
+              "2006": -0.017036075315154192,
+              "2007": -0.033547496754310124,
+              "2014": -0.0374834558511591,
+              "2015": -0.0393916935419016,
+              "2016": -0.030314729058069242,
+              "2017": 0.0030262288511402197,
+              "2018": -0.033573806038952256,
+              "2019": -0.0038153931886381193
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_inventory": {
+            "new": "individual_order",
+            "reference": "individual_inventory",
+            "delta_log_loss": -0.006328346859423781,
+            "relative_improvement_pct": 8.538767974591392,
+            "delta_brier": -0.001975591661614439,
+            "years_improved": 9,
+            "years": 9,
+            "by_year_delta": {
+              "2005": -0.0029154602051634435,
+              "2006": -0.004508357693576132,
+              "2007": -0.0021820303996944734,
+              "2014": -0.014453708525730836,
+              "2015": -0.01453932684469117,
+              "2016": -0.008020357800429548,
+              "2017": -0.004071636478337817,
+              "2018": -0.006132883816458989,
+              "2019": -0.0021088751845458123
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_block": {
+            "new": "individual_order",
+            "reference": "individual_block_reference",
+            "delta_log_loss": -0.0032512738560259574,
+            "relative_improvement_pct": 4.576935597364716,
+            "delta_brier": -0.00106865916827786,
+            "years_improved": 9,
+            "years": 9,
+            "by_year_delta": {
+              "2005": -0.0020379584650864965,
+              "2006": -0.0028076053623406344,
+              "2007": -0.0011750487871302062,
+              "2014": -0.004649770848711016,
+              "2015": -0.005464843032596062,
+              "2016": -0.0039155795834295015,
+              "2017": -0.0017924132995645534,
+              "2018": -0.0044968969507079015,
+              "2019": -0.0014523294280127594
+            },
+            "descriptive_gate": true
+          }
+        },
+        "environment_order_both_gates": false,
+        "individual_order_both_gates": true
+      },
+      "model_log_loss": {
+        "current": 0.0980826771252232,
+        "environment_inventory": 0.09816814955779482,
+        "environment_order": 0.09825100070516465,
+        "environment_block_reference": 0.09823028173730657,
+        "individual_inventory": 0.07411311418994979,
+        "individual_order": 0.067784767330526,
+        "individual_block_reference": 0.07103604118655196
+      },
+      "original_same_rows_covariate_audit": {}
+    },
+    "complete_current": {
+      "receipt": {
+        "original_rows": 69425,
+        "excluded_missing_prior_states": 760,
+        "complete_prior_history": {
+          "rows": 68665,
+          "fish": 148,
+          "dates": 2256,
+          "water_years": 9,
+          "changed": 1683,
+          "recorded_change_fraction": 0.0245103036481468
+        }
+      },
+      "analysis": {
+        "rows": 39491,
+        "fish": 77,
+        "dates": 1410,
+        "water_years": 6,
+        "changed": 1027,
+        "recorded_change_fraction": 0.026005925400724217,
+        "status": "EXPLORATORY_PURGED_WATER_YEAR_HINDCAST",
+        "folds": [
+          {
+            "water_year": 2014,
+            "training_rows": 36362,
+            "test_rows": 2865
+          },
+          {
+            "water_year": 2015,
+            "training_rows": 29422,
+            "test_rows": 9772
+          },
+          {
+            "water_year": 2016,
+            "training_rows": 26266,
+            "test_rows": 13225
+          },
+          {
+            "water_year": 2017,
+            "training_rows": 38367,
+            "test_rows": 980
+          },
+          {
+            "water_year": 2018,
+            "training_rows": 32252,
+            "test_rows": 6911
+          },
+          {
+            "water_year": 2019,
+            "training_rows": 33571,
+            "test_rows": 5738
+          }
+        ],
+        "contrasts": {
+          "environment_inventory": {
+            "new": "environment_inventory",
+            "reference": "current",
+            "delta_log_loss": 0.001039555583135926,
+            "relative_improvement_pct": -0.9808385526177451,
+            "delta_brier": 0.0002670688530843138,
+            "years_improved": 1,
+            "years": 6,
+            "by_year_delta": {
+              "2014": 0.0009316929009393626,
+              "2015": 0.0014889199526526425,
+              "2016": 0.0014570126893580643,
+              "2017": -0.0008200560083164027,
+              "2018": 0.0007809383272120995,
+              "2019": 0.0007880756963497479
+            },
+            "descriptive_gate": false
+          },
+          "environment_order_vs_inventory": {
+            "new": "environment_order",
+            "reference": "environment_inventory",
+            "delta_log_loss": -0.0010656901832822308,
+            "relative_improvement_pct": 0.9957304883474861,
+            "delta_brier": -0.00044765804696555306,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.0002950529927013279,
+              "2015": -0.00042899754534025947,
+              "2016": -0.0002904133381505386,
+              "2017": 0.00019213026135216776,
+              "2018": -0.003449273220423238,
+              "2019": -0.000021899092465020586
+            },
+            "descriptive_gate": true
+          },
+          "environment_order_vs_block": {
+            "new": "environment_order",
+            "reference": "environment_block_reference",
+            "delta_log_loss": -0.0008229445079032394,
+            "relative_improvement_pct": 0.770668367322091,
+            "delta_brier": -0.0003414136334775157,
+            "years_improved": 2,
+            "years": 6,
+            "by_year_delta": {
+              "2014": 0.00011140859559959082,
+              "2015": -0.0007482363833286043,
+              "2016": 0.00024725157441962686,
+              "2017": 0.00007381916501133373,
+              "2018": -0.002916672121690389,
+              "2019": 0.0001219420843767971
+            },
+            "descriptive_gate": false
+          },
+          "individual_inventory": {
+            "new": "individual_inventory",
+            "reference": "environment_order",
+            "delta_log_loss": -0.03558756967593338,
+            "relative_improvement_pct": 33.58576512331929,
+            "delta_brier": -0.007956023664814873,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.022503479703615437,
+              "2015": -0.04344813773974868,
+              "2016": -0.03867194659070375,
+              "2017": 0.007250020887468102,
+              "2018": -0.057331771412755556,
+              "2019": -0.006858029901165186
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_inventory": {
+            "new": "individual_order",
+            "reference": "individual_inventory",
+            "delta_log_loss": -0.008951257450780958,
+            "relative_improvement_pct": 12.71978558442083,
+            "delta_brier": -0.003033325194948677,
+            "years_improved": 6,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.01137920295864938,
+              "2015": -0.012692566113711501,
+              "2016": -0.004558980517099881,
+              "2017": -0.003181375247595687,
+              "2018": -0.014629213013143141,
+              "2019": -0.0028076572706697833
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_block": {
+            "new": "individual_order",
+            "reference": "individual_block_reference",
+            "delta_log_loss": -0.0034786085888095925,
+            "relative_improvement_pct": 5.359946792369595,
+            "delta_brier": -0.0012526836599901035,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.004207772977241189,
+              "2015": -0.005819133245445737,
+              "2016": -0.0029206451852353543,
+              "2017": 0.00001880258109228372,
+              "2018": -0.004247522901952933,
+              "2019": -0.0009662029279260895
+            },
+            "descriptive_gate": true
+          }
+        },
+        "environment_order_both_gates": false,
+        "individual_order_both_gates": true
+      },
+      "model_log_loss": {
+        "current": 0.10598641135806416,
+        "environment_inventory": 0.10702596694120009,
+        "environment_order": 0.10596027675791786,
+        "environment_block_reference": 0.1067832212658211,
+        "individual_inventory": 0.07037270708198448,
+        "individual_order": 0.06142144963120352,
+        "individual_block_reference": 0.06490005822001312
+      },
+      "original_same_rows_covariate_audit": {
+        "without_additional_gauges": {
+          "rows": 39946,
+          "delta": -0.00035285378488290886,
+          "years_improved": 2
+        },
+        "with_additional_gauges": {
+          "rows": 39946,
+          "delta": 0.000174147465929142,
+          "years_improved": 1
+        }
+      }
+    },
+    "complete_gauges": {
+      "receipt": {
+        "original_rows": 69425,
+        "excluded_missing_prior_states": 760,
+        "complete_prior_history": {
+          "rows": 68665,
+          "fish": 148,
+          "dates": 2256,
+          "water_years": 9,
+          "changed": 1683,
+          "recorded_change_fraction": 0.0245103036481468
+        }
+      },
+      "analysis": {
+        "rows": 39491,
+        "fish": 77,
+        "dates": 1410,
+        "water_years": 6,
+        "changed": 1027,
+        "recorded_change_fraction": 0.026005925400724217,
+        "status": "EXPLORATORY_PURGED_WATER_YEAR_HINDCAST",
+        "folds": [
+          {
+            "water_year": 2014,
+            "training_rows": 36362,
+            "test_rows": 2865
+          },
+          {
+            "water_year": 2015,
+            "training_rows": 29422,
+            "test_rows": 9772
+          },
+          {
+            "water_year": 2016,
+            "training_rows": 26266,
+            "test_rows": 13225
+          },
+          {
+            "water_year": 2017,
+            "training_rows": 38367,
+            "test_rows": 980
+          },
+          {
+            "water_year": 2018,
+            "training_rows": 32252,
+            "test_rows": 6911
+          },
+          {
+            "water_year": 2019,
+            "training_rows": 33571,
+            "test_rows": 5738
+          }
+        ],
+        "contrasts": {
+          "environment_inventory": {
+            "new": "environment_inventory",
+            "reference": "current",
+            "delta_log_loss": 0.00030589501699647415,
+            "relative_improvement_pct": -0.2918311579242498,
+            "delta_brier": -0.0001660874085296811,
+            "years_improved": 2,
+            "years": 6,
+            "by_year_delta": {
+              "2014": 0.0004861354125256928,
+              "2015": 0.0014833357966572147,
+              "2016": 0.002346953388659881,
+              "2017": -0.0009371351160482738,
+              "2018": -0.002712553278810398,
+              "2019": 0.0007670219562954661
+            },
+            "descriptive_gate": false
+          },
+          "environment_order_vs_inventory": {
+            "new": "environment_order",
+            "reference": "environment_inventory",
+            "delta_log_loss": 0.00042550939082650063,
+            "relative_improvement_pct": -0.40476489956848777,
+            "delta_brier": 0.00012126828026558234,
+            "years_improved": 1,
+            "years": 6,
+            "by_year_delta": {
+              "2014": 0.00007707195493247831,
+              "2015": 0.00029525204209431,
+              "2016": -0.0003852899153415912,
+              "2017": 0.0001511209575115538,
+              "2018": 0.0016875407601473769,
+              "2019": 0.000026230993692276383
+            },
+            "descriptive_gate": false
+          },
+          "environment_order_vs_block": {
+            "new": "environment_order",
+            "reference": "environment_block_reference",
+            "delta_log_loss": -0.0004957135600453105,
+            "relative_improvement_pct": 0.46745014688925257,
+            "delta_brier": -0.00014735928697832967,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.0001954463600145201,
+              "2015": -0.0008653676558145057,
+              "2016": -0.0005953905949647176,
+              "2017": -0.0002127040167874683,
+              "2018": -0.0008205665908858628,
+              "2019": 0.0003150935036457733
+            },
+            "descriptive_gate": false
+          },
+          "individual_inventory": {
+            "new": "individual_inventory",
+            "reference": "environment_order",
+            "delta_log_loss": -0.035482989100417514,
+            "relative_improvement_pct": 33.61704761717599,
+            "delta_brier": -0.008076845767582996,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.021401157674953736,
+              "2015": -0.042783467626436075,
+              "2016": -0.03777837351543492,
+              "2017": 0.007305490193396047,
+              "2018": -0.05923614155468415,
+              "2019": -0.005957840275822968
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_inventory": {
+            "new": "individual_order",
+            "reference": "individual_inventory",
+            "delta_log_loss": -0.008419284086636544,
+            "relative_improvement_pct": 12.015946101885325,
+            "delta_brier": -0.0028632207766232844,
+            "years_improved": 6,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.011529888816650707,
+              "2015": -0.011851408331083904,
+              "2016": -0.004040900623826824,
+              "2017": -0.0029050891789790673,
+              "2018": -0.013715669935280006,
+              "2019": -0.002837392162655848
+            },
+            "descriptive_gate": true
+          },
+          "individual_order_vs_block": {
+            "new": "individual_order",
+            "reference": "individual_block_reference",
+            "delta_log_loss": -0.003398115461698173,
+            "relative_improvement_pct": 5.22413883296353,
+            "delta_brier": -0.0012119105310215133,
+            "years_improved": 5,
+            "years": 6,
+            "by_year_delta": {
+              "2014": -0.0041203876461576375,
+              "2015": -0.005578105690130258,
+              "2016": -0.0028028938827123345,
+              "2017": 0.0005986165448521666,
+              "2018": -0.004247026486565733,
+              "2019": -0.0011036883874850842
+            },
+            "descriptive_gate": true
+          }
+        },
+        "environment_order_both_gates": false,
+        "individual_order_both_gates": true
+      },
+      "model_log_loss": {
+        "current": 0.10481917666785767,
+        "environment_inventory": 0.10512507168485415,
+        "environment_order": 0.10555058107568065,
+        "environment_block_reference": 0.10604629463572596,
+        "individual_inventory": 0.07006759197526313,
+        "individual_order": 0.06164830788862659,
+        "individual_block_reference": 0.06504642335032476
+      },
+      "original_same_rows_covariate_audit": {}
+    }
+  }
+}
