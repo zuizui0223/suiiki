@@ -1,0 +1,295 @@
+{
+  "run_id": 47143108165,
+  "summary": {
+    "source_pilot_run": 47141239066,
+    "intended": 86,
+    "flow_success": 86,
+    "flow_failures": [],
+    "pilot_windows_reproduced": 12,
+    "order_feature_difference_counts": {
+      "max_low_run_0": 34,
+      "days_since_low_0": 1,
+      "last30_low_days_0": 35,
+      "max_low_run_1": 27,
+      "days_since_low_1": 2,
+      "last30_low_days_1": 29
+    },
+    "models": {
+      "all_reaches": {
+        "intervals": 86,
+        "reaches": 24,
+        "projects": 14,
+        "ecoregions": {
+          "WMT": 44,
+          "XER": 42
+        },
+        "order_different_intervals": 44,
+        "order_different_reaches": 14,
+        "turnover_mean": 0.25537608386445604,
+        "turnover_median": 0.25,
+        "sampled_length_comparable": 86,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 13,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+        "split": "reach",
+        "scores": {
+          "baseline": {
+            "reach_weighted_mse": 0.04326692976857199,
+            "reach_weighted_mae": 0.16596215386508587,
+            "fold_mse": {
+              "1": 0.03277561749398598,
+              "2": 0.044768663768126514,
+              "3": 0.03927870879029051,
+              "4": 0.02490990571357114,
+              "5": 0.06919197144306413
+            }
+          },
+          "inventory": {
+            "reach_weighted_mse": 0.0423661060261957,
+            "reach_weighted_mae": 0.15854706874928526,
+            "fold_mse": {
+              "1": 0.03172984923001894,
+              "2": 0.037127427790843326,
+              "3": 0.04438722768811386,
+              "4": 0.032875648996592906,
+              "5": 0.05898287555919002
+            }
+          },
+          "actual_order": {
+            "reach_weighted_mse": 0.04193631299330194,
+            "reach_weighted_mae": 0.16127150343670643,
+            "fold_mse": {
+              "1": 0.038857073553675035,
+              "2": 0.03973011006414734,
+              "3": 0.043926655925757944,
+              "4": 0.028333373201925274,
+              "5": 0.05689105534688177
+            }
+          },
+          "reversed_order": {
+            "reach_weighted_mse": 0.04189615621962464,
+            "reach_weighted_mae": 0.16102039126286166,
+            "fold_mse": {
+              "1": 0.0377487947083777,
+              "2": 0.04011194144465503,
+              "3": 0.04413680209790728,
+              "4": 0.02803592716277077,
+              "5": 0.05715233765017955
+            }
+          }
+        },
+        "contrasts": {
+          "inventory": {
+            "delta_mse": -0.0009008237423762944,
+            "relative_improvement_pct": 2.0820144789442168,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": -0.0010457682639670382,
+              "2": -0.007641235977283188,
+              "3": 0.00510851889782335,
+              "4": 0.007965743283021767,
+              "5": -0.010209095883874114
+            },
+            "descriptive_gate": false
+          },
+          "actual_vs_inventory": {
+            "delta_mse": -0.00042979303289376186,
+            "relative_improvement_pct": 1.0144737697347341,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": 0.007127224323656096,
+              "2": 0.0026026822733040134,
+              "3": -0.0004605717623559144,
+              "4": -0.004542275794667632,
+              "5": -0.0020918202123082485
+            },
+            "descriptive_gate": false
+          },
+          "actual_vs_reversed": {
+            "delta_mse": 0.000040156773677295365,
+            "relative_improvement_pct": -0.09584834815582789,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": 0.0011082788452973363,
+              "2": -0.00038183138050769394,
+              "3": -0.00021014617214933778,
+              "4": 0.0002974460391545024,
+              "5": -0.00026128230329777735
+            },
+            "descriptive_gate": false
+          }
+        },
+        "order_both_gates": false
+      },
+      "ecoregion_holdout": {
+        "intervals": 86,
+        "reaches": 24,
+        "projects": 14,
+        "ecoregions": {
+          "WMT": 44,
+          "XER": 42
+        },
+        "order_different_intervals": 44,
+        "order_different_reaches": 14,
+        "turnover_mean": 0.25537608386445604,
+        "turnover_median": 0.25,
+        "sampled_length_comparable": 86,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 13,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "NOT_EVALUABLE_ECOREGION"
+      },
+      "length_comparable_reaches": {
+        "intervals": 86,
+        "reaches": 24,
+        "projects": 14,
+        "ecoregions": {
+          "WMT": 44,
+          "XER": 42
+        },
+        "order_different_intervals": 44,
+        "order_different_reaches": 14,
+        "turnover_mean": 0.25537608386445604,
+        "turnover_median": 0.25,
+        "sampled_length_comparable": 86,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 13,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+        "split": "reach",
+        "scores": {
+          "baseline": {
+            "reach_weighted_mse": 0.04326692976857199,
+            "reach_weighted_mae": 0.16596215386508587,
+            "fold_mse": {
+              "1": 0.03277561749398598,
+              "2": 0.044768663768126514,
+              "3": 0.03927870879029051,
+              "4": 0.02490990571357114,
+              "5": 0.06919197144306413
+            }
+          },
+          "inventory": {
+            "reach_weighted_mse": 0.0423661060261957,
+            "reach_weighted_mae": 0.15854706874928526,
+            "fold_mse": {
+              "1": 0.03172984923001894,
+              "2": 0.037127427790843326,
+              "3": 0.04438722768811386,
+              "4": 0.032875648996592906,
+              "5": 0.05898287555919002
+            }
+          },
+          "actual_order": {
+            "reach_weighted_mse": 0.04193631299330194,
+            "reach_weighted_mae": 0.16127150343670643,
+            "fold_mse": {
+              "1": 0.038857073553675035,
+              "2": 0.03973011006414734,
+              "3": 0.043926655925757944,
+              "4": 0.028333373201925274,
+              "5": 0.05689105534688177
+            }
+          },
+          "reversed_order": {
+            "reach_weighted_mse": 0.04189615621962464,
+            "reach_weighted_mae": 0.16102039126286166,
+            "fold_mse": {
+              "1": 0.0377487947083777,
+              "2": 0.04011194144465503,
+              "3": 0.04413680209790728,
+              "4": 0.02803592716277077,
+              "5": 0.05715233765017955
+            }
+          }
+        },
+        "contrasts": {
+          "inventory": {
+            "delta_mse": -0.0009008237423762944,
+            "relative_improvement_pct": 2.0820144789442168,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": -0.0010457682639670382,
+              "2": -0.007641235977283188,
+              "3": 0.00510851889782335,
+              "4": 0.007965743283021767,
+              "5": -0.010209095883874114
+            },
+            "descriptive_gate": false
+          },
+          "actual_vs_inventory": {
+            "delta_mse": -0.00042979303289376186,
+            "relative_improvement_pct": 1.0144737697347341,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": 0.007127224323656096,
+              "2": 0.0026026822733040134,
+              "3": -0.0004605717623559144,
+              "4": -0.004542275794667632,
+              "5": -0.0020918202123082485
+            },
+            "descriptive_gate": false
+          },
+          "actual_vs_reversed": {
+            "delta_mse": 0.000040156773677295365,
+            "relative_improvement_pct": -0.09584834815582789,
+            "folds_improved": 3,
+            "folds": 5,
+            "by_fold_delta": {
+              "1": 0.0011082788452973363,
+              "2": -0.00038183138050769394,
+              "3": -0.00021014617214933778,
+              "4": 0.0002974460391545024,
+              "5": -0.00026128230329777735
+            },
+            "descriptive_gate": false
+          }
+        },
+        "order_both_gates": false
+      }
+    },
+    "scope": "post-feasibility western USGS sampled assemblage turnover and modeled flow; no organism path, causal effect, or continental extrapolation"
+  }
+}

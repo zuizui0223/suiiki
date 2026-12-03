@@ -1,0 +1,11 @@
+# Western fish assemblage chronology: executed result
+
+Run [47143108165](https://github.com/zuizui0223/suiiki/actions/runs/47143108165), code 82daeba91ff50741705fc9963bd7a2a2ce9317d6, all 86 flow pairs successful; reproduced all 12 pilot feature dictionaries and hashes. 24 USGS river reaches, 14 projects, two ecoregions (WMT 44, XER 42 intervals). Mean observed Jaccard turnover 0.255376, median 0.25. All 86 length-comparable, predicted wetted width missing 13. 44 intervals at 14 reaches had different chronology features after reversal. 
+
+Frozen reach-block hindcast, reach-weighted MSE: baseline 0.04326693; inventory 0.04236611; actual order 0.04193631; reversed order 0.04189616. Inventory vs baseline improvement 2.082% (3/5 folds), actual vs inventory 1.014% (3/5), actual vs reversed -0.09585% (3/5). All descriptive gates fail. MAE actual order is worse than inventory. Length-comparable panel identical to all. Whole-ecoregion holdout not evaluable (only two groups). No support for incremental actual-order effect beyond inventory and reversed reference; no evidence of equivalence or causal null. The reversed history is a statistical reference, not a realized hydrological experiment. Full numerical receipt retained in evidence/federal_full_flow_summary_20261204.json.
+
+Finite-value cross-check run 47143333632: 7 infinite rows, 0 NaN rows in matrix; western frame 86 intervals, 86 unchanged, 0 removed, 0 newly adjacent. Exact frame equality: true. No western rerun needed for this correction.
+
+Nationwide strict finite matrix audit: 535 repeated intervals, 157 reaches, 69 projects, nine ecoregion labels, all USGS under original required metadata. This is pre-hydrology coverage, not a nationwide joined analysis. EPA excluded largely due to required reach names; do not assume no repeated EPA surveys or replace identifiers without documented mapping. 
+
+Next priority: independent nationwide daily-flow source feasibility and/or measured gauge-linked repeated fish surveys, not new post-hoc order metrics on these 86 pairs. Preserve the actual-versus-reversed result and original cohort. Trait comparisons require adequate independent reach/region replication and independently validated species trait joins. No global, causal, or direct movement claim.

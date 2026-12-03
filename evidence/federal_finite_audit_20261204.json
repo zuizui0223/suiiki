@@ -1,0 +1,37 @@
+{
+  "run_id": 47143333632,
+  "summary": {
+    "matrix_nonfinite_rows": 7,
+    "matrix_inf_rows": 7,
+    "matrix_nan_rows": 0,
+    "nonfinite_by_agency": {
+      "USGS": 7
+    },
+    "previous_western_intervals": 86,
+    "finite_western_intervals": 86,
+    "unchanged_intervals": 86,
+    "removed_intervals": 0,
+    "new_intervals_after_recomputing_adjacent_surveys": 0,
+    "finite_frame": {
+      "source_rows": 6037,
+      "species_columns": 685,
+      "eligible_fish_rows": 1930,
+      "exact_regional_comid_events": 299,
+      "exact_regional_comids": 120,
+      "same_site_reach_project_method_candidate_intervals": 86,
+      "candidate_comids": 24,
+      "candidate_sites": 24,
+      "exclusions": {
+        "lag_outside_180_1827": 17,
+        "different_season": 19,
+        "effort_ratio_over_2": 16
+      },
+      "by_agency": {
+        "USGS": 86
+      },
+      "zero_union_intervals": 0
+    },
+    "same_frame": true,
+    "scope": "technical finite-value correction; no biological result"
+  }
+}

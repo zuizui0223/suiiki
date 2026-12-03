@@ -16,6 +16,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Individual sequence and residence controls](docs/fish_cross_system_contract.md): earlier sequence beats a loose block reference, but after duration/previous-state control only 1/4 strict earlier-order gates passes; residence controls improve all four panels. Arctic direct-position file returned HTTP 401. A common cross-study benchmark is frozen for cod and independent published carp/tench positions, not yet a replicated biological finding.
 
+- [Federal repeat-survey macro panel](docs/federal_full_flow_results.md): generated fixed 6,044-row fish CPUE matrix; 535 nationwide finite repeat-interval candidates/157 reaches before flow linkage. Western 86/86 intervals, 24 reaches joined successfully. Actual order failed the predeclared predictive comparison with both flow inventory and reversed order. Finite-value cross-check confirmed identical western cohort.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
