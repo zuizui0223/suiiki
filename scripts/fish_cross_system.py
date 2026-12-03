@@ -93,6 +93,8 @@ def day_positions(path):
     sep,m=get_schema(path)
     fields=list(dict.fromkeys(m.values()))
     groups={s:{} for s in STEPS};counts=Counter();fmt=None;lo=hi=None;ids=set()
+    xmin=ymin=float("inf");xmax=ymax=float("-inf")
+    utm_like=0
     # Chunking avoids retaining millions of positions; choose closest to
     # prespecified clock time (ties earlier timestamp, then x,y).
     for df in pd.read_csv(path,sep=sep,usecols=fields,chunksize=250000,dtype="string",encoding="utf-8-sig"):
@@ -115,10 +117,12 @@ def day_positions(path):
         counts["common_period_rows"]+=len(d)
         ids.update(d.fish.unique())
         if not len(d):continue
-        # UTM values must be in plausible metre ranges; do not treat
-        # degrees or local pixel coordinates as metres.
-        if not (d.x.between(100000,900000)&d.y.between(0,10000000)).all():
-            raise ValueError("Position fields are not plausible UTM metres")
+        # Source dictionary explicitly specifies metric UTM x/y. Absolute
+        # coordinate origin may have been shifted; do not reject translated
+        # coordinates or guess a scale from outcomes. Preserve source origin.
+        xmin=min(xmin,float(d.x.min()));xmax=max(xmax,float(d.x.max()))
+        ymin=min(ymin,float(d.y.min()));ymax=max(ymax,float(d.y.max()))
+        utm_like+=int((d.x.between(100000,900000)&d.y.between(0,10000000)).sum())
         for step in STEPS:
             q=d.copy()
             if step==24:
@@ -139,12 +143,21 @@ def day_positions(path):
                 prev=groups[step].get(k)
                 groups[step][k]=(v,n) if prev is None else (min(v,prev[0]),prev[1]+n)
     if not counts["common_period_rows"]:raise ValueError("No positions in prespecified common period")
+    extent={"x_span_m":xmax-xmin,"y_span_m":ymax-ymin,"conventional_absolute_utm_range_rows":utm_like,
+            "common_period_rows":counts["common_period_rows"],
+            "unit_basis":"published dataset usage notes: UTM x and y in metres; no coordinate rescaling"}
+    print("POSITION_METRIC_EXTENT "+json.dumps(extent,allow_nan=False),flush=True)
+    # A small lake must have a finite, locally plausible metric footprint.
+    # This is a fail-closed diagnostic, not removal of distant detections.
+    if not 100<=max(extent["x_span_m"],extent["y_span_m"])<=10000:
+        raise ValueError("Metric extent inconsistent with documented small-lake positions; inspect source")
     if counts["invalid"]>counts["source_rows"]*.01:
         raise ValueError("More than 1% invalid timestamps/coordinates/IDs: inspect source")
     receipt={"schema":m,"delimiter":sep,"time_format":fmt,"source_rows":counts["source_rows"],
             "invalid_rows":counts["invalid"],"common_period_rows":counts["common_period_rows"],
             "common_period_tags":len(ids),"date_range":[str(lo),str(hi)],
             "clock_note":"source timestamps; exact timezone provenance not assumed",
+            "metric_extent":extent,
             "selected_observations":{str(k):len(v) for k,v in groups.items()}}
     print("POSITION_DAILY_RECEIPT "+json.dumps(receipt,allow_nan=False),flush=True)
     return groups,receipt
@@ -215,7 +228,7 @@ def folds_for(rows,split,step):
     folds=[]
     for k,block in enumerate(np.array_split(dates,5),1):
         if not len(block):continue
-        begin=pd.Timestamp(block[0]).value;end=(pd.Timestamp(block[-1])+pd.Timedelta(days=1)).value
+        begin=pd.Timestamp(str(block[0])).value;end=(pd.Timestamp(str(block[-1]))+pd.Timedelta(days=1)).value
         tr=np.flatnonzero((t<begin-delta)|(t>=end+delta));te=np.flatnonzero((t>=begin)&(t<end))
         if not len(te) or len({rows[i]["date"] for i in tr})<5:return None
         folds.append((k,tr,te))
@@ -266,7 +279,18 @@ def run(species,out):
         name,md5,meta,metamd5=FILES[species]
         path,src=download(name,md5,out)
         mp,mr=download(meta,metamd5,out)
-        mr["columns"]=list(pd.read_csv(mp,sep=None,engine="python",nrows=0).columns)
+        # Metadata only: decode losslessly; German text in the small original
+        # metadata CSV may use a Western European encoding. No metadata
+        # fields are used for position selection or as model covariates.
+        for enc in ("utf-8-sig","cp1252"):
+            try:
+                mp.read_bytes().decode(enc,errors="strict")
+                mr["columns"]=list(pd.read_csv(mp,sep=None,engine="python",nrows=0,encoding=enc).columns)
+                mr["encoding"]=enc
+                break
+            except UnicodeDecodeError:
+                continue
+        if "columns" not in mr:raise ValueError("Metadata encoding unresolved")
         positions,receipt=day_positions(path)
         result={"species":species,"source":"10.5061/dryad.4pr3r","file":src,"metadata_file":mr,
                 "position_receipt":receipt,"panels":{}}
@@ -290,6 +314,12 @@ def tests():
     assert all(k in encode(r,"earlier") for k in ORDER)
     assert set(encode(r,"earlier"))==set(encode(r,"reference"))
     assert fit([],"fish",24)["status"]=="NOT_EVALUABLE_SAMPLE_GATE"
+    # A NumPy string scalar from array_split must be converted to Python str.
+    toy=[{"fish":"i","date":t.strftime("%Y-%m-%d"),"time":t,"y":0} for t in pd.date_range("2015-01-01",periods=60)]
+    ff=folds_for(toy,"date",24)
+    assert len(ff)==5 and sum(len(te) for k,tr,te in ff)==60
+    for k,tr,te in ff:
+        assert not set(tr)&set(te)
     print("Common state inventory and suffix-reference tests passed",flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--species",choices=["cod","carp","tench"]);p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true")
