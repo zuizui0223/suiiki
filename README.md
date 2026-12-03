@@ -4,7 +4,15 @@ Independent macroecology project motivated by [EOG's frozen macro design](https:
 
 **Does the order of the same observed water landscapes facilitate or inhibit coherent movement opportunities, and how does it change the minimum total distance and per-window distance capacity?** This is a structural connectivity question, not an empirical animal movement or hydrological flow-rate estimate.
 
-## Latest evidence and independent test
+## Current biological primary question
+
+Does temporal hydrological history change observed fish movement or community redistribution beyond current water availability? The structural-water analysis below is model development, not evidence of biological movement.
+
+- [Fish community linkage](docs/fish_link_results_and_movement_pivot.md): 452 source-target pairs computed, 1,064 unique target-species intervals before endpoint filtering. Chronological features did not improve reservoir station-blocked hindcasts; Lake Ontario not evaluable. 
+- [Exposure contrast diagnosis](docs/direct_movement_data_contract.md): zero certified observed-order versus alternative contrasts at both 30 and 60 m in the biological panel; only one certified static gap at 60 m. No inference of biological equivalence. Crook direct tracking source returned 403; published anonymized movement and hydrology data acquisition initiated ([run 47001989804](https://github.com/zuizui0223/suiiki/actions/runs/47001989804)). No movement effect estimated yet.
+- [Grain audit receipt](evidence/grain_summary_20261202.json): original 450 selected reversal certificates reproduced at 300 m, 151 retained at 150 m and 46 at 60 m; none of the 53 initially descriptor-matched certificates retained at those budgets on finer grids. Fine-grain sensitivity limits structural claims.
+
+## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
 
