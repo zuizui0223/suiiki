@@ -60,7 +60,7 @@ def regime(d):
     if dt.date(2016,6,1)<=d<dt.date(2017,5,1):return None
     return "pre" if d<dt.date(2015,5,1) else "post"
 def year(d):return d.year+int(d.month>=7)
-def make_panel(fish,hydro):
+def make_panel(fish,hydro,state_policy="exclude_extra_individual"):
     if set(fish[0])!={"","Date","FishID","CaptureLoc","Location"}:raise ValueError("Unexpected fish schema")
     if set(hydro[0])!={"date","Lock_8_discharge","Mullaroo_discharge","Lock_8_US_Level","Lock_7_US_Level"}:raise ValueError("Unexpected hydrology schema")
     fd,ff=strict_dates([r["Date"] for r in fish],"fish")
@@ -69,13 +69,26 @@ def make_panel(fish,hydro):
     h={d:{k:num(r[k]) for k in ("Mullaroo_discharge","Lock_8_discharge","Lock_7_US_Level")} for d,r in zip(hd,hydro)}
     if min(fd)<min(hd) or max(fd)>max(hd):raise ValueError("Fish dates outside gauge range")
     states=defaultdict(set);invalid=Counter();individuals=set();codes=set()
+    canonical=set("ABCDEFGHIJKL")
+    expected=canonical|{"M"}
+    observed={str(r["Location"]).strip() for r in fish if present(r["Location"])}
+    if observed!=expected:raise ValueError("Public state-code set changed")
+    extra_fish={str(r["FishID"]).strip() for r in fish if present(r["FishID"]) and str(r["Location"]).strip()=="M"}
+    if len(extra_fish)!=1:raise ValueError("Extra-state individual count changed")
+    if state_policy not in ("exclude_extra_individual","all_released_codes","mask_extra_days"):raise ValueError("Unknown state policy")
     for d,r in zip(fd,fish):
         if not present(r["FishID"]):invalid["missing_id_rows"]+=1;continue
-        i=str(r["FishID"]).strip();individuals.add(i)
+        i=str(r["FishID"]).strip()
+        if state_policy=="exclude_extra_individual" and i in extra_fish:
+            invalid["extra_state_individual_excluded"]+=1;continue
+        individuals.add(i)
         z=str(r["Location"]).strip() if present(r["Location"]) else None
+        if state_policy=="mask_extra_days" and z=="M":
+            invalid["extra_state_day_masked"]+=1;z=None
         states[i,d].add(z)
         if z is not None:codes.add(z)
-    if not 1<len(codes)<=12:raise ValueError("Expected no more than 12 released nonmissing zones; review state definitions")
+    if not 1<len(codes)<=13:raise ValueError("Unexpected public state count")
+    if state_policy!="all_released_codes" and not codes<=canonical:raise ValueError("Noncanonical code in restricted panel")
     good={k:next(iter(v)) for k,v in states.items() if len(v)==1 and None not in v}
     panel=[];ex=Counter();next_possible=0
     for (i,d),origin in sorted(good.items()):
@@ -98,7 +111,7 @@ def make_panel(fish,hydro):
             "y":int(origin!=follow),"flow":flow,"lf":x,"lf2":x*x,"lf3":x*x*x,"sin1":math.sin(angle),"cos1":math.cos(angle),
             "sin2":math.sin(2*angle),"cos2":math.cos(2*angle),"change":change,"phase":p,
             "log_lock8":math.log(a/1000) if a is not None and a>0 else None,"lock7":b})
-    receipt={"fish_rows":len(fish),"gauge_rows":len(hydro),"fish_date_format":ff,"gauge_date_format":hf,
+    receipt={"state_policy":state_policy,"fish_rows":len(fish),"gauge_rows":len(hydro),"fish_date_format":ff,"gauge_date_format":hf,
              "fish_date_range":[min(fd).isoformat(),max(fd).isoformat()],
              "individuals":len(individuals),"released_nonmissing_states":len(codes),
              "individual_days":len(states),"single_valid_state_days":len(good),
@@ -199,15 +212,24 @@ def tests():
     assert hindcast([])["status"]=="NOT_EVALUABLE"
     print("Date, regulator, matching and model gate tests passed",flush=True)
 
-def run(out):
-    fish,hydro=acquire("fish"),acquire("hydro")
-    rows,receipt=make_panel(fish,hydro)
-    result={"scope":"exploratory consecutive recorded zone-state changes; no direct travel distance, dispersal, or causal inference",
+def evaluate_policy(fish,hydro,policy):
+    rows,receipt=make_panel(fish,hydro,policy)
+    return {"scope":"conditional recorded code transitions; not verified physical routes or dispersal",
             "receipt":receipt,"overall":basic(rows),
             "phase":{k:basic([r for r in rows if r["phase"]==k]) for k in ("rising","falling","neutral")},
             "regime":{k:basic([r for r in rows if r["regime"]==k]) for k in ("pre","post")},
             "same_individual_origin_year_month_flow_matches":matched(rows),
             "models":{"creek_flow_all_eligible":hindcast(rows),"additional_gauges_complete_case":hindcast(rows,True)}}
+
+def run(out):
+    fish,hydro=acquire("fish"),acquire("hydro")
+    policies=("exclude_extra_individual","mask_extra_days","all_released_codes")
+    result={"scope":"A-L restricted code-transition analysis plus explicit handling of undocumented M; not verified physical zone mapping, true movement paths or causal inference",
+            "code_policy_primary":"exclude_extra_individual",
+            "policies":{}}
+    for p in policies:
+        result["policies"][p]=evaluate_policy(fish,hydro,p)
+        print("FLOW_HISTORY_POLICY "+json.dumps({"policy":p,"result":result["policies"][p]},allow_nan=False),flush=True)
     out.mkdir(parents=True,exist_ok=True);write(out/"flow_history_summary.json",result)
     print("FLOW_HISTORY_SUMMARY "+json.dumps(result,allow_nan=False),flush=True)
 if __name__=="__main__":
