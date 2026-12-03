@@ -2,12 +2,41 @@ name: Continental fish assemblage and daily flow pilot
 on:
   push:
     branches: [main]
-    paths: [scripts/federal_fish_flow.py, .github/workflows/federal-fish-flow.yml]
+    paths: [scripts/federal_fish_flow.py, scripts/federal_fish_extract.R, scripts/federal_fish_package.py, .github/workflows/federal-fish-flow.yml]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  fish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5
+      - run: python scripts/federal_fish_package.py --mode download --out source
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - run: |
+          Rscript -e 'install.packages(c("magrittr","dplyr","tidyr","stringr","tidyselect","httr","data.table","lubridate","bit64"), dependencies=NA)'
+          R CMD INSTALL source/finsyncR_1.0.0.tar.gz
+          Rscript scripts/federal_fish_extract.R source
+          python scripts/federal_fish_package.py --mode receipt --out source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-fish-matrix
+          path: |
+            source/fish.csv
+            source/fish_source.json
+            source/session_info.txt
+          if-no-files-found: error
+          retention-days: 90
   pilot:
+    needs: fish
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -17,7 +46,11 @@ jobs:
           python-version: '3.11'
       - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1
       - run: python scripts/federal_fish_flow.py --self-test
-      - run: python scripts/federal_fish_flow.py --out results
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-matrix
+          path: source
+      - run: python scripts/federal_fish_flow.py --source source --out results
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -23,27 +23,16 @@ NAME=re.compile(r"^[A-Z][a-zA-Z-]+\.[a-z][a-z-]+$")
 def write(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+"\n")
 def fetch(s,u,timeout=120):
     r=s.get(u,timeout=(20,timeout));r.raise_for_status();return r
-def obtain_fish(out):
-    s=requests.Session()
-    m=fetch(s,f"https://api.figshare.com/v2/articles/{ARTICLE}/versions/1").json()
-    if m.get("version")!=1 or m.get("id")!=ARTICLE:raise ValueError("Fixed Figshare version not identified")
-    files=m.get("files",[])
-    print("FEDERAL_FIGSHARE_FILES "+json.dumps([{"id":f["id"],"name":f["name"],"size":f.get("size"),"md5":f.get("computed_md5")} for f in files]),flush=True)
-    matches=[f for f in files if f["name"].lower().endswith(".csv") and "fish" in f["name"].lower() and not any(x in f["name"].lower() for x in ("invert","metadata","meta_data","metadata","trait","taxonomy","dictionary","nlcd"))]
-    if len(matches)!=1:raise ValueError("Fish assemblage CSV not uniquely identified; review published files")
-    f=matches[0]
-    p=out/"fish.csv";url=f"https://api.figshare.com/v2/file/download/{f['id']}"
-    with s.get(url,timeout=(20,180),stream=True) as r:
-        r.raise_for_status();md=hashlib.md5();sha=hashlib.sha256();n=0
-        with p.open("wb") as fp:
-            for b in r.iter_content(1<<20):
-                if b:fp.write(b);md.update(b);sha.update(b);n+=len(b)
-    if f.get("size") is not None and n!=f["size"]:raise ValueError("Fish byte count mismatch")
-    expected=f.get("computed_md5") or f.get("supplied_md5")
-    if not expected or md.hexdigest()!=expected:raise ValueError("Published fish MD5 not verified")
+def obtain_fish(src):
+    p=src/"fish.csv"
+    receipt=json.loads((src/"fish_source.json").read_text())
+    if receipt["file_id"]!=44641630 or receipt["package_md5"]!="225741ac5ca5017ba4cefc8ae8cbb66a":
+        raise ValueError("Frozen package identity mismatch")
+    if hashlib.sha256(p.read_bytes()).hexdigest()!=receipt["csv_sha256"]:
+        raise ValueError("Derived matrix fingerprint mismatch")
     df=pd.read_csv(p,dtype={k:"string" for k in REQ if k not in ("COMID","MethodEffort")},low_memory=False)
-    print("FEDERAL_FISH_SCHEMA "+json.dumps({"file":f["name"],"rows":len(df),"columns":list(df.columns[:75]),"last_columns":list(df.columns[-15:])}),flush=True)
-    receipt={"doi":m.get("doi"),"version":1,"file_id":f["id"],"name":f["name"],"md5":md.hexdigest(),"sha256":sha.hexdigest(),"bytes":n}
+    if len(df)!=receipt["rows"]:raise ValueError("Derived matrix row count mismatch")
+    print("FEDERAL_FISH_SCHEMA "+json.dumps({"file":"fish.csv","rows":len(df),"columns":list(df.columns[:75]),"last_columns":list(df.columns[-15:])}),flush=True)
     return df,receipt
 
 def open_flow():
@@ -164,9 +153,9 @@ def probe(ds,row):
         ans[k]=features(v)
         ans[k]["window_sha256"]=hashlib.sha256(v.astype("<f8").tobytes()).hexdigest()
     return ans
-def run(out):
+def run(out,src):
     out.mkdir(parents=True,exist_ok=True)
-    df,fish=obtain_fish(out)
+    df,fish=obtain_fish(src)
     ds,ids,flow=open_flow()
     try:
         rr,frame=pairs(df,ids)
@@ -204,6 +193,6 @@ def tests():
     assert longest([False,True,True,False,True])==2
     print("Hydrograph inventory, chronology and endpoint tests passed",flush=True)
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--source",type=Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
     if a.self_test:tests()
-    else:run(a.out)
+    else:run(a.out,a.source)
