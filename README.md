@@ -18,7 +18,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Federal repeat-survey macro panel](docs/federal_full_flow_results.md): generated fixed 6,044-row fish CPUE matrix; 535 nationwide finite repeat-interval candidates/157 reaches before flow linkage. Western 86/86 intervals, 24 reaches joined successfully. Actual order failed the predeclared predictive comparison with both flow inventory and reversed order. Finite-value cross-check confirmed identical western cohort.
 
-- [Staged national extension](docs/federal_conus_stage2_results.md): 87 reaches/329 intervals joined including the original western panel; stage 2 held-ecoregion chronology comparisons pass both descriptive gates, but the no-flow baseline is still better, and held-reach/trait-order gates fail. Stage 3 underway. Stage 4 and combined analysis not yet completed.
+- [Staged national extension](docs/federal_conus_stage2_results.md): 119 reaches/430 intervals joined including the original western panel; stage 2 held-ecoregion and stage 3 held-reach conditional chronology comparisons pass both descriptive gates, but both lose to no-flow baseline. Morphology-order gates fail. Stage 4 started; combined analysis pending. See [stage 3 result and baseline audit](docs/federal_conus_stage3_results.md).
 
 ## Earlier structural evidence and independent test
 

@@ -1,0 +1,436 @@
+{
+  "source_runs": [
+    47143108165,
+    47257231535,
+    47264328939,
+    47274139792,
+    47275417637
+  ],
+  "audit": {
+    "west": {
+      "community": {
+        "all_reaches": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.00042979303289376186,
+            "improvement_pct": 1.0144737697347361,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.000040156773677295365,
+            "improvement_pct": -0.09584834815583587,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": -0.0013306167752700562,
+            "improvement_pct": 3.0753667579079824,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": false
+        },
+        "ecoregion_holdout": {
+          "status": "NOT_EVALUABLE_ECOREGION"
+        },
+        "length_comparable_reaches": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.00042979303289376186,
+            "improvement_pct": 1.0144737697347361,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.000040156773677295365,
+            "improvement_pct": -0.09584834815583587,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": -0.0013306167752700562,
+            "improvement_pct": 3.0753667579079824,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": false
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.012600396413084136,
+            "improvement_pct": 2.833487184934569,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.005144857748088372,
+            "improvement_pct": 1.1766662569153041,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.043739891917952134,
+            "improvement_pct": -11.262850382867606,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.005996619722568042,
+            "improvement_pct": 1.2218939294290854,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.011362811748956592,
+            "improvement_pct": 2.290286715373413,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.024954322836177045,
+            "improvement_pct": -5.427054274246679,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      }
+    },
+    "stage1": {
+      "community": {
+        "reach": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0009443383227154822,
+            "improvement_pct": -1.9231191059583486,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.004040271011506412,
+            "improvement_pct": -8.781559330483478,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.007404182080500692,
+            "improvement_pct": -17.36250215723645,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "ecoregion": {
+          "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+        },
+        "length_comparable": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0018314435255362208,
+            "improvement_pct": -3.3714569511567705,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.0026614327738147675,
+            "improvement_pct": -4.9753818039975695,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.0018831469279914637,
+            "improvement_pct": -3.4699390746819603,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.013144144971659721,
+            "improvement_pct": -2.377837673877714,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.006897517157051669,
+            "improvement_pct": 1.2041357890633875,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.03081875374761678,
+            "improvement_pct": -5.759410091644623,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.011895757854509692,
+            "improvement_pct": -2.2588873330431802,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0034374669780875555,
+            "improvement_pct": 0.6342734593286048,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.024661363565962047,
+            "improvement_pct": -4.799287970864907,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      }
+    },
+    "stage2": {
+      "community": {
+        "reach": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.0008297450868455652,
+            "improvement_pct": 1.585621340458765,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.00003845143332724399,
+            "improvement_pct": 0.07460786845318035,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.0013697629104746298,
+            "improvement_pct": -2.7324310103399307,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "ecoregion": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": true,
+          "actual_vs_inventory": {
+            "delta": -0.0033633515894387345,
+            "improvement_pct": 5.8122281203672905,
+            "folds_improved": 6,
+            "folds": 7
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0030049650403278783,
+            "improvement_pct": 5.225259767102264,
+            "folds_improved": 6,
+            "folds": 7
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.002410058127309621,
+            "improvement_pct": -4.626416489525909,
+            "folds_improved": 2,
+            "folds": 7
+          },
+          "baseline_better": true
+        },
+        "length_comparable": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.0008297450868455652,
+            "improvement_pct": 1.585621340458765,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.00003845143332724399,
+            "improvement_pct": 0.07460786845318035,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.0013697629104746298,
+            "improvement_pct": -2.7324310103399307,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.00646939375154576,
+            "improvement_pct": 1.4054753264476916,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.005107401599200256,
+            "improvement_pct": 1.112875546942682,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.00941220007757082,
+            "improvement_pct": -2.117872206479765,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": -0.004265909854262506,
+            "improvement_pct": 1.0885371097036578,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.004233141844509847,
+            "improvement_pct": 1.0802659849833418,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.0036141168537328627,
+            "improvement_pct": -0.941142414689522,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      }
+    },
+    "stage3": {
+      "community": {
+        "reach": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": true,
+          "actual_vs_inventory": {
+            "delta": -0.0025522006117921422,
+            "improvement_pct": 4.404435778194793,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0038038615427122835,
+            "improvement_pct": 6.425680265567079,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.002580790876842168,
+            "improvement_pct": -4.886644425172615,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "ecoregion": {
+          "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+        },
+        "length_comparable": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "order_both_gates": true,
+          "actual_vs_inventory": {
+            "delta": -0.0008538536659163792,
+            "improvement_pct": 1.8418959850944328,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0025051380844602553,
+            "improvement_pct": 5.21810199034205,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.007000684690278397,
+            "improvement_pct": -18.182281636383046,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.011587754573543774,
+            "improvement_pct": -2.32723957071741,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.006103412356437521,
+            "improvement_pct": -1.2124312332555398,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.01713169192860331,
+            "improvement_pct": -3.479402857519598,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_better": true
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.014035227654483007,
+            "improvement_pct": -3.6057653197802075,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.00141312642458008,
+            "improvement_pct": -0.351641050866891,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_no_new_block_baseline": {
+            "delta": 0.01830664935199361,
+            "improvement_pct": -4.755311701607279,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_better": true
+        }
+      }
+    }
+  },
+  "scope": "post-fit descriptive audit, no new model"
+}

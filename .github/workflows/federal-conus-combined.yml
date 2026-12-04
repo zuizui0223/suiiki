@@ -113,6 +113,7 @@ jobs:
           github-token: ${{ github.token }}
           path: west
       - run: python scripts/federal_conus_combined.py --source source --stages stages --fish fish --traits traits --pilot pilot --west west --out results
+      - run: python scripts/federal_conus_baseline_audit.py --input results/conus_combined_summary.json --out results/conus_baseline_audit.json
       - uses: actions/upload-artifact@v4
         with:
           name: national-combined-summary
