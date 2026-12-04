@@ -1,0 +1,116 @@
+name: Complete inter-survey flow exposure audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/federal_gap_exposure.py, .github/workflows/federal-gap-exposure.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - stage: 1
+            run: 47264328939
+          - stage: 2
+            run: 47274139792
+          - stage: 3
+            run: 47275417637
+          - stage: 4
+            run: 47276522432
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1 scikit-learn==1.6.1
+      - run: python scripts/federal_gap_exposure.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+          path: stage/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-summary
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+          path: stage/summary
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: conus-stage-batch-*
+          merge-multiple: true
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+          path: batches
+      - run: python scripts/federal_gap_exposure.py --mode stage --source source --stage-folder stage --batches batches --stage ${{ matrix.stage }} --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gap-stage${{ matrix.stage }}
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
+  summarize:
+    needs: rebuild
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-matrix
+          run-id: 47141239066
+          github-token: ${{ github.token }}
+          path: fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-traits-verified
+          run-id: 47256835057
+          github-token: ${{ github.token }}
+          path: traits
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-combined-summary
+          run-id: 47277525251
+          github-token: ${{ github.token }}
+          path: combined
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: gap-stage*
+          path: gaps
+      - run: |
+          mkdir -p stages
+          for n in 1 2 3 4; do mv "gaps/gap-stage$n" "stages/stage$n"; done
+      - run: python scripts/federal_gap_exposure.py --mode summary --source source --stages stages --fish fish --traits traits --combined combined --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: federal-gap-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,703 @@
+{
+  "run_id": 47277525251,
+  "summary": {
+    "scope": "post-result interpretation of frozen prediction scores; not new model fitting",
+    "coverage": {
+      "intended_intervals": 449,
+      "intended_reaches": 133,
+      "joined_intervals": 448,
+      "joined_reaches": 132,
+      "coverage_gate": true,
+      "window_status": {
+        "ok": 662,
+        "missing_comid": 2
+      }
+    },
+    "pooled_coverage": {
+      "intended_intervals": 535,
+      "intended_reaches": 157,
+      "joined_intervals": 534,
+      "joined_reaches": 156
+    },
+    "primary": {
+      "community": {
+        "reach": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0011289172827726526,
+            "improvement_pct": -3.773501465905867,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.00011479781943109571,
+            "improvement_pct": -0.3711405684869969,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.0024303725127944042,
+            "improvement_pct": -8.493198792653333,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_definition": "survey and environment controls without flow features",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        },
+        "ecoregion": {
+          "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+        },
+        "length_comparable": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0006376401414587111,
+            "improvement_pct": -2.1845657868186668,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.00041011084044171794,
+            "improvement_pct": 1.3563585813414456,
+            "folds_improved": 5,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.0015436666318049408,
+            "improvement_pct": -5.458048909708988,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_definition": "survey and environment controls without flow features",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.002305280682728561,
+            "improvement_pct": -0.5611129699384733,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0020066712731351966,
+            "improvement_pct": 0.4833574026820861,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.008210078142202759,
+            "improvement_pct": -2.027500466705677,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.006025139448737005,
+            "improvement_pct": -1.4954348442111425,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": 0.0007718750764169613,
+            "improvement_pct": -0.18911302167994337,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.009633990916517232,
+            "improvement_pct": -2.4127603574815653,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        }
+      },
+      "status": null
+    },
+    "secondary": {
+      "community": {
+        "reach": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.00011630334766836795,
+            "improvement_pct": -0.40781734663235736,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0005185890890619937,
+            "improvement_pct": 1.7788299417571931,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.0021581759504932865,
+            "improvement_pct": -8.151252666018904,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_definition": "survey and environment controls without flow features",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        },
+        "ecoregion": {
+          "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+        },
+        "length_comparable": {
+          "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0006913639367140158,
+            "improvement_pct": -2.380116979246823,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.00002102244158298794,
+            "improvement_pct": 0.07064024850989828,
+            "folds_improved": 4,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.0018772278883035474,
+            "improvement_pct": -6.737685546190177,
+            "folds_improved": 0,
+            "folds": 5
+          },
+          "baseline_definition": "survey and environment controls without flow features",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        }
+      },
+      "morphology": {
+        "reach": {
+          "status": "EXPLORATORY",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0011305291308375542,
+            "improvement_pct": -0.28023118774980743,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.001475494688453316,
+            "improvement_pct": 0.3633925051728513,
+            "folds_improved": 3,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.001161611257566697,
+            "improvement_pct": -0.28795789085471696,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        },
+        "species": {
+          "status": "EXPLORATORY",
+          "original_order_both_gates": false,
+          "actual_vs_inventory": {
+            "delta": 0.0036962362049672293,
+            "improvement_pct": -0.9573950721493096,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_reversed": {
+            "delta": -0.0010405970749488014,
+            "improvement_pct": 0.2662674068117964,
+            "folds_improved": 2,
+            "folds": 5
+          },
+          "actual_vs_baseline": {
+            "delta": 0.005957496086329117,
+            "improvement_pct": -1.5521954911428986,
+            "folds_improved": 1,
+            "folds": 5
+          },
+          "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+          "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+        }
+      },
+      "status": null
+    },
+    "stages": {
+      "1": {
+        "community": {
+          "reach": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.0009443383227154822,
+              "improvement_pct": -1.9231191059583437,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.004040271011506412,
+              "improvement_pct": -8.781559330483471,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.007404182080500692,
+              "improvement_pct": -17.362502157236452,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "ecoregion": {
+            "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+          },
+          "length_comparable": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.0018314435255362208,
+              "improvement_pct": -3.371456951156768,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.0026614327738147675,
+              "improvement_pct": -4.97538180399757,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.0018831469279914637,
+              "improvement_pct": -3.469939074681957,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "morphology": {
+          "reach": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.013144144971659721,
+              "improvement_pct": -2.377837673877707,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.006897517157051669,
+              "improvement_pct": 1.2041357890633912,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.03081875374761678,
+              "improvement_pct": -5.759410091644618,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "species": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.011895757854509692,
+              "improvement_pct": -2.2588873330431696,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.0034374669780875555,
+              "improvement_pct": 0.6342734593286058,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.024661363565962047,
+              "improvement_pct": -4.799287970864916,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "status": null
+      },
+      "2": {
+        "community": {
+          "reach": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": -0.0008297450868455652,
+              "improvement_pct": 1.5856213404587693,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.00003845143332724399,
+              "improvement_pct": 0.0746078684531761,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.0013697629104746298,
+              "improvement_pct": -2.7324310103399396,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "ecoregion": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": true,
+            "actual_vs_inventory": {
+              "delta": -0.0033633515894387345,
+              "improvement_pct": 5.812228120367293,
+              "folds_improved": 6,
+              "folds": 7
+            },
+            "actual_vs_reversed": {
+              "delta": -0.0030049650403278783,
+              "improvement_pct": 5.225259767102259,
+              "folds_improved": 6,
+              "folds": 7
+            },
+            "actual_vs_baseline": {
+              "delta": 0.002410058127309621,
+              "improvement_pct": -4.62641648952591,
+              "folds_improved": 2,
+              "folds": 7
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "length_comparable": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": -0.0008297450868455652,
+              "improvement_pct": 1.5856213404587693,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.00003845143332724399,
+              "improvement_pct": 0.0746078684531761,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.0013697629104746298,
+              "improvement_pct": -2.7324310103399396,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "morphology": {
+          "reach": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": -0.00646939375154576,
+              "improvement_pct": 1.405475326447691,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.005107401599200256,
+              "improvement_pct": 1.1128755469426828,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.00941220007757082,
+              "improvement_pct": -2.117872206479774,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "species": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": -0.004265909854262506,
+              "improvement_pct": 1.088537109703661,
+              "folds_improved": 4,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.004233141844509847,
+              "improvement_pct": 1.0802659849833451,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.0036141168537328627,
+              "improvement_pct": -0.9411424146895141,
+              "folds_improved": 3,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "status": null
+      },
+      "3": {
+        "community": {
+          "reach": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": true,
+            "actual_vs_inventory": {
+              "delta": -0.0025522006117921422,
+              "improvement_pct": 4.404435778194795,
+              "folds_improved": 4,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.0038038615427122835,
+              "improvement_pct": 6.425680265567078,
+              "folds_improved": 4,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.002580790876842168,
+              "improvement_pct": -4.886644425172624,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "ecoregion": {
+            "status": "NOT_EVALUABLE_ECOREGION_FOLD"
+          },
+          "length_comparable": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": true,
+            "actual_vs_inventory": {
+              "delta": -0.0008538536659163792,
+              "improvement_pct": 1.8418959850944345,
+              "folds_improved": 4,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.0025051380844602553,
+              "improvement_pct": 5.218101990342049,
+              "folds_improved": 4,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.007000684690278397,
+              "improvement_pct": -18.182281636383053,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "morphology": {
+          "reach": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.011587754573543774,
+              "improvement_pct": -2.327239570717405,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.006103412356437521,
+              "improvement_pct": -1.2124312332555405,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.01713169192860331,
+              "improvement_pct": -3.4794028575195934,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "species": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.014035227654483007,
+              "improvement_pct": -3.6057653197801987,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.00141312642458008,
+              "improvement_pct": -0.3516410508668876,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.01830664935199361,
+              "improvement_pct": -4.755311701607274,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "status": null
+      },
+      "4": {
+        "community": {
+          "reach": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.00331157174740615,
+              "improvement_pct": -9.130158988870214,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.0017632666127306573,
+              "improvement_pct": -4.662383449197703,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.009050324196962122,
+              "improvement_pct": -29.642153922083562,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "ecoregion": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.002644262217573936,
+              "improvement_pct": -8.554080934079177,
+              "folds_improved": 0,
+              "folds": 4
+            },
+            "actual_vs_reversed": {
+              "delta": -0.0003044696667082736,
+              "improvement_pct": 0.8991745050026196,
+              "folds_improved": 2,
+              "folds": 4
+            },
+            "actual_vs_baseline": {
+              "delta": 0.008180582583366115,
+              "improvement_pct": -32.237518532046565,
+              "folds_improved": 0,
+              "folds": 4
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "length_comparable": {
+            "status": "EXPLORATORY_REACH_BLOCKED_HINDCAST",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.0023327966258862055,
+              "improvement_pct": -7.628551177170705,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.0010168938490337648,
+              "improvement_pct": -3.1881832678760653,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.00623661341701047,
+              "improvement_pct": -23.379121619601726,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "baseline_definition": "survey and environment controls without flow features",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "morphology": {
+          "reach": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.011907400471995455,
+              "improvement_pct": -2.2452820800406776,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": -0.00611041968413617,
+              "improvement_pct": 1.1143331725473975,
+              "folds_improved": 2,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.026055358987797317,
+              "improvement_pct": -5.047709111965916,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          },
+          "species": {
+            "status": "EXPLORATORY",
+            "original_order_both_gates": false,
+            "actual_vs_inventory": {
+              "delta": 0.013701745808755494,
+              "improvement_pct": -3.4153191552221616,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "actual_vs_reversed": {
+              "delta": 0.003687021681888447,
+              "improvement_pct": -0.8966499929293248,
+              "folds_improved": 1,
+              "folds": 5
+            },
+            "actual_vs_baseline": {
+              "delta": 0.02578779103892459,
+              "improvement_pct": -6.627567427685713,
+              "folds_improved": 0,
+              "folds": 5
+            },
+            "baseline_definition": "original flow main effects and species/detection controls without added morphology block",
+            "scope": "descriptive same-fold score audit; not an added confirmatory gate or statistical test"
+          }
+        },
+        "status": null
+      }
+    }
+  }
+}
