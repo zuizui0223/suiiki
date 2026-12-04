@@ -1,0 +1,116 @@
+name: Combined national new-reach validation
+on:
+  workflow_dispatch:
+    inputs:
+      stage3_run:
+        description: "Completed stage 3 workflow run ID"
+        required: true
+        type: string
+      stage4_run:
+        description: "Completed stage 4 workflow run ID"
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1 scikit-learn==1.6.1
+      - run: python scripts/federal_conus_combined.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-fish-matrix
+          run-id: 47141239066
+          github-token: ${{ github.token }}
+          path: fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-traits-verified
+          run-id: 47256835057
+          github-token: ${{ github.token }}
+          path: traits
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stream-pilot
+          run-id: 47263554937
+          github-token: ${{ github.token }}
+          path: pilot
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: 47264328939
+          github-token: ${{ github.token }}
+          path: stages/stage1/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-summary
+          run-id: 47264328939
+          github-token: ${{ github.token }}
+          path: stages/stage1/summary
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: 47274139792
+          github-token: ${{ github.token }}
+          path: stages/stage2/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-summary
+          run-id: 47274139792
+          github-token: ${{ github.token }}
+          path: stages/stage2/summary
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: ${{ inputs.stage3_run }}
+          github-token: ${{ github.token }}
+          path: stages/stage3/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-summary
+          run-id: ${{ inputs.stage3_run }}
+          github-token: ${{ github.token }}
+          path: stages/stage3/summary
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: ${{ inputs.stage4_run }}
+          github-token: ${{ github.token }}
+          path: stages/stage4/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-summary
+          run-id: ${{ inputs.stage4_run }}
+          github-token: ${{ github.token }}
+          path: stages/stage4/summary
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: federal-full-wave-*
+          merge-multiple: true
+          run-id: 47143108165
+          github-token: ${{ github.token }}
+          path: west
+      - run: python scripts/federal_conus_combined.py --source source --stages stages --fish fish --traits traits --pilot pilot --west west --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-combined-summary
+          path: results/
+          if-no-files-found: error
+          retention-days: 90

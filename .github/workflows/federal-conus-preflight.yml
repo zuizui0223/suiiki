@@ -1,0 +1,45 @@
+name: Frozen remaining stage workload audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/federal_conus_preflight.py, .github/workflows/federal-conus-preflight.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: 47264328939
+          github-token: ${{ github.token }}
+          path: stage1
+      - uses: actions/download-artifact@v4
+        with:
+          name: conus-stage-plan
+          run-id: 47274139792
+          github-token: ${{ github.token }}
+          path: stage2
+      - run: python scripts/federal_conus_preflight.py --source source --stage1 stage1 --stage2 stage2 --out results
+      - run: python scripts/federal_conus_combined.py --self-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remaining-stage-workload
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
