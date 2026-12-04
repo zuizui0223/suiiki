@@ -1,0 +1,136 @@
+{
+  "run_id": 47256835057,
+  "traits": {
+    "doi": "10.14278/rodare.1316",
+    "source_files": {
+      "FISHMORPH_Database.csv": {
+        "md5": "3ccac8902244dccf51b3050301df1dd0",
+        "sha256": "681811eca22f7774461831df4e257641491e25cb37a9d72a6af1d6c8888ee74e",
+        "bytes": 2329735,
+        "encoding": "cp1252"
+      },
+      "FISHMORPH_Readme.csv": {
+        "md5": "5de12601b765ceac938bbb5f240a4e99",
+        "sha256": "c2ef95d7fc0e127cc1b9f55982df1274d3b29b8726a5d8521e1fa15c977dfdcb",
+        "bytes": 3409,
+        "encoding": "utf-8-sig"
+      }
+    },
+    "database_rows": 8342,
+    "trait_columns": [
+      "MBl",
+      "BEl",
+      "VEp",
+      "REs",
+      "OGp",
+      "RMl",
+      "BLs",
+      "PFv",
+      "PFs",
+      "CPt"
+    ],
+    "duplicate_observed_names": [],
+    "unmatched_observed_names": [
+      "Etheostoma autumnale",
+      "Etheostoma chlorosoma",
+      "Etheostoma mihileze",
+      "Fundulus majalis",
+      "Ichthyomyzon castaneus",
+      "Ichthyomyzon fossor",
+      "Ichthyomyzon unicuspis",
+      "Lampetra appendix",
+      "Lampetra richardsoni",
+      "Lampetra tridentata",
+      "Luxilus cardinalis",
+      "Luxilus pilsbryi",
+      "Moxostoma duquesnei",
+      "Petromyzon marinus",
+      "Pteronotropis stonei"
+    ],
+    "exact_name_observed_species": 274,
+    "observed_species": 289,
+    "trait_numeric_coverage": {
+      "MBl": 271,
+      "BEl": 274,
+      "VEp": 274,
+      "REs": 274,
+      "OGp": 274,
+      "RMl": 261,
+      "BLs": 274,
+      "PFv": 274,
+      "PFs": 271,
+      "CPt": 272
+    },
+    "national": {
+      "intervals": 535,
+      "reaches": 157,
+      "exact_name": {
+        "species_covered": 274,
+        "species_total": 289,
+        "events": 790,
+        "median_event_coverage": 1,
+        "events_coverage_ge80pct": 789,
+        "all_species_covered_events": 704
+      },
+      "all_ten_numeric_traits": {
+        "species_covered": 253,
+        "species_total": 289,
+        "events": 790,
+        "median_event_coverage": 0.8888888888888888,
+        "events_coverage_ge80pct": 612,
+        "all_species_covered_events": 177
+      },
+      "intervals_both_endpoints_ge80pct_all_ten": 372
+    },
+    "previous_west": {
+      "intervals": 86,
+      "reaches": 24,
+      "exact_name": {
+        "species_covered": 53,
+        "species_total": 55,
+        "events": 125,
+        "median_event_coverage": 1,
+        "events_coverage_ge80pct": 124,
+        "all_species_covered_events": 109
+      },
+      "all_ten_numeric_traits": {
+        "species_covered": 48,
+        "species_total": 55,
+        "events": 125,
+        "median_event_coverage": 0.875,
+        "events_coverage_ge80pct": 93,
+        "all_species_covered_events": 60
+      },
+      "intervals_both_endpoints_ge80pct_all_ten": 57
+    },
+    "unopened_reaches": {
+      "intervals": 449,
+      "reaches": 133,
+      "exact_name": {
+        "species_covered": 260,
+        "species_total": 273,
+        "events": 665,
+        "median_event_coverage": 1,
+        "events_coverage_ge80pct": 665,
+        "all_species_covered_events": 595
+      },
+      "all_ten_numeric_traits": {
+        "species_covered": 240,
+        "species_total": 273,
+        "events": 665,
+        "median_event_coverage": 0.8888888888888888,
+        "events_coverage_ge80pct": 519,
+        "all_species_covered_events": 117
+      },
+      "intervals_both_endpoints_ge80pct_all_ten": 315
+    },
+    "scope": "exact-name linkage and numeric field audit only; no synonym guessing, trait functional interpretation, imputation, or trait-effect fit"
+  },
+  "nwm21": {
+    "source": "https://cida.usgs.gov/thredds/dodsC/demo/morethredds/nwm/nwm_v21_retro_full.ncml",
+    "version": "2.1",
+    "status": "SOURCE_UNAVAILABLE_OR_UNSUPPORTED",
+    "stage": "OPeNDAP DDS",
+    "reason": "403 Client Error: Forbidden for url: https://waterdata.usgs.gov/blog/gdp-moving/"
+  }
+}
