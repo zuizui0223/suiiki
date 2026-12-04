@@ -1,5 +1,9 @@
 name: Combined national new-reach validation
 on:
+  workflow_run:
+    workflows: ["Independent reach cohort NWM v3 stage 4"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       stage3_run:
@@ -15,6 +19,7 @@ permissions:
   actions: read
 jobs:
   analysis:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -79,25 +84,25 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: conus-stage-plan
-          run-id: ${{ inputs.stage3_run }}
+          run-id: ${{ github.event_name == 'workflow_dispatch' && inputs.stage3_run || '47275417637' }}
           github-token: ${{ github.token }}
           path: stages/stage3/plan
       - uses: actions/download-artifact@v4
         with:
           name: conus-stage-summary
-          run-id: ${{ inputs.stage3_run }}
+          run-id: ${{ github.event_name == 'workflow_dispatch' && inputs.stage3_run || '47275417637' }}
           github-token: ${{ github.token }}
           path: stages/stage3/summary
       - uses: actions/download-artifact@v4
         with:
           name: conus-stage-plan
-          run-id: ${{ inputs.stage4_run }}
+          run-id: ${{ github.event_name == 'workflow_dispatch' && inputs.stage4_run || github.event.workflow_run.id }}
           github-token: ${{ github.token }}
           path: stages/stage4/plan
       - uses: actions/download-artifact@v4
         with:
           name: conus-stage-summary
-          run-id: ${{ inputs.stage4_run }}
+          run-id: ${{ github.event_name == 'workflow_dispatch' && inputs.stage4_run || github.event.workflow_run.id }}
           github-token: ${{ github.token }}
           path: stages/stage4/summary
       - uses: actions/download-artifact@v4

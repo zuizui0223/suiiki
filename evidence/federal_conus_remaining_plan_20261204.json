@@ -1,0 +1,228 @@
+{
+  "run_id": 47274604123,
+  "summary": {
+    "source": {
+      "root": "s3://noaa-nwm-retrospective-3-0-pds/CONUS/zarr/chrtout.zarr",
+      "metadata_sha256": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6",
+      "shape": {
+        "feature_id": 2776734,
+        "time": 385704
+      },
+      "dims": [
+        "time",
+        "feature_id"
+      ],
+      "units": "m3 s-1",
+      "chunk_shape": [
+        672,
+        30000
+      ],
+      "raw_dtype": "int32",
+      "estimated_uncompressed_chunk_bytes": 161280000,
+      "time_range": [
+        "1979-02-01 01:00:00",
+        "2023-02-01 00:00:00"
+      ]
+    },
+    "stages": [
+      {
+        "stage": 1,
+        "reaches": 32,
+        "intervals": 95,
+        "ecoregions": {
+          "UMW": 9,
+          "NPL": 1,
+          "NAP": 6,
+          "SPL": 29,
+          "XER": 8,
+          "WMT": 8,
+          "CPL": 9,
+          "SAP": 15,
+          "TPL": 10
+        },
+        "windows": {
+          "unique_event_windows": 149,
+          "supported_windows": 147,
+          "unsupported_windows": {
+            "missing_comid": 2
+          },
+          "separate_window_chunk_reads": 2542,
+          "shared_unique_chunks": 1784,
+          "deduplication_reduction_pct": 29.81904012588513,
+          "decoded_bytes_separate": 409973760000,
+          "decoded_bytes_shared_upper": 287723520000,
+          "feature_chunk_groups": 24,
+          "time_chunk_groups": 360,
+          "windows_per_chunk_quantiles": [
+            1,
+            1,
+            1,
+            2,
+            6
+          ]
+        },
+        "batches": 45,
+        "new_unique_chunks_vs_prior_stages": 1784,
+        "duplicate_chunks_vs_prior_stages": 0,
+        "stage_chunk_cap_pass": true,
+        "archived_plan_exactly_reproduced": true
+      },
+      {
+        "stage": 2,
+        "reaches": 32,
+        "intervals": 149,
+        "ecoregions": {
+          "SPL": 49,
+          "WMT": 33,
+          "NAP": 26,
+          "TPL": 8,
+          "SAP": 20,
+          "CPL": 8,
+          "XER": 5
+        },
+        "windows": {
+          "unique_event_windows": 208,
+          "supported_windows": 208,
+          "unsupported_windows": {},
+          "separate_window_chunk_reads": 3592,
+          "shared_unique_chunks": 2155,
+          "deduplication_reduction_pct": 40.005567928730514,
+          "decoded_bytes_separate": 579317760000,
+          "decoded_bytes_shared_upper": 347558400000,
+          "feature_chunk_groups": 22,
+          "time_chunk_groups": 360,
+          "windows_per_chunk_quantiles": [
+            1,
+            1,
+            1,
+            1,
+            12
+          ]
+        },
+        "batches": 54,
+        "new_unique_chunks_vs_prior_stages": 1813,
+        "duplicate_chunks_vs_prior_stages": 342,
+        "stage_chunk_cap_pass": true,
+        "archived_plan_exactly_reproduced": true
+      },
+      {
+        "stage": 3,
+        "reaches": 32,
+        "intervals": 101,
+        "ecoregions": {
+          "TPL": 17,
+          "SPL": 47,
+          "NAP": 8,
+          "SAP": 19,
+          "CPL": 1,
+          "WMT": 9
+        },
+        "windows": {
+          "unique_event_windows": 153,
+          "supported_windows": 153,
+          "unsupported_windows": {},
+          "separate_window_chunk_reads": 2644,
+          "shared_unique_chunks": 2010,
+          "deduplication_reduction_pct": 23.978819969742815,
+          "decoded_bytes_separate": 426424320000,
+          "decoded_bytes_shared_upper": 324172800000,
+          "feature_chunk_groups": 22,
+          "time_chunk_groups": 360,
+          "windows_per_chunk_quantiles": [
+            1,
+            1,
+            1,
+            1,
+            6
+          ]
+        },
+        "batches": 51,
+        "new_unique_chunks_vs_prior_stages": 1427,
+        "duplicate_chunks_vs_prior_stages": 583,
+        "stage_chunk_cap_pass": true,
+        "archived_plan_exactly_reproduced": null
+      },
+      {
+        "stage": 4,
+        "reaches": 37,
+        "intervals": 104,
+        "ecoregions": {
+          "SPL": 29,
+          "SAP": 36,
+          "TPL": 31,
+          "NAP": 8
+        },
+        "windows": {
+          "unique_event_windows": 154,
+          "supported_windows": 154,
+          "unsupported_windows": {},
+          "separate_window_chunk_reads": 2661,
+          "shared_unique_chunks": 1688,
+          "deduplication_reduction_pct": 36.565201052236,
+          "decoded_bytes_separate": 429166080000,
+          "decoded_bytes_shared_upper": 272240640000,
+          "feature_chunk_groups": 23,
+          "time_chunk_groups": 354,
+          "windows_per_chunk_quantiles": [
+            1,
+            1,
+            1,
+            2,
+            8
+          ]
+        },
+        "batches": 43,
+        "new_unique_chunks_vs_prior_stages": 1094,
+        "duplicate_chunks_vs_prior_stages": 594,
+        "stage_chunk_cap_pass": true,
+        "archived_plan_exactly_reproduced": null
+      }
+    ],
+    "all_new_intervals": 449,
+    "all_new_reaches": 133,
+    "sum_stage_chunks": 7637,
+    "union_unique_chunks": 6118,
+    "repeated_across_stages": 1519,
+    "decoded_estimate_sum_stages": 1231695360000,
+    "decoded_estimate_union": 986711040000,
+    "scope": "metadata and coordinate-only plan; no additional hourly flow downloaded; no biological model fit"
+  },
+  "stage3_plan_run": 47275417637,
+  "stage3_plan": {
+    "stage": 3,
+    "selected_intervals": 101,
+    "selected_reaches": 32,
+    "ecoregions": {
+      "TPL": 17,
+      "SPL": 47,
+      "NAP": 8,
+      "SAP": 19,
+      "CPL": 1,
+      "WMT": 9
+    },
+    "windows": {
+      "unique_event_windows": 153,
+      "supported_windows": 153,
+      "unsupported_windows": {},
+      "separate_window_chunk_reads": 2644,
+      "shared_unique_chunks": 2010,
+      "deduplication_reduction_pct": 23.978819969742815,
+      "decoded_bytes_separate": 426424320000,
+      "decoded_bytes_shared_upper": 324172800000,
+      "feature_chunk_groups": 22,
+      "time_chunk_groups": 360,
+      "windows_per_chunk_quantiles": [
+        1,
+        1,
+        1,
+        1,
+        6
+      ]
+    },
+    "batches": 51,
+    "max_chunks_per_batch": 40,
+    "plan_sha256": "cb1133fce5320f2d16c5189d866430bc3d46b17dfbd7f11ccd43e6b5e46f122e",
+    "decoded_limit_per_batch": 8589934592,
+    "compressed_limit_per_batch": 1073741824
+  }
+}
