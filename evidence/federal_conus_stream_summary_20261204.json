@@ -1,0 +1,138 @@
+{
+  "run_id": 47263554937,
+  "summary": {
+    "source": {
+      "root": "s3://noaa-nwm-retrospective-3-0-pds/CONUS/zarr/chrtout.zarr",
+      "metadata_sha256": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6",
+      "shape": {
+        "feature_id": 2776734,
+        "time": 385704
+      },
+      "dims": [
+        "time",
+        "feature_id"
+      ],
+      "units": "m3 s-1",
+      "chunk_shape": [
+        672,
+        30000
+      ],
+      "raw_dtype": "int32",
+      "estimated_uncompressed_chunk_bytes": 161280000,
+      "time_range": [
+        "1979-02-01 01:00:00",
+        "2023-02-01 00:00:00"
+      ]
+    },
+    "scope": "data access feasibility; no new biological fit",
+    "national_plan": {
+      "unique_event_windows": 789,
+      "supported_windows": 787,
+      "unsupported_windows": {
+        "missing_comid": 2
+      },
+      "separate_window_chunk_reads": 13604,
+      "shared_unique_chunks": 7164,
+      "deduplication_reduction_pct": 47.339017935901204,
+      "decoded_bytes_separate": 2194053120000,
+      "decoded_bytes_shared_upper": 1155409920000,
+      "feature_chunk_groups": 60,
+      "time_chunk_groups": 361,
+      "windows_per_chunk_quantiles": [
+        1,
+        1,
+        1,
+        2,
+        24
+      ]
+    },
+    "pilot_plan": {
+      "windows": 2,
+      "chunks": 34,
+      "estimated_decoded_bytes": 5483520000,
+      "max_decoded_chunk_bytes": 161280000,
+      "chosen": [
+        {
+          "case_id": "78c1c8204dc2b5fd442e358342abc9fa007e6c8f9cde2b8380ad817fd7b5ba98",
+          "previous_western": true,
+          "date_label": "date0"
+        },
+        {
+          "case_id": "3e415b78466018dbfea6bb759b7fa323cdc53d2da32f7c7ab0b1e687acfaf4cd",
+          "previous_western": false,
+          "date_label": "date0"
+        }
+      ],
+      "compressed_bytes_from_head": 248391521,
+      "max_compressed_chunk_bytes": 20378382,
+      "zarr_compressor": {
+        "id": "zstd",
+        "level": 9
+      },
+      "chunk_key_separator": "."
+    },
+    "seconds": 13.555168835999993,
+    "windows": [
+      {
+        "case_id": "78c1c8204dc2b5fd442e358342abc9fa007e6c8f9cde2b8380ad817fd7b5ba98",
+        "previous_western": true,
+        "date_label": "date0",
+        "flow": {
+          "reference_q20_m3s": 0.3226666594545046,
+          "prior_day_flow": 0.19541666229876378,
+          "mean_flow": 0.3222083261314159,
+          "flow_quantiles": [
+            0.20999999530613422,
+            0.23999999463558197,
+            0.303333326553305,
+            0.3918749912409112,
+            0.46399998962879185
+          ],
+          "low_days": 51,
+          "max_low_run": 51,
+          "days_since_low": 0,
+          "last30_low_days": 30,
+          "reversed_max_low_run": 50,
+          "reversed_days_since_low": 0,
+          "reversed_last30_low_days": 1
+        },
+        "daily_sha256": "697e8bdec22aa2bacc2ee48759b6a88c98c68b54ee9ce39cd922ac05c6148608",
+        "parity": {
+          "allclose_rtol1e-5_atol1e-5": true,
+          "max_abs_m3s": 0,
+          "mean_abs_m3s": 0,
+          "low_day_count_equal": true,
+          "order_metrics_equal": true,
+          "national_daily_sha256": "697e8bdec22aa2bacc2ee48759b6a88c98c68b54ee9ce39cd922ac05c6148608",
+          "regional_daily_sha256": "697e8bdec22aa2bacc2ee48759b6a88c98c68b54ee9ce39cd922ac05c6148608"
+        }
+      },
+      {
+        "case_id": "3e415b78466018dbfea6bb759b7fa323cdc53d2da32f7c7ab0b1e687acfaf4cd",
+        "previous_western": false,
+        "date_label": "date0",
+        "flow": {
+          "reference_q20_m3s": 1.2862499712500721,
+          "prior_day_flow": 0.4433333234240611,
+          "mean_flow": 4.041865650398001,
+          "flow_quantiles": [
+            0.612958319632647,
+            0.898437479918357,
+            2.1610416183636216,
+            5.097395719397658,
+            11.792958069740175
+          ],
+          "low_days": 32,
+          "max_low_run": 32,
+          "days_since_low": 0,
+          "last30_low_days": 30,
+          "reversed_max_low_run": 31,
+          "reversed_days_since_low": 0,
+          "reversed_last30_low_days": 1
+        },
+        "daily_sha256": "e0012038a8ab649f11de0869c73542f4c3fdd8b8275e7163f63e370bd18918f3"
+      }
+    ],
+    "status": "PILOT_COMPLETE"
+  }
+}
