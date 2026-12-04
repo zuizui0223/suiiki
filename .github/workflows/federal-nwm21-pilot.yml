@@ -1,0 +1,58 @@
+name: Reach-oriented national flow and morphology recovery
+on:
+  push:
+    branches: [main]
+    paths: [scripts/federal_trait_recovery.py, scripts/federal_nwm21_pilot.py, .github/workflows/federal-nwm21-pilot.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  traits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - run: python scripts/federal_trait_recovery.py --source source --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-traits-verified
+          path: |
+            results/national_trait_receipt.json
+            results/national_trait_values.json
+            results/fishmorph_codebook.json
+          if-no-files-found: error
+          retention-days: 90
+  nwm21:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5 xarray==2025.6.1 'zarr<3' gcsfs==2025.5.1 s3fs==2025.5.1 netCDF4==1.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: federal-national-frame
+          run-id: 47195068880
+          github-token: ${{ github.token }}
+          path: source
+      - run: timeout 840s python -u scripts/federal_nwm21_pilot.py --source source --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nwm21-pilot
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

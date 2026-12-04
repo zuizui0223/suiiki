@@ -1,0 +1,148 @@
+{
+  "run_id": 47205984557,
+  "summary": {
+    "source": "USGS historical daily mean discharge, 00060/00003; approved-only, exact fish station ID",
+    "intended_intervals": 535,
+    "exact_gauge_joined_intervals": 11,
+    "exact_gauge_joined_reaches": 3,
+    "unopened_joined_intervals": 2,
+    "unopened_joined_reaches": 1,
+    "previous_west_joined_intervals": 9,
+    "previous_west_joined_reaches": 2,
+    "case_status": {
+      "unverified_fish_coordinates_or_datum": 369,
+      "window_incomplete": 153,
+      "request_error": 2,
+      "ok": 11
+    },
+    "window_status": {
+      "incomplete_approved_days": 249,
+      "ok": 49,
+      "no_coordinate_verified_series": 30
+    },
+    "site_requests": 54,
+    "request_errors": {
+      "None": 2
+    },
+    "models": {
+      "unopened_reach_primary": {
+        "intervals": 2,
+        "reaches": 1,
+        "projects": 1,
+        "ecoregions": {
+          "SPL": 2
+        },
+        "order_different_intervals": 1,
+        "order_different_reaches": 1,
+        "turnover_mean": 0.43333333333333335,
+        "turnover_median": 0.43333333333333335,
+        "sampled_length_comparable": 2,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 0,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "NOT_EVALUABLE_SAMPLE_OR_CONTRAST"
+      },
+      "unopened_ecoregion": {
+        "intervals": 2,
+        "reaches": 1,
+        "projects": 1,
+        "ecoregions": {
+          "SPL": 2
+        },
+        "order_different_intervals": 1,
+        "order_different_reaches": 1,
+        "turnover_mean": 0.43333333333333335,
+        "turnover_median": 0.43333333333333335,
+        "sampled_length_comparable": 2,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 0,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "NOT_EVALUABLE_SAMPLE_OR_CONTRAST"
+      },
+      "all_gauge_reaches": {
+        "intervals": 11,
+        "reaches": 3,
+        "projects": 4,
+        "ecoregions": {
+          "XER": 9,
+          "SPL": 2
+        },
+        "order_different_intervals": 10,
+        "order_different_reaches": 3,
+        "turnover_mean": 0.32175072402345123,
+        "turnover_median": 0.3076923076923077,
+        "sampled_length_comparable": 11,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 0,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "NOT_EVALUABLE_SAMPLE_OR_CONTRAST"
+      },
+      "unopened_length_comparable": {
+        "intervals": 2,
+        "reaches": 1,
+        "projects": 1,
+        "ecoregions": {
+          "SPL": 2
+        },
+        "order_different_intervals": 1,
+        "order_different_reaches": 1,
+        "turnover_mean": 0.43333333333333335,
+        "turnover_median": 0.43333333333333335,
+        "sampled_length_comparable": 2,
+        "numeric_covariate_missingness": {
+          "log_richness0": 0,
+          "log_lag": 0,
+          "log_effort0": 0,
+          "log_effort_ratio": 0,
+          "sin_season": 0,
+          "cos_season": 0,
+          "year1": 0,
+          "stream_order": 0,
+          "log_width": 0,
+          "log_length0": 0,
+          "log_length_ratio": 0,
+          "lat": 0,
+          "lon": 0
+        },
+        "status": "NOT_EVALUABLE_SAMPLE_OR_CONTRAST"
+      }
+    },
+    "scope": "separate measured-gauge subset; previous western reaches excluded in primary; no merging modeled flow, no true extinction/colonization or causal effect"
+  }
+}
