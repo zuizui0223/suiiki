@@ -18,7 +18,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Federal repeat-survey macro panel](docs/federal_full_flow_results.md): generated fixed 6,044-row fish CPUE matrix; 535 nationwide finite repeat-interval candidates/157 reaches before flow linkage. Western 86/86 intervals, 24 reaches joined successfully. Actual order failed the predeclared predictive comparison with both flow inventory and reversed order. Finite-value cross-check confirmed identical western cohort.
 
-- [Completed national fish-flow validation](docs/federal_conus_final_and_gap_contract.md): 534/535 intervals, 156/157 reaches linked; primary 448 intervals/132 new reaches. Actual order loses to inventory, reversal and no-flow baseline; no robust morphology interaction. Conditional stage-level signals retained. New post-result exposure-window diagnostic uses existing hourly artifacts, no new hydrology acquisition.
+- [Completed national fish-flow validation](docs/federal_conus_final_and_gap_contract.md): 534/535 intervals, 156/157 reaches linked; primary 448 intervals/132 new reaches. No robust chronology or morphology interaction. [Full between-survey exposure diagnostic and next global river-network frame](docs/federal_gap_results_and_rivfishtime_contract.md): 378 complete roughly annual gaps/118 reaches, joint gates still fail; federal branch frozen. RivFishTIME biological candidate frame launched; actual river-path and dynamic water-state linkage not yet verified.
 
 ## Earlier structural evidence and independent test
 

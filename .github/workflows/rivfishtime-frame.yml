@@ -1,0 +1,28 @@
+name: Global RivFishTIME connectivity candidate frame
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rivfishtime_frame.py, .github/workflows/rivfishtime-frame.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5
+      - run: python scripts/rivfishtime_frame.py --self-test
+      - run: python -u scripts/rivfishtime_frame.py --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rivfishtime-connectivity-frame
+          path: |
+            results/rivfishtime_frame_receipt.json
+            results/candidate_edges.csv.gz
+          if-no-files-found: error
+          retention-days: 90
