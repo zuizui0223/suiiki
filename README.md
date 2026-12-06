@@ -22,6 +22,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Completed seasonal survey frame and fixed-path contrast audit](docs/rivfishtime_seasonal_results_and_order_contract.md): 54,076 risk rows, 9,671 later detections, 3,071 sites, 427 species, 13 countries. Annual pooled-opportunity exact-stratum support insufficient; no annual fit. Seasonal audit freezes 24 interior orders for six full intervening months, with three-month identity control. No biological effect established. Independent managed-recession fish/refuge data source identified.
 
+- [Seasonal order branch closed; local refuge mechanism](docs/rio_grande_refuge_contract.md): 13,610 evaluated triplets, zero certified order contrasts across all 24 six-month orders; both support gates failed. No chronology fit. Published managed-recession fish and tag data source v3 acquisition started; same-experiment table-based catch allocation diagnostic is descriptive only, not new biological effect or replication.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.

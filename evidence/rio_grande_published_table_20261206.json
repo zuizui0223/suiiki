@@ -1,0 +1,140 @@
+{
+  "source": "Archdeacon et al. 2022, doi:10.1111/eff.12635, Table 1 and section 3.2",
+  "same_experiment_as": "10.1111/fwb.14246",
+  "site_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "refuge_sites": [
+    2,
+    3,
+    4
+  ],
+  "catches": [
+    [
+      495,
+      708,
+      1158,
+      1210,
+      0
+    ],
+    [
+      242,
+      611,
+      1511,
+      1058,
+      577
+    ],
+    [
+      613,
+      607,
+      1425,
+      696,
+      1601
+    ],
+    [
+      344,
+      318,
+      1251,
+      115,
+      208
+    ],
+    [
+      331,
+      381,
+      976,
+      57,
+      0
+    ],
+    [
+      473,
+      148,
+      841,
+      342,
+      1981
+    ],
+    [
+      313,
+      368,
+      846,
+      542,
+      499
+    ],
+    [
+      120,
+      224,
+      683,
+      1069,
+      320
+    ],
+    [
+      137,
+      372,
+      546,
+      560,
+      501
+    ],
+    [
+      311,
+      344,
+      1140,
+      1104,
+      0
+    ]
+  ],
+  "summary": [
+    {
+      "survey": 1,
+      "total_catches": 3379,
+      "refuge_catches": 1199,
+      "refuge_share": 0.3548387096774194,
+      "positive_sites": 10,
+      "catch_effective_sites": 8.402472544657478
+    },
+    {
+      "survey": 2,
+      "total_catches": 4081,
+      "refuge_catches": 1536,
+      "refuge_share": 0.3763783386424896,
+      "positive_sites": 10,
+      "catch_effective_sites": 8.5253106791097
+    },
+    {
+      "survey": 3,
+      "total_catches": 10377,
+      "refuge_catches": 4187,
+      "refuge_share": 0.40348848414763416,
+      "positive_sites": 10,
+      "catch_effective_sites": 9.235578763357468
+    },
+    {
+      "survey": 4,
+      "total_catches": 6753,
+      "refuge_catches": 1869,
+      "refuge_share": 0.27676588183029766,
+      "positive_sites": 10,
+      "catch_effective_sites": 7.390777113245975
+    },
+    {
+      "survey": 5,
+      "total_catches": 5687,
+      "refuge_catches": 2386,
+      "refuge_share": 0.41955336732899595,
+      "positive_sites": 7,
+      "catch_effective_sites": 4.3318093900248815
+    }
+  ],
+  "repeat_survey_recapture_events": 72,
+  "same_marking_site_events": 70,
+  "other_site_events": 2,
+  "rescue_recapture_events": 48,
+  "warning": "Published-table transcription, not raw data; 2024 table totals differ for surveys 1 and 4. Raw catches are not abundance, density, survival or population movement. Recaptures are events conditional on detection, not necessarily unique fish. Same study, no independent replication."
+}

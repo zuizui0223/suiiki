@@ -1,0 +1,26 @@
+name: Rio Grande managed recession data acquisition
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rio_grande_refuge_acquire.py, .github/workflows/rio-grande-refuge.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 requests==2.32.5 openpyxl==3.1.5 xlrd==2.0.1
+      - run: python -u scripts/rio_grande_refuge_acquire.py --out results --work raw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rio-grande-refuge-receipt
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,120 @@
+{
+  "run_id": 47626652194,
+  "job_id": 146009535816,
+  "code_commit": "5d32d732dfea62f33f84a59fc36ba121ae134926",
+  "source": {
+    "reusable_triplets": 13610,
+    "needed_reaches": 12305,
+    "seasonal_edges_sha256": "b4fdae7ae5d9790b0dd10f54ed7f13df6d009f027cdf3836e63f7f63cdc9a0a4",
+    "native_paths_sha256": "d0b0c9dd0fce0c4c40615f24fe76b2cdfcf25077464f16f2bcee4e013fae9be8",
+    "fst_sha256": "53957e7a422fe8940ef454c4e38afd0971cb03f2e1956dcae771c883d965e54c",
+    "valid_id_sha256": "9e079164f11ce04fac80af4ca42916bc76c2e36e78e29503b1e8e73ce97dbc21"
+  },
+  "monthly_states": {
+    "rows": 1533471,
+    "months": 468,
+    "requested_reaches": 12305,
+    "class_counts": {
+      "0": 690269534,
+      "1": 413786,
+      "2": 549107,
+      "3": 1742476,
+      "4": 24689525
+    },
+    "published_class_totals_match": true,
+    "subset_bytes": 5758740,
+    "scope": "native ID selected subset in chronological month-major order; raw subset not published as artifact"
+  },
+  "contrast": {
+    "triplets_by_lag": {
+      "2": {
+        "triplets_unresolved_endpoint": 7674,
+        "triplets_evaluated": 3359,
+        "actual_supported": 3349,
+        "reverse_supported": 3349,
+        "any_order_contrast": 0,
+        "actual_only_vs_reverse": 0,
+        "reverse_only_vs_actual": 0,
+        "pooled": 3357,
+        "simultaneous": 3357,
+        "variable": 18,
+        "triplets_not_in_annual_pair_frame": 2659,
+        "triplets_different_trace_terminals": 117,
+        "triplets_unresolved_path": 35,
+        "triplets_outside_monthly_period": 65,
+        "triplets_missing_path_prediction": 1
+      },
+      "3": {
+        "triplets_unresolved_endpoint": 21821,
+        "triplets_not_in_annual_pair_frame": 6013,
+        "triplets_evaluated": 10251,
+        "actual_supported": 10236,
+        "reverse_supported": 10236,
+        "any_order_contrast": 0,
+        "actual_only_vs_reverse": 0,
+        "reverse_only_vs_actual": 0,
+        "pooled": 10251,
+        "simultaneous": 10251,
+        "variable": 34,
+        "triplets_different_trace_terminals": 1108,
+        "triplets_unresolved_path": 228,
+        "triplets_outside_monthly_period": 131,
+        "triplets_missing_path_prediction": 25
+      }
+    },
+    "risk_support": {
+      "lag_3/all": {
+        "rows": 22496,
+        "detected": 3590,
+        "sites": 2520,
+        "basins": 179,
+        "species": 83,
+        "sources": 8
+      },
+      "lag_3/all_donors_resolved": {
+        "rows": 4205,
+        "detected": 524,
+        "sites": 958,
+        "basins": 130,
+        "species": 73,
+        "sources": 8
+      },
+      "lag_2/all": {
+        "rows": 11490,
+        "detected": 1769,
+        "sites": 886,
+        "basins": 94,
+        "species": 78,
+        "sources": 8
+      },
+      "lag_2/all_donors_resolved": {
+        "rows": 2333,
+        "detected": 390,
+        "sites": 308,
+        "basins": 55,
+        "species": 64,
+        "sources": 8
+      },
+      "lag_3/pooled_only_certified": {
+        "rows": 9,
+        "detected": 1,
+        "sites": 4,
+        "basins": 3,
+        "species": 6,
+        "sources": 2
+      },
+      "lag_2/pooled_only_certified": {
+        "rows": 1,
+        "detected": 0,
+        "sites": 1,
+        "basins": 1,
+        "species": 1,
+        "sources": 1
+      }
+    },
+    "reverse_comparison_support_gate": false,
+    "all_order_comparison_support_gate": false,
+    "risk_sha256": "caaa59ef5b93946d8c511c6e3c88e5262285fbd10454959144849ec4121482e6",
+    "scope": "post-annual, outcome-neutral seasonal proxy contrast audit; no biological model, route inference, or causal effect"
+  }
+}
