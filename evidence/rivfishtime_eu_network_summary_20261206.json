@@ -1,0 +1,240 @@
+{
+  "run_id": 47608295871,
+  "summary": {
+    "source": {
+      "repository": "cassini-team-todo/hydro-rivers-europe",
+      "revision": "d43804121071d6693ec545fa43c27addbd686cad",
+      "path": "HydroRIVERS_v10_eu.geoparquet",
+      "url": "https://huggingface.co/datasets/cassini-team-todo/hydro-rivers-europe/resolve/d43804121071d6693ec545fa43c27addbd686cad/HydroRIVERS_v10_eu.geoparquet",
+      "manifest_url": "https://huggingface.co/api/datasets/cassini-team-todo/hydro-rivers-europe/tree/d43804121071d6693ec545fa43c27addbd686cad",
+      "bytes": 54537356,
+      "sha256": "5e6327c6dd34a81bd7768d840f25c0569d4361b7e078065a97214563bd01b32f",
+      "source": "independently published public conversion, not publisher-verified byte identity"
+    },
+    "network": {
+      "network_reaches": 938544,
+      "usable_geometries": 938544,
+      "invalid_geometry_rows": 0,
+      "missing_downstream_references": 0,
+      "terminal_reaches": 24185,
+      "crs": "{\"$schema\": \"https://proj.org/schemas/v0.7/projjson.schema.json\", \"type\": \"GeographicCRS\", \"name\": \"WGS 84\", \"datum_ensemble\": {\"name\": \"World Geodetic System 1984 ensemble\", \"members\": [{\"name\": \"World Geodetic System 1984 (Transit)\"}, {\"name\": \"World Geodetic System 1984 (G730)\"}, {\"name\": \"World Geodetic System 1984 (G873)\"}, {\"name\": \"World Geodetic System 1984 (G1150)\"}, {\"name\": \"World Geodetic System 1984 (G1674)\"}, {\"name\": \"World Geodetic System 1984 (G1762)\"}, {\"name\": \"World Geodetic System 1984 (G2139)\"}, {\"name\": \"World Geodetic System 1984 (G2296)\"}], \"ellipsoid\": {\"name\": \"WGS 84\", \"semi_major_axis\": 6378137, \"inverse_flattening\": 298.257223563}, \"accuracy\": \"2.0\", \"id\": {\"authority\": \"EPSG\", \"code\": 6326}}, \"coordinate_system\": {\"subtype\": \"ellipsoidal\", \"axis\": [{\"name\": \"Geodetic latitude\", \"abbreviation\": \"Lat\", \"direction\": \"north\", \"unit\": \"degree\"}, {\"name\": \"Geodetic longitude\", \"abbreviation\": \"Lon\", \"direction\": \"east\", \"unit\": \"degree\"}]}, \"scope\": \"Horizontal component of 3D system.\", \"area\": \"World.\", \"bbox\": {\"south_latitude\": -90, \"west_longitude\": -180, \"north_latitude\": 90, \"east_longitude\": 180}, \"id\": {\"authority\": \"EPSG\", \"code\": 4326}}",
+      "graph_audit": {
+        "main_river_disagreements_on_links": 0,
+        "inconsistent_terminal_main_river": 0,
+        "missing_main_river_ids": 0,
+        "bounds": [
+          -24.472916666666663,
+          12.602083333333333,
+          69.5166666666652,
+          81.78958333333222
+        ],
+        "parquet_rows": 938544
+      },
+      "source_edition": "third-party converted GeoParquet, official equivalence unverified"
+    },
+    "countries": [
+      "BEL",
+      "ESP",
+      "FIN",
+      "FRA",
+      "GBR",
+      "HUN",
+      "NOR",
+      "SWE"
+    ],
+    "candidate_series": 6954,
+    "snap_status": {
+      "unique_nearby_reach": 5326,
+      "ambiguous_reach": 1174,
+      "no_reach_within_1km": 454
+    },
+    "paths": {
+      "candidate_static_pairs": 38710,
+      "route_status": {
+        "unresolved_endpoint": 15956,
+        "mapped_path": 17756,
+        "same_reach": 1876,
+        "different_terminal_outlets": 3122
+      },
+      "mapped_route_lower_exceeds_geographic_plus_2km": 9344,
+      "mapped_route_lower_km_quantiles": [
+        0,
+        3.23,
+        14.77,
+        30.06,
+        902.019999999999
+      ],
+      "mapped_route_upper_km_quantiles": [
+        1.16,
+        19.71,
+        32.51,
+        49.3125,
+        921.2399999999998
+      ],
+      "mapped_paths_sha256": "d26ea1b99c044f82b5c0b2cdb7244b74763f4f2aedfc4f771a483b39dc31d3de",
+      "endpoint_snaps_sha256": "66948afcc508b7db7631ed741bed980e5b74a2b7f40b0d532f628fceb2263455"
+    },
+    "biological": {
+      "target_intervals": 22323,
+      "triplets_by_route": {
+        "unresolved_endpoint": 91740,
+        "different_terminal_outlets": 15170,
+        "mapped_path": 88136,
+        "same_reach": 17149
+      },
+      "risk_support": {
+        "all": {
+          "rows": 93830,
+          "later_detected": 12501,
+          "sites": 3926,
+          "basins": 217,
+          "species": 92
+        },
+        "unresolved_no_mapped_path": {
+          "rows": 32665,
+          "later_detected": 3970,
+          "sites": 2470,
+          "basins": 182,
+          "species": 88
+        },
+        "unresolved_with_mapped_path": {
+          "rows": 17866,
+          "later_detected": 3202,
+          "sites": 1740,
+          "basins": 138,
+          "species": 60
+        },
+        "all_donors_resolved_linked": {
+          "rows": 40275,
+          "later_detected": 5151,
+          "sites": 2621,
+          "basins": 180,
+          "species": 91
+        },
+        "all_donors_resolved_distinct_outlets_only": {
+          "rows": 3024,
+          "later_detected": 178,
+          "sites": 348,
+          "basins": 42,
+          "species": 38
+        }
+      },
+      "species_network_candidates_sha256": "6715b9a972683f000f67bc7d633846d21680690f790d0c48ef423de228625ed0"
+    },
+    "models": {
+      "basin": {
+        "rows": 43299,
+        "sites": 2727,
+        "basins": 185,
+        "species": 91,
+        "source_datasets": 8,
+        "later_detected": 5329,
+        "split": "basin",
+        "status": "EXPLORATORY_STATIC_NETWORK",
+        "scores": {
+          "geographic": {
+            "log_loss": 0.34661723336106076,
+            "brier": 0.10422020474110413,
+            "fold_log_loss": {
+              "1": 0.36736896731735247,
+              "2": 0.33027933118901537,
+              "3": 0.3763425794636077,
+              "4": 0.3243356518644824,
+              "5": 0.3360597212292002
+            }
+          },
+          "network": {
+            "log_loss": 0.3465732830500895,
+            "brier": 0.10432396694182287,
+            "fold_log_loss": {
+              "1": 0.3668503365050786,
+              "2": 0.33048225045036655,
+              "3": 0.3754014453837899,
+              "4": 0.3249218169287712,
+              "5": 0.3364702914420158
+            }
+          }
+        },
+        "network_improvement_pct": 0.012679782405822237,
+        "folds_improved": 2,
+        "descriptive_gate": false,
+        "scope": "static mapped topology only; not a chronology, movement, or causality test"
+      },
+      "source_id": {
+        "rows": 43299,
+        "sites": 2727,
+        "basins": 185,
+        "species": 91,
+        "source_datasets": 8,
+        "later_detected": 5329,
+        "split": "source_id",
+        "status": "EXPLORATORY_STATIC_NETWORK",
+        "scores": {
+          "geographic": {
+            "log_loss": 0.3868893833317774,
+            "brier": 0.11564900259978377,
+            "fold_log_loss": {
+              "1": 0.35766996060313344,
+              "2": 0.4917865722074751,
+              "3": 0.37878664817472635,
+              "4": 0.4125157215460333,
+              "5": 0.4120543045620446
+            }
+          },
+          "network": {
+            "log_loss": 0.3857948205514692,
+            "brier": 0.1151668730434997,
+            "fold_log_loss": {
+              "1": 0.3579066863147075,
+              "2": 0.48555826413116804,
+              "3": 0.3793201143824377,
+              "4": 0.40226180604099715,
+              "5": 0.4086839331496261
+            }
+          }
+        },
+        "network_improvement_pct": 0.28291362530606934,
+        "folds_improved": 3,
+        "descriptive_gate": false,
+        "scope": "static mapped topology only; not a chronology, movement, or causality test"
+      }
+    },
+    "scope": "European static mapped river network pilot; no time-varying passability, confirmed colonization, or movement claim"
+  },
+  "dynamic_inventory": {
+    "url": "https://api.figshare.com/v2/articles/24591807/versions/1",
+    "status": "metadata_ok",
+    "title": "Streamflow intermittence in European reaches",
+    "doi": "10.6084/m9.figshare.24591807.v1",
+    "version": 1,
+    "license": {
+      "value": null,
+      "name": null,
+      "url": null
+    },
+    "files": [
+      {
+        "name": "Data.zip",
+        "size": 338707931,
+        "id": 43538745,
+        "md5": "c5fe3356e834fd1a76610ceb917e5750",
+        "download_url": "https://ndownloader.figshare.com/files/43538745"
+      },
+      {
+        "name": "setup_preprocessing_downscaling_algorithm.zip",
+        "size": 18260187,
+        "id": 43538775,
+        "md5": "3879cf212948b66d86db69b7ee4e14bb",
+        "download_url": "https://ndownloader.figshare.com/files/43538775"
+      },
+      {
+        "name": "results.zip",
+        "size": 274044860,
+        "id": 43540353,
+        "md5": "0c2cb3136a6f969b995bc533b6976716",
+        "download_url": "https://ndownloader.figshare.com/files/43540353"
+      }
+    ],
+    "scope": "published monthly no-flow-class archive metadata only; distinct network, no reach crosswalk or data acquisition"
+  }
+}
