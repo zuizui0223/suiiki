@@ -28,6 +28,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Rio Grande QC and observed CPUE results](docs/rio_grande_effort_results_and_area_sensitivity.md): corrected 40 site visits and 400 transects. Final matched-site mean CPUE ratios 13.46× red shiner and 140.58× western mosquitofish; both increased at all seven sampled sites. Not population growth or migration. Full area panel blocked by missing/ambiguous widths and wetness discrepancy. Fixed seven-site common-support area sensitivity (exclude sites 3,7,9) prepared; not a whole-reach result.
 
+- [Low-flow biological concentration diagnostic](docs/low_flow_concentration_contract.md): external Rio/Cube downloads blocked (502/401); retained-source conditional area requirement calculated, not observed area. Separate macro endpoint on the existing 378 complete inter-survey flow gaps at 118 reaches: total CPUE, effective taxa and evenness; no chronology refit or new flow acquisition.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
