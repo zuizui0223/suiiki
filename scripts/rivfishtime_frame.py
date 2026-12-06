@@ -71,7 +71,7 @@ def prepare(survey,meta):
         "Quarter":field(survey,"Quarter",["SamplingQuarter"]),
         "Species":field(survey,"Species",["ScientificName"]),
         "Abundance":field(survey,"Abundance",[]),
-        "Unit":field(survey,"Unit",["AbundanceUnit","AbundanceUnits","Units"])}
+        "Unit":field(survey,"Unit",["UnitAbundance","AbundanceUnit","AbundanceUnits","Units"])}
     s=survey[list(sm.values())].rename(columns={v:k for k,v in sm.items()}).copy()
     for c in s:s[c]=s[c].map(canonical)
     m=meta[list(META)].copy()
@@ -130,7 +130,7 @@ def frame(md,events,out):
             if b is not None and a["unit"]==b["unit"]:
                 repeat[(ts,y,q)]=(a,b)
     stats=Counter();targets=defaultdict(set);counts=defaultdict(Counter)
-    source_basin=set();basins=set();countries=set();realms=set();target_sites=set();species=set();source_ids=set()
+    source_basin=set();basins=set();countries=set();realms=set();target_sites=set();species=set();source_ids=set();endpoints=set();static_edges=set()
     out.mkdir(parents=True,exist_ok=True)
     with gzip.open(out/"candidate_edges.csv.gz","wt",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["source_series","target_series","year0","quarter","year1","distance_km",
@@ -158,6 +158,7 @@ def frame(md,events,out):
                         # Keep zero-risk edges in the frame; no outcome-based
                         # selection of candidates. Species rows are unique per target.
                         w.writerow([src,tgt,y,q,y+1,f"{dist:.6f}",*g,md[tgt]["Country"],md[src]["Country"],len(risk)])
+                        endpoints.update((src,tgt));static_edges.add(tuple(sorted((src,tgt))))
                         targets[k].update(risk)
                         counts[md[tgt]["BioRealm"]]["directed_triplets"]+=1
                         if risk:stats["nonempty_donor_inventory_triplets"]+=1
@@ -173,7 +174,10 @@ def frame(md,events,out):
             stats["non_USA_candidate_species_intervals"]+=len(risk)
             stats["non_USA_later_detected"]+=len(got)
         source_basin.add((g[0],g[1]));basins.add(g[1]);source_ids.add(g[0]);countries.add(z["Country"]);realms.add(z["BioRealm"]);target_sites.add(z["SiteID"]);species.update(risk)
-    return {"all_eligible_same_quarter_next_year_intervals":len(repeat),"all_repeat_series":len({k[0] for k in repeat}),
+    write(out/"candidate_endpoint_metadata.json",[md[k] for k in sorted(endpoints)])
+    return {"candidate_endpoint_series":len(endpoints),"candidate_static_edges_with_observations":len(static_edges),
+            "candidate_endpoint_metadata_sha256":digest((out/"candidate_endpoint_metadata.json").read_bytes()),
+            "all_eligible_same_quarter_next_year_intervals":len(repeat),"all_repeat_series":len({k[0] for k in repeat}),
             "counts":dict(stats),"unique_target_intervals_with_any_coobserved_neighbor":len(targets),
             "support":{"target_sites":len(target_sites),"species":len(species),"source_datasets":len(source_ids),"basins":len(basins),
                        "source_basin_groups":len(source_basin),"countries":sorted(countries),"realms":sorted(realms)},
@@ -193,7 +197,13 @@ def tests():
         z=frame(md,ev,Path(d))
         assert z["counts"]["coobserved_directed_triplets"]==2
         assert z["counts"]["candidate_species_intervals"]==1 and z["counts"]["later_detected"]==1
-    print("Observed-only triplet construction and target-species deduplication tests passed",flush=True)
+    # Actual observed source schema, including UnitAbundance.
+    meta=pd.DataFrame([md["a"]])
+    survey=pd.DataFrame([{"TimeSeriesID":"a","SurveyID":"x","Year":"2000","Quarter":"2",
+                          "Species":"Abies test","Abundance":"1","UnitAbundance":"count"}])
+    _,obs,receipt=prepare(survey,meta)
+    assert len(obs)==1 and receipt["resolved_fields"]["Unit"]=="UnitAbundance"
+    print("Observed-only triplet construction, target-species deduplication and actual unit schema tests passed",flush=True)
 
 def run(out):
     out.mkdir(parents=True,exist_ok=True);data=out/"source"

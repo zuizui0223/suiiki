@@ -24,5 +24,6 @@ jobs:
           path: |
             results/rivfishtime_frame_receipt.json
             results/candidate_edges.csv.gz
+            results/candidate_endpoint_metadata.json
           if-no-files-found: error
           retention-days: 90
