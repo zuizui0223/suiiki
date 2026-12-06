@@ -1,0 +1,60 @@
+name: Seasonal fish-path order contrast audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rivfishtime_seasonal_temporal.py, .github/workflows/rivfishtime-seasonal-temporal.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 geopandas==1.1.1 pyogrio==0.11.1 shapely==2.1.1 pyproj==3.7.1 scikit-learn==1.6.1
+      - run: python scripts/rivfishtime_seasonal_temporal.py --mode test
+      - uses: actions/download-artifact@v4
+        with:
+          name: rivfishtime-connectivity-frame
+          run-id: 47607511986
+          github-token: ${{ github.token }}
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: dryver-temporal-support
+          run-id: 47617494713
+          github-token: ${{ github.token }}
+          path: temporal
+      - uses: actions/download-artifact@v4
+        with:
+          name: rivfishtime-seasonal-frame
+          run-id: 47624684967
+          github-token: ${{ github.token }}
+          path: season
+      - run: python -u scripts/rivfishtime_seasonal_temporal.py --mode prepare --season season --temporal temporal --work work --out results
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("fst","jsonlite"),repos="https://cloud.r-project.org",Ncpus=2)'
+      - name: Reconstruct verified native ID inventory from identical FST
+        run: |
+          Rscript -e 'library(fst); m<-metadata_fst("work/native.fst"); stopifnot(m$nrOfRows==1533471,identical(m$columnNames,paste0("V",1:469))); ids<-read_fst("work/native.fst",columns="V1")$V1; stopifnot(length(unique(ids))==1533415); valid<-sort(setdiff(unique(as.integer(ids)),c(5428123L,5428839L,5429081L))); stopifnot(length(valid)==1533412); con<-file("work/fst_ids.i32","wb");writeBin(valid,con,size=4,endian="little");close(con)'
+          echo '9e079164f11ce04fac80af4ca42916bc76c2e36e78e29503b1e8e73ce97dbc21  work/fst_ids.i32' | sha256sum -c -
+      - run: Rscript scripts/rivfishtime_dryver_decode.R states work/native.fst work results
+      - run: python -u scripts/rivfishtime_seasonal_temporal.py --mode run --frame frame --season season --temporal temporal --work work --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rivfishtime-seasonal-temporal-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

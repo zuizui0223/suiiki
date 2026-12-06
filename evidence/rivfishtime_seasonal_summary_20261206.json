@@ -1,0 +1,381 @@
+{
+  "run_id": 47624684967,
+  "job_id": 146003370537,
+  "code_commit": "19a73048609b1a700f4b9279b9200be9a9904b52",
+  "annual_opportunity_audit": {
+    "all_complete": {
+      "rows": 22093,
+      "later_detected": 2680,
+      "rate": 0.12130539084777985,
+      "target_sites": 1901,
+      "target_intervals": 8623,
+      "basins": 167,
+      "sources": 8,
+      "species": 85
+    },
+    "states": {
+      "no_pooled_path": {
+        "rows": 1,
+        "later_detected": 0,
+        "rate": 0,
+        "target_sites": 1,
+        "target_intervals": 1,
+        "basins": 1,
+        "sources": 1,
+        "species": 1
+      },
+      "pooled_only": {
+        "rows": 120,
+        "later_detected": 8,
+        "rate": 0.06666666666666667,
+        "target_sites": 37,
+        "target_intervals": 57,
+        "basins": 17,
+        "sources": 5,
+        "species": 27
+      },
+      "actual_supported": {
+        "rows": 21972,
+        "later_detected": 2672,
+        "rate": 0.12160932095394138,
+        "target_sites": 1891,
+        "target_intervals": 8577,
+        "basins": 167,
+        "sources": 8,
+        "species": 85
+      }
+    },
+    "pooled_opportunity_comparable_strata": {
+      "mixed_strata": 47,
+      "outcome_variable_strata": 6,
+      "all": {
+        "rows": 272,
+        "later_detected": 8,
+        "rate": 0.029411764705882353,
+        "target_sites": 20,
+        "target_intervals": 105,
+        "basins": 11,
+        "sources": 5,
+        "species": 15
+      },
+      "pooled_only": {
+        "rows": 59,
+        "later_detected": 3,
+        "rate": 0.05084745762711865,
+        "target_sites": 20,
+        "target_intervals": 30,
+        "basins": 11,
+        "sources": 5,
+        "species": 15
+      },
+      "actual_supported": {
+        "rows": 213,
+        "later_detected": 5,
+        "rate": 0.023474178403755867,
+        "target_sites": 20,
+        "target_intervals": 75,
+        "basins": 11,
+        "sources": 5,
+        "species": 15
+      }
+    },
+    "support_for_new_binary_exposure_model": false,
+    "order_contrasts_complete_donors": 0,
+    "scope": "post-result descriptive support audit of fixed annual candidates; no regression, no observed passage, no causal effect"
+  },
+  "seasonal_frame": {
+    "repeat_intervals_before_neighbor_requirement": {
+      "2": 4965,
+      "3": 7678
+    },
+    "counts": {
+      "directed_triplets": 61561,
+      "lag_3_directed_triplets": 40481,
+      "lag_2_directed_triplets": 21080,
+      "nonempty_donor_inventory_triplets": 39691,
+      "european_triplets": 53487,
+      "european_path_unresolved_endpoint": 29627,
+      "european_path_not_in_annual_pair_frame": 8676,
+      "european_path_mapped_path": 12514,
+      "european_triplets_reusable_native_path_and_months": 13610,
+      "european_path_same_reach": 1182,
+      "european_path_different_trace_terminals": 1225,
+      "european_path_unresolved_path": 263
+    },
+    "candidate_endpoints": 6057,
+    "candidate_static_pairs": 24632,
+    "european_static_pairs": 23849,
+    "european_pairs_in_annual_native_frame": 16880,
+    "european_reusable_native_pairs_with_month_support": 5374,
+    "risk_support": {
+      "all": {
+        "rows": 54076,
+        "later_detected": 9671,
+        "sites": 3071,
+        "intervals": 9501,
+        "species": 427,
+        "sources": 22,
+        "basins": 207,
+        "countries": [
+          "AUS",
+          "BEL",
+          "BRA",
+          "CAN",
+          "DEU",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE",
+          "USA"
+        ]
+      },
+      "lag_3": {
+        "rows": 27009,
+        "later_detected": 4709,
+        "sites": 2614,
+        "intervals": 5512,
+        "species": 360,
+        "sources": 20,
+        "basins": 187,
+        "countries": [
+          "AUS",
+          "BEL",
+          "BRA",
+          "CAN",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE",
+          "USA"
+        ]
+      },
+      "realm_Nearctic": {
+        "rows": 6754,
+        "later_detected": 1913,
+        "sites": 101,
+        "intervals": 600,
+        "species": 207,
+        "sources": 10,
+        "basins": 8,
+        "countries": [
+          "CAN",
+          "USA"
+        ]
+      },
+      "realm_Palearctic": {
+        "rows": 33990,
+        "later_detected": 5359,
+        "sites": 2842,
+        "intervals": 7163,
+        "species": 86,
+        "sources": 8,
+        "basins": 184,
+        "countries": [
+          "BEL",
+          "DEU",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "european": {
+        "rows": 33986,
+        "later_detected": 5359,
+        "sites": 2841,
+        "intervals": 7162,
+        "species": 86,
+        "sources": 8,
+        "basins": 184,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "european_lag_3": {
+        "rows": 22496,
+        "later_detected": 3590,
+        "sites": 2520,
+        "intervals": 5123,
+        "species": 83,
+        "sources": 8,
+        "basins": 179,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "european_month_period": {
+        "rows": 33928,
+        "later_detected": 5344,
+        "sites": 2836,
+        "intervals": 7128,
+        "species": 86,
+        "sources": 8,
+        "basins": 184,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "european_month_period_lag_3": {
+        "rows": 22455,
+        "later_detected": 3580,
+        "sites": 2513,
+        "intervals": 5102,
+        "species": 83,
+        "sources": 8,
+        "basins": 179,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "non_USA": {
+        "rows": 47580,
+        "later_detected": 7794,
+        "sites": 2980,
+        "intervals": 8928,
+        "species": 277,
+        "sources": 13,
+        "basins": 200,
+        "countries": [
+          "AUS",
+          "BEL",
+          "BRA",
+          "CAN",
+          "DEU",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE"
+        ]
+      },
+      "lag_2": {
+        "rows": 27067,
+        "later_detected": 4962,
+        "sites": 1059,
+        "intervals": 3989,
+        "species": 364,
+        "sources": 18,
+        "basins": 113,
+        "countries": [
+          "AUS",
+          "BEL",
+          "BRA",
+          "CAN",
+          "DEU",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "SWE",
+          "USA"
+        ]
+      },
+      "european_lag_2": {
+        "rows": 11490,
+        "later_detected": 1769,
+        "sites": 886,
+        "intervals": 2039,
+        "species": 78,
+        "sources": 8,
+        "basins": 94,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "SWE"
+        ]
+      },
+      "european_month_period_lag_2": {
+        "rows": 11473,
+        "later_detected": 1764,
+        "sites": 881,
+        "intervals": 2026,
+        "species": 78,
+        "sources": 8,
+        "basins": 94,
+        "countries": [
+          "BEL",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "SWE"
+        ]
+      },
+      "realm_Australasia": {
+        "rows": 10916,
+        "later_detected": 1877,
+        "sites": 123,
+        "intervals": 1540,
+        "species": 51,
+        "sources": 2,
+        "basins": 13,
+        "countries": [
+          "AUS"
+        ]
+      },
+      "realm_Neotropics": {
+        "rows": 2416,
+        "later_detected": 522,
+        "sites": 5,
+        "intervals": 198,
+        "species": 107,
+        "sources": 2,
+        "basins": 2,
+        "countries": [
+          "BRA"
+        ]
+      }
+    },
+    "candidate_edges_sha256": "b4fdae7ae5d9790b0dd10f54ed7f13df6d009f027cdf3836e63f7f63cdc9a0a4",
+    "lags_quarters": [
+      2,
+      3
+    ],
+    "scope": "new 2/3-quarter transitions from same published survey data, not independent studies; no dynamic exposure assigned or effect fit"
+  }
+}
