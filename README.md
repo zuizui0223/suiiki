@@ -24,6 +24,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Seasonal order branch closed; local refuge mechanism](docs/rio_grande_refuge_contract.md): 13,610 evaluated triplets, zero certified order contrasts across all 24 six-month orders; both support gates failed. No chronology fit. Published managed-recession fish and tag data source v3 acquisition started; same-experiment table-based catch allocation diagnostic is descriptive only, not new biological effect or replication.
 
+- [Verified Rio Grande data and allocation analysis](docs/rio_grande_allocation_contract.md): six files verified, 798 seine hauls, 4,400 habitat points, 120 recapture events. Frozen area- and habitat-standardized spatial allocation comparison against availability and local-retention references; one managed recession, no independent replication or new movement probability.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.

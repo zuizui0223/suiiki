@@ -1,0 +1,27 @@
+name: Rio Grande habitat standardized fish allocation
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rio_grande_allocation.py, .github/workflows/rio-grande-allocation.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5 openpyxl==3.1.5
+      - run: python scripts/rio_grande_allocation.py --self-test
+      - run: python -u scripts/rio_grande_allocation.py --acquire --raw raw --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rio-grande-allocation
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

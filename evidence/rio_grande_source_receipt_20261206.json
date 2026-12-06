@@ -1,0 +1,1345 @@
+{
+  "run_id": 47629066743,
+  "job_id": 146017154079,
+  "code_commit": "e735e572cb4e5422fdacf784fb5c762035dac2e1",
+  "doi": "10.17632/y8fnbz9j2x.3",
+  "initial_failed_run": 47628895400,
+  "fix": "explicit root folder",
+  "files": [
+    {
+      "name": "Fish_pumping.csv",
+      "bytes": 141104,
+      "sha256": "7dabdb35da1f0b5b46c525f2e3cd98bba4a2b326d8a87630f6ce843fcf090229",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "TABLE",
+        "schema": {
+          "rows": 798,
+          "columns": [
+            "survey",
+            "pumps",
+            "pre",
+            "q",
+            "dry",
+            "collno",
+            "seine",
+            "date",
+            "year",
+            "site",
+            "rkm",
+            "length",
+            "v",
+            "area",
+            "substrate",
+            "habitat",
+            "feature",
+            "depth",
+            "velocity",
+            "channel",
+            "DORCEP",
+            "DORPET",
+            "Cyprinid SPP",
+            "CARAUR",
+            "CYPLUT",
+            "CYPCAR",
+            "GILPAN",
+            "HYB YOY",
+            "HYBAMA",
+            "HYB MARK",
+            "PIMPRO",
+            "PIMVIG",
+            "PLAGRA",
+            "RHICAT",
+            "CARCAR",
+            "CATCOM",
+            "ICTBUB",
+            "AMEMEL",
+            "AMENAT",
+            "ICTFUR",
+            "ICTPUN",
+            "ICTSPP",
+            "PYLOLI",
+            "ONCMYK",
+            "SALTRU",
+            "GAMAFF",
+            "MORCHR",
+            "LEPCYA",
+            "LEPMAC",
+            "LEPMEG",
+            "LEPSPP",
+            "MICPUN",
+            "MICSAL",
+            "POMANN",
+            "POMNIG",
+            "PERFLA",
+            "PERMAC",
+            "SANVIT",
+            "COMMENTS",
+            "TOT.FISH",
+            "TOT.HYB",
+            "site.no",
+            "YLD",
+            "YRD",
+            "WLD",
+            "WRD",
+            "OLD",
+            "ORD",
+            "BLD",
+            "BRD"
+          ],
+          "dtypes": {
+            "survey": "int64",
+            "pumps": "int64",
+            "pre": "int64",
+            "q": "float64",
+            "dry": "object",
+            "collno": "object",
+            "seine": "int64",
+            "date": "object",
+            "year": "int64",
+            "site": "object",
+            "rkm": "float64",
+            "length": "float64",
+            "v": "float64",
+            "area": "float64",
+            "substrate": "int64",
+            "habitat": "object",
+            "feature": "float64",
+            "depth": "float64",
+            "velocity": "int64",
+            "channel": "int64",
+            "DORCEP": "int64",
+            "DORPET": "int64",
+            "Cyprinid SPP": "int64",
+            "CARAUR": "int64",
+            "CYPLUT": "int64",
+            "CYPCAR": "int64",
+            "GILPAN": "int64",
+            "HYB YOY": "int64",
+            "HYBAMA": "int64",
+            "HYB MARK": "int64",
+            "PIMPRO": "int64",
+            "PIMVIG": "int64",
+            "PLAGRA": "int64",
+            "RHICAT": "int64",
+            "CARCAR": "int64",
+            "CATCOM": "int64",
+            "ICTBUB": "int64",
+            "AMEMEL": "int64",
+            "AMENAT": "int64",
+            "ICTFUR": "int64",
+            "ICTPUN": "int64",
+            "ICTSPP": "int64",
+            "PYLOLI": "int64",
+            "ONCMYK": "int64",
+            "SALTRU": "int64",
+            "GAMAFF": "int64",
+            "MORCHR": "int64",
+            "LEPCYA": "int64",
+            "LEPMAC": "int64",
+            "LEPMEG": "int64",
+            "LEPSPP": "int64",
+            "MICPUN": "int64",
+            "MICSAL": "int64",
+            "POMANN": "int64",
+            "POMNIG": "int64",
+            "PERFLA": "int64",
+            "PERMAC": "int64",
+            "SANVIT": "int64",
+            "COMMENTS": "float64",
+            "TOT.FISH": "int64",
+            "TOT.HYB": "int64",
+            "site.no": "float64",
+            "YLD": "float64",
+            "YRD": "float64",
+            "WLD": "float64",
+            "WRD": "float64",
+            "OLD": "float64",
+            "ORD": "float64",
+            "BLD": "float64",
+            "BRD": "float64"
+          },
+          "missing": {
+            "survey": 0,
+            "pumps": 0,
+            "pre": 0,
+            "q": 798,
+            "dry": 0,
+            "collno": 0,
+            "seine": 0,
+            "date": 0,
+            "year": 0,
+            "site": 0,
+            "rkm": 0,
+            "length": 0,
+            "v": 0,
+            "area": 0,
+            "substrate": 0,
+            "habitat": 0,
+            "feature": 425,
+            "depth": 0,
+            "velocity": 0,
+            "channel": 0,
+            "DORCEP": 0,
+            "DORPET": 0,
+            "Cyprinid SPP": 0,
+            "CARAUR": 0,
+            "CYPLUT": 0,
+            "CYPCAR": 0,
+            "GILPAN": 0,
+            "HYB YOY": 0,
+            "HYBAMA": 0,
+            "HYB MARK": 0,
+            "PIMPRO": 0,
+            "PIMVIG": 0,
+            "PLAGRA": 0,
+            "RHICAT": 0,
+            "CARCAR": 0,
+            "CATCOM": 0,
+            "ICTBUB": 0,
+            "AMEMEL": 0,
+            "AMENAT": 0,
+            "ICTFUR": 0,
+            "ICTPUN": 0,
+            "ICTSPP": 0,
+            "PYLOLI": 0,
+            "ONCMYK": 0,
+            "SALTRU": 0,
+            "GAMAFF": 0,
+            "MORCHR": 0,
+            "LEPCYA": 0,
+            "LEPMAC": 0,
+            "LEPMEG": 0,
+            "LEPSPP": 0,
+            "MICPUN": 0,
+            "MICSAL": 0,
+            "POMANN": 0,
+            "POMNIG": 0,
+            "PERFLA": 0,
+            "PERMAC": 0,
+            "SANVIT": 0,
+            "COMMENTS": 798,
+            "TOT.FISH": 0,
+            "TOT.HYB": 0,
+            "site.no": 798,
+            "YLD": 798,
+            "YRD": 798,
+            "WLD": 798,
+            "WRD": 798,
+            "OLD": 798,
+            "ORD": 798,
+            "BLD": 798,
+            "BRD": 798
+          },
+          "unique_nonmissing": {
+            "survey": 5,
+            "pumps": 4,
+            "pre": 2,
+            "q": 0,
+            "dry": 2,
+            "collno": 47,
+            "seine": 20,
+            "date": 4,
+            "year": 1,
+            "site": 10,
+            "rkm": 10,
+            "length": 113,
+            "v": 1,
+            "area": 116,
+            "substrate": 3,
+            "habitat": 4,
+            "feature": 5,
+            "depth": 76,
+            "velocity": 3,
+            "channel": 1,
+            "DORCEP": 6,
+            "DORPET": 1,
+            "Cyprinid SPP": 1,
+            "CARAUR": 1,
+            "CYPLUT": 144,
+            "CYPCAR": 15,
+            "GILPAN": 1,
+            "HYB YOY": 2,
+            "HYBAMA": 5,
+            "HYB MARK": 1,
+            "PIMPRO": 3,
+            "PIMVIG": 3,
+            "PLAGRA": 2,
+            "RHICAT": 1,
+            "CARCAR": 6,
+            "CATCOM": 1,
+            "ICTBUB": 1,
+            "AMEMEL": 1,
+            "AMENAT": 2,
+            "ICTFUR": 4,
+            "ICTPUN": 9,
+            "ICTSPP": 1,
+            "PYLOLI": 3,
+            "ONCMYK": 1,
+            "SALTRU": 1,
+            "GAMAFF": 38,
+            "MORCHR": 3,
+            "LEPCYA": 1,
+            "LEPMAC": 1,
+            "LEPMEG": 1,
+            "LEPSPP": 1,
+            "MICPUN": 1,
+            "MICSAL": 1,
+            "POMANN": 2,
+            "POMNIG": 1,
+            "PERFLA": 1,
+            "PERMAC": 1,
+            "SANVIT": 1,
+            "COMMENTS": 0,
+            "TOT.FISH": 150,
+            "TOT.HYB": 5,
+            "site.no": 0,
+            "YLD": 0,
+            "YRD": 0,
+            "WLD": 0,
+            "WRD": 0,
+            "OLD": 0,
+            "ORD": 0,
+            "BLD": 0,
+            "BRD": 0
+          },
+          "examples": {
+            "survey": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "pumps": [
+              "3",
+              "2",
+              "1",
+              "0"
+            ],
+            "pre": [
+              "1",
+              "0"
+            ],
+            "q": [],
+            "dry": [
+              "flow",
+              "ip"
+            ],
+            "collno": [
+              "TPA20-019",
+              "TPA20-020",
+              "TPA20-021",
+              "TPA20-022",
+              "TPA20-023"
+            ],
+            "seine": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "date": [
+              "1/3/1900",
+              "1/2/1900",
+              "1/1/1900",
+              "1/0/1900"
+            ],
+            "year": [
+              "1900"
+            ],
+            "site": [
+              "RM 53.8",
+              "RM 54.35",
+              "RM 58.28",
+              "RM 62.5",
+              "RM 64.0"
+            ],
+            "rkm": [
+              "86.5642",
+              "87.44915",
+              "93.77252",
+              "100.5625",
+              "102.976"
+            ],
+            "length": [
+              "8.3",
+              "8.6",
+              "8.9",
+              "1.0",
+              "11.5"
+            ],
+            "v": [
+              "2.5"
+            ],
+            "area": [
+              "20.8",
+              "21.5",
+              "22.3",
+              "2.5",
+              "28.6"
+            ],
+            "substrate": [
+              "2",
+              "1",
+              "3"
+            ],
+            "habitat": [
+              "po",
+              "ru",
+              "bw",
+              "ip"
+            ],
+            "feature": [
+              "1.0",
+              "3.0",
+              "5.0",
+              "111.0",
+              "2.0"
+            ],
+            "depth": [
+              "0.29",
+              "0.31",
+              "0.23",
+              "0.16",
+              "0.09"
+            ],
+            "velocity": [
+              "1",
+              "0",
+              "2"
+            ],
+            "channel": [
+              "1"
+            ],
+            "DORCEP": [
+              "0",
+              "2",
+              "1",
+              "3",
+              "9"
+            ],
+            "DORPET": [
+              "0"
+            ],
+            "Cyprinid SPP": [
+              "0"
+            ],
+            "CARAUR": [
+              "0"
+            ],
+            "CYPLUT": [
+              "40",
+              "11",
+              "10",
+              "1",
+              "2"
+            ],
+            "CYPCAR": [
+              "1",
+              "0",
+              "3",
+              "2",
+              "4"
+            ],
+            "GILPAN": [
+              "0"
+            ],
+            "HYB YOY": [
+              "0",
+              "1"
+            ],
+            "HYBAMA": [
+              "0",
+              "1",
+              "2",
+              "4",
+              "18"
+            ],
+            "HYB MARK": [
+              "0"
+            ],
+            "PIMPRO": [
+              "0",
+              "3",
+              "1"
+            ],
+            "PIMVIG": [
+              "0",
+              "1",
+              "3"
+            ],
+            "PLAGRA": [
+              "0",
+              "1"
+            ],
+            "RHICAT": [
+              "0"
+            ],
+            "CARCAR": [
+              "0",
+              "1",
+              "3",
+              "4",
+              "2"
+            ],
+            "CATCOM": [
+              "0"
+            ],
+            "ICTBUB": [
+              "0"
+            ],
+            "AMEMEL": [
+              "0"
+            ],
+            "AMENAT": [
+              "0",
+              "1"
+            ],
+            "ICTFUR": [
+              "0",
+              "1",
+              "4",
+              "2"
+            ],
+            "ICTPUN": [
+              "0",
+              "1",
+              "3",
+              "6",
+              "5"
+            ],
+            "ICTSPP": [
+              "0"
+            ],
+            "PYLOLI": [
+              "0",
+              "1",
+              "2"
+            ],
+            "ONCMYK": [
+              "0"
+            ],
+            "SALTRU": [
+              "0"
+            ],
+            "GAMAFF": [
+              "0",
+              "1",
+              "5",
+              "12",
+              "31"
+            ],
+            "MORCHR": [
+              "0",
+              "1",
+              "2"
+            ],
+            "LEPCYA": [
+              "0"
+            ],
+            "LEPMAC": [
+              "0"
+            ],
+            "LEPMEG": [
+              "0"
+            ],
+            "LEPSPP": [
+              "0"
+            ],
+            "MICPUN": [
+              "0"
+            ],
+            "MICSAL": [
+              "0"
+            ],
+            "POMANN": [
+              "0",
+              "1"
+            ],
+            "POMNIG": [
+              "0"
+            ],
+            "PERFLA": [
+              "0"
+            ],
+            "PERMAC": [
+              "0"
+            ],
+            "SANVIT": [
+              "0"
+            ],
+            "COMMENTS": [],
+            "TOT.FISH": [
+              "41",
+              "11",
+              "4",
+              "2",
+              "16"
+            ],
+            "TOT.HYB": [
+              "0",
+              "1",
+              "2",
+              "4",
+              "18"
+            ],
+            "site.no": [],
+            "YLD": [],
+            "YRD": [],
+            "WLD": [],
+            "WRD": [],
+            "OLD": [],
+            "ORD": [],
+            "BLD": [],
+            "BRD": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Fish_pumping_metadata.csv",
+      "bytes": 6046,
+      "sha256": "35007cb9aca17448c5027b39ca0c9663a9710e628bfbb8e5ace961ecd9bd958e",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "TABLE",
+        "schema": {
+          "rows": 83,
+          "columns": [
+            "Header",
+            "Definition",
+            "Unnamed: 2",
+            "Fish Collection Method",
+            "Unnamed: 4",
+            "Site",
+            "Latitude ",
+            "Longitude",
+            "Unnamed: 8",
+            "Substrate Code",
+            "Definition.1",
+            "Unnamed: 11",
+            "Habitat Code",
+            "Definition.2",
+            "Unnamed: 14",
+            "Feature Code",
+            "Definition.3",
+            "Unnamed: 17",
+            "Depth",
+            "Definition.4",
+            "Unnamed: 20",
+            "Velocity",
+            "Definition.5",
+            "Unnamed: 23",
+            "Personnel",
+            "Definition.6",
+            "Affiliation"
+          ],
+          "dtypes": {
+            "Header": "object",
+            "Definition": "object",
+            "Unnamed: 2": "float64",
+            "Fish Collection Method": "object",
+            "Unnamed: 4": "float64",
+            "Site": "object",
+            "Latitude ": "float64",
+            "Longitude": "float64",
+            "Unnamed: 8": "float64",
+            "Substrate Code": "float64",
+            "Definition.1": "object",
+            "Unnamed: 11": "float64",
+            "Habitat Code": "float64",
+            "Definition.2": "object",
+            "Unnamed: 14": "float64",
+            "Feature Code": "float64",
+            "Definition.3": "object",
+            "Unnamed: 17": "float64",
+            "Depth": "float64",
+            "Definition.4": "object",
+            "Unnamed: 20": "float64",
+            "Velocity": "float64",
+            "Definition.5": "object",
+            "Unnamed: 23": "float64",
+            "Personnel": "object",
+            "Definition.6": "object",
+            "Affiliation": "object"
+          },
+          "missing": {
+            "Header": 3,
+            "Definition": 4,
+            "Unnamed: 2": 83,
+            "Fish Collection Method": 76,
+            "Unnamed: 4": 83,
+            "Site": 70,
+            "Latitude ": 70,
+            "Longitude": 70,
+            "Unnamed: 8": 83,
+            "Substrate Code": 76,
+            "Definition.1": 76,
+            "Unnamed: 11": 83,
+            "Habitat Code": 73,
+            "Definition.2": 73,
+            "Unnamed: 14": 83,
+            "Feature Code": 71,
+            "Definition.3": 71,
+            "Unnamed: 17": 83,
+            "Depth": 79,
+            "Definition.4": 79,
+            "Unnamed: 20": 83,
+            "Velocity": 78,
+            "Definition.5": 78,
+            "Unnamed: 23": 83,
+            "Personnel": 72,
+            "Definition.6": 72,
+            "Affiliation": 72
+          },
+          "unique_nonmissing": {
+            "Header": 76,
+            "Definition": 73,
+            "Unnamed: 2": 0,
+            "Fish Collection Method": 7,
+            "Unnamed: 4": 0,
+            "Site": 13,
+            "Latitude ": 13,
+            "Longitude": 13,
+            "Unnamed: 8": 0,
+            "Substrate Code": 7,
+            "Definition.1": 7,
+            "Unnamed: 11": 0,
+            "Habitat Code": 10,
+            "Definition.2": 10,
+            "Unnamed: 14": 0,
+            "Feature Code": 12,
+            "Definition.3": 12,
+            "Unnamed: 17": 0,
+            "Depth": 4,
+            "Definition.4": 4,
+            "Unnamed: 20": 0,
+            "Velocity": 5,
+            "Definition.5": 5,
+            "Unnamed: 23": 0,
+            "Personnel": 11,
+            "Definition.6": 11,
+            "Affiliation": 4
+          },
+          "examples": {
+            "Header": [
+              "Site and WQ sheet",
+              "collno",
+              "date",
+              "site",
+              "timeon"
+            ],
+            "Definition": [
+              "Collection Number",
+              "Date",
+              "Sampling location name",
+              "Start time of sampling",
+              "End time of sampling"
+            ],
+            "Unnamed: 2": [],
+            "Fish Collection Method": [
+              "3m x 1m seine",
+              "3mm mesh size",
+              "Visual estimates",
+              "Depth ",
+              "Velocity"
+            ],
+            "Unnamed: 4": [],
+            "Site": [
+              "SANDIA LINE 14",
+              "LOMITAS NEGRAS",
+              "DIXON ROAD",
+              "NORTH AMAFCA",
+              "ATRISCO OUTFALL"
+            ],
+            "Latitude ": [
+              "35.302144",
+              "35.258509",
+              "35.227313",
+              "35.21172",
+              "34.931175"
+            ],
+            "Longitude": [
+              "-106.574101",
+              "-106.595485",
+              "-106.593756",
+              "-106.612161",
+              "-106.682283"
+            ],
+            "Unnamed: 8": [],
+            "Substrate Code": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "Definition.1": [
+              "silt",
+              "sand",
+              "gravel",
+              "cobble",
+              "boulder"
+            ],
+            "Unnamed: 11": [],
+            "Habitat Code": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "Definition.2": [
+              "Run",
+              "Pool",
+              "Backwater",
+              "Riffle",
+              "Plunge"
+            ],
+            "Unnamed: 14": [],
+            "Feature Code": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "Definition.3": [
+              "Shoreline",
+              "Undercut bank",
+              "Debris pile",
+              "Shoreline Undercut Bank",
+              "Shoreline Debris Pile"
+            ],
+            "Unnamed: 17": [],
+            "Depth": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0"
+            ],
+            "Definition.4": [
+              "<0.3m",
+              "0.3 - 0.6m",
+              ">0.6 - 1.0m",
+              ">1.0m"
+            ],
+            "Unnamed: 20": [],
+            "Velocity": [
+              "0.0",
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0"
+            ],
+            "Definition.5": [
+              "Slackwater",
+              "<0.3 m/s",
+              "0.3 - 0.6 m/s",
+              ">0.6 - 1.0 m/s",
+              ">1.0 m/s"
+            ],
+            "Unnamed: 23": [],
+            "Personnel": [
+              "TPA",
+              "TJA",
+              "TAD",
+              "MSN",
+              "CR"
+            ],
+            "Definition.6": [
+              "Thomas Archdeacon",
+              "Tristan Austring",
+              "Tracy Diver",
+              "Matt Nolen",
+              "Chelsea Reale"
+            ],
+            "Affiliation": [
+              "USFWS",
+              "USACE",
+              "Sandia Pueblo",
+              "Isleta Pueblo"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Habitat_Final_2020.xlsx",
+      "bytes": 224540,
+      "sha256": "a1a00749831ff5de9818ce5f1df83dd2ea2d9370cec79e87f82ab11479dddcc0",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "WORKBOOK",
+        "sheets": {
+          "habitat": {
+            "rows": 4400,
+            "columns": [
+              "collno",
+              "Date",
+              "pumps",
+              "site",
+              "q",
+              "wetted",
+              "transect",
+              "point",
+              "depth",
+              "vel",
+              "sub",
+              "hab"
+            ],
+            "dtypes": {
+              "collno": "object",
+              "Date": "datetime64[ns]",
+              "pumps": "int64",
+              "site": "int64",
+              "q": "float64",
+              "wetted": "float64",
+              "transect": "int64",
+              "point": "int64",
+              "depth": "float64",
+              "vel": "object",
+              "sub": "object",
+              "hab": "object"
+            },
+            "missing": {
+              "collno": 0,
+              "Date": 0,
+              "pumps": 0,
+              "site": 0,
+              "q": 4360,
+              "wetted": 3993,
+              "transect": 0,
+              "point": 0,
+              "depth": 0,
+              "vel": 2077,
+              "sub": 1514,
+              "hab": 0
+            },
+            "unique_nonmissing": {
+              "collno": 40,
+              "Date": 10,
+              "pumps": 4,
+              "site": 10,
+              "q": 32,
+              "wetted": 229,
+              "transect": 10,
+              "point": 11,
+              "depth": 75,
+              "vel": 164,
+              "sub": 4,
+              "hab": 5
+            },
+            "examples": {
+              "collno": [
+                "TPA20-029",
+                "TPA20-030",
+                "TPA20-031",
+                "TPA20-032",
+                "TPA20-033"
+              ],
+              "Date": [
+                "2020-06-22 00:00:00",
+                "2020-06-23 00:00:00",
+                "2020-06-24 00:00:00",
+                "2020-06-29 00:00:00",
+                "2020-06-30 00:00:00"
+              ],
+              "pumps": [
+                "3",
+                "2",
+                "1",
+                "0"
+              ],
+              "site": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "q": [
+                "14.45",
+                "15.36",
+                "20.16",
+                "18.99",
+                "17.45"
+              ],
+              "wetted": [
+                "14.8",
+                "17.4",
+                "25.0",
+                "23.7",
+                "22.2"
+              ],
+              "transect": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "point": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "depth": [
+                "0.02",
+                "0.59",
+                "0.27",
+                "0.29",
+                "0.26"
+              ],
+              "vel": [
+                "0.19",
+                "0.27",
+                "0.65",
+                "0.5",
+                "0.48"
+              ],
+              "sub": [
+                "si",
+                "sa",
+                "SI",
+                "na"
+              ],
+              "hab": [
+                "po",
+                "ru",
+                "dry",
+                "ip",
+                "bw"
+              ]
+            }
+          },
+          "Metadata": {
+            "rows": 17,
+            "columns": [
+              "Header",
+              "Unnamed: 1",
+              "units",
+              "Unnamed: 3",
+              "Habitat",
+              "Unnamed: 5",
+              "Substrate",
+              "Unnamed: 7"
+            ],
+            "dtypes": {
+              "Header": "object",
+              "Unnamed: 1": "object",
+              "units": "object",
+              "Unnamed: 3": "float64",
+              "Habitat": "object",
+              "Unnamed: 5": "object",
+              "Substrate": "object",
+              "Unnamed: 7": "object"
+            },
+            "missing": {
+              "Header": 0,
+              "Unnamed: 1": 0,
+              "units": 12,
+              "Unnamed: 3": 17,
+              "Habitat": 13,
+              "Unnamed: 5": 13,
+              "Substrate": 14,
+              "Unnamed: 7": 14
+            },
+            "unique_nonmissing": {
+              "Header": 17,
+              "Unnamed: 1": 17,
+              "units": 3,
+              "Unnamed: 3": 0,
+              "Habitat": 4,
+              "Unnamed: 5": 4,
+              "Substrate": 3,
+              "Unnamed: 7": 3
+            },
+            "examples": {
+              "Header": [
+                "collno",
+                "Date",
+                "pumps",
+                "site",
+                "q"
+              ],
+              "Unnamed: 1": [
+                "Collection Number",
+                "Date of sample",
+                "Number of pumps running at South Boundary",
+                "Random site number",
+                "discharge "
+              ],
+              "units": [
+                "cubic feet per second",
+                "meters",
+                "feet per second"
+              ],
+              "Unnamed: 3": [],
+              "Habitat": [
+                "Pool",
+                "Backwater",
+                "Run",
+                "Isolated Pool"
+              ],
+              "Unnamed: 5": [
+                "po",
+                "ba",
+                "ru",
+                "ip"
+              ],
+              "Substrate": [
+                "Silt",
+                "Sand",
+                "Gravel"
+              ],
+              "Unnamed: 7": [
+                "si",
+                "sa",
+                "gr"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Recap.csv",
+      "bytes": 7343,
+      "sha256": "bf398e6eb67f0f7e1850c0100a97e2976d19a758ce170da2c60afb0be769ffa5",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "TABLE",
+        "schema": {
+          "rows": 120,
+          "columns": [
+            "collno",
+            "Date",
+            "type",
+            "color",
+            "rm",
+            "rkm",
+            "species",
+            "length",
+            "distance"
+          ],
+          "dtypes": {
+            "collno": "object",
+            "Date": "object",
+            "type": "object",
+            "color": "object",
+            "rm": "float64",
+            "rkm": "float64",
+            "species": "object",
+            "length": "float64",
+            "distance": "float64"
+          },
+          "missing": {
+            "collno": 0,
+            "Date": 0,
+            "type": 0,
+            "color": 0,
+            "rm": 0,
+            "rkm": 0,
+            "species": 0,
+            "length": 4,
+            "distance": 0
+          },
+          "unique_nonmissing": {
+            "collno": 27,
+            "Date": 12,
+            "type": 2,
+            "color": 10,
+            "rm": 36,
+            "rkm": 36,
+            "species": 2,
+            "length": 25,
+            "distance": 36
+          },
+          "examples": {
+            "collno": [
+              "KC20-002",
+              "KC20-003",
+              "LIT20-015",
+              "LIT20-017",
+              "TPA20-029"
+            ],
+            "Date": [
+              "7/9/2020",
+              "7/10/2020",
+              "7/13/2020",
+              "7/14/2020",
+              "6/22/2020"
+            ],
+            "type": [
+              "rescue",
+              "monitoring"
+            ],
+            "color": [
+              "grd",
+              "old",
+              "ord",
+              "grgld",
+              "gld"
+            ],
+            "rm": [
+              "62.95",
+              "52.8",
+              "52.5",
+              "65.1",
+              "65.8"
+            ],
+            "rkm": [
+              "101.29",
+              "84.96",
+              "84.47",
+              "104.75",
+              "105.87"
+            ],
+            "species": [
+              "CYPLUT",
+              "CYPCAR"
+            ],
+            "length": [
+              "51.0",
+              "50.0",
+              "40.0",
+              "41.0",
+              "38.0"
+            ],
+            "distance": [
+              "0.68",
+              "-1.61",
+              "-2.98",
+              "4.14",
+              "5.26"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Temp_Sites.csv",
+      "bytes": 519281,
+      "sha256": "fba68868b58fe7f7990a23e601c4fd429b7bc7380f38bc000fc299284ec9dc5a",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "TABLE",
+        "schema": {
+          "rows": 12358,
+          "columns": [
+            "site",
+            "Date.time",
+            "temp",
+            "temp.c",
+            "intensity"
+          ],
+          "dtypes": {
+            "site": "object",
+            "Date.time": "object",
+            "temp": "float64",
+            "temp.c": "float64",
+            "intensity": "float64"
+          },
+          "missing": {
+            "site": 0,
+            "Date.time": 0,
+            "temp": 0,
+            "temp.c": 0,
+            "intensity": 10811
+          },
+          "unique_nonmissing": {
+            "site": 9,
+            "Date.time": 1549,
+            "temp": 297,
+            "temp.c": 297,
+            "intensity": 135
+          },
+          "examples": {
+            "site": [
+              "LFCC",
+              "Site A",
+              "Site B",
+              "Site 1",
+              "Site 3"
+            ],
+            "Date.time": [
+              "6/15/2020 8:00",
+              "6/15/2020 8:30",
+              "6/15/2020 9:00",
+              "6/15/2020 9:30",
+              "6/15/2020 10:00"
+            ],
+            "temp": [
+              "70.48",
+              "70.308",
+              "70.995",
+              "76.876",
+              "77.923"
+            ],
+            "temp.c": [
+              "21.37777778",
+              "21.28222222",
+              "21.66388889",
+              "24.93111111",
+              "25.51277778"
+            ],
+            "intensity": [
+              "0.0",
+              "1.0",
+              "6.0",
+              "4.0",
+              "2.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Temp_Sites_metadata.csv",
+      "bytes": 127,
+      "sha256": "a1a010abc1c0af967bb56f35291392b0053c0ccf17ebb8531b9c13d6b86bca80",
+      "checksum_verified": true,
+      "inspection": {
+        "status": "TABLE",
+        "schema": {
+          "rows": 4,
+          "columns": [
+            "site",
+            "site number"
+          ],
+          "dtypes": {
+            "site": "object",
+            "site number": "object"
+          },
+          "missing": {
+            "site": 0,
+            "site number": 0
+          },
+          "unique_nonmissing": {
+            "site": 4,
+            "site number": 4
+          },
+          "examples": {
+            "site": [
+              "Date.time",
+              "temp",
+              "temp.c",
+              "intensity"
+            ],
+            "site number": [
+              "Date and time stamp",
+              "Temperature in F",
+              "Temperature in C",
+              "Light intensity"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
