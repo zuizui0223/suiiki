@@ -1,0 +1,282 @@
+{
+  "run_id": 47617494713,
+  "code_commit": "b01b1eeed5a55a18d0d791608e318c5468369d94",
+  "duplicate_id_audit": {
+    "rows": 1533471,
+    "unique_ids": 1533415,
+    "duplicate_ids": 56,
+    "rows_in_duplicate_groups": 112,
+    "duplicate_excess_rows": 56,
+    "multiplicity_histogram": {
+      "2": 56
+    },
+    "identical_history_duplicate_ids": 53,
+    "discordant_history_duplicate_ids": 3,
+    "max_disagreeing_months_in_duplicate_row": 189,
+    "duplicate_id_examples": [
+      63775,
+      983226,
+      983264,
+      983266,
+      983279,
+      983353,
+      983366,
+      983440,
+      983452,
+      983542,
+      983581,
+      983693,
+      983709,
+      983710,
+      983714,
+      983731,
+      983848,
+      983938,
+      984033,
+      984085
+    ],
+    "discordant_id_examples": [
+      5428123,
+      5428839,
+      5429081
+    ],
+    "usable_unique_ids": 1533412,
+    "min_id": 1,
+    "max_id": 5826960,
+    "raw_class_counts": {
+      "0": 690269534,
+      "1": 413786,
+      "2": 549107,
+      "3": 1742476,
+      "4": 24689525
+    },
+    "published_class_totals_match": true,
+    "scope": "all 468 monthly columns compared within each duplicate ID; conflicting IDs excluded, identical histories collapsed only for state lookup"
+  },
+  "native_network": {
+    "id_join": {
+      "geometry_rows": 1533690,
+      "geometry_unique_ids": 1533415,
+      "prediction_rows": 1533471,
+      "prediction_unique_ids": 1533415,
+      "exact_matched_ids": 1533415,
+      "geometry_only_ids": 0,
+      "prediction_only_ids": 0,
+      "geometry_duplicate_ids": 245,
+      "geometry_rows_in_duplicate_groups": 520,
+      "geometry_duplicate_examples": [
+        29653,
+        39809,
+        47894,
+        48541,
+        57567,
+        62766,
+        63024,
+        63063,
+        63174,
+        63254,
+        63283,
+        63286,
+        63295,
+        63297,
+        63300,
+        63303,
+        63317,
+        63318,
+        63324,
+        63328
+      ],
+      "prediction_discordant_ids": 3,
+      "usable_unambiguous_geometry_prediction_ids": 1533167,
+      "geometry_only_examples": [],
+      "prediction_only_examples": [],
+      "geometry_only_id_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prediction_only_id_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fst_id_file_sha256": "9e079164f11ce04fac80af4ca42916bc76c2e36e78e29503b1e8e73ce97dbc21",
+      "scope": "synthetic keys for duplicate geometry rows preserve spatial ambiguity; no temporal state assigned to any duplicate geometry ID"
+    },
+    "graph": {
+      "nodes": 1568091,
+      "nonpositive_from_nodes": 0,
+      "nonpositive_to_nodes": 0,
+      "multiple_outgoing_node_ids": 0,
+      "multiple_incoming_node_ids": 726601,
+      "self_loop_rows": 0,
+      "orientation_diagnostics": [
+        {
+          "reversed_line_orientation": false,
+          "shared_nodes": 726806,
+          "shared_nodes_with_inconsistent_or_unknown_coordinates": 2260,
+          "coordinate_span_m_max": 18145.51300705076
+        },
+        {
+          "reversed_line_orientation": true,
+          "shared_nodes": 726806,
+          "shared_nodes_with_inconsistent_or_unknown_coordinates": 726806,
+          "coordinate_span_m_max": 110751.39345263698
+        }
+      ],
+      "chosen_reversed_line_orientation": false,
+      "node_coordinate_tolerance_m": 50,
+      "confirmed_oriented_links": 1493403,
+      "trace_terminal_reaches": 35569,
+      "unresolved_successor_reaches": 4718,
+      "scope": "orientation of source node labels checked geometrically; not validated flow direction, passability or full graph connectivity"
+    },
+    "usable_geometries": 1532929,
+    "invalid_geometries": 761,
+    "snap_status": {
+      "unique_nearby_reach": 4316,
+      "ambiguous_reach": 2544,
+      "no_reach_within_1km": 94
+    },
+    "unique_snaps_without_prediction": 0,
+    "candidate_series": 6954,
+    "candidate_pairs": 38710,
+    "path_status": {
+      "unresolved_endpoint": 23585,
+      "mapped_path": 12210,
+      "same_reach": 688,
+      "different_trace_terminals": 1854,
+      "mapped_with_missing_predictions": 38,
+      "unresolved_path": 373
+    },
+    "required_prediction_reaches": 18862,
+    "native_paths_sha256": "d0b0c9dd0fce0c4c40615f24fe76b2cdfcf25077464f16f2bcee4e013fae9be8",
+    "native_snaps_sha256": "d9da7c11a354dda351c8769f541497326a5e5d28c3c1148e841c1251f376289a",
+    "scope": "paths in native mapped network only; no HYRIV_ID mapping or observed movement"
+  },
+  "monthly_states": {
+    "rows": 1533471,
+    "months": 468,
+    "requested_reaches": 18862,
+    "class_counts": {
+      "0": 690269534,
+      "1": 413786,
+      "2": 549107,
+      "3": 1742476,
+      "4": 24689525
+    },
+    "published_class_totals_match": true,
+    "subset_bytes": 8827416,
+    "scope": "native ID selected subset in chronological month-major order; raw subset not published as artifact"
+  },
+  "temporal_support": {
+    "source_doi": "10.6084/m9.figshare.24591807.v1",
+    "native_id_join": {
+      "geometry_rows": 1533690,
+      "geometry_unique_ids": 1533415,
+      "prediction_rows": 1533471,
+      "prediction_unique_ids": 1533415,
+      "exact_matched_ids": 1533415,
+      "geometry_only_ids": 0,
+      "prediction_only_ids": 0,
+      "geometry_duplicate_ids": 245,
+      "geometry_rows_in_duplicate_groups": 520,
+      "geometry_duplicate_examples": [
+        29653,
+        39809,
+        47894,
+        48541,
+        57567,
+        62766,
+        63024,
+        63063,
+        63174,
+        63254,
+        63283,
+        63286,
+        63295,
+        63297,
+        63300,
+        63303,
+        63317,
+        63318,
+        63324,
+        63328
+      ],
+      "prediction_discordant_ids": 3,
+      "usable_unambiguous_geometry_prediction_ids": 1533167,
+      "geometry_only_examples": [],
+      "prediction_only_examples": [],
+      "geometry_only_id_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prediction_only_id_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fst_id_file_sha256": "9e079164f11ce04fac80af4ca42916bc76c2e36e78e29503b1e8e73ce97dbc21",
+      "scope": "synthetic keys for duplicate geometry rows preserve spatial ambiguity; no temporal state assigned to any duplicate geometry ID"
+    },
+    "monthly_class_counts": {
+      "0": 690269534,
+      "1": 413786,
+      "2": 549107,
+      "3": 1742476,
+      "4": 24689525
+    },
+    "triplet_counts": {
+      "triplets_unresolved_endpoint": 128778,
+      "pooled_supported_triplets": 70492,
+      "simultaneous_class0_triplets": 70492,
+      "actual_supported_triplets": 70119,
+      "reverse_supported_triplets": 70120,
+      "actual_only_triplets": 0,
+      "reverse_only_triplets": 1,
+      "temporally_variable_triplets": 770,
+      "triplets_evaluated": 70505,
+      "triplets_different_trace_terminals": 11514,
+      "triplets_unresolved_path": 985,
+      "triplets_outside_monthly_period": 302,
+      "triplets_missing_path_prediction": 111
+    },
+    "static_pairs_with_evaluable_months": 12845,
+    "reaches_used_in_evaluated_paths": 18862,
+    "static_pairs_with_actual_reverse_difference": 1,
+    "biological_support": {
+      "all": {
+        "rows": 93830,
+        "later_detected": 12501,
+        "sites": 3926,
+        "basins": 217,
+        "sources": 9,
+        "species": 92,
+        "intervals": 22323
+      },
+      "unknown_donors_present": {
+        "rows": 71737,
+        "later_detected": 9821,
+        "sites": 3551,
+        "basins": 205,
+        "sources": 9,
+        "species": 89,
+        "intervals": 19002
+      },
+      "all_donors_temporally_evaluated": {
+        "rows": 22093,
+        "later_detected": 2680,
+        "sites": 1901,
+        "basins": 167,
+        "sources": 8,
+        "species": 85,
+        "intervals": 8623
+      },
+      "resolved_order_tie": {
+        "rows": 22093,
+        "later_detected": 2680,
+        "sites": 1901,
+        "basins": 167,
+        "sources": 8,
+        "species": 85,
+        "intervals": 8623
+      },
+      "pooled_only_certified_in_proxy": {
+        "rows": 120,
+        "later_detected": 8,
+        "sites": 37,
+        "basins": 17,
+        "sources": 5,
+        "species": 27,
+        "intervals": 57
+      }
+    },
+    "risk_support_sha256": "ddab1dc5e8723d31db7c70e88e088754e89d78784067b8480132d00e854fd44c",
+    "scope": "descriptive feasibility of monotonic class-0 flow opportunity along fixed native mapped paths; not physical wetness, realized movement, or ecological effect fit"
+  }
+}

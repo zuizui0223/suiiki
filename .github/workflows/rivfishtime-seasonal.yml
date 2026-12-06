@@ -1,0 +1,46 @@
+name: Annual opportunity support and seasonal fish survey frame
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rivfishtime_seasonal_frame.py, .github/workflows/rivfishtime-seasonal.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 geopandas==1.1.1 pyogrio==0.11.1 shapely==2.1.1 pyproj==3.7.1 scikit-learn==1.6.1
+      - run: python scripts/rivfishtime_seasonal_frame.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: rivfishtime-connectivity-frame
+          run-id: 47607511986
+          github-token: ${{ github.token }}
+          path: frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: dryver-temporal-support
+          run-id: 47617494713
+          github-token: ${{ github.token }}
+          path: temporal
+      - uses: actions/download-artifact@v4
+        with:
+          name: rivfishtime-eu-mirror
+          run-id: 47608295871
+          github-token: ${{ github.token }}
+          path: static
+      - run: python -u scripts/rivfishtime_seasonal_frame.py --frame frame --temporal temporal --static static --out results --work work
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rivfishtime-seasonal-frame
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
