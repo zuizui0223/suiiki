@@ -1,0 +1,42 @@
+name: RivFishTIME European mapped river-network pilot
+on:
+  push:
+    branches: [main]
+    paths: [scripts/rivfishtime_eu_network.py, .github/workflows/rivfishtime-eu-network.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  network:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5 geopandas==1.1.1 pyogrio==0.11.1 shapely==2.1.1 pyproj==3.7.1 scikit-learn==1.6.1
+      - run: python scripts/rivfishtime_eu_network.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: rivfishtime-connectivity-frame
+          run-id: 47607511986
+          github-token: ${{ github.token }}
+          path: source
+      - run: python -u scripts/rivfishtime_eu_network.py --source source --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rivfishtime-eu-network
+          path: |
+            results/endpoint_snaps.json
+            results/mapped_paths.jsonl.gz
+            results/species_network_candidates.csv.gz
+            results/eu_network_summary.json
+          if-no-files-found: warn
+          retention-days: 90

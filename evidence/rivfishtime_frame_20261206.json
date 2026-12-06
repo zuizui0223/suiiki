@@ -1,0 +1,170 @@
+{
+  "run_id": 47607511986,
+  "code_commit": "d73aadda1f1e790c05f2ab28743869c3f337adab",
+  "summary": {
+    "source_doi": "10.25829/idiv.1873-10-4000",
+    "data_paper_doi": "10.1111/geb.13210",
+    "public_author_repository": "genner-lab/freshwater_fish_climate",
+    "pinned_commit": "0da01df14c38b250ca6a3d75cd2a089228c71e6f",
+    "source_files": {
+      "RivFishTIME_SurveyTable.csv.zip": {
+        "url": "https://raw.githubusercontent.com/genner-lab/freshwater_fish_climate/0da01df14c38b250ca6a3d75cd2a089228c71e6f/assets/RivFishTIME_SurveyTable.csv.zip",
+        "bytes": 3831929,
+        "git_blob_sha": "a2b6176e93545965448278b65cfd9c5e4b7a656c",
+        "sha256": "1dc4f88d3e9e08a11ef8416cca2ebb990e6baa0c37aee37211f220385701c9c9"
+      },
+      "RivFishTIME_TimeseriesTable.csv": {
+        "url": "https://raw.githubusercontent.com/genner-lab/freshwater_fish_climate/0da01df14c38b250ca6a3d75cd2a089228c71e6f/assets/RivFishTIME_TimeseriesTable.csv",
+        "bytes": 1317534,
+        "git_blob_sha": "4fabd7af431ce8bcd93f76cf20efee2c4e5dc076",
+        "sha256": "747b074c7e483a06d2bef448adc6141d714018d4968a69a30d78b62ad21c71ad"
+      }
+    },
+    "survey_csv_sha256": "66af202a58a3575c486025f15f401c7b85576c79b82e65adacfa585047d22301",
+    "encodings": {
+      "survey": "utf-8-sig",
+      "metadata": "cp1252"
+    },
+    "source_table_missing_from_mirror": true,
+    "preparation": {
+      "survey_schema": [
+        "TimeSeriesID",
+        "SurveyID",
+        "Year",
+        "Quarter",
+        "Species",
+        "Abundance",
+        "UnitAbundance"
+      ],
+      "resolved_fields": {
+        "TimeSeriesID": "TimeSeriesID",
+        "SurveyID": "SurveyID",
+        "Year": "Year",
+        "Quarter": "Quarter",
+        "Species": "Species",
+        "Abundance": "Abundance",
+        "Unit": "UnitAbundance"
+      },
+      "metadata_schema": [
+        "SourceID",
+        "SiteID",
+        "TimeSeriesID",
+        "Protocol",
+        "Latitude",
+        "Longitude",
+        "BioRealm",
+        "HydroBasin",
+        "Country",
+        "Region",
+        "Province",
+        "Waterbody",
+        "Unnamed: 12"
+      ],
+      "survey_rows": 646270,
+      "metadata_rows": 11386,
+      "raw_series_in_survey": 11386,
+      "raw_species_strings": 944,
+      "source_rows_excluded": {
+        "unknown_or_invalid_quarter_year_rows": 1322
+      },
+      "series_metadata_exclusions": {},
+      "slots_examined": 101706,
+      "slots_excluded": {
+        "ambiguous_or_missing_survey_id": 4263,
+        "unresolved_positive_taxon": 1657
+      },
+      "eligible_survey_slots": 95786,
+      "eligible_series": 11232,
+      "eligible_species": 785,
+      "year_range": [
+        1951,
+        2019
+      ],
+      "survey_unit_slots": {
+        "Ind.100m2": 65899,
+        "Count": 27447,
+        "Moyle_class": 153,
+        "CPUE": 2231,
+        "Leslie_index": 50,
+        "Relative_abundance_%": 6
+      }
+    },
+    "frame": {
+      "candidate_endpoint_series": 7654,
+      "candidate_static_edges_with_observations": 40731,
+      "candidate_endpoint_metadata_sha256": "8a59be6d44a3f34fc2385c561fe0f2bd7abdc5fb7ece85f3d4c653500fa31310",
+      "all_eligible_same_quarter_next_year_intervals": 35567,
+      "all_repeat_series": 5436,
+      "counts": {
+        "static_proximity_pairs": 164184,
+        "coobserved_directed_triplets": 227161,
+        "nonempty_donor_inventory_triplets": 142571,
+        "unique_target_intervals_with_donor_species": 25928,
+        "candidate_species_intervals": 123422,
+        "later_detected": 18414,
+        "non_USA_candidate_species_intervals": 107210,
+        "non_USA_later_detected": 14802
+      },
+      "unique_target_intervals_with_any_coobserved_neighbor": 29135,
+      "support": {
+        "target_sites": 4311,
+        "species": 485,
+        "source_datasets": 32,
+        "basins": 245,
+        "source_basin_groups": 263,
+        "countries": [
+          "AUS",
+          "BEL",
+          "BRA",
+          "CAN",
+          "ESP",
+          "FIN",
+          "FRA",
+          "GBR",
+          "HUN",
+          "NOR",
+          "SWE",
+          "USA"
+        ],
+        "realms": [
+          "Australasia",
+          "Nearctic",
+          "Neotropics",
+          "Palearctic"
+        ]
+      },
+      "by_realm": {
+        "Palearctic": {
+          "directed_triplets": 212196,
+          "unique_target_intervals": 22323,
+          "candidate_species_intervals": 93830,
+          "later_detected": 12501
+        },
+        "Nearctic": {
+          "directed_triplets": 8059,
+          "unique_target_intervals": 1804,
+          "candidate_species_intervals": 16728,
+          "later_detected": 3700
+        },
+        "Neotropics": {
+          "directed_triplets": 96,
+          "unique_target_intervals": 93,
+          "candidate_species_intervals": 1144,
+          "later_detected": 238
+        },
+        "Australasia": {
+          "directed_triplets": 6810,
+          "unique_target_intervals": 1708,
+          "candidate_species_intervals": 11720,
+          "later_detected": 1975
+        }
+      },
+      "distance_range_km": [
+        0.15,
+        25
+      ],
+      "candidate_frame_sha256": "ad5aac9394f64f6555915c5bd650fbdf339eb208083d569e00ca97332eb65432",
+      "scope": "co-observation and geographic proximity feasibility only; no verified water path, movement, true absence, or biological chronology effect"
+    }
+  }
+}
