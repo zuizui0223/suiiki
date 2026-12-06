@@ -120,9 +120,61 @@ def run(raw,out):
     require(set(FOCAL)<=set(sp),"Missing species code")
     require(np.isfinite(f[sp].to_numpy()).all() and (f[sp]>=0).all().all() and np.equal(f[sp],np.trunc(f[sp])).all().all(),"Invalid count")
     active=[s for s in sp if f[s].sum()>0]
-    # Reconstruct each transect's width. Repeated identical widths are
-    # harmless; distinct widths are explicitly flagged and averaged, with
-    # min/max area sensitivity. An entirely dry unmeasured transect is zero.
+    # Independent biological endpoint: area of seine actually sampled
+    # is complete, even if some habitat transect widths are missing.
+    # Separate actual zero catches at sampled sites from unsampled sites.
+    counts=f.groupby(["survey","site_id"],sort=True)[["area",*active]].sum().reset_index()
+    rec=[]
+    for (t,i),g in h.groupby(["survey","site"],sort=True):
+        q=counts[(counts.survey==t)&(counts.site_id==i)]
+        wet=int((g.hab!="dry").sum())
+        rec.append({"survey":int(t),"site":int(i),"wet_points":wet,
+            "habitat_point_counts":g.hab.value_counts().to_dict(),
+            "sampled":bool(len(q)),"seined_m2":float(q.area.iloc[0]) if len(q) else None})
+    pdiag=[]
+    for (t,i,k),g in h.groupby(["survey","site","transect"],sort=True):
+        v=g.wetted.dropna().to_numpy(float)
+        pdiag.append({"survey":int(t),"site":int(i),"transect":int(k),
+            "widths":v.tolist(),"width_points":g.loc[g.wetted.notna(),"point"].tolist(),
+            "wet_points":int((g.hab!="dry").sum()),"habitat_counts":g.hab.value_counts().to_dict(),
+            "depth_max":float(g.depth.max())})
+    wd=pd.DataFrame(pdiag)
+    missing=[v for v in pdiag if not v["widths"] and v["wet_points"]>0]
+    width_audit={"wet_width_missing":missing,"width_missing_all_dry":[v for v in pdiag if not v["widths"] and v["wet_points"]==0],
+        "multiple_width_values":[v for v in pdiag if len(v["widths"])>1],
+        "site_visits":rec,
+        "width_by_stage_site":[{"survey":int(t),"site":int(i),"transects":json.loads(g.to_json(orient="records"))} for (t,i),g in wd.groupby(["survey","site"]) if any(not v for v in g.widths)]}
+    record(out/"width_audit.json",width_audit)
+    emit("RIO_WIDTH_AUDIT",{k:v for k,v in width_audit.items() if k!="width_by_stage_site"})
+    # CPUE at unchanged site coordinates: not a population abundance
+    # estimator. A dry unsampled site is not assigned a density of zero.
+    effort=[]
+    for sp0 in FOCAL:
+        if sp0 not in active:continue
+        b=counts[counts.survey==2].set_index("site_id")
+        for t in STAGES:
+            g=counts[counts.survey==t].set_index("site_id")
+            common=b.index.intersection(g.index)
+            cp0=(b.loc[common,sp0]/b.loc[common,"area"]).to_numpy(float)
+            cp=(g.loc[common,sp0]/g.loc[common,"area"]).to_numpy(float)
+            ratio=float(cp.mean()/cp0.mean()) if cp0.mean()>0 else None
+            effort.append({"species":sp0,"survey":int(t),"matched_sites":len(common),
+                "site_ids":common.tolist(),"catch":int(g[sp0].sum()),"seined_m2":float(g.area.sum()),
+                "mean_site_density":float(cp.mean()),"baseline_mean_site_density":float(cp0.mean()),
+                "density_ratio":ratio,"sites_density_increased":int((cp>cp0).sum()),
+                "sites_density_decreased":int((cp<cp0).sum()),"density_allocation_tv":tv(normal(cp0),normal(cp))})
+    recap_rc={}
+    for (typ,species),g in recap.groupby(["type","species"]):
+        v=g.distance.to_numpy(float)
+        require(np.isfinite(v).all(),"Missing recapture distance")
+        recap_rc[str(typ)+"/"+str(species)]={"events":len(g),"within_0_5_recorded_distance_units":int((abs(v)<=.5).sum()),"median_abs_distance":float(np.median(abs(v))),"max_abs_distance":float(abs(v).max())}
+    effort_result={"site_matched_cpue":effort,"recapture_by_type_species":recap_rc,
+        "scope":"Area of seine hauls is observed; density only among sampled sites, no abundance or inferred migration."}
+    record(out/"effort_only_results.json",effort_result);emit("RIO_EFFORT_ONLY",effort_result)
+    # Width unknown is not zero. If there are missing wet transects,
+    # retain the receipt and stop the full-area analysis. Do not impute
+    # before the magnitude and location of missingness are reviewed.
+    require(not missing,"Wet transect width missing; width audit and effort-only results saved")
     widths=[];multi=[];missing_dry=0
     for (t,i,k),d in h.groupby(["survey","site","transect"],sort=True):
         v=d.wetted.dropna().to_numpy(float)
