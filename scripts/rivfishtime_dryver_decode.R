@@ -11,7 +11,7 @@ n <- m$nrOfRows
 cols <- m$columnNames
 stopifnot(n==1533471, identical(cols,paste0("V",1:469)))
 ids <- read_fst(p,columns="V1")$V1
-stopifnot(is.numeric(ids),all(is.finite(ids)),all(ids==trunc(ids)),all(ids>0),all(ids<=2147483647),!anyDuplicated(ids))
+stopifnot(is.numeric(ids),all(is.finite(ids)),all(ids==trunc(ids)),all(ids>0),all(ids<=2147483647))
 if (mode=="ids") {
   con <- file(file.path(work,"fst_ids.i32"),"wb")
   writeBin(as.integer(ids),con,size=4,endian="little")
@@ -21,6 +21,12 @@ if (mode=="ids") {
   fp <- file.path(work,"needed_ids.i32")
   needed <- readBin(fp,"integer",n=file.info(fp)$size/4,size=4,endian="little")
   stopifnot(length(needed)>0,length(needed)<=750000,!anyDuplicated(needed))
+  # This decoder may select the first row only AFTER the full history
+  # audit proves all duplicate states identical for every selected ID.
+  ar <- fromJSON(file.path(out,"fst_id_audit.json"))
+  stopifnot(isTRUE(ar$published_class_totals_match))
+  valid <- readBin(file.path(work,"fst_ids.i32"),"integer",n=ar$usable_unique_ids,size=4,endian="little")
+  stopifnot(length(valid)==ar$usable_unique_ids,all(needed %in% valid))
   index <- match(needed,ids)
   stopifnot(!anyNA(index))
   con <- file(file.path(work,"monthly_subset.u8"),"wb")

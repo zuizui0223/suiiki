@@ -1,8 +1,8 @@
-name: DRYvER native ID topology and monthly fish-path support
+name: DRYvER duplicate ID recovery and monthly fish-path support
 on:
   push:
     branches: [main]
-    paths: [scripts/rivfishtime_dryver_temporal.py, scripts/rivfishtime_dryver_decode.R, .github/workflows/rivfishtime-dryver-temporal.yml]
+    paths: [scripts/rivfishtime_dryver_temporal.py, scripts/rivfishtime_dryver_decode.R, scripts/rivfishtime_dryver_id_audit.R, .github/workflows/rivfishtime-dryver-temporal.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
           r-version: '4.4.3'
           use-public-rspm: true
       - run: Rscript -e 'install.packages(c("fst","jsonlite"),repos="https://cloud.r-project.org",Ncpus=2)'
-      - run: Rscript scripts/rivfishtime_dryver_decode.R ids "$(cat work/fst_path.txt)" work results
+      - run: Rscript scripts/rivfishtime_dryver_id_audit.R "$(cat work/fst_path.txt)" work results
       - run: python -u scripts/rivfishtime_dryver_temporal.py --mode native --source source --work work --out results
       - run: Rscript scripts/rivfishtime_dryver_decode.R states "$(cat work/fst_path.txt)" work results
       - run: python -u scripts/rivfishtime_dryver_temporal.py --mode temporal --source source --work work --out results

@@ -137,33 +137,58 @@ def native(src,work,out):
     _,edges,md=load_frame(src)
     geom=Path((work/"geom_path.txt").read_text())
     pids=np.fromfile(work/"fst_ids.i32",dtype="<i4").astype(np.int64)
-    if pids.size!=FST_N or len(np.unique(pids))!=FST_N or (pids<=0).any():
-        raise ValueError("FST ID column invalid")
+    rawids=np.fromfile(work/"fst_all_ids.i32",dtype="<i4").astype(np.int64)
+    pred_audit=read(out/"fst_id_audit.json")
+    if rawids.size!=FST_N or len(pids)!=pred_audit["usable_unique_ids"] or len(np.unique(pids))!=len(pids) or (pids<=0).any():
+        raise ValueError("FST ID audit mismatch")
     g=pyogrio.read_dataframe(geom,columns=["DRYVER_RIV","from_node","to_node"])
     if len(g)!=GEOM_N or g.crs is None or g.crs.to_epsg()!=4326:
         raise ValueError("Verified native geometry schema changed")
-    ids=integer_array(g.DRYVER_RIV,"DRYVER_RIV")
-    fn=integer_array(g.from_node,"from_node");tn=integer_array(g.to_node,"to_node")
-    if len(np.unique(ids))!=GEOM_N or (ids<=0).any():raise ValueError("Invalid geometry IDs")
-    only_geom=np.setdiff1d(ids,pids);only_pred=np.setdiff1d(pids,ids)
-    matched=len(np.intersect1d(ids,pids))
-    id_rc={"geometry_rows":len(ids),"prediction_rows":len(pids),"exact_matched_ids":matched,
+    rawg=integer_array(g.DRYVER_RIV,"DRYVER_RIV")
+    if (rawg<=0).any():raise ValueError("Nonpositive geometry ID")
+    rawfn=integer_array(g.from_node,"from_node");rawtn=integer_array(g.to_node,"to_node")
+    # Geometry duplicate IDs may not denote a unique reach. Keep every
+    # geometry in the snap search to prevent substitution with a farther
+    # line. For routing, represent all ambiguous geometries by distinct
+    # synthetic IDs outside the native ID range, never use a forecast
+    # with ambiguous geometry.
+    gu,gc=np.unique(rawg,return_counts=True)
+    duplicates=gu[gc>1]
+    ambiguous=np.isin(rawg,duplicates)
+    if rawg.max()+int(ambiguous.sum())>np.iinfo(np.int32).max:
+        raise ValueError("Synthetic geometry key overflow")
+    ids=rawg.copy()
+    ids[ambiguous]=np.arange(rawg.max()+1,rawg.max()+1+ambiguous.sum(),dtype=np.int64)
+    if len(np.unique(ids))!=GEOM_N:raise ValueError("Geometry routing keys not unique")
+    fn,tn=rawfn,rawtn
+    only_geom=np.setdiff1d(rawg,rawids);only_pred=np.setdiff1d(rawids,rawg)
+    matched=len(np.intersect1d(rawg,rawids))
+    usable_native=np.intersect1d(gu[gc==1],pids)
+    id_rc={"geometry_rows":len(rawg),"geometry_unique_ids":len(gu),"prediction_rows":len(rawids),
+        "prediction_unique_ids":len(np.unique(rawids)),"exact_matched_ids":matched,
         "geometry_only_ids":len(only_geom),"prediction_only_ids":len(only_pred),
+        "geometry_duplicate_ids":len(duplicates),"geometry_rows_in_duplicate_groups":int(ambiguous.sum()),
+        "geometry_duplicate_examples":duplicates[:20].tolist(),
+        "prediction_discordant_ids":pred_audit["discordant_history_duplicate_ids"],
+        "usable_unambiguous_geometry_prediction_ids":len(usable_native),
         "geometry_only_examples":only_geom[:20].tolist(),"prediction_only_examples":only_pred[:20].tolist(),
         "geometry_only_id_sha256":hashlib.sha256(only_geom.astype("<i8").tobytes()).hexdigest(),
         "prediction_only_id_sha256":hashlib.sha256(only_pred.astype("<i8").tobytes()).hexdigest(),
-        "fst_id_file_sha256":sha(work/"fst_ids.i32")}
+        "fst_id_file_sha256":sha(work/"fst_ids.i32"),
+        "scope":"synthetic keys for duplicate geometry rows preserve spatial ambiguity; no temporal state assigned to any duplicate geometry ID"}
     emit("DRYVER_EXACT_ID_JOIN",id_rc)
     good=(g.geometry.notna()&(~g.geometry.is_empty)&g.geometry.geom_type.eq("LineString")&g.geometry.is_valid).to_numpy()
     next_by,terminal_by,gr=graph(g,ids,fn,tn,good)
     emit("DRYVER_NODE_AUDIT",gr)
     geoms=g.geometry[good].to_numpy();gid=ids[good];tree=STRtree(geoms);cache={};snaps={}
-    predicted=set(map(int,pids))
+    predicted=set(map(int,usable_native))
     for k,v in md.items():
         key=(v["Latitude"],v["Longitude"])
         if key not in cache:cache[key]=snap(v,geoms,gid,tree)
         q=dict(cache[key])
-        if q["status"]=="unique_nearby_reach":q["has_monthly_prediction"]=q["nearest_reach"] in predicted
+        if q["status"]=="unique_nearby_reach":
+            if q["nearest_reach"]>int(rawg.max()):q["status"]="duplicate_geometry_id"
+            else:q["has_monthly_prediction"]=q["nearest_reach"] in predicted
         snaps[k]=q
     write(out/"native_endpoint_snaps.json",snaps)
     pairs={tuple(sorted((a,b))) for a,b in zip(edges.source_series,edges.target_series)}
