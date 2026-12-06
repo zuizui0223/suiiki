@@ -1,0 +1,17 @@
+# Rio Grande: independent CPUE results; restricted habitat-area sensitivity
+
+Run [47629934858](https://github.com/zuizui0223/suiiki/actions/runs/47629934858) emitted valid stage-site, width and effort-only receipts before stopping the full-area analysis. All 40 site visits and 400 transects recovered with stage/site/transect/point rather than corrupt collno. 34/37 stage-specific exact fish-habitat collection matches; baseline site crosswalk preserves stable river positions for the remaining three, with zero contradictions in exact matches. Original raw files unmodified.
+
+## Observed sampling-area-standardized result
+
+Mean site-level CPUE ratio relative to survey 2 on the same sampled site set: CYPLUT (red shiner) 2.913 at survey 3 (10/10 increases), 3.131 at survey 4 (8/10 increases), 13.460 at survey 5 (7/7 increases); GAMAFF (western mosquitofish) 5.176, 11.123, 140.584 (9/10, 10/10, 7/7 increases). Final mean densities 13.545 and 2.397 fish per seined m2 respectively. Final 7 locations compared to same locations at baseline; other visits use all 10 sites. All eight fixed species codes retained in receipt, including extremely sparse baselines, zeros and undefined allocation distances. These are descriptive CPUE estimates, not site-population estimates; effort area and sampling habitat composition are distinct, changing catchability/recruitment/mortality remain possible. Final low sample area, rarity and survey-level pseudoreplication preclude treating site counts as independent flow experiments.
+
+Recap.csv raw event counts: monitoring CYPLUT 71 events, 69 with abs(recorded distance)<=0.5, median abs distance 0, max 0.64; rescue CYPLUT 48, 18 within 0.5, median 1.075, max 13.45; rescue CYPCAR 1, distance 15.16. Do not convert units until metadata verified. This differs from earlier published-table 72/70 counts; preserve discrepancy, do not treat as individual fish or movement probability.
+
+## Why full area analysis is not evaluable
+
+- Site 7 survey 2 transects 5 and 6 have wet points (11 and 5) but no width.
+- Site 3 survey 4 transect 1 contains ten different widths across point IDs 1–10; no validated interpretation of these as widths belonging to ten separate transects.
+- Site 9 survey 5: all 110 habitat points coded dry, yet fish sampling effort 22.9 m2. Raw final site identities also disagree with published final dry/flow labels (see DOI 10.1111/fwb.14246, Results 3.1); no forced relabeling by expected result.
+
+Do not infer zero width at wet transects, or treat fish-habitat mismatch as confirmed drying. Full ten-site area-based estimand remains NOT_EVALUABLE, no imputation. Before seeing any area-adjusted allocation, fix a restricted common-support sensitivity excluding whole sites 3,7,9 across visits 2–5. This leaves 7 sites and 280 transects. Compare the same estimators and local-retention/baseline-density references on identical retained sites; reference comparison is diagnostic, not proof of mechanism. Final flowing/isolated site identity must derive from raw fish wetness code and habitat cross-check, not printed site numbers. If additional contradictions appear, report them and stop; no successive outcome-based removal. Habitat area follows original paper's mean-width × 200 m × fraction of transect points; alternate paired width method also retained. Restricted sensitivity is not a whole-reach reconstruction or an independent experiment. Source audit, all observed CPUE results, and raw recapture counts are frozen in evidence/rio_grande_effort_width_receipt_20261206.json.

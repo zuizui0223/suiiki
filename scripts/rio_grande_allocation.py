@@ -174,7 +174,26 @@ def run(raw,out):
     # Width unknown is not zero. If there are missing wet transects,
     # retain the receipt and stop the full-area analysis. Do not impute
     # before the magnitude and location of missingness are reviewed.
-    require(not missing,"Wet transect width missing; width audit and effort-only results saved")
+    # Frozen after source QC, before inspection of any area-adjusted
+    # allocation: remove whole sites 7 (missing baseline widths), 3
+    # (ambiguous vector of ten widths in one transect), 9 (final all-dry
+    # habitat despite positive fish effort). Never impute width or call
+    # these sites dry. This is a restricted-support sensitivity only.
+    require({(v["survey"],v["site"],v["transect"]) for v in missing}=={(2,7,5),(2,7,6)},"Missing width inventory changed")
+    conflicts=[v for v in pdiag if len(set(v["widths"]))>1]
+    require({(v["survey"],v["site"],v["transect"]) for v in conflicts}=={(4,3,1)},"Ambiguous width inventory changed")
+    bad_wetness={(v["survey"],v["site"]) for v in rec if v["wet_points"]==0 and v["sampled"]}
+    require(bad_wetness=={(5,9)},"Fish/habitat wetness mismatch inventory changed")
+    excluded={3,7,9}
+    keep_sites=sorted(set(range(1,11))-excluded)
+    h=h[h.site.isin(keep_sites)].copy()
+    # Full effort-only results above remain unchanged. Restrict area
+    # comparison to identical seven locations in all four visits.
+    f=f[f.site_id.isin(keep_sites)].copy()
+    support={"status":"RESTRICTED_QC_SENSITIVITY_ONLY","excluded_sites":sorted(excluded),"included_sites":keep_sites,
+        "reason":"site 7 baseline wet width missing; site 3 visit 4 ambiguous widths; site 9 visit 5 habitat all dry but fish sampled",
+        "full_panel_area_status":"NOT_EVALUABLE"}
+    record(out/"area_common_support.json",support);emit("RIO_AREA_COMMON_SUPPORT",support)
     widths=[];multi=[];missing_dry=0
     for (t,i,k),d in h.groupby(["survey","site","transect"],sort=True):
         v=d.wetted.dropna().to_numpy(float)
@@ -187,7 +206,7 @@ def run(raw,out):
         for hab in H:a[hab]=float(d.hab.eq(hab).mean())
         a["dry_fraction"]=float(d.hab.eq("dry").mean());widths.append(a)
     w=pd.DataFrame(widths)
-    require(len(w)==400,"Transect inventory")
+    require(len(w)==280,"Restricted transect inventory")
     areas=[]
     for (t,i),d in w.groupby(["survey","site"],sort=True):
         a={"survey":t,"site_id":i}
@@ -214,7 +233,7 @@ def run(raw,out):
     require(set(wetstatus.values())<={"flow","ip"},"Unexpected final wetness code")
     flow={int(i) for i,v in wetstatus.items() if v=="flow"}
     pools={int(i) for i,v in wetstatus.items() if v=="ip"}
-    require(set(a.site_id)==set(range(1,11)) and not(dry&set(wetstatus)) and dry|flow|pools==set(range(1,11)),"Dry/flow/pool site frame disagreement")
+    require(set(a.site_id)==set(keep_sites) and not(dry&set(wetstatus)) and dry|flow|pools==set(keep_sites),"Restricted dry/flow/pool site frame disagreement")
     sf=f[f.survey.isin(STAGES)].groupby(["survey","site_id","habitat"],sort=True).agg(effort=("area","sum"),hauls=("seine","size"),**{s:(s,"sum") for s in active}).reset_index()
     sd=sf.groupby(["survey","site_id"],sort=True)[["effort","hauls",*active]].sum().reset_index()
     joined=a.merge(sd,on=["survey","site_id"],how="left",validate="one_to_one")
@@ -277,8 +296,8 @@ def run(raw,out):
                 # Leave-one-site-out robustness of reference comparison,
                 # only comparing valid normalized allocations.
                 loo=[]
-                for j in range(10):
-                    keep=np.arange(10)!=j
+                for j in range(len(keep_sites)):
+                    keep=np.arange(len(keep_sites))!=j
                     pp=normal(n[keep]);dref=normal((np.divide(b,ab,out=np.zeros_like(b),where=ab>0)*ar)[keep]);rref=normal((b*(ar>0))[keep])
                     d1,d2=tv(pp,dref),tv(pp,rref)
                     if d1 is not None and d2 is not None:loo.append(d1-d2)
@@ -304,11 +323,11 @@ def run(raw,out):
         "final_flow_sites":sorted(flow),"published_expected_final_flow":list(REFUGE),"other_wet_sites":sorted(pools),"stage_site_join":join_diag,"width_conflicts":multi,"missing_all_dry_widths":missing_dry,
         "habitat_sampling_mismatches":mismatch,"habitat_totals":{str(k):v for k,v in habitat_totals.to_dict("index").items()},
         "catch_totals":{str(k):v for k,v in catch_totals.to_dict("index").items()},
-        "recapture_by_type_species":rc,"published_2024_total_catch":32973,
-        "published_2024_red_shiner_by_visit":[3343,4081,10377,6780,5687],
-        "published_2024_western_mosquitofish_by_visit":[69,91,371,472,1047],
-        "published_area_ha_rounded":[4.1,3.7,2.5,.38],
-        "scope":"Same single managed recession; catchability, local demographic change and movement confounded; poststratified unsampled habitat imputed only from same visit/habitat across sites; no inferential p-values."}
+        "recapture_by_type_species":rc,"published_2024_full_panel_total_catch_not_comparable":32973,
+        "published_2024_full_panel_red_shiner_by_visit_not_comparable":[3343,4081,10377,6780,5687],
+        "published_2024_full_panel_western_mosquitofish_by_visit_not_comparable":[69,91,371,472,1047],
+        "published_full_panel_area_ha_rounded_not_comparable":[4.1,3.7,2.5,.38],
+        "area_common_support":support,"scope":"Restricted seven-site sensitivity only; not full reach. Catchability, local demographic change and movement confounded; unsampled habitat rate borrowed only from same visit/habitat across retained sites; no inferential p-values."}
     record(out/"diagnostics.json",diag);emit("RIO_DIAGNOSTICS",diag)
     record(out/"focal_allocation_summary.json",summaries)
     # Bounded log primary result for all focal species; full sensitivity

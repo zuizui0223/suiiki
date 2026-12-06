@@ -1,0 +1,1781 @@
+{
+  "run_id": 47629934858,
+  "job_id": 146019901321,
+  "code_commit": "a30393a427b91b663a30e01c5fc733e1be231f44",
+  "full_area_status": "NOT_EVALUABLE_WIDTH_AND_WETNESS_MISMATCH",
+  "stage_site_join": {
+    "corrected_key": [
+      "survey",
+      "site",
+      "transect",
+      "point"
+    ],
+    "complete_site_visits": 40,
+    "complete_transects": 400,
+    "exact_stage_collection_matches": 34,
+    "nonexact_stage_collection_matches": [
+      {
+        "survey": 4,
+        "site_id": 9,
+        "collno": "TPA20-057",
+        "hab_site": null
+      },
+      {
+        "survey": 4,
+        "site_id": 10,
+        "collno": "TPA20-058",
+        "hab_site": null
+      },
+      {
+        "survey": 5,
+        "site_id": 2,
+        "collno": "TPA20-058B",
+        "hab_site": null
+      }
+    ],
+    "baseline_site_crosswalk": [
+      {
+        "site": "RM 53.8",
+        "site_id": 1,
+        "rkm": 86.5642
+      },
+      {
+        "site": "RM 54.35",
+        "site_id": 2,
+        "rkm": 87.44915
+      },
+      {
+        "site": "RM 58.28",
+        "site_id": 3,
+        "rkm": 93.77252
+      },
+      {
+        "site": "RM 62.5",
+        "site_id": 4,
+        "rkm": 100.5625
+      },
+      {
+        "site": "RM 64.0",
+        "site_id": 5,
+        "rkm": 102.976
+      },
+      {
+        "site": "RM 66.25",
+        "site_id": 6,
+        "rkm": 106.59625
+      },
+      {
+        "site": "RM 67.2",
+        "site_id": 7,
+        "rkm": 108.1248
+      },
+      {
+        "site": "RM 67.55",
+        "site_id": 8,
+        "rkm": 108.68795
+      },
+      {
+        "site": "RM 69.37",
+        "site_id": 9,
+        "rkm": 111.61633
+      },
+      {
+        "site": "RM 72.1",
+        "site_id": 10,
+        "rkm": 116.0089
+      }
+    ],
+    "habitat_visits": [
+      {
+        "survey": 2,
+        "site": 1,
+        "date": "2020-06-22T00:00:00.000",
+        "collections": [
+          "TPA20-029"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 2,
+        "date": "2020-06-22T00:00:00.000",
+        "collections": [
+          "TPA20-030"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 3,
+        "date": "2020-06-22T00:00:00.000",
+        "collections": [
+          "TPA20-031"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 4,
+        "date": "2020-06-22T00:00:00.000",
+        "collections": [
+          "TPA20-032"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 5,
+        "date": "2020-06-23T00:00:00.000",
+        "collections": [
+          "TPA20-033"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 6,
+        "date": "2020-06-23T00:00:00.000",
+        "collections": [
+          "TPA20-034"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 7,
+        "date": "2020-06-23T00:00:00.000",
+        "collections": [
+          "TPA20-035"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 8,
+        "date": "2020-06-24T00:00:00.000",
+        "collections": [
+          "TPA20-036"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 9,
+        "date": "2020-06-24T00:00:00.000",
+        "collections": [
+          "TPA20-037"
+        ]
+      },
+      {
+        "survey": 2,
+        "site": 10,
+        "date": "2020-06-24T00:00:00.000",
+        "collections": [
+          "TPA20-038"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 1,
+        "date": "2020-06-29T00:00:00.000",
+        "collections": [
+          "TPA20-039"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 2,
+        "date": "2020-06-29T00:00:00.000",
+        "collections": [
+          "TPA20-040"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 3,
+        "date": "2020-06-29T00:00:00.000",
+        "collections": [
+          "TPA20-041"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 4,
+        "date": "2020-06-30T00:00:00.000",
+        "collections": [
+          "TPA20-042"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 5,
+        "date": "2020-06-30T00:00:00.000",
+        "collections": [
+          "TPA20-043"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 6,
+        "date": "2020-06-30T00:00:00.000",
+        "collections": [
+          "TPA20-044"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 7,
+        "date": "2020-07-01T00:00:00.000",
+        "collections": [
+          "TPA20-045"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 8,
+        "date": "2020-07-01T00:00:00.000",
+        "collections": [
+          "TPA20-046"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 9,
+        "date": "2020-07-01T00:00:00.000",
+        "collections": [
+          "TPA20-047"
+        ]
+      },
+      {
+        "survey": 3,
+        "site": 10,
+        "date": "2020-07-01T00:00:00.000",
+        "collections": [
+          "TPA20-048"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 1,
+        "date": "2020-07-08T00:00:00.000",
+        "collections": [
+          "TPA20-049"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 2,
+        "date": "2020-07-08T00:00:00.000",
+        "collections": [
+          "TPA20-050"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 3,
+        "date": "2020-07-08T00:00:00.000",
+        "collections": [
+          "TPA20-052"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 4,
+        "date": "2020-07-08T00:00:00.000",
+        "collections": [
+          "TPA20-051"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 5,
+        "date": "2020-07-09T00:00:00.000",
+        "collections": [
+          "TPA20-056"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 6,
+        "date": "2020-07-09T00:00:00.000",
+        "collections": [
+          "TPA20-053"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 7,
+        "date": "2020-07-09T00:00:00.000",
+        "collections": [
+          "TPA20-054"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 8,
+        "date": "2020-07-09T00:00:00.000",
+        "collections": [
+          "TPA20-055"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 9,
+        "date": "2020-07-10T00:00:00.000",
+        "collections": [
+          "TPA20-057a"
+        ]
+      },
+      {
+        "survey": 4,
+        "site": 10,
+        "date": "2020-07-10T00:00:00.000",
+        "collections": [
+          "TPA20-057b"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 1,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-058a"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 2,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-058b"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 3,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-059"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 4,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-060"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 5,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-061"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 6,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-053",
+          "TPA20-062"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 7,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-063"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 8,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-064"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 9,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-065"
+        ]
+      },
+      {
+        "survey": 5,
+        "site": 10,
+        "date": "2020-07-16T00:00:00.000",
+        "collections": [
+          "TPA20-066"
+        ]
+      }
+    ]
+  },
+  "width_audit": {
+    "wet_width_missing": [
+      {
+        "survey": 2,
+        "site": 7,
+        "transect": 5,
+        "widths": [],
+        "width_points": [],
+        "wet_points": 11,
+        "habitat_counts": {
+          "ru": 10,
+          "po": 1
+        },
+        "depth_max": 0.29
+      },
+      {
+        "survey": 2,
+        "site": 7,
+        "transect": 6,
+        "widths": [],
+        "width_points": [],
+        "wet_points": 5,
+        "habitat_counts": {
+          "dry": 6,
+          "bw": 2,
+          "ru": 2,
+          "po": 1
+        },
+        "depth_max": 0.4
+      }
+    ],
+    "width_missing_all_dry": [],
+    "multiple_width_values": [
+      {
+        "survey": 4,
+        "site": 3,
+        "transect": 1,
+        "widths": [
+          23.8,
+          12.2,
+          10,
+          11.7,
+          7,
+          2.9,
+          11,
+          3,
+          6,
+          20.3
+        ],
+        "width_points": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "wet_points": 2,
+        "habitat_counts": {
+          "dry": 9,
+          "po": 2
+        },
+        "depth_max": 0.01
+      }
+    ],
+    "site_visits": [
+      {
+        "survey": 2,
+        "site": 1,
+        "wet_points": 102,
+        "habitat_point_counts": {
+          "ru": 69,
+          "po": 32,
+          "dry": 8,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 410.8
+      },
+      {
+        "survey": 2,
+        "site": 2,
+        "wet_points": 87,
+        "habitat_point_counts": {
+          "ru": 54,
+          "po": 33,
+          "dry": 23
+        },
+        "sampled": true,
+        "seined_m2": 363.4
+      },
+      {
+        "survey": 2,
+        "site": 3,
+        "wet_points": 94,
+        "habitat_point_counts": {
+          "ru": 66,
+          "po": 26,
+          "dry": 16,
+          "ip": 1,
+          "bw": 1
+        },
+        "sampled": true,
+        "seined_m2": 378
+      },
+      {
+        "survey": 2,
+        "site": 4,
+        "wet_points": 101,
+        "habitat_point_counts": {
+          "ru": 81,
+          "po": 20,
+          "dry": 9
+        },
+        "sampled": true,
+        "seined_m2": 353.6
+      },
+      {
+        "survey": 2,
+        "site": 5,
+        "wet_points": 105,
+        "habitat_point_counts": {
+          "ru": 74,
+          "po": 31,
+          "dry": 5
+        },
+        "sampled": true,
+        "seined_m2": 426.4
+      },
+      {
+        "survey": 2,
+        "site": 6,
+        "wet_points": 84,
+        "habitat_point_counts": {
+          "ru": 55,
+          "dry": 26,
+          "po": 25,
+          "bw": 4
+        },
+        "sampled": true,
+        "seined_m2": 422.2
+      },
+      {
+        "survey": 2,
+        "site": 7,
+        "wet_points": 85,
+        "habitat_point_counts": {
+          "ru": 55,
+          "dry": 25,
+          "po": 23,
+          "bw": 7
+        },
+        "sampled": true,
+        "seined_m2": 398.8
+      },
+      {
+        "survey": 2,
+        "site": 8,
+        "wet_points": 76,
+        "habitat_point_counts": {
+          "ru": 49,
+          "dry": 34,
+          "po": 22,
+          "bw": 4,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 420.5
+      },
+      {
+        "survey": 2,
+        "site": 9,
+        "wet_points": 98,
+        "habitat_point_counts": {
+          "ru": 71,
+          "po": 22,
+          "dry": 12,
+          "bw": 5
+        },
+        "sampled": true,
+        "seined_m2": 353.8
+      },
+      {
+        "survey": 2,
+        "site": 10,
+        "wet_points": 77,
+        "habitat_point_counts": {
+          "ru": 54,
+          "dry": 33,
+          "po": 19,
+          "bw": 4
+        },
+        "sampled": true,
+        "seined_m2": 409.2
+      },
+      {
+        "survey": 3,
+        "site": 1,
+        "wet_points": 95,
+        "habitat_point_counts": {
+          "po": 64,
+          "ru": 31,
+          "dry": 15
+        },
+        "sampled": true,
+        "seined_m2": 407.40000000000003
+      },
+      {
+        "survey": 3,
+        "site": 2,
+        "wet_points": 85,
+        "habitat_point_counts": {
+          "po": 56,
+          "ru": 28,
+          "dry": 25,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 327.8
+      },
+      {
+        "survey": 3,
+        "site": 3,
+        "wet_points": 91,
+        "habitat_point_counts": {
+          "ru": 49,
+          "po": 37,
+          "dry": 19,
+          "ip": 5
+        },
+        "sampled": true,
+        "seined_m2": 275.6
+      },
+      {
+        "survey": 3,
+        "site": 4,
+        "wet_points": 98,
+        "habitat_point_counts": {
+          "po": 50,
+          "ru": 46,
+          "dry": 12,
+          "bw": 2
+        },
+        "sampled": true,
+        "seined_m2": 276.6
+      },
+      {
+        "survey": 3,
+        "site": 5,
+        "wet_points": 102,
+        "habitat_point_counts": {
+          "ru": 54,
+          "po": 48,
+          "dry": 8
+        },
+        "sampled": true,
+        "seined_m2": 323.1
+      },
+      {
+        "survey": 3,
+        "site": 6,
+        "wet_points": 77,
+        "habitat_point_counts": {
+          "ru": 46,
+          "dry": 33,
+          "po": 24,
+          "bw": 7
+        },
+        "sampled": true,
+        "seined_m2": 371.4
+      },
+      {
+        "survey": 3,
+        "site": 7,
+        "wet_points": 72,
+        "habitat_point_counts": {
+          "dry": 38,
+          "ru": 37,
+          "po": 27,
+          "bw": 8
+        },
+        "sampled": true,
+        "seined_m2": 416.7
+      },
+      {
+        "survey": 3,
+        "site": 8,
+        "wet_points": 84,
+        "habitat_point_counts": {
+          "ru": 40,
+          "po": 35,
+          "dry": 26,
+          "bw": 9
+        },
+        "sampled": true,
+        "seined_m2": 390.2
+      },
+      {
+        "survey": 3,
+        "site": 9,
+        "wet_points": 98,
+        "habitat_point_counts": {
+          "ru": 64,
+          "po": 28,
+          "dry": 12,
+          "bw": 6
+        },
+        "sampled": true,
+        "seined_m2": 357.7
+      },
+      {
+        "survey": 3,
+        "site": 10,
+        "wet_points": 75,
+        "habitat_point_counts": {
+          "ru": 40,
+          "dry": 35,
+          "po": 28,
+          "bw": 7
+        },
+        "sampled": true,
+        "seined_m2": 398.9
+      },
+      {
+        "survey": 4,
+        "site": 1,
+        "wet_points": 90,
+        "habitat_point_counts": {
+          "po": 77,
+          "dry": 20,
+          "ru": 13
+        },
+        "sampled": true,
+        "seined_m2": 185.8
+      },
+      {
+        "survey": 4,
+        "site": 2,
+        "wet_points": 95,
+        "habitat_point_counts": {
+          "po": 75,
+          "ru": 20,
+          "dry": 15
+        },
+        "sampled": true,
+        "seined_m2": 205.7
+      },
+      {
+        "survey": 4,
+        "site": 3,
+        "wet_points": 71,
+        "habitat_point_counts": {
+          "po": 44,
+          "dry": 39,
+          "ru": 24,
+          "ip": 3
+        },
+        "sampled": true,
+        "seined_m2": 143.3
+      },
+      {
+        "survey": 4,
+        "site": 4,
+        "wet_points": 74,
+        "habitat_point_counts": {
+          "po": 71,
+          "dry": 36,
+          "ru": 3
+        },
+        "sampled": true,
+        "seined_m2": 181.9
+      },
+      {
+        "survey": 4,
+        "site": 5,
+        "wet_points": 76,
+        "habitat_point_counts": {
+          "po": 64,
+          "dry": 34,
+          "ru": 11,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 206.2
+      },
+      {
+        "survey": 4,
+        "site": 6,
+        "wet_points": 75,
+        "habitat_point_counts": {
+          "po": 46,
+          "dry": 35,
+          "ru": 29
+        },
+        "sampled": true,
+        "seined_m2": 246.1
+      },
+      {
+        "survey": 4,
+        "site": 7,
+        "wet_points": 60,
+        "habitat_point_counts": {
+          "dry": 50,
+          "po": 29,
+          "ru": 23,
+          "ip": 4,
+          "bw": 4
+        },
+        "sampled": true,
+        "seined_m2": 246.1
+      },
+      {
+        "survey": 4,
+        "site": 8,
+        "wet_points": 94,
+        "habitat_point_counts": {
+          "ru": 51,
+          "po": 42,
+          "dry": 16,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 209.5
+      },
+      {
+        "survey": 4,
+        "site": 9,
+        "wet_points": 87,
+        "habitat_point_counts": {
+          "ru": 44,
+          "po": 40,
+          "dry": 23,
+          "bw": 3
+        },
+        "sampled": true,
+        "seined_m2": 238.8
+      },
+      {
+        "survey": 4,
+        "site": 10,
+        "wet_points": 56,
+        "habitat_point_counts": {
+          "dry": 54,
+          "ru": 29,
+          "po": 23,
+          "bw": 3,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 257.3
+      },
+      {
+        "survey": 5,
+        "site": 1,
+        "wet_points": 0,
+        "habitat_point_counts": {
+          "dry": 110
+        },
+        "sampled": false,
+        "seined_m2": null
+      },
+      {
+        "survey": 5,
+        "site": 2,
+        "wet_points": 98,
+        "habitat_point_counts": {
+          "po": 86,
+          "dry": 12,
+          "ru": 12
+        },
+        "sampled": true,
+        "seined_m2": 213.4
+      },
+      {
+        "survey": 5,
+        "site": 3,
+        "wet_points": 86,
+        "habitat_point_counts": {
+          "po": 62,
+          "dry": 24,
+          "ru": 21,
+          "bw": 2,
+          "ip": 1
+        },
+        "sampled": true,
+        "seined_m2": 95
+      },
+      {
+        "survey": 5,
+        "site": 4,
+        "wet_points": 68,
+        "habitat_point_counts": {
+          "ip": 57,
+          "dry": 42,
+          "po": 11
+        },
+        "sampled": true,
+        "seined_m2": 82.9
+      },
+      {
+        "survey": 5,
+        "site": 5,
+        "wet_points": 0,
+        "habitat_point_counts": {
+          "dry": 110
+        },
+        "sampled": false,
+        "seined_m2": null
+      },
+      {
+        "survey": 5,
+        "site": 6,
+        "wet_points": 33,
+        "habitat_point_counts": {
+          "dry": 77,
+          "ip": 33
+        },
+        "sampled": true,
+        "seined_m2": 54.400000000000006
+      },
+      {
+        "survey": 5,
+        "site": 7,
+        "wet_points": 33,
+        "habitat_point_counts": {
+          "dry": 77,
+          "ip": 33
+        },
+        "sampled": true,
+        "seined_m2": 55.6
+      },
+      {
+        "survey": 5,
+        "site": 8,
+        "wet_points": 11,
+        "habitat_point_counts": {
+          "dry": 99,
+          "ip": 11
+        },
+        "sampled": true,
+        "seined_m2": 58.400000000000006
+      },
+      {
+        "survey": 5,
+        "site": 9,
+        "wet_points": 0,
+        "habitat_point_counts": {
+          "dry": 110
+        },
+        "sampled": true,
+        "seined_m2": 22.9
+      },
+      {
+        "survey": 5,
+        "site": 10,
+        "wet_points": 0,
+        "habitat_point_counts": {
+          "dry": 110
+        },
+        "sampled": false,
+        "seined_m2": null
+      }
+    ]
+  },
+  "effort_only": {
+    "site_matched_cpue": [
+      {
+        "species": "CYPLUT",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 4081,
+        "seined_m2": 3936.7,
+        "mean_site_density": 1.0501596299256613,
+        "baseline_mean_site_density": 1.0501596299256613,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "CYPLUT",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 10377,
+        "seined_m2": 3545.4,
+        "mean_site_density": 3.0595288365021123,
+        "baseline_mean_site_density": 1.0501596299256613,
+        "density_ratio": 2.9133940682129347,
+        "sites_density_increased": 10,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0.15239642566757816
+      },
+      {
+        "species": "CYPLUT",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 6780,
+        "seined_m2": 2120.7,
+        "mean_site_density": 3.288307129700403,
+        "baseline_mean_site_density": 1.0501596299256613,
+        "density_ratio": 3.1312450374170027,
+        "sites_density_increased": 8,
+        "sites_density_decreased": 2,
+        "density_allocation_tv": 0.19799834596082416
+      },
+      {
+        "species": "CYPLUT",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 5687,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 13.544709115082108,
+        "baseline_mean_site_density": 1.0062768537300906,
+        "density_ratio": 13.460221274964503,
+        "sites_density_increased": 7,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0.41578834366357087
+      },
+      {
+        "species": "GAMAFF",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 91,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.02306368072736257,
+        "baseline_mean_site_density": 0.02306368072736257,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "GAMAFF",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 371,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.11938447689138285,
+        "baseline_mean_site_density": 0.02306368072736257,
+        "density_ratio": 5.176297673499532,
+        "sites_density_increased": 9,
+        "sites_density_decreased": 1,
+        "density_allocation_tv": 0.6849318393981518
+      },
+      {
+        "species": "GAMAFF",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 472,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.25653740611618103,
+        "baseline_mean_site_density": 0.02306368072736257,
+        "density_ratio": 11.123003702172614,
+        "sites_density_increased": 10,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0.5514510431482397
+      },
+      {
+        "species": "GAMAFF",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 1047,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 2.397414291143726,
+        "baseline_mean_site_density": 0.01705323527432004,
+        "density_ratio": 140.58413272195457,
+        "sites_density_increased": 7,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0.6516265313837637
+      },
+      {
+        "species": "HYBAMA",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 7,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.0017762894774248513,
+        "baseline_mean_site_density": 0.0017762894774248513,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "HYBAMA",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 2,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.0005255303122516739,
+        "baseline_mean_site_density": 0.0017762894774248513,
+        "density_ratio": 0.2958584841776767,
+        "sites_density_increased": 1,
+        "sites_density_decreased": 3,
+        "density_allocation_tv": 0.7333153471847367
+      },
+      {
+        "species": "HYBAMA",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 23,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.015741058916348825,
+        "baseline_mean_site_density": 0.0017762894774248513,
+        "density_ratio": 8.861764434459854,
+        "sites_density_increased": 2,
+        "sites_density_decreased": 1,
+        "density_allocation_tv": 0.37957287793116246
+      },
+      {
+        "species": "HYBAMA",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 1,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.006238303181534623,
+        "baseline_mean_site_density": 0.0021884431439821573,
+        "density_ratio": 2.850566713916642,
+        "sites_density_increased": 1,
+        "sites_density_decreased": 2,
+        "density_allocation_tv": 1
+      },
+      {
+        "species": "DORCEP",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 7,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.00174546604665528,
+        "baseline_mean_site_density": 0.00174546604665528,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "DORCEP",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 7,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.0018301006606592895,
+        "baseline_mean_site_density": 0.00174546604665528,
+        "density_ratio": 1.0484882614395101,
+        "sites_density_increased": 2,
+        "sites_density_decreased": 3,
+        "density_allocation_tv": 0.3067278794487903
+      },
+      {
+        "species": "DORCEP",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 3,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.001637718355050238,
+        "baseline_mean_site_density": 0.00174546604665528,
+        "density_ratio": 0.9382699584380275,
+        "sites_density_increased": 2,
+        "sites_density_decreased": 3,
+        "density_allocation_tv": 1
+      },
+      {
+        "species": "DORCEP",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 24,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.06184249101237026,
+        "baseline_mean_site_density": 0.0024935229237932574,
+        "density_ratio": 24.801252245274217,
+        "sites_density_increased": 3,
+        "sites_density_decreased": 1,
+        "density_allocation_tv": 0.38517363746044675
+      },
+      {
+        "species": "CYPCAR",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 74,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.019081003123872394,
+        "baseline_mean_site_density": 0.019081003123872394,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "CYPCAR",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 92,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.025210696463787274,
+        "baseline_mean_site_density": 0.019081003123872394,
+        "density_ratio": 1.3212458642829932,
+        "sites_density_increased": 5,
+        "sites_density_decreased": 5,
+        "density_allocation_tv": 0.7298844552237602
+      },
+      {
+        "species": "CYPCAR",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 89,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.044788344723650335,
+        "baseline_mean_site_density": 0.019081003123872394,
+        "density_ratio": 2.34727411514415,
+        "sites_density_increased": 6,
+        "sites_density_decreased": 4,
+        "density_allocation_tv": 0.5315017704182784
+      },
+      {
+        "species": "CYPCAR",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 76,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.12775323575142392,
+        "baseline_mean_site_density": 0.018573866582090953,
+        "density_ratio": 6.878117444571528,
+        "sites_density_increased": 6,
+        "sites_density_decreased": 1,
+        "density_allocation_tv": 0.6810605647671072
+      },
+      {
+        "species": "CARCAR",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 7,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.0017578886162523215,
+        "baseline_mean_site_density": 0.0017578886162523215,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "CARCAR",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 12,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.0031249962077285398,
+        "baseline_mean_site_density": 0.0017578886162523215,
+        "density_ratio": 1.7776986430407535,
+        "sites_density_increased": 5,
+        "sites_density_decreased": 3,
+        "density_allocation_tv": 0.6177696444007568
+      },
+      {
+        "species": "CARCAR",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 16,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.00635654593951473,
+        "baseline_mean_site_density": 0.0017578886162523215,
+        "density_ratio": 3.616011777279939,
+        "sites_density_increased": 2,
+        "sites_density_decreased": 5,
+        "density_allocation_tv": 0.7752885634916605
+      },
+      {
+        "species": "CARCAR",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 12,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.043826170326350715,
+        "baseline_mean_site_density": 0.00217623862895333,
+        "density_ratio": 20.138494806256183,
+        "sites_density_increased": 5,
+        "sites_density_decreased": 2,
+        "density_allocation_tv": 0.6987246861823804
+      },
+      {
+        "species": "ICTPUN",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 7,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.0017857574280352132,
+        "baseline_mean_site_density": 0.0017857574280352132,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "ICTPUN",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 9,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.0028549717332635137,
+        "baseline_mean_site_density": 0.0017857574280352132,
+        "density_ratio": 1.5987455454152628,
+        "sites_density_increased": 5,
+        "sites_density_decreased": 3,
+        "density_allocation_tv": 0.5403952060243025
+      },
+      {
+        "species": "ICTPUN",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 13,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0.005720589929353193,
+        "baseline_mean_site_density": 0.0017857574280352132,
+        "density_ratio": 3.203452965976065,
+        "sites_density_increased": 3,
+        "sites_density_decreased": 5,
+        "density_allocation_tv": 0.8459035578164511
+      },
+      {
+        "species": "ICTPUN",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 37,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.06445464533331938,
+        "baseline_mean_site_density": 0.0015332668820684286,
+        "density_ratio": 42.03746007111814,
+        "sites_density_increased": 4,
+        "sites_density_decreased": 2,
+        "density_allocation_tv": 0.6222579447048039
+      },
+      {
+        "species": "ICTFUR",
+        "survey": 2,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 1,
+        "seined_m2": 3936.7,
+        "mean_site_density": 0.000236854571293226,
+        "baseline_mean_site_density": 0.000236854571293226,
+        "density_ratio": 1,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "ICTFUR",
+        "survey": 3,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 4,
+        "seined_m2": 3545.4,
+        "mean_site_density": 0.0010770059235325796,
+        "baseline_mean_site_density": 0.000236854571293226,
+        "density_ratio": 4.54711900915455,
+        "sites_density_increased": 1,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0
+      },
+      {
+        "species": "ICTFUR",
+        "survey": 4,
+        "matched_sites": 10,
+        "site_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "catch": 0,
+        "seined_m2": 2120.7,
+        "mean_site_density": 0,
+        "baseline_mean_site_density": 0.000236854571293226,
+        "density_ratio": 0,
+        "sites_density_increased": 0,
+        "sites_density_decreased": 1,
+        "density_allocation_tv": null
+      },
+      {
+        "species": "ICTFUR",
+        "survey": 5,
+        "matched_sites": 7,
+        "site_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "catch": 5,
+        "seined_m2": 582.5999999999999,
+        "mean_site_density": 0.01082899271029881,
+        "baseline_mean_site_density": 0.00033836367327603713,
+        "density_ratio": 32.0040050560171,
+        "sites_density_increased": 3,
+        "sites_density_decreased": 0,
+        "density_allocation_tv": 0.5149963638500584
+      }
+    ],
+    "recapture_by_type_species": {
+      "monitoring/CYPLUT": {
+        "events": 71,
+        "within_0_5_recorded_distance_units": 69,
+        "median_abs_distance": 0,
+        "max_abs_distance": 0.64
+      },
+      "rescue/CYPCAR": {
+        "events": 1,
+        "within_0_5_recorded_distance_units": 0,
+        "median_abs_distance": 15.16,
+        "max_abs_distance": 15.16
+      },
+      "rescue/CYPLUT": {
+        "events": 48,
+        "within_0_5_recorded_distance_units": 18,
+        "median_abs_distance": 1.075,
+        "max_abs_distance": 13.45
+      }
+    },
+    "scope": "Area of seine hauls is observed; density only among sampled sites, no abundance or inferred migration."
+  }
+}
