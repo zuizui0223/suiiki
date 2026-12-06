@@ -72,28 +72,48 @@ def run(raw,out):
         "nonpositive_seined_area":int((f.area<=0).sum()),
         "habitat_codes":h.hab.value_counts().to_dict(),"fish_habitat_codes":f.habitat.value_counts().to_dict()}
     record(out/"source_integrity_diagnosis.json",source_diag);emit("RIO_INTEGRITY",source_diag)
-    require(not len(dup),"Duplicate habitat point; source integrity receipt emitted; no area inference")
-    require((h.groupby("collno").size()==110).all() and (h.groupby(["collno","transect"]).size()==11).all(),"Transect frame")
+    # All 60 duplicate-key rows in the receipt are from site 6, transects
+    # 3,7,8, with the same collno but distinct verified dates/pump stages.
+    # TPA20-062 has the missing first-point records. Use the independently
+    # recorded stage/site/date, not a repaired raw collection number.
+    require(len(dup)==60 and int(h.duplicated(keep=False).sum())==0,"Unexpected collection-number defect")
+    require(set(dup.site)=={6} and set(dup.pumps)=={0,1} and set(dup.transect)=={3,7,8},"Unexpected duplicate identity")
     h["survey"]=5-h.pumps
-    require(not h[["survey","site","collno"]].drop_duplicates().duplicated(["survey","site"]).any() and len(h[["survey","site","collno"]].drop_duplicates())==40,"Habitat site visit identity")
+    key=["survey","site","transect","point"]
+    require(not h.duplicated(key).any(),"Unresolved duplicate stage/site/point")
+    require(len(h.groupby(["survey","site"]))==40 and (h.groupby(["survey","site"]).size()==110).all(),"Incomplete stage/site visits")
+    require(len(h.groupby(["survey","site","transect"]))==400,"Transect inventory")
+    require(all(sorted(g.point.tolist())==list(range(1,12)) for _,g in h.groupby(["survey","site","transect"])),"Incomplete point inventory under corrected key")
+    require((h.groupby(["survey","site"]).Date.nunique()==1).all(),"Inconsistent dates within habitat visit")
     f["habitat"]=cleanhab(f.habitat);h["hab"]=cleanhab(h.hab)
     require(set(f.habitat)<=set(H) and set(h.hab)<=set(H)|{"dry"},"Unrecognized habitat codes")
     require(np.isfinite(f.area).all() and (f.area>0).all(),"Invalid sampling area")
-    # The published procedure is length × seine width; rounding tolerance.
     require((abs(f.area-f.length*f.v)<=0.21).all(),"Seine area differs from length × width")
     require(np.isfinite(h.depth).all() and (h.depth>=0).all(),"Invalid depth")
-    # Do not parse the corrupt fish date/year fields. Link visits 2–5
-    # using the exact collection number in the independently dated habitat workbook.
-    mapping=h[["collno","survey","site","Date"]].drop_duplicates()
-    require(len(mapping)==40 and not mapping.collno.duplicated().any(),"Habitat collection mapping")
-    ff=f[f.survey.isin(STAGES)].merge(mapping.rename(columns={"site":"site_id","survey":"habitat_survey"}),on="collno",how="left",validate="many_to_one")
-    require(ff.site_id.notna().all() and ff.survey.eq(ff.habitat_survey).all(),"Fish-habitat collection or survey mismatch")
-    cross=ff[["site","site_id","rkm"]].drop_duplicates()
-    require(len(cross)==10 and cross.site.nunique()==cross.site_id.nunique()==10,"Stable site crosswalk")
-    require(cross.rkm.nunique()==10,"Unique river positions")
+    # Baseline survey 2 has 10 exact collection-number matches and no
+    # observed numbering defect; use its one-to-one crosswalk only.
+    bm=h[h.survey==2][["collno","site"]].drop_duplicates().rename(columns={"site":"site_id"})
+    require(len(bm)==10 and bm.collno.nunique()==bm.site_id.nunique()==10,"Baseline habitat mapping")
+    bf=f[f.survey==2].merge(bm,on="collno",how="left",validate="many_to_one")
+    require(bf.site_id.notna().all(),"Baseline fish-habitat match")
+    cross=bf[["site","site_id","rkm"]].drop_duplicates()
+    require(len(cross)==10 and cross.site.nunique()==cross.site_id.nunique()==cross.rkm.nunique()==10,"Stable baseline site crosswalk")
     f=f.merge(cross,on=["site","rkm"],how="left",validate="many_to_one")
     require(f.site_id.notna().all(),"Unmapped fish site")
     f.site_id=f.site_id.astype(int)
+    # Audit stage-specific exact collection matches and unmatched/suffixed
+    # numbers. At later visits the stable baseline mapping, not collno,
+    # defines the site. Exact matches may not contradict it.
+    hmapping=h[["survey","site","collno"]].drop_duplicates().rename(columns={"site":"hab_site"})
+    fmapping=f[f.survey.isin(STAGES)][["survey","site_id","collno"]].drop_duplicates()
+    check=fmapping.merge(hmapping,on=["survey","collno"],how="left",validate="many_to_one")
+    require(check.loc[check.hab_site.notna(),"site_id"].eq(check.loc[check.hab_site.notna(),"hab_site"]).all(),"Contradictory stage-specific collection match")
+    join_diag={"corrected_key":key,"complete_site_visits":40,"complete_transects":400,
+        "exact_stage_collection_matches":int(check.hab_site.notna().sum()),
+        "nonexact_stage_collection_matches":json.loads(check[check.hab_site.isna()].to_json(orient="records")),
+        "baseline_site_crosswalk":cross.to_dict("records"),
+        "habitat_visits":json.loads(h.groupby(["survey","site"]).agg(date=("Date","first"),collections=("collno",lambda v:sorted(set(v)))).reset_index().to_json(orient="records",date_format="iso"))}
+    record(out/"stage_site_join_receipt.json",join_diag);emit("RIO_STAGE_JOIN",join_diag)
     # All columns between DORCEP and COMMENTS are candidate count fields;
     # retain original codes, never merge taxonomic or life-stage categories.
     sp=list(f.columns[f.columns.get_loc("DORCEP"):f.columns.get_loc("COMMENTS")])
@@ -133,9 +153,16 @@ def run(raw,out):
     require(a[a.survey<5].area_total.gt(0).all(),"Unexpected earlier completely dry site")
     # The exact identity must come from the raw habitat frame. Report
     # discrepancies rather than force the article's reported sites.
-    require(not (dry&set(REFUGE)),"Published final-flow sites calculated dry")
-    pools=set(range(1,11))-set(REFUGE)-dry
-    require(set(a.site_id)==set(range(1,11)),"Site numbers changed")
+    # Use observed fish survey wetness code to identify final flowing vs
+    # isolated-pool visits. Published site numbering may differ from the
+    # random IDs in the workbook; do not force it.
+    final_f=f[f.survey==5]
+    require((final_f.groupby("site_id").dry.nunique()==1).all(),"Conflicting final fish wetness")
+    wetstatus=final_f.groupby("site_id").dry.first().to_dict()
+    require(set(wetstatus.values())<={"flow","ip"},"Unexpected final wetness code")
+    flow={int(i) for i,v in wetstatus.items() if v=="flow"}
+    pools={int(i) for i,v in wetstatus.items() if v=="ip"}
+    require(set(a.site_id)==set(range(1,11)) and not(dry&set(wetstatus)) and dry|flow|pools==set(range(1,11)),"Dry/flow/pool site frame disagreement")
     sf=f[f.survey.isin(STAGES)].groupby(["survey","site_id","habitat"],sort=True).agg(effort=("area","sum"),hauls=("seine","size"),**{s:(s,"sum") for s in active}).reset_index()
     sd=sf.groupby(["survey","site_id"],sort=True)[["effort","hauls",*active]].sum().reset_index()
     joined=a.merge(sd,on=["survey","site_id"],how="left",validate="one_to_one")
@@ -185,7 +212,7 @@ def run(raw,out):
                 p=normal(n);area_ref=normal(ar)
                 density_ref=normal(np.divide(b,ab,out=np.zeros_like(b),where=ab>0)*ar)
                 retain_ref=normal(b*(ar>0))
-                idx=q.site.isin(REFUGE).to_numpy();idy=q.site.isin(dry).to_numpy();idz=q.site.isin(pools).to_numpy()
+                idx=q.site.isin(flow).to_numpy();idy=q.site.isin(dry).to_numpy();idz=q.site.isin(pools).to_numpy()
                 share=lambda r,i:None if r is None else float(r[i].sum())
                 arow={"survey":t,"species":s,"estimator":estimator,"total":float(n.sum()) if np.isfinite(n).all() else None,
                     "relative_total":float(n.sum()/b.sum()) if np.isfinite(n).all() and np.isfinite(b).all() and b.sum()>0 else None,
@@ -222,7 +249,7 @@ def run(raw,out):
         "fish_source_years":sorted(f.year.unique().tolist()),"habitat_date_range":[str(h.Date.min()),str(h.Date.max())],
         "metadata_area_definitions":meta[meta.Header.astype(str).str.strip().str.lower().isin(["area","length","v"])][["Header","Definition"]].fillna("").to_dict("records"),
         "site_crosswalk":cross.to_dict("records"),"future_dry":sorted(dry),"published_expected_dry":[1,6,10],
-        "final_flow_sites":list(REFUGE),"other_wet_sites":sorted(pools),"width_conflicts":multi,"missing_all_dry_widths":missing_dry,
+        "final_flow_sites":sorted(flow),"published_expected_final_flow":list(REFUGE),"other_wet_sites":sorted(pools),"stage_site_join":join_diag,"width_conflicts":multi,"missing_all_dry_widths":missing_dry,
         "habitat_sampling_mismatches":mismatch,"habitat_totals":{str(k):v for k,v in habitat_totals.to_dict("index").items()},
         "catch_totals":{str(k):v for k,v in catch_totals.to_dict("index").items()},
         "recapture_by_type_species":rc,"published_2024_total_catch":32973,
