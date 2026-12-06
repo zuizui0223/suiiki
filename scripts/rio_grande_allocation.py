@@ -222,18 +222,28 @@ def run(raw,out):
     a["area_min"]=a[["min_"+k for k in H]].sum(axis=1);a["area_max"]=a[["max_"+k for k in H]].sum(axis=1)
     dry=set(a[(a.survey==5)&a.area_total.eq(0)].site_id)
     require(a[a.survey<5].area_total.gt(0).all(),"Unexpected earlier completely dry site")
-    # The exact identity must come from the raw habitat frame. Report
-    # discrepancies rather than force the article's reported sites.
-    # Use observed fish survey wetness code to identify final flowing vs
-    # isolated-pool visits. Published site numbering may differ from the
-    # random IDs in the workbook; do not force it.
+    # The fish dry code is recorded at haul level, not an invariant
+    # site-level connectivity measurement. A site may contain both
+    # flowing and isolated-pool hauls. Preserve that category; do not
+    # discard further sites or force a binary classification.
     final_f=f[f.survey==5]
-    require((final_f.groupby("site_id").dry.nunique()==1).all(),"Conflicting final fish wetness")
-    wetstatus=final_f.groupby("site_id").dry.first().to_dict()
-    require(set(wetstatus.values())<={"flow","ip"},"Unexpected final wetness code")
-    flow={int(i) for i,v in wetstatus.items() if v=="flow"}
-    pools={int(i) for i,v in wetstatus.items() if v=="ip"}
-    require(set(a.site_id)==set(keep_sites) and not(dry&set(wetstatus)) and dry|flow|pools==set(keep_sites),"Restricted dry/flow/pool site frame disagreement")
+    wetstatus={int(i):set(g.dry.astype(str).str.strip().str.lower()) for i,g in final_f.groupby("site_id")}
+    require(all(v and v<={"flow","ip"} for v in wetstatus.values()),"Unexpected final haul wetness code")
+    flow_only={i for i,v in wetstatus.items() if v=={"flow"}}
+    mixed={i for i,v in wetstatus.items() if v=={"flow","ip"}}
+    pools={i for i,v in wetstatus.items() if v=={"ip"}}
+    flow=flow_only|mixed
+    require(set(a.site_id)==set(keep_sites),"Restricted site frame changed")
+    class_ok=not(dry&set(wetstatus)) and dry|flow|pools==set(keep_sites)
+    wet_receipt={"flow_only_haul_sites":sorted(flow_only),"mixed_haul_sites":sorted(mixed),
+        "isolated_only_haul_sites":sorted(pools),"zero_measured_area_sites":sorted(dry),
+        "site_haul_counts":[{"site":int(i),"codes":g.dry.value_counts().to_dict(),
+            "seined_area_by_code":g.groupby("dry").area.sum().to_dict()} for i,g in final_f.groupby("site_id")],
+        "site_area_rows":json.loads(a.to_json(orient="records")),
+        "site_area_vs_sampling_consistent":bool(class_ok),
+        "scope":"Haul codes describe sampling locations, not verified whole-site connectivity. Any-flow includes mixed sites."}
+    record(out/"restricted_wetness_receipt.json",wet_receipt);emit("RIO_RESTRICTED_WETNESS",wet_receipt)
+    require(class_ok,"Restricted site measured-area/sampling mismatch")
     sf=f[f.survey.isin(STAGES)].groupby(["survey","site_id","habitat"],sort=True).agg(effort=("area","sum"),hauls=("seine","size"),**{s:(s,"sum") for s in active}).reset_index()
     sd=sf.groupby(["survey","site_id"],sort=True)[["effort","hauls",*active]].sum().reset_index()
     joined=a.merge(sd,on=["survey","site_id"],how="left",validate="one_to_one")
@@ -248,6 +258,7 @@ def run(raw,out):
             if (ar>0 and effort==0) or (ar==0 and effort>0):
                 mismatch.append({"survey":int(row.survey),"site":int(row.site_id),"habitat":hab,"area":float(ar),"effort":effort})
     a.to_csv(out/"site_habitat_area.csv",index=False)
+    record(out/"habitat_sampling_support.json",mismatch);emit("RIO_HABITAT_SUPPORT",mismatch)
     cross.to_csv(out/"collection_site_crosswalk.csv",index=False)
     rowlist=[]
     for row in joined.itertuples(index=False):
@@ -267,7 +278,7 @@ def run(raw,out):
                 rate=float(local[s].sum()/local.effort.sum())
                 weighted+=ar*rate;paired+=ar2*rate
             rowlist.append({"survey":row.survey,"site":row.site_id,"species":s,"catch":catch,"seined_m2":row.effort,
-                "area_m2":row.area_total,"simple":simple,"poststratified":weighted if unresolved_area==0 else None,
+                "area_m2":row.area_total,"paired_area_m2":row.area_paired,"simple":simple,"poststratified":weighted if unresolved_area==0 else None,
                 "paired_poststratified":paired if unresolved_area==0 else None,
                 "imputed_m2":imputed_area,"unresolved_m2":unresolved_area})
     z=pd.DataFrame(rowlist);z.to_csv(out/"species_site_visit.csv",index=False)
@@ -276,19 +287,21 @@ def run(raw,out):
         ss=z[z.species==s].sort_values(["survey","site"])
         baseline=ss[ss.survey==2].sort_values("site")
         for estimator in ("catch","simple","poststratified","paired_poststratified"):
-            b=baseline[estimator].to_numpy(float);ab=baseline.area_m2.to_numpy(float)
+            area_col="paired_area_m2" if estimator=="paired_poststratified" else "area_m2"
+            b=baseline[estimator].to_numpy(float);ab=baseline[area_col].to_numpy(float)
             bnorm=normal(b)
             for t in STAGES:
-                q=ss[ss.survey==t].sort_values("site");n=q[estimator].to_numpy(float);ar=q.area_m2.to_numpy(float)
+                q=ss[ss.survey==t].sort_values("site");n=q[estimator].to_numpy(float);ar=q[area_col].to_numpy(float)
                 p=normal(n);area_ref=normal(ar)
                 density_ref=normal(np.divide(b,ab,out=np.zeros_like(b),where=ab>0)*ar)
                 retain_ref=normal(b*(ar>0))
-                idx=q.site.isin(flow).to_numpy();idy=q.site.isin(dry).to_numpy();idz=q.site.isin(pools).to_numpy()
+                idx=q.site.isin(flow).to_numpy();idy=q.site.isin(dry).to_numpy();idz=q.site.isin(pools).to_numpy();idm=q.site.isin(mixed).to_numpy();idf=q.site.isin(flow_only).to_numpy()
                 share=lambda r,i:None if r is None else float(r[i].sum())
                 arow={"survey":t,"species":s,"estimator":estimator,"total":float(n.sum()) if np.isfinite(n).all() else None,
                     "relative_total":float(n.sum()/b.sum()) if np.isfinite(n).all() and np.isfinite(b).all() and b.sum()>0 else None,
                     "effective_sites":eff(p),"area_effective_sites":eff(area_ref),"final_flow_share":share(p,idx),
                     "future_dry_share":share(p,idy),"final_pool_share":share(p,idz),
+                    "final_flow_only_share":share(p,idf),"final_mixed_share":share(p,idm),
                     "area_ref_flow_share":share(area_ref,idx),"baseline_density_ref_flow_share":share(density_ref,idx),
                     "retention_ref_flow_share":share(retain_ref,idx),
                     "tv_baseline_allocation":tv(p,bnorm),"tv_uniform_density":tv(p,area_ref),
@@ -320,20 +333,23 @@ def run(raw,out):
         "fish_source_years":sorted(f.year.unique().tolist()),"habitat_date_range":[str(h.Date.min()),str(h.Date.max())],
         "metadata_area_definitions":meta[meta.Header.astype(str).str.strip().str.lower().isin(["area","length","v"])][["Header","Definition"]].fillna("").to_dict("records"),
         "site_crosswalk":cross.to_dict("records"),"future_dry":sorted(dry),"published_expected_dry":[1,6,10],
-        "final_flow_sites":sorted(flow),"published_expected_final_flow":list(REFUGE),"other_wet_sites":sorted(pools),"stage_site_join":join_diag,"width_conflicts":multi,"missing_all_dry_widths":missing_dry,
+        "final_any_flow_haul_sites":sorted(flow),"final_flow_only_haul_sites":sorted(flow_only),"final_mixed_haul_sites":sorted(mixed),"published_expected_final_flow":list(REFUGE),"isolated_only_haul_sites":sorted(pools),"stage_site_join":join_diag,"width_conflicts":multi,"missing_all_dry_widths":missing_dry,
         "habitat_sampling_mismatches":mismatch,"habitat_totals":{str(k):v for k,v in habitat_totals.to_dict("index").items()},
         "catch_totals":{str(k):v for k,v in catch_totals.to_dict("index").items()},
         "recapture_by_type_species":rc,"published_2024_full_panel_total_catch_not_comparable":32973,
         "published_2024_full_panel_red_shiner_by_visit_not_comparable":[3343,4081,10377,6780,5687],
         "published_2024_full_panel_western_mosquitofish_by_visit_not_comparable":[69,91,371,472,1047],
         "published_full_panel_area_ha_rounded_not_comparable":[4.1,3.7,2.5,.38],
-        "area_common_support":support,"scope":"Restricted seven-site sensitivity only; not full reach. Catchability, local demographic change and movement confounded; unsampled habitat rate borrowed only from same visit/habitat across retained sites; no inferential p-values."}
+        "area_common_support":support,"wetness_receipt":{k:v for k,v in wet_receipt.items() if k!="site_area_rows"},"imputation_support_by_visit":json.loads(z.drop_duplicates(["survey","site"]).groupby("survey")[["area_m2","imputed_m2","unresolved_m2"]].sum().reset_index().to_json(orient="records")),"scope":"Restricted seven-site sensitivity only; not full reach. Catchability, local demographic change and movement confounded; unsampled habitat rate borrowed only from same visit/habitat across retained sites; no inferential p-values."}
     record(out/"diagnostics.json",diag);emit("RIO_DIAGNOSTICS",diag)
     record(out/"focal_allocation_summary.json",summaries)
     # Bounded log primary result for all focal species; full sensitivity
     # table is in the artifact.
-    compact={s:{e:[{k:r[k] for k in ("survey","total","relative_total","effective_sites","final_flow_share","future_dry_share","final_pool_share","area_ref_flow_share","baseline_density_ref_flow_share","retention_ref_flow_share","tv_baseline_density","tv_local_retention","loo_retention_closer","loo_comparable")} for r in rs] for e,rs in v.items()} for s,v in summaries.items()}
+    compact={s:{e:[{k:r[k] for k in ("survey","total","relative_total","effective_sites","final_flow_share","future_dry_share","final_pool_share","final_flow_only_share","final_mixed_share","area_ref_flow_share","baseline_density_ref_flow_share","retention_ref_flow_share","tv_baseline_density","tv_local_retention","loo_retention_closer","loo_comparable")} for r in rs] for e,rs in v.items()} for s,v in summaries.items()}
     emit("RIO_ALLOCATION",compact)
+    # Explicit named site trajectories for the two common taxa, all stages.
+    common=z[z.species.isin(["CYPLUT","GAMAFF"])].copy()
+    emit("RIO_COMMON_SITE_TRAJECTORIES",json.loads(common.to_json(orient="records")))
 def tests():
     p=normal([1,1,0]);assert eff(p)==2
     assert tv(normal([1,0]),normal([0,1]))==1
