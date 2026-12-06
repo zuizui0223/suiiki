@@ -11,7 +11,14 @@ ID="y8fnbz9j2x"; VERSION=3; DOI="10.17632/y8fnbz9j2x.3"
 BASE="https://data.mendeley.com/public-api/datasets/"+ID
 MAX_BYTES=64*1024**2
 MAX_FILES=80
+# Bounded retry only for transient server/network faults; no change of source.
+# SHA and size checks still govern every downloaded file.
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 SESSION=requests.Session()
+SESSION.mount("https://",HTTPAdapter(max_retries=Retry(total=3,connect=2,read=2,status=3,
+    backoff_factor=1,allowed_methods=frozenset({"GET"}),status_forcelist=[429,500,502,503,504],
+    respect_retry_after_header=True,raise_on_status=False)))
 SESSION.headers.update({"User-Agent":"suiiki-public-research-data/1.0","Accept":"application/json"})
 def require(ok,msg):
     if not ok:raise ValueError(msg)

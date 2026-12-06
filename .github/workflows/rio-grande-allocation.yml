@@ -2,7 +2,7 @@ name: Rio Grande habitat standardized fish allocation
 on:
   push:
     branches: [main]
-    paths: [scripts/rio_grande_allocation.py, .github/workflows/rio-grande-allocation.yml]
+    paths: [scripts/rio_grande_allocation.py, scripts/rio_grande_refuge_acquire.py, .github/workflows/rio-grande-allocation.yml]
   workflow_dispatch:
 permissions:
   contents: read
