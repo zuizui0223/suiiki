@@ -28,7 +28,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Rio Grande QC and observed CPUE results](docs/rio_grande_effort_results_and_area_sensitivity.md): corrected 40 site visits and 400 transects. Final matched-site mean CPUE ratios 13.46× red shiner and 140.58× western mosquitofish; both increased at all seven sampled sites. Not population growth or migration. Full area panel blocked by missing/ambiguous widths and wetness discrepancy. Fixed seven-site common-support area sensitivity (exclude sites 3,7,9) prepared; not a whole-reach result.
 
-- [Low-flow biological concentration diagnostic](docs/low_flow_concentration_contract.md): external Rio/Cube downloads blocked (502/401); retained-source conditional area requirement calculated, not observed area. Separate macro endpoint on the existing 378 complete inter-survey flow gaps at 118 reaches: total CPUE, effective taxa and evenness; no chronology refit or new flow acquisition.
+- [Low-flow biological concentration diagnostic](docs/low_flow_concentration_contract.md): external Rio/Cube downloads blocked (502/401); retained-source conditional area requirement calculated, not observed area. Completed separate macro endpoint on 378 complete inter-survey flow gaps at 118 reaches (327 intervals/67 informative reaches in primary models): +1.55% total CPUE, -0.61% effective taxa and -0.35% evenness per 10 percentage points of low-flow days; all 12 primary/sensitivity CIs include zero. No resolved macro effect, no chronology refit or new flow acquisition.
 
 ## Earlier structural evidence and independent test
 

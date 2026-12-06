@@ -1,0 +1,369 @@
+{
+  "run_id": 47656210198,
+  "job_id": 146103107734,
+  "code_commit": "787cff8d2ecee69ace4dedf0552bdb95bda478e2",
+  "summary": {
+    "scope": "Post-chronology exploratory new response on already-opened USGS panel; not independent validation of order, density, abundance or movement.",
+    "intervals": 378,
+    "reaches": 118,
+    "low_days_gap_quantiles": [
+      0,
+      0.024913818310531095,
+      0.16876780127935753,
+      0.38713991154673677,
+      1
+    ],
+    "raw_changes": {
+      "log_total_cpue_ratio": {
+        "median_log_ratio": -0.024594188349360564,
+        "positive": 182,
+        "negative": 196,
+        "zero": 0
+      },
+      "log_richness_ratio": {
+        "median_log_ratio": 0,
+        "positive": 143,
+        "negative": 149,
+        "zero": 86
+      },
+      "log_effective_taxa_ratio": {
+        "median_log_ratio": 0.0017116564539163678,
+        "positive": 190,
+        "negative": 186,
+        "zero": 2
+      },
+      "log_evenness_ratio": {
+        "median_log_ratio": 0.00005819438628143892,
+        "positive": 189,
+        "negative": 187,
+        "zero": 2
+      }
+    },
+    "models": {
+      "log_total_cpue_ratio": {
+        "primary": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": 0.015370266305550998,
+          "ci95": [
+            -0.03491523014384408,
+            0.06565576275494608
+          ],
+          "percent_change": 1.5488996373007318,
+          "percent_ci95": [
+            -3.4312726040710206,
+            6.785905702857015
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "without_baseline_outcome_controls": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": 0.04231102334967785,
+          "ci95": [
+            -0.010865652078997347,
+            0.09548769877835306
+          ],
+          "percent_change": 4.321889373260681,
+          "percent_ci95": [
+            -1.0806834106077352,
+            10.019528820459904
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "length_comparable": {
+          "status": "ESTIMATED",
+          "rows": 325,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": 0.009653632936022285,
+          "ci95": [
+            -0.03901655831505004,
+            0.05832382418709461
+          ],
+          "percent_change": 0.9700379554261793,
+          "percent_ci95": [
+            -3.8265215693030306,
+            6.005821262529543
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        }
+      },
+      "log_richness_ratio": {
+        "primary": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.002578838626488538,
+          "ci95": [
+            -0.01542148129703728,
+            0.010263804044060203
+          ],
+          "percent_change": -0.25755162787043795,
+          "percent_ci95": [
+            -1.5303179166424088,
+            1.0316657552034627
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "without_baseline_outcome_controls": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": 0.006668034456801593,
+          "ci95": [
+            -0.012291506026664727,
+            0.025627574940267912
+          ],
+          "percent_change": 0.6690315294159829,
+          "percent_ci95": [
+            -1.2216274020150464,
+            2.5958784552529135
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "length_comparable": {
+          "status": "ESTIMATED",
+          "rows": 325,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.0034486595840332156,
+          "ci95": [
+            -0.01618672794103275,
+            0.009289408772966317
+          ],
+          "percent_change": -0.3442719787643727,
+          "percent_ci95": [
+            -1.6056426857027688,
+            0.9332689243493995
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        }
+      },
+      "log_effective_taxa_ratio": {
+        "primary": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.006092492915883957,
+          "ci95": [
+            -0.022951208903696434,
+            0.01076622307192852
+          ],
+          "percent_change": -0.6073971314250438,
+          "percent_ci95": [
+            -2.268983335552296,
+            1.0824387400849318
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "without_baseline_outcome_controls": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.00500145436131747,
+          "ci95": [
+            -0.0216999970617106,
+            0.01169708833907566
+          ],
+          "percent_change": -0.49889679139255155,
+          "percent_ci95": [
+            -2.146624597784625,
+            1.1765766794980421
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "length_comparable": {
+          "status": "ESTIMATED",
+          "rows": 325,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.007991128887474644,
+          "ci95": [
+            -0.025207060156275017,
+            0.00922480238132573
+          ],
+          "percent_change": -0.7959284697159202,
+          "percent_ci95": [
+            -2.4892014888237592,
+            0.9267482006901896
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        }
+      },
+      "log_evenness_ratio": {
+        "primary": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.0035136542893954206,
+          "ci95": [
+            -0.022795480835441348,
+            0.015768172256650503
+          ],
+          "percent_change": -0.3507488629608989,
+          "percent_ci95": [
+            -2.253762688008276,
+            1.589314588935666
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "without_baseline_outcome_controls": {
+          "status": "ESTIMATED",
+          "rows": 327,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.011669488818119059,
+          "ci95": [
+            -0.032267493802182426,
+            0.00892851616594431
+          ],
+          "percent_change": -1.1601664415210549,
+          "percent_ci95": [
+            -3.1752452782226936,
+            0.8968494259511828
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        },
+        "length_comparable": {
+          "status": "ESTIMATED",
+          "rows": 325,
+          "reaches": 67,
+          "coef_log_ratio_per_10pp": -0.004542469303441432,
+          "ci95": [
+            -0.02424946657640279,
+            0.015164527969519927
+          ],
+          "percent_change": -0.4532167893603712,
+          "percent_ci95": [
+            -2.3957810519347107,
+            1.5280092847104454
+          ],
+          "controls": [
+            "low_flow_10pp",
+            "initial_log_cpue",
+            "initial_log_richness",
+            "low_days0",
+            "log_effort_ratio",
+            "log_length_ratio",
+            "sin_season",
+            "cos_season",
+            "year1",
+            "log_lag"
+          ]
+        }
+      }
+    }
+  }
+}
