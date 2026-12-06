@@ -22,12 +22,25 @@ def get(url,params=None):
     print("SOURCE_HTTP",r.status_code,url,flush=True)
     r.raise_for_status()
     return r.json()
-def flatten(x):
-    if isinstance(x,list):return x
+def shape(x,depth=0):
+    if depth>4:return type(x).__name__
     if isinstance(x,dict):
-        for k in ("files","results","items"):
-            if isinstance(x.get(k),list):return x[k]
-    raise ValueError("Unexpected public file manifest")
+        return {str(k):shape(v,depth+1) for k,v in list(x.items())[:60]}
+    if isinstance(x,list):
+        return {"length":len(x),"first":shape(x[0],depth+1) if x else None}
+    return type(x).__name__
+def manifest_lists(x):
+    if isinstance(x,list):
+        if x and all(isinstance(v,dict) and (v.get("filename") or v.get("name")) and isinstance(v.get("content_details"),dict) for v in x):
+            return [x]
+        return []
+    if isinstance(x,dict):
+        return [v for k in ("files","results","items","data","entries","dataset") if k in x for v in manifest_lists(x[k])]
+    return []
+def flatten(x):
+    lists=manifest_lists(x)
+    if len(lists)==1:return lists[0]
+    raise ValueError("No unique documented file-entry list")
 def safe_name(v):
     n=PurePosixPath(str(v).replace("\\","/")).name
     require(n not in ("",".","..") and len(n)<=200,"Unsafe file name")
@@ -72,9 +85,23 @@ def main(out,work):
     require(str(m.get("id"))==ID and str(m.get("version"))==str(VERSION),"Dataset version mismatch")
     require(DOI in json.dumps(m).lower(),"Version-specific DOI missing")
     # Root manifest may be embedded or returned by the public files endpoint.
-    files=m.get("files")
-    if not isinstance(files,list) or not files:
-        files=flatten(get(BASE+"/files",{"version":VERSION}))
+    print("RIO_METADATA_SHAPE "+json.dumps(shape(m)),flush=True)
+    candidates=manifest_lists(m)
+    if len(candidates)==1:files=candidates[0]
+    else:
+        # Explicit root folder is used by the public file browser.
+        receipts=[]
+        files=None
+        for params in ({"version":VERSION,"folder_id":"root"},{"version":VERSION}):
+            try:
+                response=get(BASE+"/files",params)
+                sh=shape(response);receipts.append({"params":params,"shape":sh})
+                print("RIO_FILES_SHAPE "+json.dumps(receipts[-1]),flush=True)
+                files=flatten(response);break
+            except (ValueError,requests.RequestException) as ex:
+                print("RIO_FILE_LIST_REVIEW",type(ex).__name__,str(ex)[:300],flush=True)
+        write(out/"api_schema_receipt.json",{"metadata_shape":shape(m),"responses":receipts})
+        require(files is not None,"No uniquely identifiable file manifest; inspect API schema")
     folders=m.get("folders",[])
     require(not folders,"Folder inventory requires explicit review")
     require(0<len(files)<=MAX_FILES,"Empty/oversize file manifest")
