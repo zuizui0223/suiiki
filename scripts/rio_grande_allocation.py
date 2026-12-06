@@ -48,7 +48,31 @@ def run(raw,out):
     require(not f.duplicated(["collno","seine"]).any(),"Duplicate seine haul")
     require(set(f.survey)=={1,2,3,4,5} and set(h.pumps)=={0,1,2,3},"Survey frame")
     require((f.groupby("survey").pumps.nunique()==1).all() and f.groupby("survey").pumps.first().to_dict()=={1:3,2:3,3:2,4:1,5:0},"Survey pump identity")
-    require(not h.duplicated(["collno","transect","point"]).any(),"Duplicate habitat point")
+    # Source integrity diagnosis before any density/area result. Point IDs
+    # may have transcription errors; do not deduplicate or silently renumber.
+    dup=h[h.duplicated(["collno","transect","point"],keep=False)].copy()
+    groups=[]
+    for (c,k),d in h.groupby(["collno","transect"],sort=True):
+        actual=sorted(int(v) for v in d.point)
+        if actual!=list(range(1,12)):
+            groups.append({"collno":str(c),"site":int(d.site.iloc[0]),"pumps":int(d.pumps.iloc[0]),"transect":int(k),"rows":len(d),"points":actual,
+                "missing_points":sorted(set(range(1,12))-set(actual)),
+                "duplicate_rows":json.loads(d[d.duplicated("point",keep=False)].to_json(orient="records",date_format="iso")),
+                "width_values":d.wetted.dropna().tolist(),"habitat_counts":d.hab.value_counts().to_dict()})
+    source_diag={"duplicate_point_rows":len(dup),"exact_full_duplicate_rows":int(h.duplicated(keep=False).sum()),
+        "transect_group_sizes":h.groupby(["collno","transect"]).size().value_counts().to_dict(),
+        "collection_group_sizes":h.groupby("collno").size().value_counts().to_dict(),
+        "point_label_anomalies":groups,
+        "fish_duplicate_haul_rows":int(f.duplicated(["collno","seine"],keep=False).sum()),
+        "fish_survey_collections":f.groupby("survey").collno.nunique().to_dict(),
+        "habitat_collections":h.groupby("pumps").collno.nunique().to_dict(),
+        "fish_2_5_unmatched_collections":sorted(set(f[f.survey.isin(STAGES)].collno)-set(h.collno)),
+        "habitat_unmatched_collections":sorted(set(h.collno)-set(f[f.survey.isin(STAGES)].collno)),
+        "area_rounding_error_max":float(abs(f.area-f.length*f.v).max()),
+        "nonpositive_seined_area":int((f.area<=0).sum()),
+        "habitat_codes":h.hab.value_counts().to_dict(),"fish_habitat_codes":f.habitat.value_counts().to_dict()}
+    record(out/"source_integrity_diagnosis.json",source_diag);emit("RIO_INTEGRITY",source_diag)
+    require(not len(dup),"Duplicate habitat point; source integrity receipt emitted; no area inference")
     require((h.groupby("collno").size()==110).all() and (h.groupby(["collno","transect"]).size()==11).all(),"Transect frame")
     h["survey"]=5-h.pumps
     require(not h[["survey","site","collno"]].drop_duplicates().duplicated(["survey","site"]).any() and len(h[["survey","site","collno"]].drop_duplicates())==40,"Habitat site visit identity")
