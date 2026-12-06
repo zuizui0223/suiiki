@@ -4,6 +4,7 @@ Two seasons, one basin: independent comparison, not a movement experiment.
 import argparse,hashlib,io,json
 from pathlib import Path
 from urllib.parse import quote,urljoin,urlparse
+from html.parser import HTMLParser
 import pandas as pd
 import requests
 from requests.adapters import HTTPAdapter
@@ -25,6 +26,32 @@ def link(j,k):
     require(isinstance(v,str) and v,"Missing API link "+k)
     u=urljoin(BASE,v);require(urlparse(u).scheme=="https" and urlparse(u).hostname=="datadryad.org","Unexpected API link host")
     return u
+class PublicLinks(HTMLParser):
+    def __init__(self):
+        super().__init__();self.links=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=="a":
+            h=dict(attrs).get("href")
+            if h:self.links.append(h)
+def public_download_links():
+    # Use only an actual public href listed by the official dataset page.
+    page=BASE+"/dataset/"+quote("doi:"+DOI,safe=":")
+    r=S.get(page,timeout=(15,45))
+    print("CUBE_PUBLIC_PAGE",r.status_code,urlparse(r.url).path,flush=True)
+    if r.status_code!=200:return []
+    p=PublicLinks();p.feed(r.text)
+    return sorted({urljoin(r.url,h) for h in p.links if urlparse(urljoin(r.url,h)).scheme=="https"
+        and urlparse(urljoin(r.url,h)).hostname=="datadryad.org"
+        and "/stash/downloads/file_stream/" in urlparse(urljoin(r.url,h)).path})
+def retrieve(u):
+    b=bytearray()
+    with S.get(u,timeout=(15,60),stream=True) as r:
+        print("CUBE_DOWNLOAD_HTTP",r.status_code,urlparse(u).path,flush=True)
+        if r.status_code in (401,403):return None,r.status_code
+        r.raise_for_status()
+        for chunk in r.iter_content(65536):
+            b.extend(chunk);require(len(b)<=MAX,"Byte budget")
+    return bytes(b),200
 def shape(d):
     return {"rows":len(d),"columns":list(d.columns),"types":{k:str(v) for k,v in d.dtypes.items()},
         "missing":{k:int(v) for k,v in d.isna().sum().items()},
@@ -41,22 +68,34 @@ def main(out,raw):
     print("CUBE_VERSIONS",json.dumps(versions),flush=True)
     # Source landing page identifies the published 2026-01-06 release.
     # Do not silently choose a newer data version.
-    require(len(vs)==1,"Multiple dataset versions: review before selecting")
+    require(len(vs)==1 and vs[0].get("versionNumber")==4,"Pinned publicly listed version 4 changed")
     v=vs[0];f=get_json(link(v,"stash:files"))
     fs=f.get("_embedded",{}).get("stash:files",[])
     names={Path(str(x.get("path",""))).name for x in fs}
     require(len(fs)==3 and names==EXPECTED,"Published three-file inventory mismatch")
-    receipt={"doi":DOI,"versions":versions,"files":[]}
+    manifest=[{"path":x.get("path"),"size":x.get("size"),"digest":x.get("digest"),"digestType":x.get("digestType"),
+        "api_download_path":urlparse(link(x,"stash:download")).path} for x in fs]
+    print("CUBE_MANIFEST",json.dumps(manifest),flush=True)
+    receipt={"doi":DOI,"versions":versions,"manifest":manifest,"files":[]}
+    (out/"cube_source_receipt.json").write_text(json.dumps(receipt,indent=2,ensure_ascii=False)+"\n")
+    public_links=None
     for x in fs:
         name=Path(x["path"]).name
         size=x.get("size");require(isinstance(size,int) and 0<size<MAX,"Invalid file size")
         u=link(x,"stash:download")
-        b=bytearray()
-        with S.get(u,timeout=(15,60),stream=True) as r:
-            print("CUBE_FILE_HTTP",name,r.status_code,flush=True);r.raise_for_status()
-            for chunk in r.iter_content(65536):
-                b.extend(chunk);require(len(b)<=MAX,"Byte budget")
-        b=bytes(b);require(len(b)==size,"File size mismatch")
+        b,status=retrieve(u)
+        if status in (401,403):
+            # API may require a token even though the article links a public
+            # data download. Only use the repository's advertised public
+            # hyperlink for the same file; never invent a path or use auth.
+            if public_links is None:public_links=public_download_links()
+            file_id=urlparse(u).path.rstrip("/").split("/")[-2]
+            matching=[v for v in public_links if urlparse(v).path.rstrip("/").split("/")[-1]==file_id]
+            print("CUBE_PUBLIC_FILE_MATCH",name,file_id,len(matching),flush=True)
+            require(len(matching)==1,"API access denied and no unique advertised public download for "+name)
+            b,status=retrieve(matching[0])
+        require(b is not None and status==200,"Public source access denied")
+        require(len(b)==size,"File size mismatch")
         digest=x.get("digest");dtype=str(x.get("digestType","")).lower().replace("-","")
         if digest and dtype in ("sha256","md5","sha1"):
             require(hashlib.new(dtype,b).hexdigest().lower()==str(digest).lower(),"Published digest mismatch")
