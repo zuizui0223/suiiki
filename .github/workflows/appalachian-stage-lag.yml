@@ -1,0 +1,37 @@
+name: Appalachian life-stage carryover on frozen survey triplets
+on:
+  push:
+    branches: [main]
+    paths: [scripts/appalachian_stage_lag.py, .github/workflows/appalachian-stage-lag.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: python scripts/appalachian_stage_lag.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: appalachian-width-stage
+          run-id: 47792065015
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -u scripts/appalachian_stage_lag.py --prior prior --expected evidence/appalachian_width_stage_20261207.json --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appalachian-stage-lag
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

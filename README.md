@@ -44,6 +44,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Western tailwater stage/flow source gate](docs/tailwater_stage_source_contract.md): verified 677-row/29-dam CSV (XML checksum unresolved); original methods establish subadult catch/effort and seasonal flow fields. completed paired dam-year held-dam comparison: 108 transitions/18 dams, seasonal extension worsens amount-reference MSE by 20.48%; same-effort 77/16 improves amount reference by 7.55% but both joint predictive gates fail against zero-change. No universal timing effect or causal recruitment inference.
 
+- [Appalachian life-stage carryover](docs/appalachian_stage_lag_contract.md): new fixed three-survey age-stage prediction endpoint, prior juvenile innovation beyond adult and juvenile history; whole-reach and purged forward-year validation, no climate/width refit. No cohort or survival inference; no result yet.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
