@@ -1,0 +1,159 @@
+{
+  "run_id": 47808220870,
+  "job_id": 146591569671,
+  "code_commit": "5a1c4d178c8c2f5bb2f8024981139dbb79b6ceb9",
+  "prior": {
+    "pairs": 1114,
+    "sites": 201,
+    "comids": 132,
+    "sha256": "51f7fa74c0acb1076eeae8d757c35fb5a8536026f27d8a84f5ef78d5ba543327"
+  },
+  "facets": {
+    "root_keys": [
+      "body",
+      "browseCategories",
+      "browseTypes",
+      "citation",
+      "contacts",
+      "dates",
+      "distributionLinks",
+      "facets",
+      "hasChildren",
+      "id",
+      "identifiers",
+      "link",
+      "parentId",
+      "previewImage",
+      "provenance",
+      "purpose",
+      "relatedItems",
+      "summary",
+      "systemTypes",
+      "tags",
+      "title"
+    ],
+    "facets": [
+      {
+        "class": "gov.sciencebase.catalog.item.facet.ShapefileFacet",
+        "keys": [
+          "boundingBox",
+          "className",
+          "facetName",
+          "files",
+          "geometryType",
+          "name",
+          "nativeCrs"
+        ],
+        "file_count": 5
+      }
+    ]
+  },
+  "manifest": {
+    "id": "5ebe92af82ce476925e44b8f",
+    "title": "USGS Streamgages in the Conterminous United States Indexed to NHDPlus v2.1 Flowlines to Support Streamgage Watershed InforMation (SWIM), 2021",
+    "doi": "10.5066/P9J5CK2Y",
+    "files": [
+      {
+        "name": "SWIM_gage_loc.dbf",
+        "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__4c%2F16%2Fe5%2F4c16e587516531269ee2fe3e78e3fc79319f02bf",
+        "size": 16295810,
+        "checksum": {
+          "value": "a1ec88ff2096c67afd56bedf053db2b7",
+          "type": "MD5"
+        },
+        "contentType": "text/plain",
+        "facet": "gov.sciencebase.catalog.item.facet.ShapefileFacet"
+      },
+      {
+        "name": "SWIM_gage_loc.prj",
+        "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__1a%2F9c%2Fe6%2F1a9ce6424ea9f1c8d7dc3154e0ae335676f13e82",
+        "size": 167,
+        "checksum": {
+          "value": "8e24fe15b2c8c640c459006722fa1e7f",
+          "type": "MD5"
+        },
+        "contentType": "text/plain",
+        "facet": "gov.sciencebase.catalog.item.facet.ShapefileFacet"
+      },
+      {
+        "name": "SWIM_gage_loc.shp",
+        "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__4c%2Fb9%2Fb5%2F4cb9b5297e0e30ef50202fa7c34bcb74f3679237",
+        "size": 583012,
+        "checksum": {
+          "value": "a92416e2d901e23aa7a9ec04e6f31302",
+          "type": "MD5"
+        },
+        "contentType": "x-gis/x-shapefile",
+        "facet": "gov.sciencebase.catalog.item.facet.ShapefileFacet"
+      },
+      {
+        "name": "SWIM_gage_loc.shx",
+        "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__6d%2F6c%2Ff7%2F6d6cf7aa86d969b305e29abb7d8daa82e45de739",
+        "size": 106084,
+        "checksum": {
+          "value": "36f81521b9264557ca2364d31bcf52e6",
+          "type": "MD5"
+        },
+        "contentType": "x-gis/x-shapefile",
+        "facet": "gov.sciencebase.catalog.item.facet.ShapefileFacet"
+      },
+      {
+        "name": "SWIM_gage_loc_Metadata.xml",
+        "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__38%2Fc8%2Fe5%2F38c8e5d8aaa39528f7a8ae0b50cbab57e0ac3a87",
+        "size": 62590,
+        "checksum": {
+          "value": "45263f68226452d23ed750d8354b5f06",
+          "type": "MD5"
+        },
+        "contentType": "application/fgdc+xml",
+        "facet": "gov.sciencebase.catalog.item.facet.ShapefileFacet"
+      }
+    ],
+    "has_children": false
+  },
+  "verified_files": [
+    {
+      "name": "SWIM_gage_loc.dbf",
+      "size": 16295810,
+      "sha256": "ddc9081a6a1280407617c121ad1b8c8f213ed65a451d0cd1be038d189d7efa6e",
+      "published_checksum": {
+        "value": "a1ec88ff2096c67afd56bedf053db2b7",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "SWIM_gage_loc.prj",
+      "size": 167,
+      "sha256": "84cf5b9a3c1a444f83ac30ff76f8c5035990223027ba69b2f4d628388adcbd65",
+      "published_checksum": {
+        "value": "8e24fe15b2c8c640c459006722fa1e7f",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "SWIM_gage_loc.shp",
+      "size": 583012,
+      "sha256": "92e573eace83fc420c031aa1d1a918c5ae8894c74997948421868a3c71ab0bbe",
+      "published_checksum": {
+        "value": "a92416e2d901e23aa7a9ec04e6f31302",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "SWIM_gage_loc.shx",
+      "size": 106084,
+      "sha256": "1611fe82d56636a9a91b63128c09b49f5538952aa03f4037004e8bf54b2efaf5",
+      "published_checksum": {
+        "value": "36f81521b9264557ca2364d31bcf52e6",
+        "type": "MD5"
+      }
+    }
+  ],
+  "unverified_xml": {
+    "name": "SWIM_gage_loc_Metadata.xml",
+    "status": "HTTP_200_SIZE_MATCH_MD5_MISMATCH",
+    "no_interpretation": true
+  },
+  "status": "GEOMETRY_FILES_VERIFIED_METADATA_INTEGRITY_FAILED",
+  "no_matches_computed": true
+}

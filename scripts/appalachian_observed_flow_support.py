@@ -7,7 +7,6 @@ from collections import Counter
 from urllib.parse import urlparse
 import numpy as np
 import pandas as pd
-import geopandas as gpd
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
@@ -54,75 +53,32 @@ def prior_frame(prior,expected):
 def md_fields(b):
     r=ET.fromstring(b)
     return [{"field":a.findtext("attrlabl"),"definition":a.findtext("attrdef"),"codes":[{"code":x.findtext("edomv"),"definition":x.findtext("edomvd")} for x in a.iter("edom")]} for a in r.iter("attr")]
+# Attribute-only audit: the earlier run verified all four geometry
+# components, but the XML did not match its published MD5. Do not
+# read or interpret the mismatching XML. The DBF already contains
+# both sets of coordinates and the COMID, so no geometry download
+# is needed for the fixed attribute-only candidate count.
+PINNED_DBF={"url":"https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__4c%2F16%2Fe5%2F4c16e587516531269ee2fe3e78e3fc79319f02bf","size":16295810,"sha256":"ddc9081a6a1280407617c121ad1b8c8f213ed65a451d0cd1be038d189d7efa6e","md5":"a1ec88ff2096c67afd56bedf053db2b7"}
 def acquire(raw,out):
+    from dbfread import DBF
     raw.mkdir(parents=True,exist_ok=True)
-    m=json.loads(fetch(ROOT,{"format":"json"},cap=2*1024**2))
-    require(m.get("id")==SWIM_ID and "streamgages" in str(m.get("title","")).lower() and "nhdplus" in str(m.get("title","")).lower() and DOI.lower() in json.dumps(m).lower(),"SWIM title/DOI identity")
-    # USGS sbtools item_list_files documentation explicitly uses
-    # this exact item as an example of files stored in extension facets:
-    # https://doi-usgs.github.io/sbtools/reference/item_list_files.html
-    # Traverse only advertised public file records in the official item.
-    files=[];seen=set()
-    pools=[("root",m.get("files") or [])]
-    facets=m.get("facets") or []
-    require(isinstance(facets,list),"Unexpected facet structure")
-    for ft in facets:
-        label=str(ft.get("className",""))
-        pools.append((label,ft.get("files") or []))
-    emit("GAUGE_FACETS",{"root_keys":sorted(m.keys()),"facets":[{"class":ft.get("className"),"keys":sorted(ft.keys()),"file_count":len(ft.get("files") or [])} for ft in facets]})
-    for origin,ff in pools:
-        require(isinstance(ff,list),"Unexpected advertised file inventory")
-        for f in ff:
-            r={k:f.get(k) for k in ("name","url","size","checksum","contentType")}
-            require(isinstance(r["name"],str),"Missing advertised file name")
-            identity=(r["name"],r["url"])
-            if identity in seen:continue
-            seen.add(identity);files.append({**r,"facet":origin})
-    emit("GAUGE_MANIFEST",{"id":SWIM_ID,"title":m["title"],"doi":DOI,"files":files,"has_children":m.get("hasChildren")})
-    require(0<len(files)<=30,"Unexpected root/facet SWIM manifest")
-    write(out/"source_manifest.json",{"id":SWIM_ID,"doi":DOI,"title":m["title"],"files":files})
-    got=[];budget=0;meta=[];shape_zips=[]
-    for f in files:
-        name=f["name"];size=f["size"];u=f["url"];ext=Path(name).suffix.lower()
-        if ext not in (".zip",".xml",".shp",".shx",".dbf",".prj",".cpg"):continue
-        require(Path(name).name==name and isinstance(size,int) and 0<size<=35*1024**2,"SWIM file identity/size")
-        require(budget+size<=70*1024**2,"SWIM total byte cap")
-        require(isinstance(u,str) and urlparse(u).scheme=="https" and urlparse(u).hostname in ("www.sciencebase.gov","sciencebase.gov","prod-is-usgs-sb-prod-publish.s3.amazonaws.com"),"Unexpected file URL")
-        b=fetch(u,cap=size);require(len(b)==size,"SWIM published byte count")
-        ck=f.get("checksum") or {};alg=str(ck.get("type","")).lower().replace("-","")
-        require(alg in ("md5","sha1","sha256") and ck.get("value"),"Missing supported published checksum")
-        require(hashlib.new(alg,b).hexdigest().lower()==str(ck["value"]).lower(),"SWIM checksum mismatch")
-        p=raw/name;p.write_bytes(b);budget+=size
-        r={"name":name,"size":size,"sha256":sha(b),"published_checksum":ck}
-        if ext==".xml":
-            fields=md_fields(b);r["fields"]=fields;meta.extend(fields)
-        elif ext==".zip":
-            with zipfile.ZipFile(p) as z:
-                ff=[i for i in z.infolist() if not i.is_dir()]
-                require(len(ff)<=100 and sum(i.file_size for i in ff)<=180*1024**2,"SWIM zip cap")
-                require(all(not PurePosixPath(i.filename).is_absolute() and ".." not in PurePosixPath(i.filename).parts for i in ff),"Unsafe archive")
-                shp=[i.filename for i in ff if Path(i.filename).suffix.lower()==".shp"]
-                r["members"]=[{"name":i.filename,"bytes":i.file_size} for i in ff]
-                if len(shp)==1:shape_zips.append(p)
-                for i in ff:
-                    if Path(i.filename).suffix.lower()==".xml" and i.file_size<2*1024**2:
-                        try:meta.extend(md_fields(z.read(i)))
-                        except ET.ParseError:pass
-        got.append(r);write(out/"source_receipt.json",{"files":got,"metadata_fields":meta});emit("GAUGE_FILE",{k:v for k,v in r.items() if k!="fields"})
-    emit("GAUGE_FIELD_DEFINITIONS",[a for a in meta if str(a["field"]).lower() in ("gage_no","gage_type","comid","qc_final","movedcomid","checked","reviewed","lat_nwis","long_nwis","lat_snap","long_snap","qc_notes1","rev_notes2","ver_notes3","gage_info")])
-    standalone=list(raw.glob("*.shp"))
-    require(len(shape_zips)+len(standalone)==1,"Need exactly one verified SWIM shapefile")
-    g=gpd.read_file("zip://"+str(shape_zips[0].resolve()) if shape_zips else standalone[0],ignore_geometry=True)
+    p=raw/"SWIM_gage_loc.dbf"
+    b=fetch(PINNED_DBF["url"],cap=PINNED_DBF["size"])
+    require(len(b)==PINNED_DBF["size"] and sha(b)==PINNED_DBF["sha256"] and hashlib.md5(b).hexdigest()==PINNED_DBF["md5"],"Pinned DBF changed")
+    p.write_bytes(b)
+    g=pd.DataFrame(iter(DBF(str(p),encoding="latin1",char_decode_errors="strict")))
     g.columns=[str(c).lower() for c in g]
     require({"gage_no","comid","lat_nwis","long_nwis","lat_snap","long_snap","qc_final","gage_type"}<=set(g.columns),"SWIM attributes: "+str(g.columns.tolist()))
     g["comid"]=pd.to_numeric(g.comid,errors="coerce")
     g["gage_no"]=g.gage_no.astype(str).str.strip()
+    # Record inventory before applying the source identity guard.
+    counts={k:{str(a):int(b) for a,b in g[k].value_counts(dropna=False).items()} for k in ("qc_final","gage_type")}
+    receipt={"rows":len(g),"indexed":int((g.comid>0).sum()),"fields":list(g.columns),"duplicate_gage_rows":int(g.gage_no.duplicated(keep=False).sum()),"code_counts":counts,"pinned_dbf":PINNED_DBF,"metadata_status":"UNVERIFIED_XML_NO_QC_INTERPRETATION"}
+    emit("GAUGE_SWIM_FRAME",receipt);write(out/"dbf_receipt.json",receipt)
     require(not g.gage_no.duplicated().any(),"Duplicate streamgage ID")
     require(len(g)==13248 and int((g.comid>0).sum())==12422,"SWIM published indexed inventory discrepancy")
     require(g.loc[g.comid>0,"gage_no"].str.fullmatch(r"\d{8,15}").all(),"Malformed gage identifiers")
-    counts={k:{str(a):int(b) for a,b in g[k].value_counts(dropna=False).items()} for k in ("qc_final","gage_type")}
-    emit("GAUGE_SWIM_FRAME",{"rows":len(g),"indexed":int((g.comid>0).sum()),"fields":list(g.columns),"code_counts":counts})
-    return g,meta
+    return g,[]
 def distance(lat1,lon1,lat2,lon2):
     a,b,c,d=map(math.radians,(lat1,lon1,lat2,lon2))
     x=math.sin((c-a)/2)**2+math.cos(a)*math.cos(c)*math.sin((d-b)/2)**2
@@ -138,7 +94,8 @@ def match(p,g):
     for s in sites.itertuples(index=False):
         a=target[target.comid==s.comid]
         for v in a.itertuples(index=False):
-            coords=[float(v.lat_nwis),float(v.long_nwis),float(v.lat_snap),float(v.long_snap)]
+            try:coords=[float(v.lat_nwis),float(v.long_nwis),float(v.lat_snap),float(v.long_snap)]
+            except (ValueError,TypeError):continue
             if not np.isfinite(coords).all() or not (-90<=coords[0]<=90 and -90<=coords[2]<=90 and -180<=coords[1]<=180 and -180<=coords[3]<=180):continue
             dn=distance(s.lat,s.lon,*coords[:2]);ds=distance(s.lat,s.lon,*coords[2:])
             r.append({"site":s.site,"comid":int(s.comid),"gage":v.gage_no,"distance_nwis_km":dn,"distance_snap_km":ds,
@@ -245,10 +202,15 @@ def run(prior,expected,raw,out):
     require(strict.gage.nunique()<=30,"Candidate gauge query cap")
     corr=corroborate(strict)
     confirmed={r["gage"] for r in corr if r["status"]=="AGREES"}
-    dates,flow=support_dates(q,confirmed)
-    result={"source_doi":DOI,"match":support,"nldi":corr,"daily":flow,
-        "scope":"No stage outcome estimates. Candidate observed-flow support; SWIM QC codes must be reviewed before any model. Nonmatches are not evidence of no flow or biological equivalence."}
-    write(out/"gauge_support_summary.json",result);write(out/"interval_support.json",dates)
+    # XML failed the published checksum; even an NLDI match cannot
+    # replace the outstanding QC metadata. Do not run daily acquisition
+    # or use any station for biological flow estimation in this audit.
+    result={"source_doi":DOI,"match":support,"nldi":corr,
+        "confirmed_candidate_gages":len(confirmed),
+        "candidate_pairs_with_nldi_agreement":int(q.gage.isin(confirmed).sum()),
+        "daily_status":"NOT_RUN_UNVERIFIED_QC_METADATA" if confirmed else "NO_CONFIRMED_CANDIDATES",
+        "scope":"Attribute-only candidate support. No QC certification, flow or stage model. Do not call no candidates absence of local streamflow."}
+    write(out/"gauge_support_summary.json",result)
     emit("GAUGE_FINAL_SUPPORT",result)
 def tests():
     assert distance(35,-80,35,-80)==0
