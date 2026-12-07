@@ -1,0 +1,907 @@
+{
+  "run_id": 47816895067,
+  "job_id": 146621245023,
+  "code_commit": "c18bd5c60f6ff0c281b231d367bc48c79d5b3122",
+  "source": {
+    "all_rows": 677,
+    "dam_years_all_models": 229,
+    "model_counts": {
+      "rbt.recruitment": 215,
+      "bt.recruitment": 204,
+      "rbt.length": 136,
+      "bt.length": 122
+    },
+    "recruitment_rows": 419,
+    "duplicate_recruitment_rows": 0,
+    "flow_ranges": {
+      "rel.annual.Q": [
+        -0.77,
+        1.18
+      ],
+      "rel.annual.Q.lag": [
+        -0.82,
+        2.26
+      ],
+      "hydropeaking": [
+        0.01,
+        0.25
+      ],
+      "hydropeaking.lag": [
+        0.01,
+        0.32
+      ],
+      "specific.Q.ft2s": [
+        1.52,
+        43.57
+      ],
+      "p.Q.win": [
+        0.02,
+        0.74
+      ],
+      "p.Q.spr": [
+        0.09,
+        0.86
+      ],
+      "p.Q.sum": [
+        0.11,
+        0.81
+      ],
+      "p.Q.win.lag": [
+        0.01,
+        0.65
+      ],
+      "p.Q.spr.lag": [
+        0.13,
+        0.86
+      ],
+      "p.Q.sum.lag": [
+        0.11,
+        0.82
+      ]
+    },
+    "flow_share_scale": 1,
+    "season_sum_range": [
+      0.99,
+      1.0100000000000002
+    ],
+    "pair_exclusions": {
+      "unpaired_species": 39,
+      "two_species_recruitment_rows": 190
+    },
+    "same_flow_species_pairs": 190,
+    "cpue_crosscheck": {
+      "1.0": {
+        "rbt": {
+          "n_positive": 186,
+          "median_ratio": 1,
+          "within_5pct": 174,
+          "fraction_within_5pct": 0.9354838709677419
+        },
+        "bt": {
+          "n_positive": 180,
+          "median_ratio": 1,
+          "within_5pct": 171,
+          "fraction_within_5pct": 0.95
+        }
+      },
+      "1.609344": {
+        "rbt": {
+          "n_positive": 186,
+          "median_ratio": 1,
+          "within_5pct": 0,
+          "fraction_within_5pct": 0
+        },
+        "bt": {
+          "n_positive": 180,
+          "median_ratio": 1,
+          "within_5pct": 0,
+          "fraction_within_5pct": 0
+        }
+      },
+      "0.621371192237334": {
+        "rbt": {
+          "n_positive": 186,
+          "median_ratio": 1,
+          "within_5pct": 1,
+          "fraction_within_5pct": 0.005376344086021506
+        },
+        "bt": {
+          "n_positive": 180,
+          "median_ratio": 1,
+          "within_5pct": 0,
+          "fraction_within_5pct": 0
+        }
+      }
+    },
+    "accepted_cpue_scales": [
+      1
+    ]
+  },
+  "paired_support": {
+    "paired_dam_years": 169,
+    "paired_dams": 22,
+    "paired_years": 23,
+    "exclusions": {
+      "cross_species_cpue_conflict": 15,
+      "unequal_species_effort": 6
+    },
+    "cpue_scale": 1
+  },
+  "summary": {
+    "source_sha256": "4404d55405914dfa7f27e2ecb7c30886e9292f357d93d5b782fc7d6c5c318ebc",
+    "source_audit": {
+      "all_rows": 677,
+      "dam_years_all_models": 229,
+      "model_counts": {
+        "rbt.recruitment": 215,
+        "bt.recruitment": 204,
+        "rbt.length": 136,
+        "bt.length": 122
+      },
+      "recruitment_rows": 419,
+      "duplicate_recruitment_rows": 0,
+      "flow_ranges": {
+        "rel.annual.Q": [
+          -0.77,
+          1.18
+        ],
+        "rel.annual.Q.lag": [
+          -0.82,
+          2.26
+        ],
+        "hydropeaking": [
+          0.01,
+          0.25
+        ],
+        "hydropeaking.lag": [
+          0.01,
+          0.32
+        ],
+        "specific.Q.ft2s": [
+          1.52,
+          43.57
+        ],
+        "p.Q.win": [
+          0.02,
+          0.74
+        ],
+        "p.Q.spr": [
+          0.09,
+          0.86
+        ],
+        "p.Q.sum": [
+          0.11,
+          0.81
+        ],
+        "p.Q.win.lag": [
+          0.01,
+          0.65
+        ],
+        "p.Q.spr.lag": [
+          0.13,
+          0.86
+        ],
+        "p.Q.sum.lag": [
+          0.11,
+          0.82
+        ]
+      },
+      "flow_share_scale": 1,
+      "season_sum_range": [
+        0.99,
+        1.0100000000000002
+      ],
+      "pair_exclusions": {
+        "unpaired_species": 39,
+        "two_species_recruitment_rows": 190
+      },
+      "same_flow_species_pairs": 190,
+      "cpue_crosscheck": {
+        "1.0": {
+          "rbt": {
+            "n_positive": 186,
+            "median_ratio": 1,
+            "within_5pct": 174,
+            "fraction_within_5pct": 0.9354838709677419
+          },
+          "bt": {
+            "n_positive": 180,
+            "median_ratio": 1,
+            "within_5pct": 171,
+            "fraction_within_5pct": 0.95
+          }
+        },
+        "1.609344": {
+          "rbt": {
+            "n_positive": 186,
+            "median_ratio": 1,
+            "within_5pct": 0,
+            "fraction_within_5pct": 0
+          },
+          "bt": {
+            "n_positive": 180,
+            "median_ratio": 1,
+            "within_5pct": 0,
+            "fraction_within_5pct": 0
+          }
+        },
+        "0.621371192237334": {
+          "rbt": {
+            "n_positive": 186,
+            "median_ratio": 1,
+            "within_5pct": 1,
+            "fraction_within_5pct": 0.005376344086021506
+          },
+          "bt": {
+            "n_positive": 180,
+            "median_ratio": 1,
+            "within_5pct": 0,
+            "fraction_within_5pct": 0
+          }
+        }
+      },
+      "accepted_cpue_scales": [
+        1
+      ],
+      "paired_gate_exclusions": {
+        "cross_species_cpue_conflict": 15,
+        "unequal_species_effort": 6
+      },
+      "paired_dam_years": 169,
+      "paired_dams": 22,
+      "paired_years": 23,
+      "cpue_scale": 1
+    },
+    "scope": "Paired subadult catch per sampled distance, not true recruitment or population size; published model-ready data, no independent replication of the original study. Annual differences, held whole dams, equal dam weighting. No direct low-flow or causal timing effect.",
+    "primary": {
+      "transitions": 108,
+      "dams": 18,
+      "years": 20,
+      "status": "EVALUATED",
+      "equal_dam_mse": {
+        "zero_mse": 1.7244780538680307,
+        "amount_mse": 1.9328869812685145,
+        "timing_mse": 2.3286623154616275
+      },
+      "timing_vs_amount_improvement_pct": -20.475865274511484,
+      "timing_beats_amount_dams": 7,
+      "timing_beats_zero_dams": 3,
+      "full_data_coefficients": {
+        "annual": 0.10217556605213743,
+        "annual_lag": 0.27245270769922686,
+        "peaking": -5.024927605706196,
+        "peaking_lag": 2.2561129155270234,
+        "win_minus_spr": 0.1713081236290607,
+        "summer": 0.8633819113961752,
+        "win_minus_spr_lag": 0.07458006247293844,
+        "summer_lag": -0.4557143343663461
+      },
+      "folds": [
+        {
+          "dam": "boysen",
+          "n": 11,
+          "zero_mse": 0.9655459171169867,
+          "amount_mse": 1.1253257422692469,
+          "timing_mse": 1.0594759548293693,
+          "timing_coefficients": {
+            "annual": 0.07078544461261226,
+            "annual_lag": 0.3268369176346724,
+            "peaking": -5.344198387053741,
+            "peaking_lag": 2.333999341246791,
+            "win_minus_spr": 0.09834776770823944,
+            "summer": 1.0194138307008902,
+            "win_minus_spr_lag": 0.06636893176415742,
+            "summer_lag": -0.28502625113794
+          }
+        },
+        {
+          "dam": "buffalobill",
+          "n": 2,
+          "zero_mse": 0.9973789111630739,
+          "amount_mse": 0.633548080384501,
+          "timing_mse": 0.6555741843337657,
+          "timing_coefficients": {
+            "annual": 0.09610241002798361,
+            "annual_lag": 0.2081381702923989,
+            "peaking": -5.474522602603047,
+            "peaking_lag": 2.8177196322813556,
+            "win_minus_spr": 0.09306890584349295,
+            "summer": 1.0497372596311816,
+            "win_minus_spr_lag": 0.11988998026009207,
+            "summer_lag": -0.2988483887106142
+          }
+        },
+        {
+          "dam": "cheesman",
+          "n": 4,
+          "zero_mse": 5.521673227745431,
+          "amount_mse": 6.699713281402844,
+          "timing_mse": 6.6673103611850895,
+          "timing_coefficients": {
+            "annual": 0.08820246015422699,
+            "annual_lag": 0.48045293903018826,
+            "peaking": -2.6246182862231016,
+            "peaking_lag": 1.2132885344623079,
+            "win_minus_spr": -0.26692348629742074,
+            "summer": 0.9757093490753372,
+            "win_minus_spr_lag": 0.17840893283059928,
+            "summer_lag": 0.14837789879292157
+          }
+        },
+        {
+          "dam": "clarkcanyon",
+          "n": 3,
+          "zero_mse": 0.3516780608506247,
+          "amount_mse": 0.6142883198295697,
+          "timing_mse": 0.6704260852569379,
+          "timing_coefficients": {
+            "annual": 0.2452699667936541,
+            "annual_lag": 0.3413490548223186,
+            "peaking": -5.1015198853951915,
+            "peaking_lag": 2.13398289584085,
+            "win_minus_spr": 0.5959411300930647,
+            "summer": 0.6368729832519288,
+            "win_minus_spr_lag": 0.3873050193419542,
+            "summer_lag": -0.5453681478539778
+          }
+        },
+        {
+          "dam": "crystal",
+          "n": 1,
+          "zero_mse": 2.230660776962479,
+          "amount_mse": 2.41621378194704,
+          "timing_mse": 2.1998435619424956,
+          "timing_coefficients": {
+            "annual": -0.14212317202794303,
+            "annual_lag": -0.07322816283569757,
+            "peaking": -5.9266842499091705,
+            "peaking_lag": 2.3648734412165,
+            "win_minus_spr": 0.419243025134163,
+            "summer": -0.013599837463930528,
+            "win_minus_spr_lag": 0.08329350199154775,
+            "summer_lag": -0.5712390770058015
+          }
+        },
+        {
+          "dam": "dillon",
+          "n": 2,
+          "zero_mse": 2.562604487168187,
+          "amount_mse": 3.1324938335832493,
+          "timing_mse": 3.090977435373709,
+          "timing_coefficients": {
+            "annual": 0.1952679670004016,
+            "annual_lag": 0.08819168991584629,
+            "peaking": -8.071441239136302,
+            "peaking_lag": 2.393094283993961,
+            "win_minus_spr": 0.15728708385012122,
+            "summer": 0.4335075691609047,
+            "win_minus_spr_lag": -0.42860777628119423,
+            "summer_lag": -0.29290107444316793
+          }
+        },
+        {
+          "dam": "elevenmile",
+          "n": 11,
+          "zero_mse": 2.1548205036514627,
+          "amount_mse": 1.9409347102268257,
+          "timing_mse": 2.2609438470325007,
+          "timing_coefficients": {
+            "annual": 0.09031264557938236,
+            "annual_lag": 0.26563347979455315,
+            "peaking": -4.304552616097695,
+            "peaking_lag": 1.880109830439859,
+            "win_minus_spr": 0.05722687847026679,
+            "summer": 1.0728179433901595,
+            "win_minus_spr_lag": 0.2982105317353696,
+            "summer_lag": -0.6906966188114897
+          }
+        },
+        {
+          "dam": "flaminggorge",
+          "n": 17,
+          "zero_mse": 0.26953877118238756,
+          "amount_mse": 1.8421038600051982,
+          "timing_mse": 2.5915149389574115,
+          "timing_coefficients": {
+            "annual": 0.047407013749709084,
+            "annual_lag": 0.17910993734328667,
+            "peaking": -12.439684507113332,
+            "peaking_lag": 12.362678283140658,
+            "win_minus_spr": 0.028310796683605047,
+            "summer": 1.2337860555489053,
+            "win_minus_spr_lag": -0.11584662087018605,
+            "summer_lag": -0.2844992585753976
+          }
+        },
+        {
+          "dam": "hebgen",
+          "n": 1,
+          "zero_mse": 0.3127949670665385,
+          "amount_mse": 0.18629434646295254,
+          "timing_mse": 0.10367045312557194,
+          "timing_coefficients": {
+            "annual": 0.08696154826019363,
+            "annual_lag": 0.290531432952411,
+            "peaking": -5.087775036245546,
+            "peaking_lag": 2.1303185926748274,
+            "win_minus_spr": 0.15566481694255843,
+            "summer": 0.8090217124861118,
+            "win_minus_spr_lag": 0.0024946346156378475,
+            "summer_lag": -0.41359296214255775
+          }
+        },
+        {
+          "dam": "holter",
+          "n": 7,
+          "zero_mse": 0.6276820213334343,
+          "amount_mse": 0.7078368118288759,
+          "timing_mse": 0.6320827007448045,
+          "timing_coefficients": {
+            "annual": 0.09192734664250271,
+            "annual_lag": 0.2464459122154718,
+            "peaking": -4.967160878010786,
+            "peaking_lag": 2.731609728337981,
+            "win_minus_spr": 0.19038133031768606,
+            "summer": 0.856759006229431,
+            "win_minus_spr_lag": -0.005996217711993525,
+            "summer_lag": -0.32944441055510604
+          }
+        },
+        {
+          "dam": "kerr",
+          "n": 2,
+          "zero_mse": 0.01610534124188068,
+          "amount_mse": 0.10806373008409878,
+          "timing_mse": 0.14770134632334073,
+          "timing_coefficients": {
+            "annual": 0.08854540778519608,
+            "annual_lag": 0.24671762814086237,
+            "peaking": -4.917052269386416,
+            "peaking_lag": 2.4274791097971296,
+            "win_minus_spr": 0.18892012398916297,
+            "summer": 0.867410515166139,
+            "win_minus_spr_lag": 0.028142428328996147,
+            "summer_lag": -0.4788078640167772
+          }
+        },
+        {
+          "dam": "navajo",
+          "n": 9,
+          "zero_mse": 0.3985633219844439,
+          "amount_mse": 0.4781387768487103,
+          "timing_mse": 0.6524196981450971,
+          "timing_coefficients": {
+            "annual": 0.13558055313709289,
+            "annual_lag": 0.27467607354289136,
+            "peaking": -5.094122037284742,
+            "peaking_lag": 2.347811764826936,
+            "win_minus_spr": 0.4590890733446443,
+            "summer": 0.8565016181804012,
+            "win_minus_spr_lag": 0.2915943110549744,
+            "summer_lag": -0.6006809798436015
+          }
+        },
+        {
+          "dam": "owyhee",
+          "n": 2,
+          "zero_mse": 0.5860786632799214,
+          "amount_mse": 0.6174233469424592,
+          "timing_mse": 0.8323536801609831,
+          "timing_coefficients": {
+            "annual": 0.254353824358573,
+            "annual_lag": 0.251376920223028,
+            "peaking": -4.110206167992644,
+            "peaking_lag": 3.0887104843518918,
+            "win_minus_spr": -0.04336223801358475,
+            "summer": 0.09001006879812651,
+            "win_minus_spr_lag": -0.2963737251327684,
+            "summer_lag": -1.00685091875924
+          }
+        },
+        {
+          "dam": "ruedi",
+          "n": 7,
+          "zero_mse": 2.881753897946394,
+          "amount_mse": 3.0002437107184363,
+          "timing_mse": 3.5652200058745405,
+          "timing_coefficients": {
+            "annual": 0.005719714341993662,
+            "annual_lag": 0.3686548048884638,
+            "peaking": -5.572671170989251,
+            "peaking_lag": 2.7549953317617732,
+            "win_minus_spr": -0.1165668890264175,
+            "summer": 1.2042399768157206,
+            "win_minus_spr_lag": 0.11519089254586665,
+            "summer_lag": -0.7128926066377899
+          }
+        },
+        {
+          "dam": "strontiasprings",
+          "n": 5,
+          "zero_mse": 2.023272683875793,
+          "amount_mse": 2.062668816128615,
+          "timing_mse": 2.721507068566271,
+          "timing_coefficients": {
+            "annual": 0.23272787618095386,
+            "annual_lag": 0.45985330336927854,
+            "peaking": -7.010229211531942,
+            "peaking_lag": 2.215180597544347,
+            "win_minus_spr": -0.24868804786873644,
+            "summer": 0.647267462727133,
+            "win_minus_spr_lag": 0.8791112172515665,
+            "summer_lag": -0.6517340501807235
+          }
+        },
+        {
+          "dam": "williamsfork",
+          "n": 1,
+          "zero_mse": 2.9174096170336807,
+          "amount_mse": 2.3194279720482878,
+          "timing_mse": 3.568381379083783,
+          "timing_coefficients": {
+            "annual": 0.2013816732368197,
+            "annual_lag": 0.2267001899647689,
+            "peaking": -2.4067702134817575,
+            "peaking_lag": 2.022436903774168,
+            "win_minus_spr": 0.9344756914990924,
+            "summer": 1.3774185353246915,
+            "win_minus_spr_lag": -0.14681005716149015,
+            "summer_lag": 0.2430254493613254
+          }
+        },
+        {
+          "dam": "windygap",
+          "n": 9,
+          "zero_mse": 4.248141238036469,
+          "amount_mse": 4.372502183162427,
+          "timing_mse": 8.075841878246669,
+          "timing_coefficients": {
+            "annual": -0.00515992690486575,
+            "annual_lag": 0.166635302587777,
+            "peaking": 2.271143143289028,
+            "peaking_lag": -1.2940104217638098,
+            "win_minus_spr": 0.35098665576464433,
+            "summer": 0.8582073723865324,
+            "win_minus_spr_lag": 0.07238363671553731,
+            "summer_lag": -2.30680254951651
+          }
+        },
+        {
+          "dam": "yellowtail",
+          "n": 14,
+          "zero_mse": 1.9749025619853684,
+          "amount_mse": 2.5347443589599274,
+          "timing_mse": 2.420677099126956,
+          "timing_coefficients": {
+            "annual": 0.10435446357643169,
+            "annual_lag": 0.4111875335089944,
+            "peaking": -5.975449364859561,
+            "peaking_lag": 2.5629500255053643,
+            "win_minus_spr": 0.15283597111415323,
+            "summer": 0.9880825368504879,
+            "win_minus_spr_lag": -0.15172381264016457,
+            "summer_lag": 0.24583155733063639
+          }
+        }
+      ],
+      "gate": false
+    },
+    "same_effort_sensitivity": {
+      "transitions": 77,
+      "dams": 16,
+      "years": 19,
+      "status": "EVALUATED",
+      "equal_dam_mse": {
+        "zero_mse": 1.743764147471591,
+        "amount_mse": 2.2273910159935806,
+        "timing_mse": 2.059295744946793
+      },
+      "timing_vs_amount_improvement_pct": 7.546733817268492,
+      "timing_beats_amount_dams": 8,
+      "timing_beats_zero_dams": 7,
+      "full_data_coefficients": {
+        "annual": 0.4119772600369697,
+        "annual_lag": -1.0765695220167446,
+        "peaking": -0.35859755987296676,
+        "peaking_lag": 1.9780094270381738,
+        "win_minus_spr": 2.2576179822859825,
+        "summer": 0.13824073591625513,
+        "win_minus_spr_lag": -0.8313603047049167,
+        "summer_lag": -1.211490705703914
+      },
+      "folds": [
+        {
+          "dam": "boysen",
+          "n": 8,
+          "zero_mse": 1.091584265691843,
+          "amount_mse": 1.128267120081213,
+          "timing_mse": 1.0235413190226135,
+          "timing_coefficients": {
+            "annual": 0.3698094447423721,
+            "annual_lag": -0.9895885842822495,
+            "peaking": -0.7101722815824479,
+            "peaking_lag": 2.125802299656005,
+            "win_minus_spr": 2.1778312645816738,
+            "summer": 0.599760812688387,
+            "win_minus_spr_lag": -0.8147911182836832,
+            "summer_lag": -0.9463755731942344
+          }
+        },
+        {
+          "dam": "buffalobill",
+          "n": 2,
+          "zero_mse": 0.9973789111630739,
+          "amount_mse": 1.4722243088063498,
+          "timing_mse": 1.8368034941455331,
+          "timing_coefficients": {
+            "annual": 0.4638079284037556,
+            "annual_lag": -1.4439666786291026,
+            "peaking": -0.651108783266563,
+            "peaking_lag": 2.5604281928042116,
+            "win_minus_spr": 2.7987987412783486,
+            "summer": -0.4363757670364691,
+            "win_minus_spr_lag": -0.4522834786528933,
+            "summer_lag": -1.5582160962914207
+          }
+        },
+        {
+          "dam": "cheesman",
+          "n": 4,
+          "zero_mse": 5.521673227745431,
+          "amount_mse": 6.237848521429276,
+          "timing_mse": 4.730310992818123,
+          "timing_coefficients": {
+            "annual": 0.4715383474594683,
+            "annual_lag": -0.5582085823000068,
+            "peaking": 0.8340163705454209,
+            "peaking_lag": 1.7746766442465696,
+            "win_minus_spr": 1.5140863010452306,
+            "summer": 0.704541280799095,
+            "win_minus_spr_lag": -0.808573947027495,
+            "summer_lag": -0.19373119457934418
+          }
+        },
+        {
+          "dam": "clarkcanyon",
+          "n": 3,
+          "zero_mse": 0.3516780608506247,
+          "amount_mse": 0.44816884710997534,
+          "timing_mse": 1.838993765681381,
+          "timing_coefficients": {
+            "annual": 0.812361155354379,
+            "annual_lag": -1.3017198891156245,
+            "peaking": -0.046808048140369214,
+            "peaking_lag": 2.5963060892487393,
+            "win_minus_spr": 2.9605445384077123,
+            "summer": -0.13372240281775175,
+            "win_minus_spr_lag": -1.1591752593020268,
+            "summer_lag": -1.052298323112135
+          }
+        },
+        {
+          "dam": "dillon",
+          "n": 2,
+          "zero_mse": 2.562604487168187,
+          "amount_mse": 3.491510555820859,
+          "timing_mse": 4.816923478452335,
+          "timing_coefficients": {
+            "annual": 0.7181234011830365,
+            "annual_lag": -1.5407576130711242,
+            "peaking": -3.5131538557717605,
+            "peaking_lag": 2.9633328543000075,
+            "win_minus_spr": 2.1403927860558394,
+            "summer": -1.2793070527134975,
+            "win_minus_spr_lag": -1.6169952123480607,
+            "summer_lag": -1.6234196551916247
+          }
+        },
+        {
+          "dam": "elevenmile",
+          "n": 5,
+          "zero_mse": 1.1843222361134247,
+          "amount_mse": 0.9600853535136753,
+          "timing_mse": 1.2537539717944233,
+          "timing_coefficients": {
+            "annual": 0.42490317919603593,
+            "annual_lag": -1.0105282574809824,
+            "peaking": 0.8312483531429271,
+            "peaking_lag": 2.066031308506335,
+            "win_minus_spr": 2.6723228559343553,
+            "summer": 0.473383119265494,
+            "win_minus_spr_lag": -0.5107335150883198,
+            "summer_lag": -0.930779820421237
+          }
+        },
+        {
+          "dam": "flaminggorge",
+          "n": 17,
+          "zero_mse": 0.26953877118238756,
+          "amount_mse": 2.989711594292021,
+          "timing_mse": 0.993455366425449,
+          "timing_coefficients": {
+            "annual": 0.3866837801288879,
+            "annual_lag": -1.227572402164819,
+            "peaking": -6.6848232798824805,
+            "peaking_lag": -0.3280257077110063,
+            "win_minus_spr": 2.3273062460118155,
+            "summer": -0.06363825898213418,
+            "win_minus_spr_lag": -0.8740740277176267,
+            "summer_lag": -1.340290287585695
+          }
+        },
+        {
+          "dam": "hebgen",
+          "n": 1,
+          "zero_mse": 0.3127949670665385,
+          "amount_mse": 0.16320971029613018,
+          "timing_mse": 0.08494847394934893,
+          "timing_coefficients": {
+            "annual": 0.3997854864361143,
+            "annual_lag": -1.0644106206157027,
+            "peaking": -0.4115654067482095,
+            "peaking_lag": 1.9073861482470333,
+            "win_minus_spr": 2.227487632418626,
+            "summer": 0.03974217134788242,
+            "win_minus_spr_lag": -0.897528748505996,
+            "summer_lag": -1.1656763505894074
+          }
+        },
+        {
+          "dam": "holter",
+          "n": 7,
+          "zero_mse": 0.6276820213334343,
+          "amount_mse": 0.6662613211602244,
+          "timing_mse": 0.7927610831202937,
+          "timing_coefficients": {
+            "annual": 0.3896344499042416,
+            "annual_lag": -1.1273877905861522,
+            "peaking": -0.19100113061696214,
+            "peaking_lag": 2.5550279985673643,
+            "win_minus_spr": 2.372811695893505,
+            "summer": 0.11777780010211011,
+            "win_minus_spr_lag": -0.8626904638456167,
+            "summer_lag": -1.1307665715271522
+          }
+        },
+        {
+          "dam": "kerr",
+          "n": 2,
+          "zero_mse": 0.01610534124188068,
+          "amount_mse": 0.05857266510857747,
+          "timing_mse": 0.3602360152441879,
+          "timing_coefficients": {
+            "annual": 0.39373945977192787,
+            "annual_lag": -1.1212489144511988,
+            "peaking": -0.11001095048596705,
+            "peaking_lag": 2.23067977886648,
+            "win_minus_spr": 2.4151391239624935,
+            "summer": 0.24540497238810113,
+            "win_minus_spr_lag": -0.838299318165909,
+            "summer_lag": -1.2055309647977765
+          }
+        },
+        {
+          "dam": "navajo",
+          "n": 6,
+          "zero_mse": 0.22167717948110832,
+          "amount_mse": 0.2780714779845627,
+          "timing_mse": 0.852776519798733,
+          "timing_coefficients": {
+            "annual": 0.45014788520634014,
+            "annual_lag": -1.234170611040965,
+            "peaking": 0.033421286819812664,
+            "peaking_lag": 1.7928584335390414,
+            "win_minus_spr": 2.7191321887160878,
+            "summer": -0.021578615201246494,
+            "win_minus_spr_lag": -0.5665342778899721,
+            "summer_lag": -1.70476096411329
+          }
+        },
+        {
+          "dam": "owyhee",
+          "n": 1,
+          "zero_mse": 0.1631162639428383,
+          "amount_mse": 2.212272947904875,
+          "timing_mse": 0.017825272935647486,
+          "timing_coefficients": {
+            "annual": 0.38831128911962043,
+            "annual_lag": -1.1005097705667735,
+            "peaking": -0.3007828235775162,
+            "peaking_lag": 1.946950336863998,
+            "win_minus_spr": 2.207204082255398,
+            "summer": 0.21805840500108967,
+            "win_minus_spr_lag": -0.8274493002420626,
+            "summer_lag": -1.0963194689268523
+          }
+        },
+        {
+          "dam": "ruedi",
+          "n": 5,
+          "zero_mse": 3.658351963686296,
+          "amount_mse": 3.625313273884212,
+          "timing_mse": 3.4929922315005646,
+          "timing_coefficients": {
+            "annual": 0.29115603638401905,
+            "annual_lag": -0.8744920352284115,
+            "peaking": -0.6373214335523317,
+            "peaking_lag": 2.4475488127801985,
+            "win_minus_spr": 1.9370639570334847,
+            "summer": 1.1117997914664484,
+            "win_minus_spr_lag": -0.7054803344511619,
+            "summer_lag": -0.9631055579033402
+          }
+        },
+        {
+          "dam": "strontiasprings",
+          "n": 4,
+          "zero_mse": 2.433081685326751,
+          "amount_mse": 3.4116857198534953,
+          "timing_mse": 1.0533405134513,
+          "timing_coefficients": {
+            "annual": 0.597476858127875,
+            "annual_lag": -0.8886252264463627,
+            "peaking": -1.361601746825288,
+            "peaking_lag": 2.116792265340949,
+            "win_minus_spr": 1.6964029590396776,
+            "summer": 0.33442533767370686,
+            "win_minus_spr_lag": -0.8951132326905543,
+            "summer_lag": -0.9140247015654219
+          }
+        },
+        {
+          "dam": "windygap",
+          "n": 4,
+          "zero_mse": 6.034466236261336,
+          "amount_mse": 6.025335729397163,
+          "timing_mse": 7.8604895028058985,
+          "timing_coefficients": {
+            "annual": 0.013909679845175507,
+            "annual_lag": -0.8876456663032148,
+            "peaking": 5.247338182695199,
+            "peaking_lag": -1.669104336807441,
+            "win_minus_spr": 1.5430775356804847,
+            "summer": 0.3134196958922566,
+            "win_minus_spr_lag": -0.5695142239787327,
+            "summer_lag": -2.8138748717665663
+          }
+        },
+        {
+          "dam": "yellowtail",
+          "n": 6,
+          "zero_mse": 2.4541707412902993,
+          "amount_mse": 2.4697171092546806,
+          "timing_mse": 1.9395799180028501,
+          "timing_coefficients": {
+            "annual": 0.1331305792486303,
+            "annual_lag": -0.9919639926584068,
+            "peaking": -1.2222057930636994,
+            "peaking_lag": 1.4795838123392404,
+            "win_minus_spr": 2.285765837491288,
+            "summer": -0.6899103493799134,
+            "win_minus_spr_lag": -0.7988789082561704,
+            "summer_lag": -1.1420373298050381
+          }
+        }
+      ],
+      "gate": false
+    }
+  },
+  "derived_metrics": {
+    "primary": {
+      "zero_mse": 1.7244780538680307,
+      "amount_mse": 1.9328869812685145,
+      "timing_mse": 2.3286623154616275,
+      "amount_vs_zero_improvement_pct": -12.085333700421375,
+      "timing_vs_zero_improvement_pct": -35.03577562140627,
+      "timing_vs_amount_improvement_pct": -20.475865274511484
+    },
+    "same_effort_sensitivity": {
+      "zero_mse": 1.743764147471591,
+      "amount_mse": 2.2273910159935806,
+      "timing_mse": 2.059295744946793,
+      "amount_vs_zero_improvement_pct": -27.73464916245898,
+      "timing_vs_zero_improvement_pct": -18.09485519774643,
+      "timing_vs_amount_improvement_pct": 7.546733817268492
+    }
+  }
+}

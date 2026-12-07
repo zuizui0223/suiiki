@@ -42,7 +42,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Appalachian observed-flow support](docs/appalachian_observed_flow_contract.md): frozen fish pairs and official SWIM gage-to-COMID inventory, completed exact-gage candidate ceiling: only 20/1,114 pairs at 5 gages/reaches; below fixed macro support gate, no NLDI/daily query or fit. QC metadata checksum unresolved.
 
-- [Western tailwater stage/flow source gate](docs/tailwater_stage_source_contract.md): verified 677-row/29-dam CSV (XML checksum unresolved); original methods establish subadult catch/effort and seasonal flow fields. Fixed paired dam-year, held-dam seasonal allocation comparison added; no new result yet.
+- [Western tailwater stage/flow source gate](docs/tailwater_stage_source_contract.md): verified 677-row/29-dam CSV (XML checksum unresolved); original methods establish subadult catch/effort and seasonal flow fields. completed paired dam-year held-dam comparison: 108 transitions/18 dams, seasonal extension worsens amount-reference MSE by 20.48%; same-effort 77/16 improves amount reference by 7.55% but both joint predictive gates fail against zero-change. No universal timing effect or causal recruitment inference.
 
 ## Earlier structural evidence and independent test
 
