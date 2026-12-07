@@ -100,10 +100,28 @@ def shape_frame(path,index):
     att=g[cols].drop_duplicates().copy()
     emit("APP_CLIMATE_GEOMETRY_CODE_PREVIEW",{"fields":cols,"rows":len(g),"unique_attribute_rows":len(att),"sample":json.loads(att.head(20).to_json(orient="records")),
         "appalachian_sample":json.loads(att[att.STATE.astype(str).str.casefold().isin(["virginia","north carolina","tennessee","maryland","georgia","south carolina","west virginia"])].head(30).to_json(orient="records"))})
-    official=g.STATE.astype(str).str.strip().str.casefold().map(state_lookup)
+    # Source name strings can be misspelled. Independently cross-check
+    # against both NOAA state codes and Census FIPS/USPS code table:
+    # https://www.census.gov/library/reference/code-lists/ansi.2010.html
+    postal="AL AZ AR CA CO CT DE FL GA ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split()
+    fips=list(map(int,"01 04 05 06 08 09 10 12 13 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49 50 51 53 54 55 56".split()))
+    require(len(official_states)==len(postal)==len(fips)==48,"Independent state table length")
+    require({"ST_ABBRV","STATE_FIPS","CD_NEW","FIPS_CD"}<=set(g.columns),"Missing independent code fields")
+    official=g.ST_ABBRV.astype(str).str.strip().str.upper().map({a:i for i,a in enumerate(postal,1)})
+    official_fips=g.ST_ABBRV.astype(str).str.strip().str.upper().map(dict(zip(postal,fips)))
+    observed_fips=pd.to_numeric(g.STATE_FIPS,errors="coerce")
     state=pd.to_numeric(g.STATE_CODE,errors="coerce")
     div=pd.to_numeric(g.CLIMDIV,errors="coerce")
-    require(official.notna().all() and state.notna().all() and (state==official).all(),"NOAA state-code/name mismatch")
+    by_name=g.STATE.astype(str).str.strip().str.casefold().map(state_lookup)
+    name_bad=(by_name!=official)
+    emit("APP_CLIMATE_STATE_DISCREPANCIES",{"name_mismatch_rows":int(name_bad.sum()),"mismatches":json.loads(g.loc[name_bad,cols].to_json(orient="records")),"postal_noaa_mismatch":int((state!=official).sum()),"postal_fips_mismatch":int((observed_fips!=official_fips).sum())})
+    require(official.notna().all() and state.notna().all() and (state==official).all(),"NOAA state-code/USPS mismatch")
+    require(official_fips.notna().all() and observed_fips.notna().all() and (observed_fips==official_fips).all(),"Census FIPS/USPS mismatch")
+    # A recognized state name may not disagree with the other two code
+    # systems. Unrecognized labels are logged and canonicalized only if
+    # all independent code checks pass.
+    require(not (by_name.notna() & (by_name!=official)).any(),"Recognized state name conflicts with codes")
+    canonical_state=official.map(dict(enumerate([v.casefold() for v in official_states],1)))
     require(div.notna().all() and ((div%1)==0).all(),"Noninteger CLIMDIV")
     # CLIMDIV may be a within-state integer or the combined NOAA code.
     # Require a single representation across the full verified geometry.
@@ -126,13 +144,17 @@ def shape_frame(path,index):
     elif (local==full).all():cd_rep="combined"
     else:
         raise ValueError("CD_2DIG unresolved against verified state/CLIMDIV")
-    emit("APP_CLIMATE_CODE_VALIDATION",{"state_code_agreement":int((state==official).sum()),"geometry_rows":len(g),"climdiv_representation":representation,"cd_2dig_representation":cd_rep,"exact_division_inventory":sorted(set(g.division))})
+    cdnew=pd.to_numeric(g.CD_NEW,errors="coerce")
+    fipscd=pd.to_numeric(g.FIPS_CD,errors="coerce")
+    require(cdnew.notna().all() and (cdnew==full%100).all(),"CD_NEW suffix conflict")
+    require(fipscd.notna().all() and (fipscd==100*observed_fips+full%100).all(),"FIPS_CD conflict")
+    emit("APP_CLIMATE_CODE_VALIDATION",{"state_code_agreement":int((state==official).sum()),"census_fips_agreement":int((observed_fips==official_fips).sum()),"name_mismatch_rows":int(name_bad.sum()),"geometry_rows":len(g),"climdiv_representation":representation,"cd_2dig_representation":cd_rep,"exact_division_inventory":sorted(set(g.division))})
     require(g.geometry.notna().all() and (~g.geometry.is_empty).all(),"Missing polygon")
     # Official geometry may contain repeated parts or topology issues;
     # repair only if needed, dissolve by exact code/state, never nearest join.
     bad=int((~g.geometry.is_valid).sum())
     if bad:g["geometry"]=g.geometry.make_valid()
-    g["climate_state"]=g.STATE.astype(str).str.strip().str.casefold()
+    g["climate_state"]=canonical_state
     require(g.groupby("division").climate_state.nunique().max()==1,"Division state conflict")
     g=g[["division","climate_state","geometry"]].to_crs(4326).dissolve(by=["division","climate_state"],as_index=False)
     emit("APP_CLIMATE_GEOMETRY",{"divisions":len(g),"invalid_input_geometries":bad,"crs":str(g.crs),"bounds":list(map(float,g.total_bounds))})
