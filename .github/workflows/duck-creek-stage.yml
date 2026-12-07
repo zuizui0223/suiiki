@@ -1,0 +1,26 @@
+name: Duck Creek individual and flow support audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/duck_creek_stage_support.py, .github/workflows/duck-creek-stage.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -u scripts/duck_creek_stage_support.py --raw raw --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duck-creek-stage-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
