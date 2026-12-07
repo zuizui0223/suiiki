@@ -40,7 +40,9 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Appalachian regional climate-stage diagnostic](docs/stream_lifestage_contract.md): completed: 1,112/1,114 fixed pairs linked across 10 divisions and 35 years; YOY−age1+ catch change +0.09270 per point drying (exploratory CI −0.04262 to +0.22801), positive in all leave-division/year-out comparisons but unresolved. 73 climate-transition triplets; separate zero-baseline/decline/rebound states. No local-flow or demographic inference.
 
-- [Appalachian observed-flow support](docs/appalachian_observed_flow_contract.md): frozen fish pairs and official SWIM gage-to-COMID inventory, strict exact reach/2 km match, independent NLDI confirmation and historical daily coverage. Support gate only, no new stage estimate.
+- [Appalachian observed-flow support](docs/appalachian_observed_flow_contract.md): frozen fish pairs and official SWIM gage-to-COMID inventory, completed exact-gage candidate ceiling: only 20/1,114 pairs at 5 gages/reaches; below fixed macro support gate, no NLDI/daily query or fit. QC metadata checksum unresolved.
+
+- [Western tailwater stage/flow source gate](docs/tailwater_stage_source_contract.md): published 29-dam study dataset, new source audit only; conditional common site-year comparison, no new effect.
 
 ## Earlier structural evidence and independent test
 
