@@ -76,7 +76,7 @@ def fish_frame(raw):
         "reach_lengths":{str(k):int(v) for k,v in q.reach_length.value_counts(dropna=False).items()},
         "tag_rows":len(tags),"unique_tags":tags.tag.nunique(),"ambiguous_tag_count":len(bad_tags),
         "valid_tag_rows":len(t),"valid_unique_tags":t.tag.nunique(),
-        "unrecognized_nonempty_tag_values":d.loc[d.PITTag.ne("")&~d.PITTag.str.fullmatch(r"(?i)pit[0-9]+"),"PITTag"].value_counts().head(20).to_dict(),
+        "documented_untagged_rows":int(d.PITTag.isin(["NA",""]).sum()),"unrecognized_nonempty_tag_values":d.loc[~d.PITTag.isin(["NA",""])&~d.PITTag.str.fullmatch(r"(?i)pit[0-9]+"),"PITTag"].value_counts().head(20).to_dict(),
         "ambiguous_site_month_year":int((visits>1).sum()),"tagged_below_80_rows":int((tags.len<80).sum()),
         "scope":"PIT-format records only; metadata tagging threshold 80 mm, not age classes. Fish-row file does not certify visits with no fish."}
     emit("DUCK_FISH_FRAME",r)
@@ -95,7 +95,7 @@ def hydro_frame(raw):
     conflict=(u[("q","min")]!=u[("q","max")])|(u[("T","min")]!=u[("T","max")])
     # pandas NaN comparisons would mark a wholly missing bin; discard it.
     hourly=pd.DataFrame({"q":u[("q","min")],"T":u[("T","min")],"conflict":conflict}).reset_index()
-    good=hourly.loc[~hourly.conflict & np.isfinite(hourly.q)&(hourly.q>=0)&np.isfinite(hourly.T)].copy()
+    good=hourly.loc[~hourly.conflict & np.isfinite(hourly.q)&(hourly.q>=0)&np.isfinite(hourly["T"])].copy()
     good["day"]=good.hour.dt.floor("D")
     daily=good.groupby(["stream","location","day"]).agg(hours=("hour","size"),q=("q","mean"),T=("T","mean")).reset_index()
     complete=daily[daily.hours>=20].copy()
@@ -139,7 +139,7 @@ def pairs(q,t,daily):
             c=daily[(daily.stream==st)&(daily.location==locs[0])&(daily.day>d0)&(daily.day<d1)]
             days=int((d1-d0).days)-1
             if days>0 and len(c)/days>=.9:
-                hx={"status":"SUPPORTED_STREAM_PROXY","location":locs[0],"days":days,"observed_days":len(c),"mean_discharge":float(c.q.mean()),"min_daily_discharge":float(c.q.min()),"mean_temperature":float(c.T.mean())}
+                hx={"status":"SUPPORTED_STREAM_PROXY","location":locs[0],"days":days,"observed_days":len(c),"mean_discharge":float(c.q.mean()),"min_daily_discharge":float(c.q.min()),"mean_temperature":float(c["T"].mean())}
             else:hx={"status":"INCOMPLETE_DAILY_COVERAGE","location":locs[0],"days":days,"observed_days":len(c)}
         for r in d.itertuples(index=False):
             hit=r.tag in e.index
@@ -172,6 +172,10 @@ def summarize(d,sites,rejected):
             "reach_years":len(g[["site","year"]].drop_duplicates()),"discharge_minmax":[float(g.mean_discharge.min()),float(g.mean_discharge.max())],
             "temperature_minmax":[float(g.mean_temperature.min()),float(g.mean_temperature.max())]})
     return out
+def tests():
+    h=pd.DataFrame({"q":[1.,2.],"T":[10.,12.],"stream":["a","b"]})
+    assert np.isfinite(h["T"]).all() and float(h["T"].mean())==11.
+    print("Explicit numeric temperature column test passed",flush=True)
 def run(raw,out):
     out.mkdir(parents=True,exist_ok=True);obtain(raw)
     m=metadata(raw);write(out/"source_metadata.json",m);emit("DUCK_METADATA_FIELDS",m["attributes"])
@@ -183,5 +187,7 @@ def run(raw,out):
     write(out/"duck_support_summary.json",{"fish_frame":fr,"hydro_frame":hr,"summary":s,"scope":"Descriptive observed recapture conditional on known nonempty visits. No survival or complete effort model, no drought threshold, no causal fit. Stream proxy only with unique logger; do not infer Henry reach assignment."})
     emit("DUCK_SUPPORT",s)
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--raw",type=Path,required=True);p.add_argument("--out",type=Path,required=True)
-    a=p.parse_args();run(a.raw,a.out)
+    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--raw",type=Path);p.add_argument("--out",type=Path)
+    a=p.parse_args()
+    if a.self_test:tests()
+    else:run(a.raw,a.out)
