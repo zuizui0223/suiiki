@@ -32,6 +32,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [McRae Creek independent recession and warming experiment](docs/mcrae_drought_contract.md): verified public EDI v3 catalog, 268 vertebrate records, 62 cross-sections, 31 pools, 44,731 temperature records; fixed matched-width/first-pass/depletion/recapture diagnostic. One reach per treatment, no new result until source and analysis checks pass.
 
+- [Time-scale separation and estuary drought source audit](docs/drought_resistance_recovery_contract.md): McRae acquisition closed (EDI 403; custodian downloads returned nonmatching HTML). Independent published seasonal flow-manipulation evidence reviewed; pinned estuary drought time-series Figshare v3 source audit initiated. No new movement or recovery result.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.

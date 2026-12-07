@@ -1,0 +1,26 @@
+name: Estuary drought recovery source audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/estuary_drought_acquire.py, .github/workflows/estuary-drought.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 requests==2.32.5 openpyxl==3.1.5
+      - run: python -u scripts/estuary_drought_acquire.py --out results --raw raw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: estuary-drought-receipt
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

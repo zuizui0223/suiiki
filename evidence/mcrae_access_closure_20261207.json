@@ -1,0 +1,384 @@
+{
+  "run_id": 47730185461,
+  "job_id": 146337522733,
+  "code_commit": "9115c0cf969e8b52f44702c796b48909b4fb0d92",
+  "previous_edi_run": 47730037313,
+  "previous_edi_status": 403,
+  "official_pages": [
+    {
+      "status": 200,
+      "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014"
+    },
+    {
+      "status": 200,
+      "url": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014"
+    }
+  ],
+  "catalog_links": [
+    {
+      "inventory": [
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#main-content",
+          "text": "Skip to main content"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data",
+          "text": "Data"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data",
+          "text": "Data"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data",
+          "text": "Data"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "text": "AS014: Drought experiment on aquatic vertebrate populations in McRae Creek, HJ Andrews Experimental Forest, 2022"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-entities",
+          "text": "Go to Data Downloads"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014/metadata-document",
+          "text": "Download Metadata Text (.txt)"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014/metadata-document.html",
+          "text": "View Metadata in Browser (HTML)"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014/metadata-document.csv",
+          "text": "Download Metadata CSV (ZIP)"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-notice",
+          "text": "Notice"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-citation",
+          "text": "Citation"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-abstract",
+          "text": "Abstract"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-coverage",
+          "text": "Coverage"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-purpose",
+          "text": "Purpose"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-study-description",
+          "text": "Study Description"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-project",
+          "text": "Project"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-associated-party",
+          "text": "Associated Party"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-contact",
+          "text": "Contact"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-publisher",
+          "text": "Publisher"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-methods",
+          "text": "Methods"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-software",
+          "text": "Software"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-keywords",
+          "text": "Keywords"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-taxonomic-hierarchy",
+          "text": "Taxonomic Hierarchy"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-entities",
+          "text": "Data Entities"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-datatables",
+          "text": "Metadata"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-units",
+          "text": "Units"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-spatial-sampling",
+          "text": "Spatial Sampling Units"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-related-datasets",
+          "text": "Related Datasets"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-related-publications",
+          "text": "Related Publications"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-related-files",
+          "text": "Related Files"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-intellectual-rights",
+          "text": "Intellectual Rights"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-general-acknowledgement",
+          "text": "General acknowledgement"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-licensed",
+          "text": "Licensed"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#section-maintenance",
+          "text": "Maintenance"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#entity-as01401",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAxX3YxLmNzdg.1627be235546c8f898ecfb6f5d97c8ce?dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#entity-as01402",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAyX3YxLmNzdg.2cb5e7557086caacb25ccb7205259f7d?dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#entity-as01403",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAzX3YxLmNzdg.b125d5fb5a02cfe2611320ef846f6c41?dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014#entity-as01404",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDA0X3YxLmNzdg.65714b70fd53b1923b4409be95fb1b69?dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/studies/as014/as014_design_diagram.pdf",
+          "text": "https://andrewsforest.oregonstate.edu/data/studies/as014/as014_design_diagram.pdf"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014#citation",
+          "text": "<Citation>"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014#acknowledgement",
+          "text": "<Acknowledgement>"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014#disclaimer",
+          "text": "<Disclaimer>"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/abstractdetail.aspx?dbcode=AS014",
+          "text": "Study Description"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/map.aspx?dbcode=AS014",
+          "text": "Study Site Map"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/taxa_list.aspx?dbcode=AS014",
+          "text": "Taxonomic Hierarchy"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/location_csv.aspx?dbcode=AS014",
+          "text": "(CSV)"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/fsdbdata/eml_archive/AS014_3.xml",
+          "text": "(EML)"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/attributes.aspx?dbcode=AS014&entnum=1",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=1&dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/attributes.aspx?dbcode=AS014&entnum=2",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=2&dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/attributes.aspx?dbcode=AS014&entnum=3",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=3&dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/attributes.aspx?dbcode=AS014&entnum=4",
+          "text": "METADATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=4&dbcode=AS014",
+          "text": "DATA"
+        },
+        {
+          "page": "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014",
+          "url": "https://andrewsforest.oregonstate.edu/data/studies/as014/as014_design_diagram.pdf",
+          "text": "Experimental Design Diagram"
+        }
+      ],
+      "candidates": {
+        "https://andrewsforest.oregonstate.edu/data": "Data",
+        "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAxX3YxLmNzdg.1627be235546c8f898ecfb6f5d97c8ce?dbcode=AS014": "DATA",
+        "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAyX3YxLmNzdg.2cb5e7557086caacb25ccb7205259f7d?dbcode=AS014": "DATA",
+        "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAzX3YxLmNzdg.b125d5fb5a02cfe2611320ef846f6c41?dbcode=AS014": "DATA",
+        "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDA0X3YxLmNzdg.65714b70fd53b1923b4409be95fb1b69?dbcode=AS014": "DATA",
+        "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=1&dbcode=AS014": "DATA",
+        "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=2&dbcode=AS014": "DATA",
+        "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=3&dbcode=AS014": "DATA",
+        "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=4&dbcode=AS014": "DATA"
+      }
+    }
+  ],
+  "unmatched_payloads": [
+    {
+      "url": "https://andrewsforest.oregonstate.edu/data",
+      "bytes": 91198,
+      "md5": "bff9b165b7e0c68bda363269d9e5eaf8"
+    },
+    {
+      "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAxX3YxLmNzdg.1627be235546c8f898ecfb6f5d97c8ce?dbcode=AS014",
+      "bytes": 78685,
+      "md5": "11ed64e726c42403839bc9df7144aa06"
+    },
+    {
+      "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAyX3YxLmNzdg.2cb5e7557086caacb25ccb7205259f7d?dbcode=AS014",
+      "bytes": 78685,
+      "md5": "7f04e2db9e23b81176ae89312070b871"
+    },
+    {
+      "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDAzX3YxLmNzdg.b125d5fb5a02cfe2611320ef846f6c41?dbcode=AS014",
+      "bytes": 78685,
+      "md5": "acda315d671cdcd5e4b51b8337bfa3b0"
+    },
+    {
+      "url": "https://andrewsforest.oregonstate.edu/data/datacatalog/download/aHR0cHM6Ly9hbmRsdGVyLmZvcmVzdHJ5Lm9yZWdvbnN0YXRlLmVkdS9kYXRhL3JlZ2lzdGVyL2RhdGFhY2Nlc3MuYXNweD9kb2NpZD1BUzAxNDA0X3YxLmNzdg.65714b70fd53b1923b4409be95fb1b69?dbcode=AS014",
+      "bytes": 78685,
+      "md5": "f0a171c7568c238ddbc2dcb3748cf020"
+    },
+    {
+      "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=1&dbcode=AS014",
+      "bytes": 23405,
+      "md5": "e49dad65fd7459d3a46b382fd02c4325"
+    },
+    {
+      "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=2&dbcode=AS014",
+      "bytes": 23405,
+      "md5": "cc3f3081f62a0e68da2f56a18b3b6103"
+    },
+    {
+      "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=3&dbcode=AS014",
+      "bytes": 23405,
+      "md5": "84068b4af4517f2d446f6a6133591f3b"
+    },
+    {
+      "url": "https://andlter.forestry.oregonstate.edu/data/register/default.aspx?datapage=ascii_data&entnum=4&dbcode=AS014",
+      "bytes": 23405,
+      "md5": "6a13944c6f7648b7ab66350834ba841c"
+    }
+  ],
+  "verified_csvs": 0,
+  "status": "BLOCKED_DATA_ACCESS",
+  "scope": "Both official routes failed pinned file identity; do not bypass registration or substitute HTML. No biological analysis."
+}
