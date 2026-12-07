@@ -58,11 +58,28 @@ def acquire(raw,out):
     raw.mkdir(parents=True,exist_ok=True)
     m=json.loads(fetch(ROOT,{"format":"json"},cap=2*1024**2))
     require(m.get("id")==SWIM_ID and "streamgages" in str(m.get("title","")).lower() and "nhdplus" in str(m.get("title","")).lower() and DOI.lower() in json.dumps(m).lower(),"SWIM title/DOI identity")
-    files=[]
-    for f in m.get("files",[]):
-        files.append({k:f.get(k) for k in ("name","url","size","checksum","contentType")})
+    # USGS sbtools item_list_files documentation explicitly uses
+    # this exact item as an example of files stored in extension facets:
+    # https://doi-usgs.github.io/sbtools/reference/item_list_files.html
+    # Traverse only advertised public file records in the official item.
+    files=[];seen=set()
+    pools=[("root",m.get("files") or [])]
+    facets=m.get("facets") or []
+    require(isinstance(facets,list),"Unexpected facet structure")
+    for ft in facets:
+        label=str(ft.get("className",""))
+        pools.append((label,ft.get("files") or []))
+    emit("GAUGE_FACETS",{"root_keys":sorted(m.keys()),"facets":[{"class":ft.get("className"),"keys":sorted(ft.keys()),"file_count":len(ft.get("files") or [])} for ft in facets]})
+    for origin,ff in pools:
+        require(isinstance(ff,list),"Unexpected advertised file inventory")
+        for f in ff:
+            r={k:f.get(k) for k in ("name","url","size","checksum","contentType")}
+            require(isinstance(r["name"],str),"Missing advertised file name")
+            identity=(r["name"],r["url"])
+            if identity in seen:continue
+            seen.add(identity);files.append({**r,"facet":origin})
     emit("GAUGE_MANIFEST",{"id":SWIM_ID,"title":m["title"],"doi":DOI,"files":files,"has_children":m.get("hasChildren")})
-    require(0<len(files)<=20,"Unexpected SWIM manifest")
+    require(0<len(files)<=30,"Unexpected root/facet SWIM manifest")
     write(out/"source_manifest.json",{"id":SWIM_ID,"doi":DOI,"title":m["title"],"files":files})
     got=[];budget=0;meta=[];shape_zips=[]
     for f in files:
