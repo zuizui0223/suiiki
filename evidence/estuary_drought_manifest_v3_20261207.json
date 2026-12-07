@@ -1,0 +1,389 @@
+{
+  "run_id": 47736143898,
+  "job_id": 146356535631,
+  "code_commit": "670355e976e9534db00ca9c8c206a5bd9e8ba051",
+  "manifest": {
+    "doi": "10.6084/m9.figshare.12855581.v3",
+    "version": 3,
+    "title": "Data from: Resistance and Resilience of Pelagic and Littoral Fishes to Drought in the San Francisco Estuary",
+    "license": {
+      "value": null,
+      "name": null,
+      "url": null
+    },
+    "manifest": [
+      {
+        "id": 24432287,
+        "name": "DroughtCycleTimeSeries_1967thru2017_20180828.xlsx",
+        "size": 19784,
+        "md5": "4c6dda8bb117cc0595905b14672e5bc6",
+        "url": "https://ndownloader.figshare.com/files/24432287"
+      },
+      {
+        "id": 24433778,
+        "name": "DJFMP Beach Seine Survey - EDI dataset.zip",
+        "size": 6673230,
+        "md5": "aefbaa1edc4a48bb359b4c35fa1029bb",
+        "url": "https://ndownloader.figshare.com/files/24433778"
+      },
+      {
+        "id": 24435062,
+        "name": "Mahardja_et_al_2020_Drought_Resiliency.R",
+        "size": 73931,
+        "md5": "68c22e7a6ae65972ce98b761093cc1ee",
+        "url": "https://ndownloader.figshare.com/files/24435062"
+      },
+      {
+        "id": 24435065,
+        "name": "Mahardja_et_al_2020_Drought_ANOVA.R",
+        "size": 7451,
+        "md5": "ad3b937f2557a9768d087e625bcff71b",
+        "url": "https://ndownloader.figshare.com/files/24435065"
+      },
+      {
+        "id": 24435194,
+        "name": "FMWT 1967-2017 Dataset.zip",
+        "size": 24042929,
+        "md5": "c5281d2365c85b4d1fd8ce95e0285477",
+        "url": "https://ndownloader.figshare.com/files/24435194"
+      },
+      {
+        "id": 24435350,
+        "name": "MetadataS1-DataS1.docx",
+        "size": 16957,
+        "md5": "fd31dd3761b591ac3c52b7fbecc89fc1",
+        "url": "https://ndownloader.figshare.com/files/24435350"
+      }
+    ],
+    "files": []
+  },
+  "first_verified_file": {
+    "name": "DroughtCycleTimeSeries_1967thru2017_20180828.xlsx",
+    "size": 19784,
+    "sha256": "3d73041cb497d3dd3c28ebfec48f97f384cb1d77fa38a961b5ebd3233d5d02a7",
+    "md5_verified": true,
+    "inspection": {
+      "kind": "workbook",
+      "sheets": {
+        "Original from LC": {
+          "rows": 51,
+          "columns": [
+            "Year",
+            "Index",
+            "Type",
+            "Classification for FMWT Analysis",
+            "Pre-Drought - Drought - Drought Recovery Cycle #",
+            "Comment"
+          ],
+          "dtypes": {
+            "Year": "int64",
+            "Index": "float64",
+            "Type": "object",
+            "Classification for FMWT Analysis": "object",
+            "Pre-Drought - Drought - Drought Recovery Cycle #": "object",
+            "Comment": "object"
+          },
+          "missing": {
+            "Year": 0,
+            "Index": 1,
+            "Type": 0,
+            "Classification for FMWT Analysis": 0,
+            "Pre-Drought - Drought - Drought Recovery Cycle #": 0,
+            "Comment": 50
+          },
+          "unique_nonmissing": {
+            "Year": 51,
+            "Index": 50,
+            "Type": 5,
+            "Classification for FMWT Analysis": 11,
+            "Pre-Drought - Drought - Drought Recovery Cycle #": 9,
+            "Comment": 1
+          },
+          "examples": {
+            "Year": [
+              "1967",
+              "1968",
+              "1969",
+              "1970",
+              "1971",
+              "1972",
+              "1973",
+              "1974"
+            ],
+            "Index": [
+              "10.2",
+              "7.24",
+              "11.05",
+              "10.4",
+              "10.37",
+              "7.29",
+              "8.58",
+              "12.99"
+            ],
+            "Type": [
+              "W",
+              "BN",
+              "AN",
+              "C",
+              "D"
+            ],
+            "Classification for FMWT Analysis": [
+              "Pre '76-'77 Drought",
+              "76 - '77 DROUGHT",
+              "76 - '77 Drought Recovery/ Pre '87-'94 Drought",
+              "1987 - 1984 DROUGHT",
+              "87-99 Drought Recovery/Pre 01-02 Drought",
+              "2001-2002 DROUGHT",
+              "01-02 Drought Recovery/Pre 07-09 Drought",
+              "2007 - 2010 DROUGHT"
+            ],
+            "Pre-Drought - Drought - Drought Recovery Cycle #": [
+              "1",
+              "1 and 2",
+              "2",
+              "2 and 3",
+              "3",
+              "3 and 4",
+              "4",
+              "4 and 5"
+            ],
+            "Comment": [
+              "Use as baseline for 2012-2016 Drought as well? 2011 would only be a single year to serve as a baseline for the most recent drought"
+            ]
+          }
+        },
+        "Sheet2": {
+          "rows": 51,
+          "columns": [
+            "Year",
+            "Index",
+            "Type",
+            "Pre",
+            "Drought",
+            "Recovery",
+            "WaterYear",
+            "centroidday_outflow",
+            "centroidday_precip",
+            "SumPRECIP",
+            "MeanInflow",
+            "MeanExport",
+            "MaxInflow",
+            "Daysover10000",
+            "SJR_SAC_Ratio",
+            "SD_inflow",
+            "DroughtNum"
+          ],
+          "dtypes": {
+            "Year": "int64",
+            "Index": "float64",
+            "Type": "object",
+            "Pre": "float64",
+            "Drought": "float64",
+            "Recovery": "float64",
+            "WaterYear": "float64",
+            "centroidday_outflow": "float64",
+            "centroidday_precip": "float64",
+            "SumPRECIP": "float64",
+            "MeanInflow": "float64",
+            "MeanExport": "float64",
+            "MaxInflow": "float64",
+            "Daysover10000": "float64",
+            "SJR_SAC_Ratio": "float64",
+            "SD_inflow": "float64",
+            "DroughtNum": "float64"
+          },
+          "missing": {
+            "Year": 0,
+            "Index": 1,
+            "Type": 0,
+            "Pre": 22,
+            "Drought": 30,
+            "Recovery": 30,
+            "WaterYear": 1,
+            "centroidday_outflow": 1,
+            "centroidday_precip": 1,
+            "SumPRECIP": 1,
+            "MeanInflow": 1,
+            "MeanExport": 1,
+            "MaxInflow": 1,
+            "Daysover10000": 1,
+            "SJR_SAC_Ratio": 1,
+            "SD_inflow": 1,
+            "DroughtNum": 51
+          },
+          "unique_nonmissing": {
+            "Year": 51,
+            "Index": 50,
+            "Type": 5,
+            "Pre": 5,
+            "Drought": 5,
+            "Recovery": 5,
+            "WaterYear": 50,
+            "centroidday_outflow": 50,
+            "centroidday_precip": 50,
+            "SumPRECIP": 50,
+            "MeanInflow": 50,
+            "MeanExport": 50,
+            "MaxInflow": 50,
+            "Daysover10000": 47,
+            "SJR_SAC_Ratio": 50,
+            "SD_inflow": 50,
+            "DroughtNum": 0
+          },
+          "examples": {
+            "Year": [
+              "1967",
+              "1968",
+              "1969",
+              "1970",
+              "1971",
+              "1972",
+              "1973",
+              "1974"
+            ],
+            "Index": [
+              "10.2",
+              "7.24",
+              "11.05",
+              "10.4",
+              "10.37",
+              "7.29",
+              "8.58",
+              "12.99"
+            ],
+            "Type": [
+              "W",
+              "BN",
+              "AN",
+              "C",
+              "D"
+            ],
+            "Pre": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "Drought": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "Recovery": [
+              "1.0",
+              "2.0",
+              "3.0",
+              "4.0",
+              "5.0"
+            ],
+            "WaterYear": [
+              "1967.0",
+              "1968.0",
+              "1969.0",
+              "1970.0",
+              "1971.0",
+              "1972.0",
+              "1973.0",
+              "1974.0"
+            ],
+            "centroidday_outflow": [
+              "175.8084978",
+              "138.5449812",
+              "170.0666379",
+              "132.2349351",
+              "151.0940341",
+              "145.0967764",
+              "140.6472898",
+              "145.8839154"
+            ],
+            "centroidday_precip": [
+              "120.9378234",
+              "121.2208058",
+              "111.3690405",
+              "106.1524212",
+              "96.0512333",
+              "128.1930661",
+              "102.6336336",
+              "105.2681901"
+            ],
+            "SumPRECIP": [
+              "653140.0",
+              "324380.0",
+              "628305.0",
+              "454005.0",
+              "476526.0",
+              "220049.0",
+              "623900.0",
+              "503020.0"
+            ],
+            "MeanInflow": [
+              "48369.07945",
+              "21994.61202",
+              "57702.63562",
+              "45646.73425",
+              "37117.09863",
+              "19323.02459",
+              "39035.02192",
+              "58786.49315"
+            ],
+            "MeanExport": [
+              "1836.70411",
+              "3539.715847",
+              "4080.619178",
+              "2988.060274",
+              "4019.057534",
+              "4877.322404",
+              "4798.29863",
+              "6138.019178"
+            ],
+            "MaxInflow": [
+              "237831.0",
+              "92407.0",
+              "283710.0",
+              "383921.0",
+              "118608.0",
+              "36664.0",
+              "222801.0",
+              "276092.0"
+            ],
+            "Daysover10000": [
+              "305.0",
+              "194.0",
+              "306.0",
+              "255.0",
+              "354.0",
+              "200.0",
+              "253.0",
+              "334.0"
+            ],
+            "SJR_SAC_Ratio": [
+              "0.230117271",
+              "0.10671227",
+              "0.43404519",
+              "0.147726933",
+              "0.077609429",
+              "0.088990241",
+              "0.11494442",
+              "0.090354305"
+            ],
+            "SD_inflow": [
+              "36524.51388",
+              "14807.3654",
+              "55045.64412",
+              "64569.66797",
+              "21631.40567",
+              "5425.030668",
+              "37451.26047",
+              "47711.84202"
+            ],
+            "DroughtNum": []
+          }
+        }
+      }
+    }
+  },
+  "blocked": "expanded archive inspection cap"
+}
