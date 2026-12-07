@@ -34,19 +34,20 @@ def prepare(d):
     counts=np.isfinite(d[["pass1_YOY","pass1_Adult"]]).all(axis=1)&(d[["pass1_YOY","pass1_Adult"]]>=0).all(axis=1)&(d[["pass1_YOY","pass1_Adult"]]%1==0).all(axis=1)
     dimensions=np.isfinite(d[["StreamLength_m","StreamWidth_m"]]).all(axis=1)&(d[["StreamLength_m","StreamWidth_m"]]>0).all(axis=1)
     base=identity&counts&dimensions&d.date.notna()&d.NumPasses.isin([1,2,3])&d.comid.notna()&(d.comid>0)&(d.comid%1==0)
-    coords=np.isfinite(d[["lat","lon"]]).all(axis=1)&d.lat.between(33,42)&d.lon.between(-86,-76)
+    coords=(np.isfinite(d[["lat","lon"]]).all(axis=1)&d.lat.between(33,42)&d.lon.between(-86,-76)).fillna(False)
+    base=base.fillna(False)
     qc={"rows":len(d),"source_counts":d.Source.value_counts(dropna=False).rename_axis("source").astype(int).reset_index(name="n").to_dict("records"),
         "year_range":[int(d.date.dt.year.min()),int(d.date.dt.year.max())],
         "pass_counts":{str(k):int(v) for k,v in d.NumPasses.value_counts(dropna=False).items()},
         "finite_first_pass_counts":int(counts.sum()),"positive_complete_dimensions":int(dimensions.sum()),"eligible_with_comid":int(base.sum()),"eligible_with_exact_coordinates":int((base&coords).sum()),
-        "missing_width":int(d.StreamWidth_m.isna().sum()),"missing_coords":int((~coords).sum()),
+        "missing_width":int(d.StreamWidth_m.isna().sum()),"missing_or_invalid_coords":int((~coords).sum()),"metadata_reported_surveys":8130,"csv_minus_metadata_surveys":len(d)-8130,
         "scope":"Count/effort/location eligibility only; NumPasses outside 1-3 excluded, no unsampled years zero-filled."}
     emit("APPALACHIAN_QC",qc)
     return d.loc[base].copy(),qc
 def build(d,mode):
     d=d.copy()
     if mode=="exact_coordinates":
-        d=d[np.isfinite(d[["lat","lon"]]).all(axis=1)&d.lat.between(33,42)&d.lon.between(-86,-76)].copy()
+        d=d[(np.isfinite(d[["lat","lon"]]).all(axis=1)&d.lat.between(33,42)&d.lon.between(-86,-76)).fillna(False)].copy()
         fields=["Source","State","StreamName","comid","lat","lon"]
     else:
         # Reach-only sensitivity: do not call these exact sites. Exclude
@@ -55,7 +56,7 @@ def build(d,mode):
         g=d.dropna(subset=["lat","lon"])[fields+["lat","lon"]].drop_duplicates()
         bad=set(tuple(v) for v in g.groupby(fields).size().loc[lambda x:x>1].index)
         d=d.loc[[tuple(v) not in bad for v in d[fields].itertuples(index=False,name=None)]].copy()
-    d["site"]=[json.dumps(list(x),ensure_ascii=False) for x in d[fields].itertuples(index=False,name=None)]
+    d["site"]=[json.dumps(list(x),ensure_ascii=False,default=lambda v:v.item() if isinstance(v,np.generic) else str(v)) for x in d[fields].itertuples(index=False,name=None)]
     d["year"]=d.date.dt.year.astype(int);d["month"]=d.date.dt.month.astype(int)
     # Unambiguous site-month-year survey; no outcome-selected replicate.
     ambiguous=d.duplicated(["site","year","month"],keep=False)
@@ -170,7 +171,8 @@ def tests():
     # Equal counts in a shrinking width imply no count/length change
     # and increased apparent count per sampled area.
     assert math.log1p(10/8)>math.log1p(10/10)
-    print("Area/length contrast checks passed",flush=True)
+    assert json.loads(json.dumps([np.int64(123)],default=lambda v:v.item() if isinstance(v,np.generic) else str(v)))==[123]
+    print("Area/length contrast and numpy identity checks passed",flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--out",type=Path)
     a=p.parse_args()
