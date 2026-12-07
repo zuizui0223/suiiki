@@ -32,7 +32,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [McRae Creek independent recession and warming experiment](docs/mcrae_drought_contract.md): verified public EDI v3 catalog, 268 vertebrate records, 62 cross-sections, 31 pools, 44,731 temperature records; fixed matched-width/first-pass/depletion/recapture diagnostic. One reach per treatment, no new result until source and analysis checks pass.
 
-- [Time-scale separation and estuary drought source audit](docs/drought_resistance_recovery_contract.md): McRae acquisition closed (EDI 403; custodian downloads returned nonmatching HTML). Independent published seasonal flow-manipulation evidence reviewed; pinned estuary drought time-series Figshare v3 source audit initiated. No new movement or recovery result.
+- [Time-scale separation and estuary drought source audit](docs/drought_resistance_recovery_contract.md): McRae acquisition closed (EDI 403; custodian downloads returned nonmatching HTML). Independent published seasonal flow-manipulation evidence reviewed; pinned estuary drought time-series Figshare v3: all six files verified; matched station-month, all-size observed detection resistance/recovery workflow added. No population or movement inference.
 
 ## Earlier structural evidence and independent test
 

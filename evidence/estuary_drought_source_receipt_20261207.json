@@ -1,0 +1,3582 @@
+{
+  "run_id": 47736422226,
+  "job_id": 146357419343,
+  "code_commit": "d9991d295b5a435d16ebe62378f91b2da38946b5",
+  "manifest": {
+    "doi": "10.6084/m9.figshare.12855581.v3",
+    "version": 3,
+    "title": "Data from: Resistance and Resilience of Pelagic and Littoral Fishes to Drought in the San Francisco Estuary",
+    "license": {
+      "value": null,
+      "name": null,
+      "url": null
+    },
+    "manifest": [
+      {
+        "id": 24432287,
+        "name": "DroughtCycleTimeSeries_1967thru2017_20180828.xlsx",
+        "size": 19784,
+        "md5": "4c6dda8bb117cc0595905b14672e5bc6",
+        "url": "https://ndownloader.figshare.com/files/24432287"
+      },
+      {
+        "id": 24433778,
+        "name": "DJFMP Beach Seine Survey - EDI dataset.zip",
+        "size": 6673230,
+        "md5": "aefbaa1edc4a48bb359b4c35fa1029bb",
+        "url": "https://ndownloader.figshare.com/files/24433778"
+      },
+      {
+        "id": 24435062,
+        "name": "Mahardja_et_al_2020_Drought_Resiliency.R",
+        "size": 73931,
+        "md5": "68c22e7a6ae65972ce98b761093cc1ee",
+        "url": "https://ndownloader.figshare.com/files/24435062"
+      },
+      {
+        "id": 24435065,
+        "name": "Mahardja_et_al_2020_Drought_ANOVA.R",
+        "size": 7451,
+        "md5": "ad3b937f2557a9768d087e625bcff71b",
+        "url": "https://ndownloader.figshare.com/files/24435065"
+      },
+      {
+        "id": 24435194,
+        "name": "FMWT 1967-2017 Dataset.zip",
+        "size": 24042929,
+        "md5": "c5281d2365c85b4d1fd8ce95e0285477",
+        "url": "https://ndownloader.figshare.com/files/24435194"
+      },
+      {
+        "id": 24435350,
+        "name": "MetadataS1-DataS1.docx",
+        "size": 16957,
+        "md5": "fd31dd3761b591ac3c52b7fbecc89fc1",
+        "url": "https://ndownloader.figshare.com/files/24435350"
+      }
+    ],
+    "files": []
+  },
+  "files": [
+    {
+      "name": "DroughtCycleTimeSeries_1967thru2017_20180828.xlsx",
+      "size": 19784,
+      "sha256": "3d73041cb497d3dd3c28ebfec48f97f384cb1d77fa38a961b5ebd3233d5d02a7",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "workbook",
+        "sheets": {
+          "Original from LC": {
+            "rows": 51,
+            "columns": [
+              "Year",
+              "Index",
+              "Type",
+              "Classification for FMWT Analysis",
+              "Pre-Drought - Drought - Drought Recovery Cycle #",
+              "Comment"
+            ],
+            "dtypes": {
+              "Year": "int64",
+              "Index": "float64",
+              "Type": "object",
+              "Classification for FMWT Analysis": "object",
+              "Pre-Drought - Drought - Drought Recovery Cycle #": "object",
+              "Comment": "object"
+            },
+            "missing": {
+              "Year": 0,
+              "Index": 1,
+              "Type": 0,
+              "Classification for FMWT Analysis": 0,
+              "Pre-Drought - Drought - Drought Recovery Cycle #": 0,
+              "Comment": 50
+            },
+            "unique_nonmissing": {
+              "Year": 51,
+              "Index": 50,
+              "Type": 5,
+              "Classification for FMWT Analysis": 11,
+              "Pre-Drought - Drought - Drought Recovery Cycle #": 9,
+              "Comment": 1
+            },
+            "examples": {
+              "Year": [
+                "1967",
+                "1968",
+                "1969",
+                "1970",
+                "1971",
+                "1972",
+                "1973",
+                "1974"
+              ],
+              "Index": [
+                "10.2",
+                "7.24",
+                "11.05",
+                "10.4",
+                "10.37",
+                "7.29",
+                "8.58",
+                "12.99"
+              ],
+              "Type": [
+                "W",
+                "BN",
+                "AN",
+                "C",
+                "D"
+              ],
+              "Classification for FMWT Analysis": [
+                "Pre '76-'77 Drought",
+                "76 - '77 DROUGHT",
+                "76 - '77 Drought Recovery/ Pre '87-'94 Drought",
+                "1987 - 1984 DROUGHT",
+                "87-99 Drought Recovery/Pre 01-02 Drought",
+                "2001-2002 DROUGHT",
+                "01-02 Drought Recovery/Pre 07-09 Drought",
+                "2007 - 2010 DROUGHT"
+              ],
+              "Pre-Drought - Drought - Drought Recovery Cycle #": [
+                "1",
+                "1 and 2",
+                "2",
+                "2 and 3",
+                "3",
+                "3 and 4",
+                "4",
+                "4 and 5"
+              ],
+              "Comment": [
+                "Use as baseline for 2012-2016 Drought as well? 2011 would only be a single year to serve as a baseline for the most recent drought"
+              ]
+            }
+          },
+          "Sheet2": {
+            "rows": 51,
+            "columns": [
+              "Year",
+              "Index",
+              "Type",
+              "Pre",
+              "Drought",
+              "Recovery",
+              "WaterYear",
+              "centroidday_outflow",
+              "centroidday_precip",
+              "SumPRECIP",
+              "MeanInflow",
+              "MeanExport",
+              "MaxInflow",
+              "Daysover10000",
+              "SJR_SAC_Ratio",
+              "SD_inflow",
+              "DroughtNum"
+            ],
+            "dtypes": {
+              "Year": "int64",
+              "Index": "float64",
+              "Type": "object",
+              "Pre": "float64",
+              "Drought": "float64",
+              "Recovery": "float64",
+              "WaterYear": "float64",
+              "centroidday_outflow": "float64",
+              "centroidday_precip": "float64",
+              "SumPRECIP": "float64",
+              "MeanInflow": "float64",
+              "MeanExport": "float64",
+              "MaxInflow": "float64",
+              "Daysover10000": "float64",
+              "SJR_SAC_Ratio": "float64",
+              "SD_inflow": "float64",
+              "DroughtNum": "float64"
+            },
+            "missing": {
+              "Year": 0,
+              "Index": 1,
+              "Type": 0,
+              "Pre": 22,
+              "Drought": 30,
+              "Recovery": 30,
+              "WaterYear": 1,
+              "centroidday_outflow": 1,
+              "centroidday_precip": 1,
+              "SumPRECIP": 1,
+              "MeanInflow": 1,
+              "MeanExport": 1,
+              "MaxInflow": 1,
+              "Daysover10000": 1,
+              "SJR_SAC_Ratio": 1,
+              "SD_inflow": 1,
+              "DroughtNum": 51
+            },
+            "unique_nonmissing": {
+              "Year": 51,
+              "Index": 50,
+              "Type": 5,
+              "Pre": 5,
+              "Drought": 5,
+              "Recovery": 5,
+              "WaterYear": 50,
+              "centroidday_outflow": 50,
+              "centroidday_precip": 50,
+              "SumPRECIP": 50,
+              "MeanInflow": 50,
+              "MeanExport": 50,
+              "MaxInflow": 50,
+              "Daysover10000": 47,
+              "SJR_SAC_Ratio": 50,
+              "SD_inflow": 50,
+              "DroughtNum": 0
+            },
+            "examples": {
+              "Year": [
+                "1967",
+                "1968",
+                "1969",
+                "1970",
+                "1971",
+                "1972",
+                "1973",
+                "1974"
+              ],
+              "Index": [
+                "10.2",
+                "7.24",
+                "11.05",
+                "10.4",
+                "10.37",
+                "7.29",
+                "8.58",
+                "12.99"
+              ],
+              "Type": [
+                "W",
+                "BN",
+                "AN",
+                "C",
+                "D"
+              ],
+              "Pre": [
+                "1.0",
+                "2.0",
+                "3.0",
+                "4.0",
+                "5.0"
+              ],
+              "Drought": [
+                "1.0",
+                "2.0",
+                "3.0",
+                "4.0",
+                "5.0"
+              ],
+              "Recovery": [
+                "1.0",
+                "2.0",
+                "3.0",
+                "4.0",
+                "5.0"
+              ],
+              "WaterYear": [
+                "1967.0",
+                "1968.0",
+                "1969.0",
+                "1970.0",
+                "1971.0",
+                "1972.0",
+                "1973.0",
+                "1974.0"
+              ],
+              "centroidday_outflow": [
+                "175.8084978",
+                "138.5449812",
+                "170.0666379",
+                "132.2349351",
+                "151.0940341",
+                "145.0967764",
+                "140.6472898",
+                "145.8839154"
+              ],
+              "centroidday_precip": [
+                "120.9378234",
+                "121.2208058",
+                "111.3690405",
+                "106.1524212",
+                "96.0512333",
+                "128.1930661",
+                "102.6336336",
+                "105.2681901"
+              ],
+              "SumPRECIP": [
+                "653140.0",
+                "324380.0",
+                "628305.0",
+                "454005.0",
+                "476526.0",
+                "220049.0",
+                "623900.0",
+                "503020.0"
+              ],
+              "MeanInflow": [
+                "48369.07945",
+                "21994.61202",
+                "57702.63562",
+                "45646.73425",
+                "37117.09863",
+                "19323.02459",
+                "39035.02192",
+                "58786.49315"
+              ],
+              "MeanExport": [
+                "1836.70411",
+                "3539.715847",
+                "4080.619178",
+                "2988.060274",
+                "4019.057534",
+                "4877.322404",
+                "4798.29863",
+                "6138.019178"
+              ],
+              "MaxInflow": [
+                "237831.0",
+                "92407.0",
+                "283710.0",
+                "383921.0",
+                "118608.0",
+                "36664.0",
+                "222801.0",
+                "276092.0"
+              ],
+              "Daysover10000": [
+                "305.0",
+                "194.0",
+                "306.0",
+                "255.0",
+                "354.0",
+                "200.0",
+                "253.0",
+                "334.0"
+              ],
+              "SJR_SAC_Ratio": [
+                "0.230117271",
+                "0.10671227",
+                "0.43404519",
+                "0.147726933",
+                "0.077609429",
+                "0.088990241",
+                "0.11494442",
+                "0.090354305"
+              ],
+              "SD_inflow": [
+                "36524.51388",
+                "14807.3654",
+                "55045.64412",
+                "64569.66797",
+                "21631.40567",
+                "5425.030668",
+                "37451.26047",
+                "47711.84202"
+              ],
+              "DroughtNum": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DJFMP Beach Seine Survey - EDI dataset.zip",
+      "size": 6673230,
+      "sha256": "0b1b3c9109cd846034929a105551c010b7a43ccf8f74b98831bbe598b6a55cc7",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "archive_inventory",
+        "declared_uncompressed_bytes": 151514398,
+        "members": [
+          {
+            "name": "1976-2018_DJFMP_beach_seine_fish_and_water_quality_data.csv",
+            "bytes": 151486527,
+            "compressed_bytes": 6664093,
+            "crc32": "9630411a",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "Location",
+                  "RegionCode",
+                  "StationCode",
+                  "SampleDate",
+                  "SampleTime",
+                  "MethodCode",
+                  "GearConditionCode",
+                  "WeatherCode",
+                  "DO",
+                  "WaterTemperature",
+                  "Turbidity",
+                  "Secchi",
+                  "Conductivity",
+                  "TowNumber",
+                  "TowDirectionCode",
+                  "TowDuration",
+                  "flowDebris",
+                  "SiteDisturbance",
+                  "AlternateSite",
+                  "SeineLength",
+                  "SeineWidth",
+                  "SeineDepth",
+                  "StartMeter",
+                  "EndMeter",
+                  "TotalMeter",
+                  "Volume",
+                  "OrganismCode",
+                  "CommonName",
+                  "MarkCode",
+                  "StageCode",
+                  "Maturation",
+                  "FL",
+                  "RaceByLength",
+                  "Count"
+                ],
+                "dtypes": {
+                  "Location": "object",
+                  "RegionCode": "int64",
+                  "StationCode": "object",
+                  "SampleDate": "object",
+                  "SampleTime": "object",
+                  "MethodCode": "object",
+                  "GearConditionCode": "int64",
+                  "WeatherCode": "object",
+                  "DO": "float64",
+                  "WaterTemperature": "float64",
+                  "Turbidity": "float64",
+                  "Secchi": "float64",
+                  "Conductivity": "float64",
+                  "TowNumber": "float64",
+                  "TowDirectionCode": "float64",
+                  "TowDuration": "float64",
+                  "flowDebris": "float64",
+                  "SiteDisturbance": "float64",
+                  "AlternateSite": "float64",
+                  "SeineLength": "float64",
+                  "SeineWidth": "float64",
+                  "SeineDepth": "float64",
+                  "StartMeter": "float64",
+                  "EndMeter": "float64",
+                  "TotalMeter": "float64",
+                  "Volume": "float64",
+                  "OrganismCode": "object",
+                  "CommonName": "object",
+                  "MarkCode": "object",
+                  "StageCode": "object",
+                  "Maturation": "object",
+                  "FL": "int64",
+                  "RaceByLength": "object",
+                  "Count": "int64"
+                },
+                "missing": {
+                  "Location": 0,
+                  "RegionCode": 0,
+                  "StationCode": 0,
+                  "SampleDate": 0,
+                  "SampleTime": 0,
+                  "MethodCode": 0,
+                  "GearConditionCode": 0,
+                  "WeatherCode": 0,
+                  "DO": 100,
+                  "WaterTemperature": 0,
+                  "Turbidity": 100,
+                  "Secchi": 100,
+                  "Conductivity": 100,
+                  "TowNumber": 100,
+                  "TowDirectionCode": 100,
+                  "TowDuration": 100,
+                  "flowDebris": 100,
+                  "SiteDisturbance": 100,
+                  "AlternateSite": 100,
+                  "SeineLength": 100,
+                  "SeineWidth": 100,
+                  "SeineDepth": 100,
+                  "StartMeter": 100,
+                  "EndMeter": 100,
+                  "TotalMeter": 100,
+                  "Volume": 100,
+                  "OrganismCode": 0,
+                  "CommonName": 0,
+                  "MarkCode": 0,
+                  "StageCode": 0,
+                  "Maturation": 0,
+                  "FL": 0,
+                  "RaceByLength": 11,
+                  "Count": 0
+                },
+                "unique_nonmissing": {
+                  "Location": 6,
+                  "RegionCode": 2,
+                  "StationCode": 6,
+                  "SampleDate": 2,
+                  "SampleTime": 6,
+                  "MethodCode": 1,
+                  "GearConditionCode": 1,
+                  "WeatherCode": 1,
+                  "DO": 0,
+                  "WaterTemperature": 3,
+                  "Turbidity": 0,
+                  "Secchi": 0,
+                  "Conductivity": 0,
+                  "TowNumber": 0,
+                  "TowDirectionCode": 0,
+                  "TowDuration": 0,
+                  "flowDebris": 0,
+                  "SiteDisturbance": 0,
+                  "AlternateSite": 0,
+                  "SeineLength": 0,
+                  "SeineWidth": 0,
+                  "SeineDepth": 0,
+                  "StartMeter": 0,
+                  "EndMeter": 0,
+                  "TotalMeter": 0,
+                  "Volume": 0,
+                  "OrganismCode": 7,
+                  "CommonName": 7,
+                  "MarkCode": 1,
+                  "StageCode": 1,
+                  "Maturation": 1,
+                  "FL": 42,
+                  "RaceByLength": 2,
+                  "Count": 17
+                },
+                "examples": {
+                  "Location": [
+                    "Garcia Bend",
+                    "Clarksburg",
+                    "Steamboat Sl. (mouth)",
+                    "Delta Cross Channel",
+                    "Georgiana Slough",
+                    "Isleton"
+                  ],
+                  "RegionCode": [
+                    "2",
+                    "3"
+                  ],
+                  "StationCode": [
+                    "SR049E",
+                    "SR043W",
+                    "SS011N",
+                    "XC001N",
+                    "GS010E",
+                    "SR017E"
+                  ],
+                  "SampleDate": [
+                    "1976-03-08",
+                    "1976-03-09"
+                  ],
+                  "SampleTime": [
+                    "11:30:00",
+                    "13:50:00",
+                    "15:00:00",
+                    "08:15:00",
+                    "09:00:00",
+                    "10:00:00"
+                  ],
+                  "MethodCode": [
+                    "SEIN"
+                  ],
+                  "GearConditionCode": [
+                    "1"
+                  ],
+                  "WeatherCode": [
+                    "CLR"
+                  ],
+                  "DO": [],
+                  "WaterTemperature": [
+                    "9.444446",
+                    "10.0",
+                    "8.888889"
+                  ],
+                  "Turbidity": [],
+                  "Secchi": [],
+                  "Conductivity": [],
+                  "TowNumber": [],
+                  "TowDirectionCode": [],
+                  "TowDuration": [],
+                  "flowDebris": [],
+                  "SiteDisturbance": [],
+                  "AlternateSite": [],
+                  "SeineLength": [],
+                  "SeineWidth": [],
+                  "SeineDepth": [],
+                  "StartMeter": [],
+                  "EndMeter": [],
+                  "TotalMeter": [],
+                  "Volume": [],
+                  "OrganismCode": [
+                    "CHN",
+                    "TFS",
+                    "SAPM",
+                    "TP",
+                    "RBT",
+                    "DSM",
+                    "SCU"
+                  ],
+                  "CommonName": [
+                    "Chinook salmon",
+                    "threadfin shad",
+                    "Sacramento pikeminnow",
+                    "tule perch",
+                    "steelhead trout",
+                    "Delta smelt",
+                    "sculpin unknown"
+                  ],
+                  "MarkCode": [
+                    "others"
+                  ],
+                  "StageCode": [
+                    "n/p"
+                  ],
+                  "Maturation": [
+                    "n/p"
+                  ],
+                  "FL": [
+                    "61",
+                    "33",
+                    "63",
+                    "98",
+                    "76",
+                    "68",
+                    "67",
+                    "62"
+                  ],
+                  "RaceByLength": [
+                    "Fall",
+                    "Spring"
+                  ],
+                  "Count": [
+                    "1",
+                    "2",
+                    "3",
+                    "5",
+                    "13",
+                    "11",
+                    "12",
+                    "7"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "DJFMP_Fish_Taxonomy.csv",
+            "bytes": 16685,
+            "compressed_bytes": 4505,
+            "crc32": "e230fa6d",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "OrganismCode",
+                  "CommonName",
+                  "NonNative",
+                  "Phylum",
+                  "Class",
+                  "Order",
+                  "Family",
+                  "Genus",
+                  "Species",
+                  "Active"
+                ],
+                "dtypes": {
+                  "OrganismCode": "object",
+                  "CommonName": "object",
+                  "NonNative": "object",
+                  "Phylum": "object",
+                  "Class": "object",
+                  "Order": "object",
+                  "Family": "object",
+                  "Genus": "object",
+                  "Species": "object",
+                  "Active": "int64"
+                },
+                "missing": {
+                  "OrganismCode": 0,
+                  "CommonName": 0,
+                  "NonNative": 17,
+                  "Phylum": 1,
+                  "Class": 2,
+                  "Order": 2,
+                  "Family": 4,
+                  "Genus": 10,
+                  "Species": 15,
+                  "Active": 0
+                },
+                "unique_nonmissing": {
+                  "OrganismCode": 100,
+                  "CommonName": 100,
+                  "NonNative": 2,
+                  "Phylum": 5,
+                  "Class": 10,
+                  "Order": 29,
+                  "Family": 49,
+                  "Genus": 76,
+                  "Species": 83,
+                  "Active": 2
+                },
+                "examples": {
+                  "OrganismCode": [
+                    "AAURIT",
+                    "ACL",
+                    "ALABIA",
+                    "AME",
+                    "AMS",
+                    "ARG",
+                    "BAS",
+                    "BG"
+                  ],
+                  "CommonName": [
+                    "moon jelly",
+                    "Asian clam",
+                    "Aurelia labiata",
+                    "American eel",
+                    "American shad",
+                    "arrow goby",
+                    "bass unknown",
+                    "bay goby"
+                  ],
+                  "NonNative": [
+                    "no",
+                    "yes"
+                  ],
+                  "Phylum": [
+                    "Cnidaria",
+                    "Mollusca",
+                    "Chordata",
+                    "Arthropoda",
+                    "Ctenophora"
+                  ],
+                  "Class": [
+                    "Scyphozoa",
+                    "Bivalvia",
+                    "Actinopterygii",
+                    "Osteichthyes",
+                    "Chondrichthyes",
+                    "Hydrozoa",
+                    "Malacostraca",
+                    "Cephalaspidomorphi"
+                  ],
+                  "Order": [
+                    "Semaeostomeae",
+                    "Myodia",
+                    "Anguilliformes",
+                    "Clupeiformes",
+                    "Perciformes",
+                    "Siluriformes",
+                    "Pleuronectiformes",
+                    "Gasterosteiformes"
+                  ],
+                  "Family": [
+                    "Ulmaridae",
+                    "Sphaeriidae",
+                    "Anguillidae",
+                    "Clupeidae",
+                    "Gobiidae",
+                    "Centrarchidae",
+                    "Ictaluridae",
+                    "Paralichthyidae"
+                  ],
+                  "Genus": [
+                    "Aurelia",
+                    "Potamocorbula",
+                    "Anguilla",
+                    "Alosa",
+                    "Clevelandia",
+                    "Micropterus",
+                    "Lepidogobius",
+                    "Lepomis"
+                  ],
+                  "Species": [
+                    "aurita",
+                    "amurensis",
+                    "labiata",
+                    "rostrata",
+                    "sapidissima",
+                    "ios",
+                    "lepidus",
+                    "macrochirus"
+                  ],
+                  "Active": [
+                    "1",
+                    "0"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "DJFMP_Site_Check.csv",
+            "bytes": 5807,
+            "compressed_bytes": 1916,
+            "crc32": "435fbd17",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "cp1252",
+              "first_100_rows_schema": {
+                "rows": 65,
+                "columns": [
+                  "StationCode",
+                  "Site Name",
+                  "Seine Routes",
+                  "SpecialNote",
+                  "Region",
+                  "Latitude",
+                  "Longitude",
+                  "Consistency_in_1995_2006",
+                  "Consistency_in_2003_2011",
+                  "Consistency_in_2011_2017"
+                ],
+                "dtypes": {
+                  "StationCode": "object",
+                  "Site Name": "object",
+                  "Seine Routes": "object",
+                  "SpecialNote": "object",
+                  "Region": "int64",
+                  "Latitude": "float64",
+                  "Longitude": "float64",
+                  "Consistency_in_1995_2006": "object",
+                  "Consistency_in_2003_2011": "object",
+                  "Consistency_in_2011_2017": "object"
+                },
+                "missing": {
+                  "StationCode": 0,
+                  "Site Name": 0,
+                  "Seine Routes": 0,
+                  "SpecialNote": 58,
+                  "Region": 0,
+                  "Latitude": 0,
+                  "Longitude": 0,
+                  "Consistency_in_1995_2006": 0,
+                  "Consistency_in_2003_2011": 0,
+                  "Consistency_in_2011_2017": 0
+                },
+                "unique_nonmissing": {
+                  "StationCode": 65,
+                  "Site Name": 64,
+                  "Seine Routes": 10,
+                  "SpecialNote": 3,
+                  "Region": 7,
+                  "Latitude": 64,
+                  "Longitude": 64,
+                  "Consistency_in_1995_2006": 5,
+                  "Consistency_in_2003_2011": 4,
+                  "Consistency_in_2011_2017": 5
+                },
+                "examples": {
+                  "StationCode": [
+                    "AM001S",
+                    "DS002S",
+                    "GS010E",
+                    "LP003E",
+                    "MK004W",
+                    "MR010W",
+                    "MS001N",
+                    "OR003W"
+                  ],
+                  "Site Name": [
+                    "American River",
+                    "King Island",
+                    "Georgiana Slough",
+                    "Terminous",
+                    "B&W Marina",
+                    "Woodward Island",
+                    "Sherman Island",
+                    "Franks Tract"
+                  ],
+                  "Seine Routes": [
+                    "N. Delta & Sac.",
+                    "Central Delta",
+                    "North Delta",
+                    "South Delta",
+                    "Bay East",
+                    "Bay West",
+                    "San Joaquin",
+                    "Sacramento"
+                  ],
+                  "SpecialNote": [
+                    "TruckRun",
+                    "Treat as one with SR012W",
+                    "Treat as one with SR012E"
+                  ],
+                  "Region": [
+                    "2",
+                    "3",
+                    "4",
+                    "6",
+                    "5",
+                    "7",
+                    "1"
+                  ],
+                  "Latitude": [
+                    "38.5993568",
+                    "38.058765",
+                    "38.2258556",
+                    "38.1099356",
+                    "38.1274616",
+                    "37.9217722",
+                    "38.0560444",
+                    "38.031977"
+                  ],
+                  "Longitude": [
+                    "-121.5057333",
+                    "-121.4583571",
+                    "-121.5271963",
+                    "-121.5001684",
+                    "-121.5804697",
+                    "-121.5287972",
+                    "-121.7855639",
+                    "-121.581859"
+                  ],
+                  "Consistency_in_1995_2006": [
+                    "Yes",
+                    "Yes (mostly)",
+                    "DO NOT USE",
+                    "Data gap",
+                    "Yes (partially)"
+                  ],
+                  "Consistency_in_2003_2011": [
+                    "Yes",
+                    "Yes (mostly)",
+                    "Yes (partially)",
+                    "DO NOT USE"
+                  ],
+                  "Consistency_in_2011_2017": [
+                    "Yes",
+                    "Yes (mostly)",
+                    "Yes (partially)",
+                    "DO NOT USE",
+                    "Data gap"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "DJFMP_Site_Locations.csv",
+            "bytes": 5379,
+            "compressed_bytes": 2138,
+            "crc32": "1d3d411b",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "MethodCode",
+                  "Location",
+                  "StationCode",
+                  "latitude_location",
+                  "longitude_location"
+                ],
+                "dtypes": {
+                  "MethodCode": "object",
+                  "Location": "object",
+                  "StationCode": "object",
+                  "latitude_location": "float64",
+                  "longitude_location": "float64"
+                },
+                "missing": {
+                  "MethodCode": 0,
+                  "Location": 0,
+                  "StationCode": 0,
+                  "latitude_location": 0,
+                  "longitude_location": 0
+                },
+                "unique_nonmissing": {
+                  "MethodCode": 4,
+                  "Location": 61,
+                  "StationCode": 100,
+                  "latitude_location": 100,
+                  "longitude_location": 98
+                },
+                "examples": {
+                  "MethodCode": [
+                    "SEIN",
+                    "MWTR",
+                    "KDTR",
+                    "KDTR, MWTR"
+                  ],
+                  "Location": [
+                    "American River",
+                    "King's Island",
+                    "Georgiana Slough",
+                    "Liberty Island",
+                    "Terminous",
+                    "B&W Marina",
+                    "Woodward Island",
+                    "Sherman Island"
+                  ],
+                  "StationCode": [
+                    "AM001S",
+                    "DS002S",
+                    "GS010E",
+                    "LI001E",
+                    "LI001W",
+                    "LI002E",
+                    "LI002W",
+                    "LI003E"
+                  ],
+                  "latitude_location": [
+                    "38.59935675",
+                    "38.05876504",
+                    "38.22585563",
+                    "38.241974",
+                    "38.277443",
+                    "38.246361",
+                    "38.269292",
+                    "38.255043"
+                  ],
+                  "longitude_location": [
+                    "-121.5057333",
+                    "-121.4583571",
+                    "-121.5271963",
+                    "-121.6822745",
+                    "-121.6942435",
+                    "-121.6781385",
+                    "-121.6913945",
+                    "-121.6720725"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mahardja_et_al_2020_Drought_Resiliency.R",
+      "size": 73931,
+      "sha256": "e277b5ab4f2b7b07d7cf0f98a740e5f1848062ed40bfdc9b95af603cabb23324",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "text",
+        "first_lines": "# Code ran well using R v3.6.3 with packages installed on 3/31/20\n# 'rethinking' package v 2.00\n\nlibrary(dplyr)\nlibrary(tidyr)\nlibrary(ggplot2)\nlibrary(plotrix)\nlibrary(splitstackshape)\nlibrary(lubridate)\nlibrary(rethinking)\n\n#Path to USFWS server\n#root <- \"//IFW8LODI-FS/Common/IEP/rdbms/DJFMP/Drought Resiliency MAST/Bayesian Model\"\n\n#Path to local flash drive\nroot <- \"I:/Drought Resiliency MAST/Bayesian Model\"\n\n#Path to desktop for model runs\n#root <- \"F:/ Resiliency MAST/Bayesian Model/2020-02-04 Updated Logistic Models\"\n\ncode_root <- file.path(root,\"2020-02-04 Updated Logistic Models\")\noutput_root <- file.path(code_root,\"output\")\n\nsetwd(root)\n\n#########################################################################################\n## Fall Midwater Trawl (FMWT) data for American Shad, Delta Smelt, Longfin Smelt, Splittail, Striped Bass, and \n## \tThreadfin Shad.\n\n#Load dates and sample data tables\ndate_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Date.csv\"))\ndate_fmwt$SampleDate <- as.Date(date_fmwt$SampleDate,\"%m/%d/%Y\")\n\nsample_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Sample.csv\"))\n\n#Add dates                        \nsample_fmwt <- left_join(sample_fmwt,date_fmwt)\nremove(date_fmwt)\n\n#Load catch, length, and organism code data\ncatch_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Catch.csv\"))\nlength_fmwt<- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Length.csv\"))\norganismslookup_fmwt<- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"OrganismsLookUp.csv\"))\n\n#Join catch and length data, remove organism lookup after joining\ncatch_fmwt<-left_join(catch_fmwt,organismslookup_fmwt[,c(\"OrganismCode\",\"CommonName\")])\nstr(catch_fmwt)\nremove(organismslookup_fmwt)\nlength_fmwt<-left_join(length_fmwt,catch_fmwt[,c(\"CatchRowID\",\"SampleRowID\",\"OrganismCode\",\"Catch\",\"CommonName\")])\n\n#Join catch/length data with sample table\n#But also remove excess columns from sample table\nfmwt<-full_join(length_fmwt,sample_fmwt[ ,c(\"SampleRowID\",\"SampleDate\",\"StationCode\",\"SampleTimeStart\",\"SurveyNumber\")])\nfmwt$LengthFrequency<-ifelse(is.na(fmwt$LengthFrequency),0,fmwt$LengthFrequency)\n\n###############################\n#Check data for fish that are not young-of-year\n\n#American Shad check\nsummary(fmwt[fmwt$CommonName==\"American Shad\",c(\"ForkLength\")])\namericanshad_check<-fmwt %>% filter(CommonName==\"American Shad\",ForkLength>0)\nsummary(americanshad_check$ForkLength)\namericanshad_check<-transform(expandRows(americanshad_check, 'LengthFrequency'), LengthFrequency=1)\n#Remove American Shad over 200 mm Fork Length first, for better visualization\namericanshad_check<-americanshad_check %>% filter(ForkLength<200)\nggplot(data=americanshad_check,aes(x=ForkLength))+geom_histogram()\n#Use 150 mm FL as cutoff\nfmwt$LengthFrequency <- ifelse(fmwt$CommonName==\"American Shad\"&fmwt$ForkLength>150, 0, fmwt$LengthFrequency)\nremove(americanshad_check)\n\n#Delta Smelt check\nsummary(fmwt[fmwt$CommonName==\"Delta Smelt\",c(\"ForkLength\")])\ndeltasmelt_check<-fmwt %>% filter(CommonName==\"Delta Smelt\",ForkLength>0)\nsummary(deltasmelt_check$ForkLength)\ndeltasmelt_check<-transform(expandRows(deltasmelt_check, 'LengthFrequency'), LengthFrequency=1)\nggplot(data=deltasmelt_check,aes(x=ForkLength))+geom_histogram()\n#Seems to be very few age-1 and max size of fish was 160 mm FL, but remove fish above 150 mm just to be consistent\n#Use 150 mm FL as cutoff\nfmwt$LengthFrequency <- ifelse(fmwt$CommonName==\"Delta Smelt\"&fmwt$ForkLength>150, 0, fmwt$LengthFrequency)\nremove(deltasmelt_check)\n\n#Longfin Smelt check\nsummary(fmwt[fmwt$CommonName==\"Longfin Smelt\",c(\"ForkLength\")])\nlongfinsmelt_check<-fmwt %>% filter(CommonName==\"Longfin Smelt\",ForkLength>0)\nsummary(longfinsmelt_check$ForkLength)\nlongfinsmelt_check<-transform(expandRows(longfinsmelt_check, 'LengthFrequency'), LengthFrequency=1)\nggplot(data=longfinsmelt_check,aes(x=ForkLength))+geom_histogram()\n# Seems to be very few age-1 and above, but those above 150 mm FL can probably be removed\n#Use 150 mm FL as cutoff\nfmwt$LengthFrequency <- ifelse(fmwt$CommonName==\"Longfin Smelt\"&fmwt$ForkLength>150, 0, fmwt$LengthFrequency)\nremove(longfinsmelt_check)\n\n#Threadfin Shad check\nsummary(fmwt[fmwt$CommonName==\"Threadfin Shad\",c(\"ForkLength\")])\nthreadfinshad_check<-fmwt %>% filter(CommonName==\"Threadfin Shad\",ForkLength>0)\nsummary(threadfinshad_check$ForkLength)\nthreadfinshad_check<-transform(expandRows(threadfinshad_check, 'LengthFrequency'), LengthFrequency=1)\nggplot(data=threadfinshad_check,aes(x=ForkLength))+geom_histogram()\n# Seems to be very few age-1 and above, but those above 150 mm FL can probably be removed\n#Use 150 mm FL as cutoff",
+        "relevant_lines": [
+          "#root <- \"//IFW8LODI-FS/Common/IEP/rdbms/DJFMP/Drought Resiliency MAST/Bayesian Model\"",
+          "root <- \"I:/Drought Resiliency MAST/Bayesian Model\"",
+          "date_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Date.csv\"))",
+          "sample_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Sample.csv\"))",
+          "catch_fmwt <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Catch.csv\"))",
+          "length_fmwt<- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"Length.csv\"))",
+          "organismslookup_fmwt<- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT_2020-05-06\", \"OrganismsLookUp.csv\"))",
+          "fmwt<-full_join(length_fmwt,sample_fmwt[ ,c(\"SampleRowID\",\"SampleDate\",\"StationCode\",\"SampleTimeStart\",\"SurveyNumber\")])",
+          "fmwt_1967_2017<-fmwt %>% group_by(SampleDate,StationCode,SurveyNumber,SampleTimeStart,CommonName)%>%summarise(Count=sum(LengthFrequency))%>%rename(Date=SampleDate,Start.Time=SampleTimeStart,Station=StationCode,Survey=SurveyNumber)",
+          "#Read the list of index stations based on Steve Slater's (California Dept. of Fish and Wildlife) recommendation",
+          "fmwt_index_stations <- read.csv(file.path(\"FMWT 1967-2017 Dataset\", \"FMWT index stations_SS_BM.csv\"))",
+          "str(fmwt_index_stations)",
+          "#Use index (1s in Index column) and all stations that started in 1990,1991,2009,2010:",
+          "fmwt_use_stns <- subset(fmwt_index_stations, Index %in% c(1,1990,1991,2009,2010))",
+          "fmwt_use_stns <- subset(fmwt_use_stns, !is.na(Station))",
+          "#Subset to select stations",
+          "fmwt_1967_2017 <- fmwt_1967_2017[fmwt_1967_2017$Station %in% c(fmwt_use_stns$Station),  ]",
+          "#Subset columns to species of interest",
+          "fmwt_1967_2017 <- fmwt_1967_2017[ ,c(\"Year\",\"Date\",\"Survey\",\"Station\",",
+          "#Check that it's 111 stations total",
+          "unique(fmwt_1967_2017$Station)",
+          "length(unique(fmwt_1967_2017$Station))",
+          "fmwt_original <- read.csv(file.path(\"FMWT 1967-2017 Dataset\",",
+          "\t\t\t\t\t\t\t\t\t\t\t\t\t \"FMWT 1967-2017 Catch Matrix_updated.csv\"), header=TRUE)",
+          "fmwt_original <- fmwt_original[fmwt_original$Station %in% c(fmwt_use_stns$Station),  ]",
+          "fmwt_original <- fmwt_original[ ,c(\"Year\",\"Date\",\"Survey\",\"Station\",\"Index\",",
+          "fmwt_sampling_effort <- fmwt_1967_2017[ ,c(\"Year\",\"Survey\",\"Station\")]",
+          "#In later years there are sometimes multiple samples per Year, Survey, Station.",
+          "\tdplyr::group_by(Year, Survey, Station) %>%",
+          "# Add drought cycle (DC) and subcycle (a, b, c) information:",
+          "# 1967-1975 = Pre-Drought",
+          "# 1976-1977 = Drought",
+          "# 1978-1986 = Recovery",
+          "# 1978-1986 = Pre-Drought",
+          "# 1987-1994 = Drought",
+          "# 1995-2000 = Recovery",
+          "# 1995-2000 = Pre-Drought ",
+          "# 2001-2002 = Drought",
+          "# 2003-2006 = Recovery",
+          "# 2003-2006 = Pre-Drought ",
+          "# 2007-2010 = Drought",
+          "# 2011 = Recovery",
+          "# 2011 = Pre-Drought ",
+          "# 2012-2016 = Drought",
+          "# 2017 = Recovery",
+          "fmwt_1967_2017$StationCode <- fmwt_1967_2017$Station",
+          "unique(fmwt_1967_2017$StationCode)",
+          "fmwt_1967_2017$Station <- as.integer(factor(fmwt_1967_2017$Station))",
+          "djfmp_raw <- read.csv(file.path(\"DJFMP Beach Seine Survey - EDI dataset\",",
+          "\t\t\t\t\t\t\t\t\t\t\t\t\t\"1976-2018_DJFMP_beach_seine_fish_and_water_quality_data.csv\"),",
+          "unique(djfmp$StationCode)",
+          "djfmp <- djfmp[ ,c(\"StationCode\",\"SampleDate\",\"SampleTime\",\"CommonName\",\"Count\",\"Month\",",
+          "\tgroup_by(StationCode,SampleDate,SampleTime,CommonName) %>% ",
+          "## Spread the data frame into species:",
+          "## Assign station to number so that it fits the rethinking package/Rstan:",
+          "djfmp_rethinking$StationCode <- as.factor(djfmp_rethinking$StationCode)",
+          "djfmp_rethinking$Station <- as.numeric(djfmp_rethinking$StationCode)",
+          "djfmp_rethinking <- djfmp_rethinking[ ,c(\"Year\",\"Survey\",\"Station\",\"StationCode\",",
+          "djfmp_sampling_effort <- djfmp_rethinking[ ,c(\"Year\",\"Survey\",\"StationCode\")]",
+          "## There are some stations sampled twice in one day?",
+          "\tgroup_by(Year,Survey,StationCode) %>% ",
+          "## three major periods for each drought.",
+          "## Initial Wet Period, Drought Period, and the Recovery Wet Period.",
+          "## Read station checklist for DJFMP:",
+          "djfmp_stations_check <- read.csv(file.path(\"DJFMP Beach Seine Survey - EDI dataset\",",
+          "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \"DJFMP_Site_Check.csv\"), header=TRUE)",
+          "str(djfmp_stations_check)",
+          "djfmp_stations <- djfmp_stations_check[djfmp_stations_check$Region %in% c(1:5), ]",
+          "length(unique(djfmp_stations$StationCode))",
+          "djfmp_stations <- subset(djfmp_stations, ",
+          "length(unique(djfmp_stations$StationCode))",
+          "## Use only the stations denoted in djfmp_stations:",
+          "djfmp_rethinking$StationCode <- as.character(djfmp_rethinking$StationCode)",
+          "djfmp_stations$StationCode <- as.character(djfmp_stations$StationCode)",
+          "djfmp_rethinking <- subset(djfmp_rethinking, StationCode %in% djfmp_stations$StationCode)",
+          "djfmp_rethinking$StationCode <- sub(pattern=\"SR012E\", ",
+          "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tx=djfmp_rethinking$StationCode)",
+          "length(unique(djfmp_rethinking$StationCode))",
+          "#Matches with number of stations in djfmp_stations - 1 (because of combining)",
+          "djfmp_sampling_effort <- djfmp_rethinking[ ,c(\"Year\",\"Survey\",\"StationCode\")]",
+          "## There are some stations sampled twice in one day?",
+          "\tgroup_by(Year,Survey,StationCode) %>% ",
+          "## Assign station to number so that it fits the rethinking package/Rstan:",
+          "djfmp_rethinking$Station <- as.numeric(as.factor(djfmp_rethinking$StationCode))",
+          "djfmp_rethinking <- djfmp_rethinking[ ,c(\"Year\",\"Survey\",\"StationCode\",\"Station\",",
+          "# Add drought cycle (DC) and subcycle (a, b, c) information:",
+          "# 1967-1975 = Pre-Drought",
+          "# 1976-1977 = Drought",
+          "# 1978-1986 = Recovery",
+          "# 1978-1986 = Pre-Drought",
+          "# 1987-1994 = Drought",
+          "# 1995-2000 = Recovery",
+          "# 1995-2000 = Pre-Drought ",
+          "# 2001-2002 = Drought",
+          "# 2003-2006 = Recovery",
+          "# 2003-2006 = Pre-Drought ",
+          "# 2007-2010 = Drought",
+          "# 2011 = Recovery",
+          "# 2011 = Pre-Drought ",
+          "# 2012-2016 = Drought",
+          "# 2017 = Recovery",
+          "djfmp_rethinking_salmon <- djfmp_rethinking_salmon[ ,c(\"StationCode\",\"SampleDate\",\"SampleTime\",\"CommonName\",\"Count\",\"Month\",\"Year\")]",
+          "  group_by(StationCode,SampleDate,SampleTime,CommonName) %>% ",
+          "## Assign station to number so that it fits the rethinking package/Rstan:",
+          "djfmp_rethinking_salmon$StationCode <- as.factor(djfmp_rethinking_salmon$StationCode)",
+          "djfmp_rethinking_salmon$Station <- as.numeric(djfmp_rethinking_salmon$StationCode)",
+          "djfmp_rethinking_salmon <- djfmp_rethinking_salmon[ ,c(\"Year\",\"Survey\",\"Station\",\"StationCode\",",
+          "## Use only the stations denoted in djfmp_stations:",
+          "djfmp_rethinking_salmon$StationCode <- as.character(djfmp_rethinking_salmon$StationCode)",
+          "djfmp_rethinking_salmon <- subset(djfmp_rethinking_salmon, StationCode %in% djfmp_stations$StationCode)",
+          "djfmp_rethinking_salmon$StationCode <- sub(pattern=\"SR012E\", ",
+          "                                           x=djfmp_rethinking_salmon$StationCode)",
+          "length(unique(djfmp_rethinking_salmon$StationCode))",
+          "#Matches with number of stations in djfmp_stations - 1 (because of combining stations)",
+          "## Assign station to number so that it fits the rethinking package/Rstan:",
+          "djfmp_rethinking_salmon$Station <- as.numeric(as.factor(djfmp_rethinking_salmon$StationCode))",
+          "djfmp_rethinking_salmon <- djfmp_rethinking_salmon[ ,c(\"Year\",\"Survey\",\"StationCode\",\"Station\",",
+          "# Add drought cycle (DC) and subcycle (a, b, c) information:",
+          "# 1967-1975 = Pre-Drought",
+          "# 1976-1977 = Drought",
+          "# 1978-1986 = Recovery",
+          "# 1978-1986 = Pre-Drought",
+          "# 1987-1994 = Drought",
+          "# 1995-2000 = Recovery",
+          "# 1995-2000 = Pre-Drought ",
+          "# 2001-2002 = Drought",
+          "# 2003-2006 = Recovery",
+          "# 2003-2006 = Pre-Drought ",
+          "# 2007-2010 = Drought",
+          "# 2011 = Recovery",
+          "# 2011 = Pre-Drought ",
+          "# 2012-2016 = Drought",
+          "# 2017 = Recovery",
+          "##Drought Resiliency Model Runs",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),",
+          "    sigma_Station ~ dcauchy(0,1)",
+          "    logit(p) <- a + a_Survey[Survey] + a_Year[Year] + a_Station[Station] + ",
+          "    a_Station[Station] ~ dnorm(0, sigma_Station),"
+        ]
+      }
+    },
+    {
+      "name": "Mahardja_et_al_2020_Drought_ANOVA.R",
+      "size": 7451,
+      "sha256": "df5f337ba41385f5b20044c80e6e515b0dae22b9528ef840f4f293b1960ec505",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "text",
+        "first_lines": "library(readxl)\nlibrary(RColorBrewer)\nlibrary(plotrix)\n\ndrcycles <- read_excel(\"DroughtCycleTimeSeries_1967thru2017_12132017.xlsx\",\n                       sheet = 2,\n                       na = \"NA\")\nnames(drcycles)\ndrcycles$DrYears <- 0\ndrcycles$DrYears[which(!is.na(drcycles$Drought))] <- 1\n\n# Do a simple ANOVA on each variable of interest:\n# example:\n# aov_inflow <- aov(MeanInflow ~ DrYears, data = drcycles)\n\nfor (i in names(drcycles)[c(2, 8:16)]){\n  dat <- drcycles[c(\"DrYears\", i)]\n  assign(paste(\"aov\", i, sep = \"_\"),\n         aov(dat[,2] ~ dat[,1]))\n}\n\n# Make a table of the results:\n# extract the F value\n# unlist(summary(aov_Index))[\"F value1\"]\n# extract the p-value:\n# unlist(summary(aov_Index))[\"Pr(>F)1\"]\n\naovList <- lapply(objects(pattern = \"aov_\"), get)\nFList <- lapply(aovList, function(x) unlist(summary(x))[\"F value1\"])\nPList <- lapply(aovList, function(x) unlist(summary(x))[\"Pr(>F)1\"])\nMSEList <- lapply(aovList, function(x) unlist(summary(x))[\"Mean Sq2\"])\nMeanNotDrList <- lapply(aovList, function(x) coefficients(x)[1])\nMeanDrList <- lapply(aovList, function(x) coefficients(x)[1]+coefficients(x)[2])\n\ndata.frame(variable = objects(pattern = \"aov_\"),\n          F_value = round(unlist(FList), 2),\n          P_value = round(unlist(PList), 2),\n          MSE = formatC(unlist(MSEList), format = \"e\", digits = 2),\n          Mean_NotDr = round(unlist(MeanNotDrList), 2),\n          mean_Dr = round(unlist(MeanDrList), 2))\n\n# Try to do the ANOVA with a random effect\nlibrary(lme4)\n#need to make a dataset with repeated values for the drought\n#lmer_Index <- lmer(Index ~ )\n\n# IGNORING TIME --> PRE-DROUGHT-RECOVERY AS CLASSES\nplot(drcycles$Year,\n     drcycles$Index)\n\ncycsum <- data.frame(event = 1:5,\n                     pre = \n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Pre,\n                              FUN = mean),\n                     drought =\n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Drought,\n                              FUN = mean),\n                     recovery =\n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Recovery,\n                              FUN = mean)\n)\n\ncycsum.se <- data.frame(event = 1:5,\n                     pre = \n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Pre,\n                              FUN = function(x) {sd(x)/length(x)}),\n                     drought =\n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Drought,\n                              FUN = function(x) {sd(x)/length(x)}),\n                     recovery =\n                       tapply(X = drcycles$Index,\n                              INDEX = drcycles$Recovery,\n                              FUN = function(x) {sd(x)/length(x)})\n)\n\n\n\nplot(1:3,\n     c(11.1, 4, 11.1),\n     type = \"n\",\n     xaxt = \"n\",\n     xlab = \"\",\n     ylab = \"Water Year Index\")\nfor (i in 1:5){\n  lines(1:3,\n    cycsum[i, 2:4],\n    lwd = 3,\n    col = RColorBrewer::brewer.pal(n = 5, name = \"Set1\")[i])\n}\naxis(side = 1, at = 1:3, labels = c(\"pre\", \"drought\", \"recovery\"))\n\ncycsum$recdiff <- cycsum$recovery - cycsum$pre\ncycsum$recpct <- cycsum$recovery/cycsum$pre\n\n#recovery percent graph",
+        "relevant_lines": [
+          "drcycles <- read_excel(\"DroughtCycleTimeSeries_1967thru2017_12132017.xlsx\",",
+          "drcycles$DrYears[which(!is.na(drcycles$Drought))] <- 1",
+          "#need to make a dataset with repeated values for the drought",
+          "# IGNORING TIME --> PRE-DROUGHT-RECOVERY AS CLASSES",
+          "                     drought =",
+          "                              INDEX = drcycles$Drought,",
+          "                     recovery =",
+          "                              INDEX = drcycles$Recovery,",
+          "                     drought =",
+          "                              INDEX = drcycles$Drought,",
+          "                     recovery =",
+          "                              INDEX = drcycles$Recovery,",
+          "axis(side = 1, at = 1:3, labels = c(\"pre\", \"drought\", \"recovery\"))",
+          "cycsum$recdiff <- cycsum$recovery - cycsum$pre",
+          "cycsum$recpct <- cycsum$recovery/cycsum$pre",
+          "#recovery percent graph",
+          "             drought =",
+          "                      INDEX = cycles$Drought,",
+          "             recovery =",
+          "                      INDEX = cycles$Recovery,",
+          "                          drought =",
+          "                                   INDEX = drcycles$Drought,",
+          "                          recovery =",
+          "                                   INDEX = drcycles$Recovery,",
+          "  names(df) <- c(\"event\", \"Pre\", \"Drought\", \"Recovery\", \"Pre.se\", \"Drought.se\", \"Recovery.se\")",
+          "  axis(side = 1, at = 1:3, labels = c(\"Pre\", \"Drought\", \"Recovery\"))",
+          "         legend = paste(\"Drought\", 1:events),",
+          "pdf(\"DroughtCycleGraphs.pdf\", height = 10, width = 6.5, paper = \"letter\")",
+          "             m = c(dat$Pre, dat$Drought, dat$Recovery[5]),",
+          "             s = c(dat$Pre.se, dat$Drought.se, dat$Recovery.se[5]))",
+          "  axis(side = 1, at = seq(2, 10, by = 2), labels = paste(\"Drought\", 1:5))",
+          "  legend(\"bottomright\", col = c(\"blue\", \"red\"), pch = 16, legend = c(\"Non-drought\", \"Drought\"))"
+        ]
+      }
+    },
+    {
+      "name": "FMWT 1967-2017 Dataset.zip",
+      "size": 24042929,
+      "sha256": "29fe7bb1729113ea3692d90d38d9e8ec58d87ad2df61c50dea9f6c57696839cb",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "archive_inventory",
+        "declared_uncompressed_bytes": 72180175,
+        "members": [
+          {
+            "name": "FMWT 1967-2017 Catch Matrix_updated.csv",
+            "bytes": 7365501,
+            "compressed_bytes": 824200,
+            "crc32": "514e954f",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "cp1252",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "Year",
+                  "Date",
+                  "Survey",
+                  "Station",
+                  "Start Time",
+                  "Index",
+                  "Top Temperature (?C)",
+                  "Top EC (µS/cm)",
+                  "Bottom EC (µS/cm)",
+                  "Turbidity (NTUs)",
+                  "Secchi (m)",
+                  "Depth (ft)",
+                  "Tow Volume (m³)",
+                  "Tide",
+                  "Tow Direction",
+                  "Weather",
+                  "Microcystis",
+                  "Wave",
+                  "Aequorea spp.",
+                  "American Shad",
+                  "Arrow Goby",
+                  "Aurelia spp. ",
+                  "Bat Ray",
+                  "Bay Goby",
+                  "Bay Pipefish",
+                  "Big Skate",
+                  "Bigscale Logperch",
+                  "Black Crappie",
+                  "Black Perch",
+                  "Bluegill",
+                  "Broadnose Sevengill Shark",
+                  "Brown Bullhead",
+                  "Brown Smoothhound",
+                  "California Grunion",
+                  "California Halibut",
+                  "California Tonguefish",
+                  "Chameleon Goby",
+                  "Channel Catfish",
+                  "Cheekspot Goby",
+                  "Chinook Salmon",
+                  "Chrysaora fuscensens",
+                  "Common Carp",
+                  "Crangon spp.",
+                  "Delta Smelt",
+                  "Diamond Turbot",
+                  "Dwarf Perch",
+                  "English Sole",
+                  "Exopalaemon modestus",
+                  "Flatfish (unid)",
+                  "Golden Shiner",
+                  "Goldfish",
+                  "Green Sturgeon",
+                  "Green Sunfish",
+                  "Grey Smoothhound",
+                  "Hitch",
+                  "Jacksmelt",
+                  "Jellyfish (unid)",
+                  "Largemouth Bass",
+                  "Leopard Shark",
+                  "Lingcod",
+                  "Lizardfish",
+                  "Longfin Smelt",
+                  "Maeotias marginata",
+                  "Mississippi Silverside",
+                  "Night Smelt",
+                  "Northern Anchovy",
+                  "Pacific Electric Ray",
+                  "Pacific Halibut",
+                  "Pacific Herring",
+                  "Pacific Lamprey",
+                  "Pacific Pompano",
+                  "Pacific Sanddab",
+                  "Pacific Sardine",
+                  "Pacific Staghorn Sculpin",
+                  "Pacific Tomcod",
+                  "Palaemon spp.",
+                  "Palaemonetes kadiakensis",
+                  "Pile Perch",
+                  "Plainfin Midshipman",
+                  "Pleurobrachia bachei",
+                  "Polyorchis penicillatus",
+                  "Prickly Sculpin",
+                  "Rainwater Killifish",
+                  "Redear Sunfish",
+                  "Riffle Sculpin",
+                  "River Lamprey",
+                  "Rock Sole",
+                  "Rubberlip Seaperch",
+                  "Sacramento Blackfish",
+                  "Sacramento Perch",
+                  "Sacramento Pikeminnow",
+                  "Sacramento Sucker",
+                  "Sand Sole",
+                  "Scrippsia pacifica",
+                  "Shimofuri Goby",
+                  "Shiner Perch",
+                  "Shokihaze Goby",
+                  "Silver Surfperch",
+                  "Smelt Family",
+                  "Speckled Sanddab",
+                  "Spiny Dogfish",
+                  "Splittail",
+                  "Spotfin Surfperch",
+                  "Spotted Bass",
+                  "Starry Flounder",
+                  "Steelhead",
+                  "Striped Bass age-0",
+                  "Striped Bass age-1",
+                  "Striped Bass age-2",
+                  "Striped Bass age-3+",
+                  "Surf Smelt",
+                  "Threadfin Shad",
+                  "Threespine Stickleback",
+                  "Topsmelt",
+                  "Tule Perch",
+                  "Wakasagi",
+                  "Walleye Surfperch",
+                  "Warmouth",
+                  "Western Mosquitofish",
+                  "White Catfish",
+                  "White Crappie",
+                  "White Croaker",
+                  "White Sea Bass",
+                  "White Seaperch",
+                  "White Sturgeon",
+                  "Whitebait Smelt",
+                  "Wolf Eel",
+                  "Yellowfin Goby"
+                ],
+                "dtypes": {
+                  "Year": "int64",
+                  "Date": "object",
+                  "Survey": "int64",
+                  "Station": "int64",
+                  "Start Time": "object",
+                  "Index": "int64",
+                  "Top Temperature (?C)": "float64",
+                  "Top EC (µS/cm)": "int64",
+                  "Bottom EC (µS/cm)": "float64",
+                  "Turbidity (NTUs)": "float64",
+                  "Secchi (m)": "float64",
+                  "Depth (ft)": "float64",
+                  "Tow Volume (m³)": "float64",
+                  "Tide": "float64",
+                  "Tow Direction": "float64",
+                  "Weather": "float64",
+                  "Microcystis": "float64",
+                  "Wave": "float64",
+                  "Aequorea spp.": "float64",
+                  "American Shad": "int64",
+                  "Arrow Goby": "int64",
+                  "Aurelia spp. ": "float64",
+                  "Bat Ray": "int64",
+                  "Bay Goby": "int64",
+                  "Bay Pipefish": "int64",
+                  "Big Skate": "int64",
+                  "Bigscale Logperch": "int64",
+                  "Black Crappie": "int64",
+                  "Black Perch": "int64",
+                  "Bluegill": "int64",
+                  "Broadnose Sevengill Shark": "int64",
+                  "Brown Bullhead": "int64",
+                  "Brown Smoothhound": "int64",
+                  "California Grunion": "int64",
+                  "California Halibut": "int64",
+                  "California Tonguefish": "int64",
+                  "Chameleon Goby": "int64",
+                  "Channel Catfish": "int64",
+                  "Cheekspot Goby": "int64",
+                  "Chinook Salmon": "int64",
+                  "Chrysaora fuscensens": "float64",
+                  "Common Carp": "int64",
+                  "Crangon spp.": "int64",
+                  "Delta Smelt": "int64",
+                  "Diamond Turbot": "int64",
+                  "Dwarf Perch": "int64",
+                  "English Sole": "int64",
+                  "Exopalaemon modestus": "float64",
+                  "Flatfish (unid)": "int64",
+                  "Golden Shiner": "int64",
+                  "Goldfish": "int64",
+                  "Green Sturgeon": "int64",
+                  "Green Sunfish": "int64",
+                  "Grey Smoothhound": "int64",
+                  "Hitch": "int64",
+                  "Jacksmelt": "int64",
+                  "Jellyfish (unid)": "float64",
+                  "Largemouth Bass": "int64",
+                  "Leopard Shark": "int64",
+                  "Lingcod": "int64",
+                  "Lizardfish": "int64",
+                  "Longfin Smelt": "int64",
+                  "Maeotias marginata": "float64",
+                  "Mississippi Silverside": "int64",
+                  "Night Smelt": "int64",
+                  "Northern Anchovy": "int64",
+                  "Pacific Electric Ray": "int64",
+                  "Pacific Halibut": "int64",
+                  "Pacific Herring": "int64",
+                  "Pacific Lamprey": "int64",
+                  "Pacific Pompano": "int64",
+                  "Pacific Sanddab": "int64",
+                  "Pacific Sardine": "int64",
+                  "Pacific Staghorn Sculpin": "int64",
+                  "Pacific Tomcod": "int64",
+                  "Palaemon spp.": "float64",
+                  "Palaemonetes kadiakensis": "float64",
+                  "Pile Perch": "int64",
+                  "Plainfin Midshipman": "int64",
+                  "Pleurobrachia bachei": "float64",
+                  "Polyorchis penicillatus": "float64",
+                  "Prickly Sculpin": "int64",
+                  "Rainwater Killifish": "int64",
+                  "Redear Sunfish": "int64",
+                  "Riffle Sculpin": "int64",
+                  "River Lamprey": "int64",
+                  "Rock Sole": "int64",
+                  "Rubberlip Seaperch": "int64",
+                  "Sacramento Blackfish": "int64",
+                  "Sacramento Perch": "int64",
+                  "Sacramento Pikeminnow": "int64",
+                  "Sacramento Sucker": "int64",
+                  "Sand Sole": "int64",
+                  "Scrippsia pacifica": "float64",
+                  "Shimofuri Goby": "int64",
+                  "Shiner Perch": "int64",
+                  "Shokihaze Goby": "int64",
+                  "Silver Surfperch": "int64",
+                  "Smelt Family": "int64",
+                  "Speckled Sanddab": "int64",
+                  "Spiny Dogfish": "int64",
+                  "Splittail": "int64",
+                  "Spotfin Surfperch": "int64",
+                  "Spotted Bass": "int64",
+                  "Starry Flounder": "int64",
+                  "Steelhead": "int64",
+                  "Striped Bass age-0": "int64",
+                  "Striped Bass age-1": "int64",
+                  "Striped Bass age-2": "int64",
+                  "Striped Bass age-3+": "int64",
+                  "Surf Smelt": "int64",
+                  "Threadfin Shad": "int64",
+                  "Threespine Stickleback": "int64",
+                  "Topsmelt": "int64",
+                  "Tule Perch": "int64",
+                  "Wakasagi": "int64",
+                  "Walleye Surfperch": "int64",
+                  "Warmouth": "int64",
+                  "Western Mosquitofish": "int64",
+                  "White Catfish": "int64",
+                  "White Crappie": "int64",
+                  "White Croaker": "int64",
+                  "White Sea Bass": "int64",
+                  "White Seaperch": "int64",
+                  "White Sturgeon": "int64",
+                  "Whitebait Smelt": "int64",
+                  "Wolf Eel": "int64",
+                  "Yellowfin Goby": "int64"
+                },
+                "missing": {
+                  "Year": 0,
+                  "Date": 0,
+                  "Survey": 0,
+                  "Station": 0,
+                  "Start Time": 0,
+                  "Index": 0,
+                  "Top Temperature (?C)": 0,
+                  "Top EC (µS/cm)": 0,
+                  "Bottom EC (µS/cm)": 100,
+                  "Turbidity (NTUs)": 100,
+                  "Secchi (m)": 0,
+                  "Depth (ft)": 100,
+                  "Tow Volume (m³)": 100,
+                  "Tide": 100,
+                  "Tow Direction": 100,
+                  "Weather": 100,
+                  "Microcystis": 100,
+                  "Wave": 100,
+                  "Aequorea spp.": 100,
+                  "American Shad": 0,
+                  "Arrow Goby": 0,
+                  "Aurelia spp. ": 100,
+                  "Bat Ray": 0,
+                  "Bay Goby": 0,
+                  "Bay Pipefish": 0,
+                  "Big Skate": 0,
+                  "Bigscale Logperch": 0,
+                  "Black Crappie": 0,
+                  "Black Perch": 0,
+                  "Bluegill": 0,
+                  "Broadnose Sevengill Shark": 0,
+                  "Brown Bullhead": 0,
+                  "Brown Smoothhound": 0,
+                  "California Grunion": 0,
+                  "California Halibut": 0,
+                  "California Tonguefish": 0,
+                  "Chameleon Goby": 0,
+                  "Channel Catfish": 0,
+                  "Cheekspot Goby": 0,
+                  "Chinook Salmon": 0,
+                  "Chrysaora fuscensens": 100,
+                  "Common Carp": 0,
+                  "Crangon spp.": 0,
+                  "Delta Smelt": 0,
+                  "Diamond Turbot": 0,
+                  "Dwarf Perch": 0,
+                  "English Sole": 0,
+                  "Exopalaemon modestus": 100,
+                  "Flatfish (unid)": 0,
+                  "Golden Shiner": 0,
+                  "Goldfish": 0,
+                  "Green Sturgeon": 0,
+                  "Green Sunfish": 0,
+                  "Grey Smoothhound": 0,
+                  "Hitch": 0,
+                  "Jacksmelt": 0,
+                  "Jellyfish (unid)": 100,
+                  "Largemouth Bass": 0,
+                  "Leopard Shark": 0,
+                  "Lingcod": 0,
+                  "Lizardfish": 0,
+                  "Longfin Smelt": 0,
+                  "Maeotias marginata": 100,
+                  "Mississippi Silverside": 0,
+                  "Night Smelt": 0,
+                  "Northern Anchovy": 0,
+                  "Pacific Electric Ray": 0,
+                  "Pacific Halibut": 0,
+                  "Pacific Herring": 0,
+                  "Pacific Lamprey": 0,
+                  "Pacific Pompano": 0,
+                  "Pacific Sanddab": 0,
+                  "Pacific Sardine": 0,
+                  "Pacific Staghorn Sculpin": 0,
+                  "Pacific Tomcod": 0,
+                  "Palaemon spp.": 100,
+                  "Palaemonetes kadiakensis": 100,
+                  "Pile Perch": 0,
+                  "Plainfin Midshipman": 0,
+                  "Pleurobrachia bachei": 100,
+                  "Polyorchis penicillatus": 100,
+                  "Prickly Sculpin": 0,
+                  "Rainwater Killifish": 0,
+                  "Redear Sunfish": 0,
+                  "Riffle Sculpin": 0,
+                  "River Lamprey": 0,
+                  "Rock Sole": 0,
+                  "Rubberlip Seaperch": 0,
+                  "Sacramento Blackfish": 0,
+                  "Sacramento Perch": 0,
+                  "Sacramento Pikeminnow": 0,
+                  "Sacramento Sucker": 0,
+                  "Sand Sole": 0,
+                  "Scrippsia pacifica": 100,
+                  "Shimofuri Goby": 0,
+                  "Shiner Perch": 0,
+                  "Shokihaze Goby": 0,
+                  "Silver Surfperch": 0,
+                  "Smelt Family": 0,
+                  "Speckled Sanddab": 0,
+                  "Spiny Dogfish": 0,
+                  "Splittail": 0,
+                  "Spotfin Surfperch": 0,
+                  "Spotted Bass": 0,
+                  "Starry Flounder": 0,
+                  "Steelhead": 0,
+                  "Striped Bass age-0": 0,
+                  "Striped Bass age-1": 0,
+                  "Striped Bass age-2": 0,
+                  "Striped Bass age-3+": 0,
+                  "Surf Smelt": 0,
+                  "Threadfin Shad": 0,
+                  "Threespine Stickleback": 0,
+                  "Topsmelt": 0,
+                  "Tule Perch": 0,
+                  "Wakasagi": 0,
+                  "Walleye Surfperch": 0,
+                  "Warmouth": 0,
+                  "Western Mosquitofish": 0,
+                  "White Catfish": 0,
+                  "White Crappie": 0,
+                  "White Croaker": 0,
+                  "White Sea Bass": 0,
+                  "White Seaperch": 0,
+                  "White Sturgeon": 0,
+                  "Whitebait Smelt": 0,
+                  "Wolf Eel": 0,
+                  "Yellowfin Goby": 0
+                },
+                "unique_nonmissing": {
+                  "Year": 1,
+                  "Date": 11,
+                  "Survey": 2,
+                  "Station": 84,
+                  "Start Time": 1,
+                  "Index": 1,
+                  "Top Temperature (?C)": 43,
+                  "Top EC (µS/cm)": 82,
+                  "Bottom EC (µS/cm)": 0,
+                  "Turbidity (NTUs)": 0,
+                  "Secchi (m)": 45,
+                  "Depth (ft)": 0,
+                  "Tow Volume (m³)": 0,
+                  "Tide": 0,
+                  "Tow Direction": 0,
+                  "Weather": 0,
+                  "Microcystis": 0,
+                  "Wave": 0,
+                  "Aequorea spp.": 0,
+                  "American Shad": 34,
+                  "Arrow Goby": 1,
+                  "Aurelia spp. ": 0,
+                  "Bat Ray": 2,
+                  "Bay Goby": 1,
+                  "Bay Pipefish": 1,
+                  "Big Skate": 1,
+                  "Bigscale Logperch": 1,
+                  "Black Crappie": 2,
+                  "Black Perch": 1,
+                  "Bluegill": 1,
+                  "Broadnose Sevengill Shark": 1,
+                  "Brown Bullhead": 1,
+                  "Brown Smoothhound": 3,
+                  "California Grunion": 1,
+                  "California Halibut": 1,
+                  "California Tonguefish": 1,
+                  "Chameleon Goby": 1,
+                  "Channel Catfish": 1,
+                  "Cheekspot Goby": 1,
+                  "Chinook Salmon": 2,
+                  "Chrysaora fuscensens": 0,
+                  "Common Carp": 3,
+                  "Crangon spp.": 1,
+                  "Delta Smelt": 8,
+                  "Diamond Turbot": 1,
+                  "Dwarf Perch": 1,
+                  "English Sole": 1,
+                  "Exopalaemon modestus": 0,
+                  "Flatfish (unid)": 1,
+                  "Golden Shiner": 1,
+                  "Goldfish": 1,
+                  "Green Sturgeon": 1,
+                  "Green Sunfish": 1,
+                  "Grey Smoothhound": 1,
+                  "Hitch": 1,
+                  "Jacksmelt": 4,
+                  "Jellyfish (unid)": 0,
+                  "Largemouth Bass": 1,
+                  "Leopard Shark": 1,
+                  "Lingcod": 1,
+                  "Lizardfish": 1,
+                  "Longfin Smelt": 42,
+                  "Maeotias marginata": 0,
+                  "Mississippi Silverside": 1,
+                  "Night Smelt": 1,
+                  "Northern Anchovy": 26,
+                  "Pacific Electric Ray": 1,
+                  "Pacific Halibut": 1,
+                  "Pacific Herring": 8,
+                  "Pacific Lamprey": 2,
+                  "Pacific Pompano": 1,
+                  "Pacific Sanddab": 1,
+                  "Pacific Sardine": 1,
+                  "Pacific Staghorn Sculpin": 2,
+                  "Pacific Tomcod": 3,
+                  "Palaemon spp.": 0,
+                  "Palaemonetes kadiakensis": 0,
+                  "Pile Perch": 1,
+                  "Plainfin Midshipman": 5,
+                  "Pleurobrachia bachei": 0,
+                  "Polyorchis penicillatus": 0,
+                  "Prickly Sculpin": 1,
+                  "Rainwater Killifish": 1,
+                  "Redear Sunfish": 1,
+                  "Riffle Sculpin": 1,
+                  "River Lamprey": 1,
+                  "Rock Sole": 1,
+                  "Rubberlip Seaperch": 1,
+                  "Sacramento Blackfish": 1,
+                  "Sacramento Perch": 1,
+                  "Sacramento Pikeminnow": 1,
+                  "Sacramento Sucker": 1,
+                  "Sand Sole": 1,
+                  "Scrippsia pacifica": 0,
+                  "Shimofuri Goby": 1,
+                  "Shiner Perch": 5,
+                  "Shokihaze Goby": 1,
+                  "Silver Surfperch": 1,
+                  "Smelt Family": 1,
+                  "Speckled Sanddab": 1,
+                  "Spiny Dogfish": 1,
+                  "Splittail": 5,
+                  "Spotfin Surfperch": 1,
+                  "Spotted Bass": 1,
+                  "Starry Flounder": 2,
+                  "Steelhead": 1,
+                  "Striped Bass age-0": 62,
+                  "Striped Bass age-1": 9,
+                  "Striped Bass age-2": 4,
+                  "Striped Bass age-3+": 1,
+                  "Surf Smelt": 1,
+                  "Threadfin Shad": 19,
+                  "Threespine Stickleback": 1,
+                  "Topsmelt": 1,
+                  "Tule Perch": 2,
+                  "Wakasagi": 1,
+                  "Walleye Surfperch": 1,
+                  "Warmouth": 1,
+                  "Western Mosquitofish": 1,
+                  "White Catfish": 20,
+                  "White Crappie": 1,
+                  "White Croaker": 2,
+                  "White Sea Bass": 1,
+                  "White Seaperch": 2,
+                  "White Sturgeon": 4,
+                  "Whitebait Smelt": 2,
+                  "Wolf Eel": 1,
+                  "Yellowfin Goby": 4
+                },
+                "examples": {
+                  "Year": [
+                    "1967"
+                  ],
+                  "Date": [
+                    "9/12/1967",
+                    "9/13/1967",
+                    "9/16/1967",
+                    "9/17/1967",
+                    "9/15/1967",
+                    "9/18/1967",
+                    "9/19/1967",
+                    "9/20/1967"
+                  ],
+                  "Survey": [
+                    "3",
+                    "4"
+                  ],
+                  "Station": [
+                    "207",
+                    "210",
+                    "305",
+                    "321",
+                    "323",
+                    "324",
+                    "328",
+                    "338"
+                  ],
+                  "Start Time": [
+                    "0:00"
+                  ],
+                  "Index": [
+                    "1"
+                  ],
+                  "Top Temperature (?C)": [
+                    "17.8",
+                    "18.4",
+                    "19.6",
+                    "19.8",
+                    "20.1",
+                    "21.4",
+                    "20.2",
+                    "20.3"
+                  ],
+                  "Top EC (µS/cm)": [
+                    "35200",
+                    "35700",
+                    "31000",
+                    "24500",
+                    "22400",
+                    "30500",
+                    "19500",
+                    "7080"
+                  ],
+                  "Bottom EC (µS/cm)": [],
+                  "Turbidity (NTUs)": [],
+                  "Secchi (m)": [
+                    "0.79",
+                    "0.9",
+                    "0.7",
+                    "0.85",
+                    "0.75",
+                    "0.69",
+                    "0.2",
+                    "0.18"
+                  ],
+                  "Depth (ft)": [],
+                  "Tow Volume (m³)": [],
+                  "Tide": [],
+                  "Tow Direction": [],
+                  "Weather": [],
+                  "Microcystis": [],
+                  "Wave": [],
+                  "Aequorea spp.": [],
+                  "American Shad": [
+                    "0",
+                    "3",
+                    "1",
+                    "8",
+                    "7",
+                    "73",
+                    "35",
+                    "65"
+                  ],
+                  "Arrow Goby": [
+                    "0"
+                  ],
+                  "Aurelia spp. ": [],
+                  "Bat Ray": [
+                    "0",
+                    "1"
+                  ],
+                  "Bay Goby": [
+                    "0"
+                  ],
+                  "Bay Pipefish": [
+                    "0"
+                  ],
+                  "Big Skate": [
+                    "0"
+                  ],
+                  "Bigscale Logperch": [
+                    "0"
+                  ],
+                  "Black Crappie": [
+                    "0",
+                    "1"
+                  ],
+                  "Black Perch": [
+                    "0"
+                  ],
+                  "Bluegill": [
+                    "0"
+                  ],
+                  "Broadnose Sevengill Shark": [
+                    "0"
+                  ],
+                  "Brown Bullhead": [
+                    "0"
+                  ],
+                  "Brown Smoothhound": [
+                    "0",
+                    "1",
+                    "2"
+                  ],
+                  "California Grunion": [
+                    "0"
+                  ],
+                  "California Halibut": [
+                    "0"
+                  ],
+                  "California Tonguefish": [
+                    "0"
+                  ],
+                  "Chameleon Goby": [
+                    "0"
+                  ],
+                  "Channel Catfish": [
+                    "0"
+                  ],
+                  "Cheekspot Goby": [
+                    "0"
+                  ],
+                  "Chinook Salmon": [
+                    "0",
+                    "1"
+                  ],
+                  "Chrysaora fuscensens": [],
+                  "Common Carp": [
+                    "0",
+                    "1",
+                    "2"
+                  ],
+                  "Crangon spp.": [
+                    "0"
+                  ],
+                  "Delta Smelt": [
+                    "0",
+                    "1",
+                    "2",
+                    "4",
+                    "3",
+                    "13",
+                    "20",
+                    "45"
+                  ],
+                  "Diamond Turbot": [
+                    "0"
+                  ],
+                  "Dwarf Perch": [
+                    "0"
+                  ],
+                  "English Sole": [
+                    "0"
+                  ],
+                  "Exopalaemon modestus": [],
+                  "Flatfish (unid)": [
+                    "0"
+                  ],
+                  "Golden Shiner": [
+                    "0"
+                  ],
+                  "Goldfish": [
+                    "0"
+                  ],
+                  "Green Sturgeon": [
+                    "0"
+                  ],
+                  "Green Sunfish": [
+                    "0"
+                  ],
+                  "Grey Smoothhound": [
+                    "0"
+                  ],
+                  "Hitch": [
+                    "0"
+                  ],
+                  "Jacksmelt": [
+                    "8",
+                    "0",
+                    "2",
+                    "1"
+                  ],
+                  "Jellyfish (unid)": [],
+                  "Largemouth Bass": [
+                    "0"
+                  ],
+                  "Leopard Shark": [
+                    "0"
+                  ],
+                  "Lingcod": [
+                    "0"
+                  ],
+                  "Lizardfish": [
+                    "0"
+                  ],
+                  "Longfin Smelt": [
+                    "0",
+                    "27",
+                    "40",
+                    "1430",
+                    "30",
+                    "412",
+                    "196",
+                    "77"
+                  ],
+                  "Maeotias marginata": [],
+                  "Mississippi Silverside": [
+                    "0"
+                  ],
+                  "Night Smelt": [
+                    "0"
+                  ],
+                  "Northern Anchovy": [
+                    "170",
+                    "500",
+                    "1100",
+                    "340",
+                    "876",
+                    "1000",
+                    "2400",
+                    "261"
+                  ],
+                  "Pacific Electric Ray": [
+                    "0"
+                  ],
+                  "Pacific Halibut": [
+                    "0"
+                  ],
+                  "Pacific Herring": [
+                    "1",
+                    "11",
+                    "18",
+                    "9",
+                    "15",
+                    "0",
+                    "2",
+                    "8"
+                  ],
+                  "Pacific Lamprey": [
+                    "0",
+                    "1"
+                  ],
+                  "Pacific Pompano": [
+                    "0"
+                  ],
+                  "Pacific Sanddab": [
+                    "0"
+                  ],
+                  "Pacific Sardine": [
+                    "0"
+                  ],
+                  "Pacific Staghorn Sculpin": [
+                    "0",
+                    "1"
+                  ],
+                  "Pacific Tomcod": [
+                    "0",
+                    "1",
+                    "3"
+                  ],
+                  "Palaemon spp.": [],
+                  "Palaemonetes kadiakensis": [],
+                  "Pile Perch": [
+                    "0"
+                  ],
+                  "Plainfin Midshipman": [
+                    "0",
+                    "40",
+                    "1",
+                    "23",
+                    "7"
+                  ],
+                  "Pleurobrachia bachei": [],
+                  "Polyorchis penicillatus": [],
+                  "Prickly Sculpin": [
+                    "0"
+                  ],
+                  "Rainwater Killifish": [
+                    "0"
+                  ],
+                  "Redear Sunfish": [
+                    "0"
+                  ],
+                  "Riffle Sculpin": [
+                    "0"
+                  ],
+                  "River Lamprey": [
+                    "0"
+                  ],
+                  "Rock Sole": [
+                    "0"
+                  ],
+                  "Rubberlip Seaperch": [
+                    "0"
+                  ],
+                  "Sacramento Blackfish": [
+                    "0"
+                  ],
+                  "Sacramento Perch": [
+                    "0"
+                  ],
+                  "Sacramento Pikeminnow": [
+                    "0"
+                  ],
+                  "Sacramento Sucker": [
+                    "0"
+                  ],
+                  "Sand Sole": [
+                    "0"
+                  ],
+                  "Scrippsia pacifica": [],
+                  "Shimofuri Goby": [
+                    "0"
+                  ],
+                  "Shiner Perch": [
+                    "57",
+                    "73",
+                    "1",
+                    "0",
+                    "13"
+                  ],
+                  "Shokihaze Goby": [
+                    "0"
+                  ],
+                  "Silver Surfperch": [
+                    "0"
+                  ],
+                  "Smelt Family": [
+                    "0"
+                  ],
+                  "Speckled Sanddab": [
+                    "0"
+                  ],
+                  "Spiny Dogfish": [
+                    "0"
+                  ],
+                  "Splittail": [
+                    "0",
+                    "1",
+                    "3",
+                    "2",
+                    "5"
+                  ],
+                  "Spotfin Surfperch": [
+                    "0"
+                  ],
+                  "Spotted Bass": [
+                    "0"
+                  ],
+                  "Starry Flounder": [
+                    "0",
+                    "1"
+                  ],
+                  "Steelhead": [
+                    "0"
+                  ],
+                  "Striped Bass age-0": [
+                    "0",
+                    "2",
+                    "48",
+                    "70",
+                    "41",
+                    "521",
+                    "209",
+                    "81"
+                  ],
+                  "Striped Bass age-1": [
+                    "0",
+                    "2",
+                    "4",
+                    "3",
+                    "1",
+                    "6",
+                    "7",
+                    "12"
+                  ],
+                  "Striped Bass age-2": [
+                    "0",
+                    "3",
+                    "1",
+                    "2"
+                  ],
+                  "Striped Bass age-3+": [
+                    "0"
+                  ],
+                  "Surf Smelt": [
+                    "0"
+                  ],
+                  "Threadfin Shad": [
+                    "0",
+                    "1",
+                    "2",
+                    "4",
+                    "11",
+                    "8",
+                    "420",
+                    "97"
+                  ],
+                  "Threespine Stickleback": [
+                    "0"
+                  ],
+                  "Topsmelt": [
+                    "0"
+                  ],
+                  "Tule Perch": [
+                    "0",
+                    "1"
+                  ],
+                  "Wakasagi": [
+                    "0"
+                  ],
+                  "Walleye Surfperch": [
+                    "0"
+                  ],
+                  "Warmouth": [
+                    "0"
+                  ],
+                  "Western Mosquitofish": [
+                    "0"
+                  ],
+                  "White Catfish": [
+                    "0",
+                    "1",
+                    "10",
+                    "9",
+                    "5",
+                    "38",
+                    "33",
+                    "20"
+                  ],
+                  "White Crappie": [
+                    "0"
+                  ],
+                  "White Croaker": [
+                    "0",
+                    "3"
+                  ],
+                  "White Sea Bass": [
+                    "0"
+                  ],
+                  "White Seaperch": [
+                    "0",
+                    "6"
+                  ],
+                  "White Sturgeon": [
+                    "0",
+                    "1",
+                    "2",
+                    "4"
+                  ],
+                  "Whitebait Smelt": [
+                    "0",
+                    "2"
+                  ],
+                  "Wolf Eel": [
+                    "0"
+                  ],
+                  "Yellowfin Goby": [
+                    "0",
+                    "1",
+                    "2",
+                    "3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT 1967-2017 Catch Matrix_updated.xlsx",
+            "bytes": 12687760,
+            "compressed_bytes": 10067462,
+            "crc32": "4073d469"
+          },
+          {
+            "name": "FMWT index stations_SS_BM.csv",
+            "bytes": 895,
+            "compressed_bytes": 290,
+            "crc32": "ea4b3c4b",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "Station",
+                  "Index"
+                ],
+                "dtypes": {
+                  "Station": "int64",
+                  "Index": "int64"
+                },
+                "missing": {
+                  "Station": 0,
+                  "Index": 0
+                },
+                "unique_nonmissing": {
+                  "Station": 100,
+                  "Index": 1
+                },
+                "examples": {
+                  "Station": [
+                    "305",
+                    "306",
+                    "307",
+                    "308",
+                    "309",
+                    "310",
+                    "311",
+                    "314"
+                  ],
+                  "Index": [
+                    "1"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT Metadata File.doc",
+            "bytes": 212480,
+            "compressed_bytes": 21025,
+            "crc32": "4db578f7"
+          },
+          {
+            "name": "FMWT Protocol.pdf",
+            "bytes": 1045789,
+            "compressed_bytes": 891684,
+            "crc32": "f3808203"
+          },
+          {
+            "name": "FMWT_2020-05-06/Catch.csv",
+            "bytes": 1423600,
+            "compressed_bytes": 502539,
+            "crc32": "ea9e9cc9",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "CatchRowID",
+                  "SampleRowID",
+                  "OrganismCode",
+                  "Catch",
+                  "DateEntered"
+                ],
+                "dtypes": {
+                  "CatchRowID": "int64",
+                  "SampleRowID": "int64",
+                  "OrganismCode": "int64",
+                  "Catch": "int64",
+                  "DateEntered": "float64"
+                },
+                "missing": {
+                  "CatchRowID": 0,
+                  "SampleRowID": 0,
+                  "OrganismCode": 0,
+                  "Catch": 0,
+                  "DateEntered": 100
+                },
+                "unique_nonmissing": {
+                  "CatchRowID": 100,
+                  "SampleRowID": 99,
+                  "OrganismCode": 23,
+                  "Catch": 31,
+                  "DateEntered": 0
+                },
+                "examples": {
+                  "CatchRowID": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                  ],
+                  "SampleRowID": [
+                    "10851",
+                    "8415",
+                    "3921",
+                    "4586",
+                    "12559",
+                    "4821",
+                    "9186",
+                    "7340"
+                  ],
+                  "OrganismCode": [
+                    "13",
+                    "24",
+                    "16",
+                    "19",
+                    "22",
+                    "38",
+                    "33",
+                    "41"
+                  ],
+                  "Catch": [
+                    "1",
+                    "2",
+                    "532",
+                    "7",
+                    "74",
+                    "98",
+                    "3",
+                    "191"
+                  ],
+                  "DateEntered": []
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT_2020-05-06/Date.csv",
+            "bytes": 45976,
+            "compressed_bytes": 8321,
+            "crc32": "fcfd7aa3",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "DateID",
+                  "SampleDate"
+                ],
+                "dtypes": {
+                  "DateID": "int64",
+                  "SampleDate": "object"
+                },
+                "missing": {
+                  "DateID": 0,
+                  "SampleDate": 0
+                },
+                "unique_nonmissing": {
+                  "DateID": 100,
+                  "SampleDate": 100
+                },
+                "examples": {
+                  "DateID": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                  ],
+                  "SampleDate": [
+                    "9/12/1967 0:00:00",
+                    "9/13/1967 0:00:00",
+                    "9/15/1967 0:00:00",
+                    "9/16/1967 0:00:00",
+                    "9/17/1967 0:00:00",
+                    "9/18/1967 0:00:00",
+                    "9/19/1967 0:00:00",
+                    "9/20/1967 0:00:00"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT_2020-05-06/Length.csv",
+            "bytes": 8077805,
+            "compressed_bytes": 1891121,
+            "crc32": "1dc9aa56",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "LengthRowID",
+                  "CatchRowID",
+                  "ForkLength",
+                  "MarkCode",
+                  "Dead",
+                  "LengthFrequency",
+                  "OrderNum",
+                  "DateEntered"
+                ],
+                "dtypes": {
+                  "LengthRowID": "int64",
+                  "CatchRowID": "int64",
+                  "ForkLength": "float64",
+                  "MarkCode": "object",
+                  "Dead": "object",
+                  "LengthFrequency": "int64",
+                  "OrderNum": "float64",
+                  "DateEntered": "float64"
+                },
+                "missing": {
+                  "LengthRowID": 0,
+                  "CatchRowID": 0,
+                  "ForkLength": 0,
+                  "MarkCode": 0,
+                  "Dead": 0,
+                  "LengthFrequency": 0,
+                  "OrderNum": 100,
+                  "DateEntered": 100
+                },
+                "unique_nonmissing": {
+                  "LengthRowID": 100,
+                  "CatchRowID": 100,
+                  "ForkLength": 49,
+                  "MarkCode": 1,
+                  "Dead": 2,
+                  "LengthFrequency": 16,
+                  "OrderNum": 0,
+                  "DateEntered": 0
+                },
+                "examples": {
+                  "LengthRowID": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                  ],
+                  "CatchRowID": [
+                    "1763",
+                    "3428",
+                    "43547",
+                    "35395",
+                    "9143",
+                    "1108",
+                    "15772",
+                    "55422"
+                  ],
+                  "ForkLength": [
+                    "223.0",
+                    "100.0",
+                    "0.0",
+                    "68.0",
+                    "70.0",
+                    "74.0",
+                    "109.0",
+                    "80.0"
+                  ],
+                  "MarkCode": [
+                    "n/p"
+                  ],
+                  "Dead": [
+                    "n/p",
+                    "No"
+                  ],
+                  "LengthFrequency": [
+                    "1",
+                    "75",
+                    "12",
+                    "2",
+                    "4",
+                    "3",
+                    "790",
+                    "9"
+                  ],
+                  "OrderNum": [],
+                  "DateEntered": []
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT_2020-05-06/MWT_data.accdb",
+            "bytes": 36765696,
+            "compressed_bytes": 8899100,
+            "crc32": "434312c7"
+          },
+          {
+            "name": "FMWT_2020-05-06/OrganismsLookUp.csv",
+            "bytes": 12870,
+            "compressed_bytes": 4554,
+            "crc32": "854c80f2",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "OrganismRowID",
+                  "OrganismCode",
+                  "Active",
+                  "CommonName",
+                  "Phylum",
+                  "Class",
+                  "Order",
+                  "Family",
+                  "Genus",
+                  "Species",
+                  "AlternateName",
+                  "NameInSAS",
+                  "OrganismSymbol",
+                  "Comments",
+                  "NormalizedCode"
+                ],
+                "dtypes": {
+                  "OrganismRowID": "int64",
+                  "OrganismCode": "int64",
+                  "Active": "int64",
+                  "CommonName": "object",
+                  "Phylum": "object",
+                  "Class": "object",
+                  "Order": "object",
+                  "Family": "object",
+                  "Genus": "object",
+                  "Species": "object",
+                  "AlternateName": "object",
+                  "NameInSAS": "object",
+                  "OrganismSymbol": "float64",
+                  "Comments": "object",
+                  "NormalizedCode": "float64"
+                },
+                "missing": {
+                  "OrganismRowID": 0,
+                  "OrganismCode": 0,
+                  "Active": 0,
+                  "CommonName": 0,
+                  "Phylum": 96,
+                  "Class": 96,
+                  "Order": 96,
+                  "Family": 11,
+                  "Genus": 4,
+                  "Species": 6,
+                  "AlternateName": 81,
+                  "NameInSAS": 31,
+                  "OrganismSymbol": 100,
+                  "Comments": 90,
+                  "NormalizedCode": 16
+                },
+                "unique_nonmissing": {
+                  "OrganismRowID": 100,
+                  "OrganismCode": 100,
+                  "Active": 1,
+                  "CommonName": 100,
+                  "Phylum": 4,
+                  "Class": 4,
+                  "Order": 4,
+                  "Family": 38,
+                  "Genus": 76,
+                  "Species": 87,
+                  "AlternateName": 19,
+                  "NameInSAS": 69,
+                  "OrganismSymbol": 0,
+                  "Comments": 7,
+                  "NormalizedCode": 79
+                },
+                "examples": {
+                  "OrganismRowID": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                  ],
+                  "OrganismCode": [
+                    "1",
+                    "-1",
+                    "10",
+                    "100",
+                    "101",
+                    "102",
+                    "103",
+                    "104"
+                  ],
+                  "Active": [
+                    "1"
+                  ],
+                  "CommonName": [
+                    "Bat Ray",
+                    "Err Code-missing Ascii Data",
+                    "Pacific Lamprey",
+                    "Moon Jellies",
+                    "Maeotias",
+                    "Blackfordia",
+                    "Siberian Prawn",
+                    "Redear Sunfish"
+                  ],
+                  "Phylum": [
+                    "Cnidaria",
+                    "Ctenophora",
+                    "Chordata",
+                    "Arthropoda"
+                  ],
+                  "Class": [
+                    "Hydrozoa",
+                    "n/p",
+                    "Actinopterygii",
+                    "Malacostraca"
+                  ],
+                  "Order": [
+                    "Anthomedusae",
+                    "Cydippida",
+                    "Aulopiformes",
+                    "Decapoda"
+                  ],
+                  "Family": [
+                    "Myliobatidae",
+                    "Petromyzontidae",
+                    "Palaemonidae",
+                    "Centrarchidae",
+                    "Polyorchidae",
+                    "Atherinopsidae",
+                    "Percichthyidae",
+                    "Embiotocidae"
+                  ],
+                  "Genus": [
+                    "Myliobatis",
+                    "Lampetra",
+                    "Aurelia spp.",
+                    "Maeotias",
+                    "Blackfordia",
+                    "Exopalaemon",
+                    "Lepomis",
+                    "Polyorchis"
+                  ],
+                  "Species": [
+                    "californica",
+                    "tridentata",
+                    "marginata",
+                    "virginica",
+                    "modestus",
+                    "macrolophus",
+                    "penicillatus",
+                    "pacifica"
+                  ],
+                  "AlternateName": [
+                    "Shrimp unidentified",
+                    "Unknown goby",
+                    "unidentified",
+                    "northern midshipman",
+                    "Pacific butterfish",
+                    "shiner perch",
+                    "bay shrimp",
+                    "oriental shrimp"
+                  ],
+                  "NameInSAS": [
+                    "BATRAY",
+                    "PLAMPREY",
+                    "RLAMPREY",
+                    "INLSLVER",
+                    "NANCHOVY",
+                    "PMIDSHIP",
+                    "PBUTTER",
+                    "PHERRING"
+                  ],
+                  "OrganismSymbol": [],
+                  "Comments": [
+                    "First ID in 2001",
+                    "First ID in 2004",
+                    "Data before 2007 is inconsistant",
+                    "Caught but not recorded in 2009.",
+                    "First ID in 2013",
+                    "First ID in 1968",
+                    "First ID in 1971"
+                  ],
+                  "NormalizedCode": [
+                    "230.0",
+                    "-999.0",
+                    "158.0",
+                    "277.0",
+                    "271.0",
+                    "268.0",
+                    "272.0",
+                    "162.0"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT_2020-05-06/Sample.csv",
+            "bytes": 4294136,
+            "compressed_bytes": 918603,
+            "crc32": "25a543dc",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "SampleRowID",
+                  "StationCode",
+                  "MethodCode",
+                  "SampleTimeStart",
+                  "SampleTimeEnd",
+                  "UserName",
+                  "SurveyNumber",
+                  "WaterTemperature",
+                  "Turbidity",
+                  "Secchi",
+                  "SecchiEstimated",
+                  "ConductivityTop",
+                  "ConductivityBottom",
+                  "TowDirectionCode",
+                  "MeterStart",
+                  "MeterEnd",
+                  "CableOut",
+                  "TideCode",
+                  "DepthBottom",
+                  "MeterNumber",
+                  "WeatherCode",
+                  "Microcystis",
+                  "WaveCode",
+                  "DateEntered",
+                  "WindDirection",
+                  "BottomTemperature",
+                  "StartLatDegrees",
+                  "StartLatMinutes",
+                  "StartLatSeconds",
+                  "StartLongDegrees",
+                  "StartLongMinutes",
+                  "StartLongSeconds",
+                  "EndLatDegrees",
+                  "EndLatMinutes",
+                  "EndLatSeconds",
+                  "EndLongDegrees",
+                  "EndLongMinutes",
+                  "EndLongSeconds",
+                  "CatchComments",
+                  "TowComments",
+                  "SampleComments",
+                  "MicrocystisInCB",
+                  "MeterEstimate",
+                  "NetErrors",
+                  "FlowmeterErrors",
+                  "TowErrors",
+                  "DataErrors",
+                  "SampleErrors",
+                  "OtherErrors",
+                  "DateID"
+                ],
+                "dtypes": {
+                  "SampleRowID": "int64",
+                  "StationCode": "int64",
+                  "MethodCode": "object",
+                  "SampleTimeStart": "object",
+                  "SampleTimeEnd": "object",
+                  "UserName": "object",
+                  "SurveyNumber": "int64",
+                  "WaterTemperature": "float64",
+                  "Turbidity": "float64",
+                  "Secchi": "float64",
+                  "SecchiEstimated": "int64",
+                  "ConductivityTop": "float64",
+                  "ConductivityBottom": "float64",
+                  "TowDirectionCode": "int64",
+                  "MeterStart": "float64",
+                  "MeterEnd": "float64",
+                  "CableOut": "float64",
+                  "TideCode": "int64",
+                  "DepthBottom": "int64",
+                  "MeterNumber": "float64",
+                  "WeatherCode": "float64",
+                  "Microcystis": "float64",
+                  "WaveCode": "float64",
+                  "DateEntered": "float64",
+                  "WindDirection": "float64",
+                  "BottomTemperature": "float64",
+                  "StartLatDegrees": "float64",
+                  "StartLatMinutes": "float64",
+                  "StartLatSeconds": "float64",
+                  "StartLongDegrees": "float64",
+                  "StartLongMinutes": "float64",
+                  "StartLongSeconds": "float64",
+                  "EndLatDegrees": "float64",
+                  "EndLatMinutes": "float64",
+                  "EndLatSeconds": "float64",
+                  "EndLongDegrees": "float64",
+                  "EndLongMinutes": "float64",
+                  "EndLongSeconds": "float64",
+                  "CatchComments": "object",
+                  "TowComments": "object",
+                  "SampleComments": "float64",
+                  "MicrocystisInCB": "float64",
+                  "MeterEstimate": "int64",
+                  "NetErrors": "int64",
+                  "FlowmeterErrors": "int64",
+                  "TowErrors": "int64",
+                  "DataErrors": "int64",
+                  "SampleErrors": "int64",
+                  "OtherErrors": "int64",
+                  "DateID": "int64"
+                },
+                "missing": {
+                  "SampleRowID": 0,
+                  "StationCode": 0,
+                  "MethodCode": 0,
+                  "SampleTimeStart": 0,
+                  "SampleTimeEnd": 65,
+                  "UserName": 86,
+                  "SurveyNumber": 0,
+                  "WaterTemperature": 1,
+                  "Turbidity": 100,
+                  "Secchi": 2,
+                  "SecchiEstimated": 0,
+                  "ConductivityTop": 5,
+                  "ConductivityBottom": 100,
+                  "TowDirectionCode": 0,
+                  "MeterStart": 1,
+                  "MeterEnd": 1,
+                  "CableOut": 64,
+                  "TideCode": 0,
+                  "DepthBottom": 0,
+                  "MeterNumber": 64,
+                  "WeatherCode": 100,
+                  "Microcystis": 100,
+                  "WaveCode": 100,
+                  "DateEntered": 100,
+                  "WindDirection": 100,
+                  "BottomTemperature": 100,
+                  "StartLatDegrees": 100,
+                  "StartLatMinutes": 100,
+                  "StartLatSeconds": 100,
+                  "StartLongDegrees": 100,
+                  "StartLongMinutes": 100,
+                  "StartLongSeconds": 100,
+                  "EndLatDegrees": 100,
+                  "EndLatMinutes": 100,
+                  "EndLatSeconds": 100,
+                  "EndLongDegrees": 100,
+                  "EndLongMinutes": 100,
+                  "EndLongSeconds": 100,
+                  "CatchComments": 99,
+                  "TowComments": 98,
+                  "SampleComments": 100,
+                  "MicrocystisInCB": 100,
+                  "MeterEstimate": 0,
+                  "NetErrors": 0,
+                  "FlowmeterErrors": 0,
+                  "TowErrors": 0,
+                  "DataErrors": 0,
+                  "SampleErrors": 0,
+                  "OtherErrors": 0,
+                  "DateID": 0
+                },
+                "unique_nonmissing": {
+                  "SampleRowID": 100,
+                  "StationCode": 3,
+                  "MethodCode": 1,
+                  "SampleTimeStart": 85,
+                  "SampleTimeEnd": 31,
+                  "UserName": 2,
+                  "SurveyNumber": 10,
+                  "WaterTemperature": 65,
+                  "Turbidity": 0,
+                  "Secchi": 65,
+                  "SecchiEstimated": 1,
+                  "ConductivityTop": 68,
+                  "ConductivityBottom": 0,
+                  "TowDirectionCode": 2,
+                  "MeterStart": 98,
+                  "MeterEnd": 99,
+                  "CableOut": 2,
+                  "TideCode": 2,
+                  "DepthBottom": 10,
+                  "MeterNumber": 8,
+                  "WeatherCode": 0,
+                  "Microcystis": 0,
+                  "WaveCode": 0,
+                  "DateEntered": 0,
+                  "WindDirection": 0,
+                  "BottomTemperature": 0,
+                  "StartLatDegrees": 0,
+                  "StartLatMinutes": 0,
+                  "StartLatSeconds": 0,
+                  "StartLongDegrees": 0,
+                  "StartLongMinutes": 0,
+                  "StartLongSeconds": 0,
+                  "EndLatDegrees": 0,
+                  "EndLatMinutes": 0,
+                  "EndLatSeconds": 0,
+                  "EndLongDegrees": 0,
+                  "EndLongMinutes": 0,
+                  "EndLongSeconds": 0,
+                  "CatchComments": 1,
+                  "TowComments": 2,
+                  "SampleComments": 0,
+                  "MicrocystisInCB": 0,
+                  "MeterEstimate": 1,
+                  "NetErrors": 1,
+                  "FlowmeterErrors": 1,
+                  "TowErrors": 1,
+                  "DataErrors": 1,
+                  "SampleErrors": 1,
+                  "OtherErrors": 1,
+                  "DateID": 77
+                },
+                "examples": {
+                  "SampleRowID": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                  ],
+                  "StationCode": [
+                    "70",
+                    "71",
+                    "72"
+                  ],
+                  "MethodCode": [
+                    "MWTR"
+                  ],
+                  "SampleTimeStart": [
+                    "12/30/1899 8:18:00",
+                    "12/30/1899 8:23:00",
+                    "12/30/1899 7:25:00",
+                    "12/30/1899 7:15:00",
+                    "12/30/1899 8:46:00",
+                    "12/30/1899 9:15:00",
+                    "12/30/1899 9:35:00",
+                    "12/30/1899 8:40:00"
+                  ],
+                  "SampleTimeEnd": [
+                    "12/30/1899 11:44:00",
+                    "12/30/1899 7:32:00",
+                    "12/30/1899 7:35:00",
+                    "12/30/1899 8:06:00",
+                    "12/30/1899 8:05:00",
+                    "12/30/1899 8:33:00",
+                    "12/30/1899 8:14:00",
+                    "12/30/1899 9:45:00"
+                  ],
+                  "UserName": [
+                    "Admin",
+                    "djones"
+                  ],
+                  "SurveyNumber": [
+                    "7",
+                    "8",
+                    "9",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "10"
+                  ],
+                  "WaterTemperature": [
+                    "8.3",
+                    "10.0",
+                    "13.9",
+                    "21.1",
+                    "19.4",
+                    "14.7",
+                    "8.9",
+                    "7.2"
+                  ],
+                  "Turbidity": [],
+                  "Secchi": [
+                    "0.69",
+                    "1.2",
+                    "0.32",
+                    "0.71",
+                    "1.04",
+                    "0.15",
+                    "0.16",
+                    "0.09"
+                  ],
+                  "SecchiEstimated": [
+                    "0"
+                  ],
+                  "ConductivityTop": [
+                    "216.0",
+                    "204.0",
+                    "246.0",
+                    "174.0",
+                    "225.0",
+                    "157.0",
+                    "192.0",
+                    "211.0"
+                  ],
+                  "ConductivityBottom": [],
+                  "TowDirectionCode": [
+                    "1",
+                    "2"
+                  ],
+                  "MeterStart": [
+                    "728383.0",
+                    "540961.0",
+                    "735114.0",
+                    "277986.0",
+                    "52365.0",
+                    "830247.0",
+                    "246918.0",
+                    "904817.0"
+                  ],
+                  "MeterEnd": [
+                    "748933.0",
+                    "562362.0",
+                    "751479.0",
+                    "301506.0",
+                    "76815.0",
+                    "852999.0",
+                    "273559.0",
+                    "928444.0"
+                  ],
+                  "CableOut": [
+                    "0.0",
+                    "50.0"
+                  ],
+                  "TideCode": [
+                    "4",
+                    "2"
+                  ],
+                  "DepthBottom": [
+                    "20",
+                    "12",
+                    "15",
+                    "18",
+                    "10",
+                    "14",
+                    "25",
+                    "8"
+                  ],
+                  "MeterNumber": [
+                    "12981.0",
+                    "14979.0",
+                    "12423.0",
+                    "14978.0",
+                    "13327.0",
+                    "13291.0",
+                    "13227.0",
+                    "20366.0"
+                  ],
+                  "WeatherCode": [],
+                  "Microcystis": [],
+                  "WaveCode": [],
+                  "DateEntered": [],
+                  "WindDirection": [],
+                  "BottomTemperature": [],
+                  "StartLatDegrees": [],
+                  "StartLatMinutes": [],
+                  "StartLatSeconds": [],
+                  "StartLongDegrees": [],
+                  "StartLongMinutes": [],
+                  "StartLongSeconds": [],
+                  "EndLatDegrees": [],
+                  "EndLatMinutes": [],
+                  "EndLatSeconds": [],
+                  "EndLongDegrees": [],
+                  "EndLongMinutes": [],
+                  "EndLongSeconds": [],
+                  "CatchComments": [
+                    "sp code 19, the 14th length keyed as 61 but may be 62"
+                  ],
+                  "TowComments": [
+                    "cod end came loose",
+                    "no secchi, dark"
+                  ],
+                  "SampleComments": [],
+                  "MicrocystisInCB": [],
+                  "MeterEstimate": [
+                    "0"
+                  ],
+                  "NetErrors": [
+                    "0"
+                  ],
+                  "FlowmeterErrors": [
+                    "0"
+                  ],
+                  "TowErrors": [
+                    "0"
+                  ],
+                  "DataErrors": [
+                    "0"
+                  ],
+                  "SampleErrors": [
+                    "0"
+                  ],
+                  "OtherErrors": [
+                    "0"
+                  ],
+                  "DateID": [
+                    "809",
+                    "816",
+                    "824",
+                    "837",
+                    "845",
+                    "853",
+                    "861",
+                    "869"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "FMWT_SamplingEffort.csv",
+            "bytes": 247667,
+            "compressed_bytes": 12424,
+            "crc32": "97fe2347",
+            "inspection": {
+              "kind": "table_preview",
+              "encoding": "utf-8-sig",
+              "first_100_rows_schema": {
+                "rows": 100,
+                "columns": [
+                  "Month",
+                  "Station",
+                  "1967",
+                  "1968",
+                  "1969",
+                  "1970",
+                  "1971",
+                  "1972",
+                  "1973",
+                  "1974",
+                  "1975",
+                  "1976",
+                  "1977",
+                  "1978",
+                  "1979",
+                  "1980",
+                  "1981",
+                  "1982",
+                  "1983",
+                  "1984",
+                  "1985",
+                  "1986",
+                  "1987",
+                  "1988",
+                  "1989",
+                  "1990",
+                  "1991",
+                  "1992",
+                  "1993",
+                  "1994",
+                  "1995",
+                  "1996",
+                  "1997",
+                  "1998",
+                  "1999",
+                  "2000",
+                  "2001",
+                  "2002",
+                  "2003",
+                  "2004",
+                  "2005",
+                  "2006",
+                  "2007",
+                  "2008",
+                  "2009",
+                  "2010",
+                  "2011",
+                  "2012",
+                  "2013",
+                  "2014",
+                  "2015",
+                  "2016",
+                  "2017"
+                ],
+                "dtypes": {
+                  "1967": "float64",
+                  "1968": "float64",
+                  "1969": "float64",
+                  "1970": "float64",
+                  "1971": "float64",
+                  "1972": "float64",
+                  "1973": "float64",
+                  "1974": "float64",
+                  "1975": "float64",
+                  "1976": "float64",
+                  "1977": "float64",
+                  "1978": "float64",
+                  "1979": "float64",
+                  "1980": "float64",
+                  "1981": "float64",
+                  "1982": "float64",
+                  "1983": "float64",
+                  "1984": "float64",
+                  "1985": "float64",
+                  "1986": "float64",
+                  "1987": "float64",
+                  "1988": "float64",
+                  "1989": "float64",
+                  "1990": "float64",
+                  "1991": "float64",
+                  "1992": "float64",
+                  "1993": "float64",
+                  "1994": "float64",
+                  "1995": "float64",
+                  "1996": "float64",
+                  "1997": "float64",
+                  "1998": "float64",
+                  "1999": "float64",
+                  "2000": "float64",
+                  "2001": "float64",
+                  "2002": "float64",
+                  "2003": "float64",
+                  "2004": "float64",
+                  "2005": "float64",
+                  "2006": "float64",
+                  "2007": "float64",
+                  "2008": "float64",
+                  "2009": "float64",
+                  "2010": "float64",
+                  "2011": "float64",
+                  "2012": "float64",
+                  "2013": "float64",
+                  "2014": "float64",
+                  "2015": "float64",
+                  "2016": "float64",
+                  "2017": "float64",
+                  "Month": "int64",
+                  "Station": "int64"
+                },
+                "missing": {
+                  "1967": 100,
+                  "1968": 69,
+                  "1969": 53,
+                  "1970": 40,
+                  "1971": 30,
+                  "1972": 23,
+                  "1973": 62,
+                  "1974": 60,
+                  "1975": 100,
+                  "1976": 100,
+                  "1977": 53,
+                  "1978": 21,
+                  "1979": 100,
+                  "1980": 100,
+                  "1981": 100,
+                  "1982": 100,
+                  "1983": 100,
+                  "1984": 100,
+                  "1985": 100,
+                  "1986": 100,
+                  "1987": 100,
+                  "1988": 100,
+                  "1989": 100,
+                  "1990": 100,
+                  "1991": 77,
+                  "1992": 66,
+                  "1993": 49,
+                  "1994": 69,
+                  "1995": 67,
+                  "1996": 67,
+                  "1997": 100,
+                  "1998": 49,
+                  "1999": 100,
+                  "2000": 89,
+                  "2001": 68,
+                  "2002": 100,
+                  "2003": 100,
+                  "2004": 100,
+                  "2005": 100,
+                  "2006": 100,
+                  "2007": 100,
+                  "2008": 100,
+                  "2009": 100,
+                  "2010": 100,
+                  "2011": 100,
+                  "2012": 100,
+                  "2013": 100,
+                  "2014": 100,
+                  "2015": 100,
+                  "2016": 100,
+                  "2017": 100,
+                  "Month": 0,
+                  "Station": 0
+                },
+                "unique_nonmissing": {
+                  "1967": 0,
+                  "1968": 1,
+                  "1969": 1,
+                  "1970": 1,
+                  "1971": 1,
+                  "1972": 2,
+                  "1973": 1,
+                  "1974": 1,
+                  "1975": 0,
+                  "1976": 0,
+                  "1977": 1,
+                  "1978": 1,
+                  "1979": 0,
+                  "1980": 0,
+                  "1981": 0,
+                  "1982": 0,
+                  "1983": 0,
+                  "1984": 0,
+                  "1985": 0,
+                  "1986": 0,
+                  "1987": 0,
+                  "1988": 0,
+                  "1989": 0,
+                  "1990": 0,
+                  "1991": 1,
+                  "1992": 1,
+                  "1993": 1,
+                  "1994": 1,
+                  "1995": 1,
+                  "1996": 1,
+                  "1997": 0,
+                  "1998": 1,
+                  "1999": 0,
+                  "2000": 1,
+                  "2001": 1,
+                  "2002": 0,
+                  "2003": 0,
+                  "2004": 0,
+                  "2005": 0,
+                  "2006": 0,
+                  "2007": 0,
+                  "2008": 0,
+                  "2009": 0,
+                  "2010": 0,
+                  "2011": 0,
+                  "2012": 0,
+                  "2013": 0,
+                  "2014": 0,
+                  "2015": 0,
+                  "2016": 0,
+                  "2017": 0,
+                  "Month": 1,
+                  "Station": 100
+                },
+                "examples": {
+                  "1967": [],
+                  "1968": [
+                    "1.0"
+                  ],
+                  "1969": [
+                    "1.0"
+                  ],
+                  "1970": [
+                    "1.0"
+                  ],
+                  "1971": [
+                    "1.0"
+                  ],
+                  "1972": [
+                    "1.0",
+                    "2.0"
+                  ],
+                  "1973": [
+                    "1.0"
+                  ],
+                  "1974": [
+                    "1.0"
+                  ],
+                  "1975": [],
+                  "1976": [],
+                  "1977": [
+                    "1.0"
+                  ],
+                  "1978": [
+                    "1.0"
+                  ],
+                  "1979": [],
+                  "1980": [],
+                  "1981": [],
+                  "1982": [],
+                  "1983": [],
+                  "1984": [],
+                  "1985": [],
+                  "1986": [],
+                  "1987": [],
+                  "1988": [],
+                  "1989": [],
+                  "1990": [],
+                  "1991": [
+                    "1.0"
+                  ],
+                  "1992": [
+                    "1.0"
+                  ],
+                  "1993": [
+                    "1.0"
+                  ],
+                  "1994": [
+                    "1.0"
+                  ],
+                  "1995": [
+                    "1.0"
+                  ],
+                  "1996": [
+                    "1.0"
+                  ],
+                  "1997": [],
+                  "1998": [
+                    "1.0"
+                  ],
+                  "1999": [],
+                  "2000": [
+                    "1.0"
+                  ],
+                  "2001": [
+                    "1.0"
+                  ],
+                  "2002": [],
+                  "2003": [],
+                  "2004": [],
+                  "2005": [],
+                  "2006": [],
+                  "2007": [],
+                  "2008": [],
+                  "2009": [],
+                  "2010": [],
+                  "2011": [],
+                  "2012": [],
+                  "2013": [],
+                  "2014": [],
+                  "2015": [],
+                  "2016": [],
+                  "2017": [],
+                  "Month": [
+                    "1"
+                  ],
+                  "Station": [
+                    "70",
+                    "71",
+                    "72",
+                    "73",
+                    "101",
+                    "102",
+                    "103",
+                    "104"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "MetadataS1-DataS1.docx",
+      "size": 16957,
+      "sha256": "dec6a0cedc2a61e2383ebfcd57110f591ffd79d59c848a8352a1d246d0089000",
+      "md5_verified": true,
+      "inspection": {
+        "kind": "metadata_docx",
+        "text": "Mahardja, B.*, V. Tobias, S. Khanna, L. Mitchell, P. Lehman, T. Sommer, L. Brown, S. Culberson, and J.L. Conrad. 2020. Resistance and Resilience of Pelagic and Littoral Fishes to Drought in the San Francisco Estuary. Ecological Applications.\n\n*Corresponding Author\nORCID = 0000-0003-0695-3745\nEmail: brian_mahardja@fws.gov\n\nData S1\n\nFish monitoring datasets used for analyses described in manuscript. Also contains R code to format datasets, run ANOVA, as well as the drought resistance and resiliency models for all twelve species.\n\nAuthor(s)\nBrian MahardjaUnited States Fish and Wildlife Service850 S. Guild Ave., Lodi, CA, USAbrian_mahardja@fws.gov \n\nLara MitchellUnited States Fish and Wildlife Service850 S. Guild Ave., Lodi, CA, USAlara_mitchell@fws.gov \n\nVanessa Tobias\nUnited States Fish and Wildlife Service850 S. Guild Ave., Lodi, CA, USA\nvanessa_tobias@fws.gov \n\nFile list (files found within DataS1.zip)\nMahardja_et_al_2020_Drought_Resiliency.R\nMahardja_et_al_2020_Drought_ANOVA.R\nDroughtCycleTimeSeries_1967thru2017_20180828.xlsx\nFMWT 1967-2017 Dataset.zip\nDJFMP Beach Seine Survey – EDI dataset.zip\n\nDescription\n\nMahardja_et_al_2020_Drought_Resiliency.R – R code to format datasets, run the drought resistance and resiliency models, and produce figures for all 12 fish species as described in the manuscript.\n\nMahardja_et_al_2020_Drought_ANOVA.R – R code to conduct ANOVA tests on several hydrologic variables as seen in Table 1 of the manuscript. This was used to ensure the validity of the drought and wet period classifications.\n\nDroughtCycleTimeSeries_1967thru2017_20180828.xlsx – Excel sheet containing hydrologic variable data used to define drought and wet periods. To be used with Mahardja_et_al_2020_Drought_ANOVA.R file.\n\nFMWT 1967-2017 Dataset.zip– Zip file containing California Department of Fish and Wildlife Fall Midwater Trawl survey dataset used in the manuscript. To be used with Mahardja_et_al_2020_Drought_Resiliency.R file. This zip file contains the following files:\nFMWT Protocol.pdf – Fall Midwater Trawl survey protocol downloaded from California Department of Fish and Wildlife website.\nFMWT Metadata File.doc – Fall Midwater Trawl survey metadata file downloaded from California Department of Fish and Wildlife website.\nFMWT index stations_SS_BM.csv – Table listing the index stations that have been sampled continuously by the Fall Midwater Trawl Survey since the inception of the survey. File was originally sent to the authors from the principal investigators of the Fall Midwater Trawl Survey. It was further edited by the authors to contain information for additional stations that have been sampled regularly since 1990s.\nFMWT 1967-2017 Catch Matrix_updated.xlsx – Flat data file in Excel format provided by the principal investigators of the Fall Midwater Trawl Survey. This dataset was used in the original version of the manuscript that was first submitted to the journal. It was subsequently used in the R code to check the new version of the data used in the revised manuscript (that which has larger sized fish removed). To be used with Mahardja_et_al_2020_Drought_Resiliency.R file.\nFMWT 1967-2017 Catch Matrix_updated.csv – Flat data file in csv format converted from excel. This dataset was used in the original version of the manuscript that was first submitted to the journal. It was subsequently used in the R code to check the new version of the data used in the revised manuscript (that which has larger sized fish removed). To be used with Mahardja_et_al_2020_Drought_Resiliency.R file.\nMWT_data.accdb – Full Access database acquired from California Department of Fish and Wildlife website. Information on relationships between tables can be found in this database.\nCatch.csv – Table exported from Access database as csv file. Contains catch numbers by sampling occasion and species.\nDate.csv – Table exported from Access database as csv file. Contains dates when sampling occurred.\nLength.csv – Table exported from Access database as csv file. Contains fish fork length data and their frequency by sampling occasion.\nOrganismsLookUp.csv – Table exported from Access database as csv file. Contains organism code for each species and their proper scientific names.\nSample.csv – Table exported from Access database as csv file. Contains information on sampling locations and environmental conditions collected.\n\nDJFMP Beach Seine Survey – EDI dataset.zip– Zip file containing Delta Juvenile Fish Monitoring Program beach seine survey dataset used in the manuscript. To be used with Mahardja_et_al_2020_Drought_Resiliency.R file. Data in this folder can also be found at the original posting at the Environmental Data Initiative (EDI) website (https://doi.org/10.6073/pasta/87dda12bed2271ce3d91abdb7864c50c). This zip file contains the following files:\n1976-2018_DJFMP_beach_seine_fish_and_water_quality_data.csv – Fish catch and water quality data from the Delta Juvenile Fish Monitoring Program Beach Seine Survey from 1976-2018. Downloaded from EDI website.\nDJFMP_Fish_Taxonomy.csv – Taxon table for species including native or invasive classification. Downloaded from EDI website.\nDJFMP_Site_Locations.csv – Site location table including coordinates. Downloaded from EDI website.\nDJFMP_Site_Check.csv – Summary table created by authors to better understand the consistency of sampling effort through time within this dataset.\n\n\n"
+      }
+    }
+  ]
+}
