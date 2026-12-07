@@ -1,0 +1,27 @@
+name: McRae Creek independent recession and warming experiment
+on:
+  push:
+    branches: [main]
+    paths: [scripts/mcrae_drought_experiment.py, .github/workflows/mcrae-drought.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 requests==2.32.5
+      - run: python scripts/mcrae_drought_experiment.py --self-test
+      - run: python -u scripts/mcrae_drought_experiment.py --raw raw --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mcrae-drought
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
