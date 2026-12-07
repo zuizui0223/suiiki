@@ -1,0 +1,50 @@
+{
+  "run_id": 47806346224,
+  "job_id": 146585150205,
+  "code_commit": "4f27af161304119bb95e99127c67f9a257bc48fc",
+  "state": {
+    "name_mismatch_rows": 3,
+    "mismatches": [
+      {
+        "STATE": "Massachusettes",
+        "STATE_CODE": 19,
+        "STATE_FIPS": "25",
+        "CLIMDIV": 1902,
+        "CD_2DIG": "02",
+        "CD_NEW": 2,
+        "FIPS_CD": "2502",
+        "NCDC_GEO_I": 272,
+        "NAME": "CENTRAL",
+        "ST_ABBRV": "MA"
+      },
+      {
+        "STATE": "Massachusettes",
+        "STATE_CODE": 19,
+        "STATE_FIPS": "25",
+        "CLIMDIV": 1901,
+        "CD_2DIG": "01",
+        "CD_NEW": 1,
+        "FIPS_CD": "2501",
+        "NCDC_GEO_I": 271,
+        "NAME": "WESTERN",
+        "ST_ABBRV": "MA"
+      },
+      {
+        "STATE": "Massachusettes",
+        "STATE_CODE": 19,
+        "STATE_FIPS": "25",
+        "CLIMDIV": 1903,
+        "CD_2DIG": "03",
+        "CD_NEW": 3,
+        "FIPS_CD": "2503",
+        "NCDC_GEO_I": 273,
+        "NAME": "COASTAL",
+        "ST_ABBRV": "MA"
+      }
+    ],
+    "postal_noaa_mismatch": 0,
+    "postal_fips_mismatch": 0
+  },
+  "primary_checks_passed_before_cd_new_guard": true,
+  "status": "SECONDARY_CODE_CONFLICT_PRE_JOIN"
+}

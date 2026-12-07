@@ -146,8 +146,17 @@ def shape_frame(path,index):
         raise ValueError("CD_2DIG unresolved against verified state/CLIMDIV")
     cdnew=pd.to_numeric(g.CD_NEW,errors="coerce")
     fipscd=pd.to_numeric(g.FIPS_CD,errors="coerce")
-    require(cdnew.notna().all() and (cdnew==full%100).all(),"CD_NEW suffix conflict")
-    require(fipscd.notna().all() and (fipscd==100*observed_fips+full%100).all(),"FIPS_CD conflict")
+    # Diagnostic-only disposition of secondary-code conflicts. Primary
+    # CLIMDIV, NOAA-state/USPS/FIPS, and CD_2DIG checks already passed
+    # for the entire 344-code inventory. Do NOT guess a replacement
+    # code or discard conflicting polygons from spatial ambiguity checks.
+    bad_cdnew=cdnew.isna()|(cdnew!=full%100)
+    bad_fipscd=fipscd.isna()|(fipscd!=100*observed_fips+full%100)
+    bad_aux=bad_cdnew|bad_fipscd
+    g["join_eligible"]=~bad_aux
+    emit("APP_CLIMATE_AUXILIARY_DIAGNOSIS",{"cd_new_conflicts":int(bad_cdnew.sum()),"fips_cd_conflicts":int(bad_fipscd.sum()),"quarantined_divisions":sorted(set(g.loc[bad_aux,"division"])),
+         "conflicting_rows":json.loads(g.loc[bad_aux,cols+["division"]].to_json(orient="records")),"policy":"No recoding; all disputed polygons ineligible for climate assignment. Primary identity checks unchanged."})
+    require(g.join_eligible.any(),"No undisputed polygon")
     emit("APP_CLIMATE_CODE_VALIDATION",{"state_code_agreement":int((state==official).sum()),"census_fips_agreement":int((observed_fips==official_fips).sum()),"name_mismatch_rows":int(name_bad.sum()),"geometry_rows":len(g),"climdiv_representation":representation,"cd_2dig_representation":cd_rep,"exact_division_inventory":sorted(set(g.division))})
     require(g.geometry.notna().all() and (~g.geometry.is_empty).all(),"Missing polygon")
     # Official geometry may contain repeated parts or topology issues;
@@ -156,8 +165,9 @@ def shape_frame(path,index):
     if bad:g["geometry"]=g.geometry.make_valid()
     g["climate_state"]=canonical_state
     require(g.groupby("division").climate_state.nunique().max()==1,"Division state conflict")
-    g=g[["division","climate_state","geometry"]].to_crs(4326).dissolve(by=["division","climate_state"],as_index=False)
-    emit("APP_CLIMATE_GEOMETRY",{"divisions":len(g),"invalid_input_geometries":bad,"crs":str(g.crs),"bounds":list(map(float,g.total_bounds))})
+    require(g.groupby("division").join_eligible.nunique().max()==1,"Conflicting division eligibility")
+    g=g[["division","climate_state","join_eligible","geometry"]].to_crs(4326).dissolve(by=["division","climate_state","join_eligible"],as_index=False)
+    emit("APP_CLIMATE_GEOMETRY",{"divisions":len(g),"eligible_divisions":int(g.join_eligible.sum()),"quarantined_divisions":int((~g.join_eligible).sum()),"invalid_input_geometries":bad,"crs":str(g.crs),"bounds":list(map(float,g.total_bounds))})
     return g
 def old_pairs(prior,expected):
     old=json.loads((prior/"appalachian_width_stage_summary.json").read_text())
@@ -190,7 +200,8 @@ def join(d,g,index):
     z=gpd.sjoin(points,g,how="left",predicate="within")
     hits=z[z.division.notna()].copy()
     bad=set(hits.loc[hits.site.duplicated(keep=False),"site"])
-    hits=hits[~hits.site.isin(bad)]
+    disputed=set(hits.loc[hits.join_eligible!=True,"site"])
+    hits=hits[~hits.site.isin(bad|disputed)]
     mismatch=hits.state.str.casefold().str.strip()!=hits.climate_state
     state_bad=set(hits.loc[mismatch,"site"]);hits=hits[~mismatch]
     q=d.merge(hits[["site","division"]],on="site",how="left",validate="many_to_one")
@@ -206,7 +217,7 @@ def join(d,g,index):
     # pre-survey months, no contemporaneous partial-month climate.
     q["drying"]=-q.delta_pdsi
     q["year1"]=q.year0+1
-    r={"input_pairs":len(q),"input_sites":len(sites),"matched_sites":len(hits),"multiple_polygon_sites":len(bad),"state_mismatch_sites":len(state_bad),
+    r={"input_pairs":len(q),"input_sites":len(sites),"matched_sites":len(hits),"multiple_polygon_sites":len(bad),"auxiliary_conflict_sites":len(disputed),"auxiliary_conflict_pairs":int(d.site.isin(disputed).sum()),"state_mismatch_sites":len(state_bad),
         "mapped_pairs":int(q.division.notna().sum()),"complete_pdsi_pairs":int(q.drying.notna().sum()),"division_count":q.loc[q.drying.notna(),"division"].nunique(),
         "years":sorted(map(int,q.loc[q.drying.notna(),"year1"].unique())),
         "scope":"Regional climate division PDSI, three full months before each actual fish survey; not reach discharge or actual drought chronology."}
