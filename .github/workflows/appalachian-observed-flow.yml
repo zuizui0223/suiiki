@@ -1,0 +1,34 @@
+name: Appalachian observed streamflow support on exact reach matches
+on:
+  push:
+    branches: [main]
+    paths: [scripts/appalachian_observed_flow_support.py, .github/workflows/appalachian-observed-flow.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 pyogrio==0.10.0 shapely==2.0.7 requests==2.32.5
+      - run: python scripts/appalachian_observed_flow_support.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: appalachian-width-stage
+          run-id: 47792065015
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -u scripts/appalachian_observed_flow_support.py --prior prior --expected evidence/appalachian_width_stage_20261207.json --raw raw --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appalachian-observed-flow-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
