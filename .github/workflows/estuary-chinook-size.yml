@@ -1,0 +1,27 @@
+name: Chinook size-structured recovery on frozen seasonal support
+on:
+  push:
+    branches: [main]
+    paths: [scripts/estuary_chinook_size_recovery.py, .github/workflows/estuary-chinook-size.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python scripts/estuary_chinook_size_recovery.py --self-test
+      - run: python -u scripts/estuary_chinook_size_recovery.py --raw raw --out results --prior evidence/estuary_seasonal_recovery_20261207.json --baseline evidence/estuary_drought_recovery_20261207.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chinook-size-recovery
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
