@@ -3,7 +3,8 @@ Verified public EML and CSVs; no treatment replication or causal p-values.
 """
 import argparse, hashlib, io, json, math, re, xml.etree.ElementTree as ET
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse,urljoin,parse_qs
+from html.parser import HTMLParser
 import numpy as np
 import pandas as pd
 import requests
@@ -44,7 +45,7 @@ def local(tag):return tag.rsplit("}",1)[-1]
 def descendants(e,k):return [x for x in e.iter() if local(x.tag)==k]
 def one(e,k):
     x=descendants(e,k);require(len(x)==1,"Nonunique EML field "+k);return x[0]
-def acquire(raw,out):
+def acquire_edi(raw,out):
     raw.mkdir(parents=True,exist_ok=True)
     meta=download(ROOT+"/metadata/eml/"+PKG,2*1024**2)
     root=ET.fromstring(meta)
@@ -82,6 +83,71 @@ def acquire(raw,out):
         files.append(rc);emit("MCRAE_ENTITY",{"name":name,"rows":len(d),"md5":digest,"columns":list(d.columns)})
         write(out/"source_receipt.json",{"doi":DOI,"package":PKG,"eml_sha256":hashlib.sha256(meta).hexdigest(),"files":files})
     require(seen==set(EXPECTED),"Source missing")
+class PublicLinks(HTMLParser):
+    def __init__(self):
+        super().__init__();self.links=[];self.current=None
+    def handle_starttag(self,tag,attrs):
+        if tag=="a":
+            h=dict(attrs).get("href")
+            if h:self.current={"href":h,"text":""}
+    def handle_data(self,data):
+        if self.current is not None:self.current["text"]+=data
+    def handle_endtag(self,tag):
+        if tag=="a" and self.current is not None:
+            self.links.append(self.current);self.current=None
+def acquire_catalog(raw,out):
+    # Separate primary custodian catalog, no bypass of the EDI denial.
+    # Only follow publicly advertised data links on its official pages.
+    hosts={"andrewsforest.oregonstate.edu","andlter.forestry.oregonstate.edu",
+        "pasta.lternet.edu","portal.edirepository.org","www.andrewsforest.oregonstate.edu"}
+    pages=["https://andrewsforest.oregonstate.edu/data/datacatalog/AS014",
+           "https://andlter.forestry.oregonstate.edu/data/abstract.aspx?dbcode=AS014"]
+    inventory=[];candidates={}
+    for page in pages:
+        try:
+            response=S.get(page,timeout=(15,40))
+            emit("MCRAE_CATALOG_HTTP",{"status":response.status_code,"url":page})
+            if response.status_code!=200:continue
+            require(len(response.content)<=3*1024**2,"Catalog byte cap")
+            parser=PublicLinks();parser.feed(response.text)
+            for row in parser.links:
+                u=urljoin(response.url,row["href"])
+                if urlparse(u).scheme!="https" or urlparse(u).hostname not in hosts:continue
+                t=" ".join(row["text"].split());q=urlparse(u);ll=u.lower()
+                if t.lower() in ("data","download data") or re.search(r"as0140[1-4].*\.csv",ll) or "/package/data/" in ll:
+                    candidates[u]=t
+                if "as014" in ll or t.lower() in ("data","metadata","eml","go to data downloads"):
+                    inventory.append({"page":page,"url":u,"text":t})
+        except requests.RequestException as e:
+            emit("MCRAE_CATALOG_ERROR",{"page":page,"error":str(e)[:300]})
+    write(out/"catalog_link_receipt.json",{"inventory":inventory,"candidates":candidates})
+    emit("MCRAE_CATALOG_LINKS",{"inventory":inventory,"candidates":candidates})
+    require(0<len(candidates)<=24,"No bounded publicly advertised data links")
+    raw.mkdir(parents=True,exist_ok=True);found={}
+    for u,t in candidates.items():
+        # Do not retry the previously denied service.
+        if urlparse(u).hostname=="pasta.lternet.edu":continue
+        try:b=download(u,3*1024**2)
+        except requests.RequestException as e:
+            emit("MCRAE_PUBLIC_LINK_ERROR",{"url":u,"error":str(e)[:300]});continue
+        md5=hashlib.md5(b).hexdigest()
+        matches=[name for name,(size,n,h) in EXPECTED.items() if size==len(b) and h==md5]
+        if len(matches)!=1:
+            emit("MCRAE_PUBLIC_LINK_UNMATCHED",{"url":u,"bytes":len(b),"md5":md5});continue
+        name=matches[0]
+        d=pd.read_csv(io.BytesIO(b),dtype=str,keep_default_na=False,encoding="utf-8-sig")
+        require(len(d)==EXPECTED[name][1],"Catalog CSV rows mismatch")
+        (raw/name).write_bytes(b)
+        found[name]={"name":name,"url":u,"bytes":len(b),"rows":len(d),"md5":md5,"sha256":hashlib.sha256(b).hexdigest(),
+            "columns":list(d.columns),"column_examples":{k:d[k].drop_duplicates().head(5).tolist() for k in d.columns}}
+        emit("MCRAE_CATALOG_ENTITY",{"name":name,"rows":len(d),"md5":md5,"columns":list(d.columns)})
+        write(out/"source_receipt.json",{"doi":DOI,"package":PKG,"source":"official Andrews catalog, pinned published MD5/size","files":list(found.values())})
+        if set(found)==set(EXPECTED):break
+    require(set(found)==set(EXPECTED),"Public catalog did not provide all four pinned files")
+def acquire(raw,out):
+    # Run 47730037313 established EDI metadata access 403. The independent
+    # official catalog is the only recovery path attempted in this run.
+    acquire_catalog(raw,out)
 def read_csv(raw,k):
     name=list(EXPECTED)[k-1];b=(raw/name).read_bytes()
     require(len(b)==EXPECTED[name][0] and hashlib.md5(b).hexdigest()==EXPECTED[name][2],"Raw identity")
