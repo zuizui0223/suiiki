@@ -1,0 +1,573 @@
+{
+  "appalachian": {
+    "run_id": 47791089933,
+    "job_id": 146533211599,
+    "code_commit": "1c8446449586e07b08ec6f2b64605b2568bd5d6a",
+    "manifest": {
+      "source": "appalachian",
+      "doi": "10.5066/P9DQID6G",
+      "root_id": "6439af5dd34ee8d4ade231f8",
+      "items": [
+        {
+          "id": "6439af5dd34ee8d4ade231f8",
+          "title": "Brook trout abundance in streams across southern Appalachia from 1958-2021",
+          "summary": "This Data Release compiles records of brook trout abundance from 745 unique sites across the southern Appalachian mountains from 1958-2021. Records were compiled from 10 institutions, primarily state natural resource agencies. Data were collected from wadeable stream environments with standard backpack electrofishing methods, and observed abundances of adult and juvenile brook trout are reported for each electrofishing pass within sample sites.",
+          "has_children": false,
+          "files": [
+            {
+              "item": "6439af5dd34ee8d4ade231f8",
+              "name": "Metadata_IP-152503_20230511.xml",
+              "size": 18132,
+              "checksum": {
+                "value": "466567644f4d59baf4a851f297507632",
+                "type": "MD5"
+              },
+              "url": "https://www.sciencebase.gov/catalog/file/get/6439af5dd34ee8d4ade231f8?f=__disk__54%2F12%2F82%2F541282ad3fa61c6cac3294de77fcafc6bb9123ef",
+              "contentType": "application/fgdc+xml"
+            },
+            {
+              "item": "6439af5dd34ee8d4ade231f8",
+              "name": "SE_BKT_SampleCounts.csv",
+              "size": 949696,
+              "checksum": {
+                "value": "5eaf19b2736bd215d108ee1f8360ac26",
+                "type": "MD5"
+              },
+              "url": "https://www.sciencebase.gov/catalog/file/get/6439af5dd34ee8d4ade231f8?f=__disk__15%2F6b%2F91%2F156b91b36b0265fe0eb27fc207fe34e21972f026",
+              "contentType": "text/csv"
+            }
+          ]
+        }
+      ],
+      "manifest": [
+        {
+          "item": "6439af5dd34ee8d4ade231f8",
+          "name": "Metadata_IP-152503_20230511.xml",
+          "size": 18132,
+          "checksum": {
+            "value": "466567644f4d59baf4a851f297507632",
+            "type": "MD5"
+          },
+          "url": "https://www.sciencebase.gov/catalog/file/get/6439af5dd34ee8d4ade231f8?f=__disk__54%2F12%2F82%2F541282ad3fa61c6cac3294de77fcafc6bb9123ef",
+          "contentType": "application/fgdc+xml"
+        },
+        {
+          "item": "6439af5dd34ee8d4ade231f8",
+          "name": "SE_BKT_SampleCounts.csv",
+          "size": 949696,
+          "checksum": {
+            "value": "5eaf19b2736bd215d108ee1f8360ac26",
+            "type": "MD5"
+          },
+          "url": "https://www.sciencebase.gov/catalog/file/get/6439af5dd34ee8d4ade231f8?f=__disk__15%2F6b%2F91%2F156b91b36b0265fe0eb27fc207fe34e21972f026",
+          "contentType": "text/csv"
+        }
+      ],
+      "files": []
+    },
+    "files": [
+      {
+        "item": "6439af5dd34ee8d4ade231f8",
+        "name": "Metadata_IP-152503_20230511.xml",
+        "size": 18132,
+        "sha256": "3c3307c0a58031539817775e3ea188da0aaba0eb7da59bc0fe44fb877c514804",
+        "published_checksum_verified": "md5",
+        "inspection": {
+          "kind": "text_preview",
+          "text": "<?xml version='1.0' encoding='UTF-8'?>\n<metadata>\n  <idinfo>\n    <citation>\n      <citeinfo>\n        <origin>George P. Valentine</origin>\n        <origin>Xinyi Lu</origin>\n        <origin>Nathaniel P. Hitt</origin>\n        <origin>Benjamin H. Letcher</origin>\n        <origin>Mevin B. Hooten</origin>\n        <origin>Yoichiro Kanno</origin>\n        <pubdate>20230425</pubdate>\n        <title>Brook trout abundance in streams across southern Appalachia from 1958-2021</title>\n        <geoform>tabular digital data</geoform>\n        <pubinfo>\n          <pubplace>Reston, VA</pubplace>\n          <publish>U.S. Geological Survey</publish>\n        </pubinfo>\n        <onlink>https://doi.org/10.5066/P9DQID6G</onlink>\n      </citeinfo>\n    </citation>\n    <descript>\n      <abstract>This Data Release compiles records of brook trout abundance from 745 unique sites across the southern Appalachian mountains from 1958-2021. Records were compiled from 10 institutions, primarily state natural resource agencies. Data were collected from wadeable stream environments with standard backpack electrofishing methods, and observed abundances of adult and juvenile brook trout are reported for each electrofishing pass within sample sites.</abstract>\n      <purpose>Brook trout abundance data were collected to monitor population trends.</purpose>\n    </descript>\n    <timeperd>\n      <timeinfo>\n        <rngdates>\n          <begdate>19581014</begdate>\n          <enddate>20210706</enddate>\n        </rngdates>\n      </timeinfo>\n      <current>ground condition</current>\n    </timeperd>\n    <status>\n      <progress>Complete</progress>\n      <update>None planned</update>\n    </status>\n    <spdom>\n      <descgeog>Southern Appalachian mountain region</descgeog>\n      <bounding>\n        <westbc>-85.2539</westbc>\n        <eastbc>-77.9590</eastbc>\n        <northbc>41.1125</northbc>\n        <southbc>33.9434</southbc>\n      </bounding>\n    </spdom>\n    <keywords>\n      <theme>\n        <themekt>ISO 19115 Topic Category</themekt>\n        <themekey>biota</themekey>\n        <themekey>inlandWaters</themekey>\n      </theme>\n      <theme>\n        <themekt>USGS Thesaurus</themekt>\n        <themekey>fish</themekey>\n      </theme>\n      <theme>\n        <themekt>USGS Metadata Identifier</themekt>\n        <themekey>USGS:6439af5dd34ee8d4ade231f8</themekey>\n      </theme>\n      <place>\n        <placekt>None</placekt>\n        <placekey>Southern Appalachia</placekey>\n      </place>\n    </keywords>\n    <accconst>None.  Please see 'Distribution Info' for details.</accconst>\n    <useconst>None.  Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>\n    <ptcontac>\n      <cntinfo>\n        <cntperp>\n          <cntper>Nathaniel P Hitt</cntper>\n          <cntorg>U.S. Geological Survey, Northeast Region</cntorg>\n        </cntperp>\n        <cntpos>RESEARCH FISH BIOLOGIST</cntpos>\n        <cntaddr>\n          <addrtype>mailing address</addrtype>\n          <address>11649 Leetown Road</address>\n          <city>Kearneysville</city>\n          <state>WV</state>\n          <postal>25430</postal>\n          <country>US</country>\n        </cntaddr>\n        <cntvoice>304-724-4463</cntvoice>\n        <cntfax>304-724-4465</cntfax>\n        <cntemail>nhitt@usgs.gov</cntemail>\n      </cntinfo>\n    </ptcontac>\n    <datacred>Data collection was supported by the U.S. Geological Survey Southeast Climate Adaptation Science Center, U.S. Fish and Wildlife Service, Georgia Department of Natural Resources, National Park Service, Maryland Department of Natural Resources, North Carolina Wildlife Resources Commission, South Carolina Department of Natural Resources, Clemson University, Tennessee Wildlife Resources Agency, Virginia Department of Wildlife Resources, and the West Virginia Department of Natural Resources.</datacred>\n    <crossref>\n      <citeinfo>\n        <origin>AMERICAN FISHERIES SOCIETY SOUTHERN DIVISION, TROUT COMMITTEE</origin>\n        <pubdate>199208</pubdate>\n        <title>Standardized Sampling Guidelines for Wadeable Trout Streams</title>\n        <geoform/>\n        <onlink>https://units.fisheries.org/sdafstroutcommittee/wp-content/uploads/sites/25/2017/02/SD-Trout-Comm-stream-sampling-guidelines.pdf</onlink>\n      </citeinfo>\n    </crossref>\n  </idinfo>\n  <dataqual>\n    <attracc>\n      <attraccr>Data are accurate as reported by collaborators.</attraccr>\n    </attracc>\n    <logic>Data are logically consistent as reported by collaborators.</logic>\n    <complete>The dataset provides observations of brook trout abundance in streams across the southern Appalachian mountains of eastern North America.</complete>\n    <posacc>\n      <horizpa>\n        <horizpar>Sample site locations are associated with National Hydrological Dataset common identifiers (COMID) and/or latitude and longitude coordinates.</horizpar>\n      </horizpa>\n    </posacc>\n    <lineage>\n      <procstep>\n        <procdesc>Collaborators collected brook trout data using standard backpack electrofishing methods within wadeable stream sites. The dataset comprises 8130 surveys, of which 3347 included 1 electrofishing pass, 2277 included 2 electrofishing passes, and 2506 included 3 electrofishing passes. Brook trout were categorized as young-of-year (YOY) fish or adult fish (age 1+) based on length-frequency histograms. The dataset reports observed abundances rather than estimated abundances.</procdesc>\n        <procdate>20230417</procdate>\n      </procstep>\n    </lineage>\n  </dataqual>\n  <eainfo>\n    <detailed>\n      <enttyp>\n        <enttypl>BKT_SE_SurveyData.csv</enttypl>\n        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>\n        <enttypds>Producer Defined</enttypds>\n      </enttyp>\n      <attr>\n  <attrlabl>Source</attrlabl><attrdef>Data source</attrdef><attrdefs>Producer Defined</attrdefs><attrdomv>\n    <edom>\n      <edomv>GA Dept. Natural Resources</edomv>\n      <edomvd>Georgia Department of Natural Resources</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Great Smoky Mountain Nat'l Park</edomv>\n      <edomvd>Great Smoky Mountains National Park (National Park Service)</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>MD Dept. Natural Resources</edomv>\n      <edomvd>Maryland Department of Natural Resources</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>NC Wildlife Resources Commission</edomv>\n      <edomvd>North Carolina Wildlife Resources Commission</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Shenandoah Nat'l Park</edomv>\n      <edomvd>Shenandoah National Park (National Park Service)</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>SC Dept. Natural Resources</edomv>\n      <edomvd>South Carolina Department of Natural Resources</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Clemson Univ.</edomv>\n      <edomvd>Clemson University</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>TN Wildlife Resources Agency</edomv>\n      <edomvd>Tennessee Wildlife Resources Agency</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>VA Dept. Wildlife Resources</edomv>\n      <edomvd>Virginia Department of Wildlife Resources</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>WV Dept. Natural Resources</edomv>\n      <edomvd>West Virginia Department of Natural Resources</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n</attr>\n      <attr>\n  <attrlabl>State</attrlabl><attrdef>State</attrdef><attrdefs>Producer Defined</attrdefs><attrdomv><edom><edomv>NA</edomv><edomvd>No Data</edomvd><edomvds>Producer defined</edomvds></edom></attrdomv><attrdomv>\n    <edom>\n      <edomv>Georgia</edomv>\n      <edomvd>Georgia</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Tennessee</edomv>\n      <edomvd>Tennessee</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>North Carolina</edomv>\n      <edomvd>North Carolina</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Maryland</edomv>\n      <edomvd>Maryland</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>West Virginia</edomv>\n      <edomvd>West Virginia</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>Virginia</edomv>\n      <edomvd>Virginia</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n  <attrdomv>\n    <edom>\n      <edomv>South Carolina</edomv>\n      <edomvd>South Carolina</edomvd>\n      <edomvds>Producer defined</edomvds>\n    </edom>\n  </attrdomv>\n</attr>\n      <attr>\n        <attrlabl>StreamName</attrlabl>\n        <attrdef>Stream name</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <udom>Name of sampled stream</udom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>Latitude</attrlabl>\n        <attrdef>Site latitude</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n            <edomv>NA</edomv>\n            <edomvd>No Data</edomvd>\n            <edomvds>Producer defined</edomvds>\n          </edom>\n        </attrdomv>\n        <attrdomv>\n          <rdom>\n            <rdommin>34.946049</rdommin>\n            <rdommax>39.719674</rdommax>\n            <attrunit>decimal degrees</attrunit>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>Longitude</attrlabl>\n        <attrdef>Site Longitude</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n            <edomv>NA</edomv>\n            <edomvd>No Data</edomvd>\n            <edomvds>Producer defined</edomvds>\n          </edom>\n        </attrdomv>\n        <attrdomv>\n          <rdom>\n            <rdommin>-84.18363</rdommin>\n            <rdommax>-76.400483</rdommax>\n            <attrunit>decimal degrees</attrunit>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>COMID</attrlabl>\n        <attrdef>National Hydrological Datatsaet common identifier</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>2040455</rdommin>\n            <rdommax>932080034</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>SampleDate</attrlabl>\n        <attrdef>Date of sample collection</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>10/14/1958</rdommin>\n            <rdommax>7/6/2021</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>StreamLength</attrlabl>\n        <attrdef>Length of sample area</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n            <edomv>NA</edomv>\n            <edomvd>No Data</edomvd>\n            <edomvds>Producer defined</edomvds>\n          </edom>\n        </attrdomv>\n        <attrdomv>\n          <rdom>\n            <rdommin>4.0</rdommin>\n            <rdommax>3000.0</rdommax>\n            <attrunit>meters</attrunit>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>StreamWidth</attrlabl>\n        <attrdef>Wetted width of stream sample area</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>0.5</rdommin>\n            <rdommax>44.4</rdommax>\n            <attrunit>meters</attrunit>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>NumPasses</attrlabl>\n        <attrdef>Total number of electrofishing passes in each survey</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n            <edomv>NA</edomv>\n            <edomvd>No Data</edomvd>\n            <edomvds>Producer defined</edomvds>\n          </edom>\n        </attrdomv>\n        <attrdomv>\n          <rdom>\n            <rdommin>1</rdommin>\n            <rdommax>3</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass1_YOY</attrlabl>\n        <attrdef>Count of young-of-year (YOY) brook trout observed in the first electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>386</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass2_YOY</attrlabl>\n        <attrdef>Count of young-of-year (YOY) brook trout observed in the second electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>215</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass3_YOY</attrlabl>\n        <attrdef>Count of young-of-year (YOY) brook trout observed in the third electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>84</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass1_Adult</attrlabl>\n        <attrdef>Count of adult (age 1+) brook trout observed in the first electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>487</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass2_Adult</attrlabl>\n        <attrdef>Count of adult (age 1+) brook trout observed in the second electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>148</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>pass3_Adult</attrlabl>\n        <attrdef>Count of adult (age 1+) brook trout observed in the third electrofishing pass</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n  <edomv>NA</edomv>\n  <edomvd>No Data</edomvd>\n  <edomvds>Producer defined</edomvds>\n</edom>\n        </attrdomv>\n        <attrdomv><rdom>\n            <rdommin>0</rdommin>\n            <rdommax>50</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n    </detailed>\n  </eainfo>\n  <distinfo>\n    <distrib>\n      <cntinfo>\n        <cntperp>\n          <cntper>GS ScienceBase</cntper>\n          <cntorg>U.S. Geological Survey</cntorg>\n        </cntperp>\n        <cntad"
+        }
+      },
+      {
+        "item": "6439af5dd34ee8d4ade231f8",
+        "name": "SE_BKT_SampleCounts.csv",
+        "size": 949696,
+        "sha256": "445c57856ab3b07e1c27a26b31f734c7a0542ea3faa0cfe46da4d5891391b1ae",
+        "published_checksum_verified": "md5",
+        "inspection": {
+          "kind": "table_preview",
+          "encoding": "utf-8-sig",
+          "schema": {
+            "preview_rows": 150,
+            "columns": [
+              "Source",
+              "State",
+              "StreamName",
+              "Latitude",
+              "Longitude",
+              "COMID",
+              "SampleDate",
+              "StreamLength_m",
+              "StreamWidth_m",
+              "NumPasses",
+              "pass1_YOY",
+              "pass2_YOY",
+              "pass3_YOY",
+              "pass1_Adult",
+              "pass2_Adult",
+              "pass3_Adult"
+            ],
+            "dtypes": {
+              "Source": "object",
+              "State": "object",
+              "StreamName": "object",
+              "Latitude": "float64",
+              "Longitude": "float64",
+              "COMID": "int64",
+              "SampleDate": "object",
+              "StreamLength_m": "int64",
+              "StreamWidth_m": "float64",
+              "NumPasses": "int64",
+              "pass1_YOY": "int64",
+              "pass2_YOY": "float64",
+              "pass3_YOY": "float64",
+              "pass1_Adult": "int64",
+              "pass2_Adult": "float64",
+              "pass3_Adult": "float64"
+            },
+            "missing_preview": {
+              "Source": 0,
+              "State": 0,
+              "StreamName": 0,
+              "Latitude": 150,
+              "Longitude": 150,
+              "COMID": 0,
+              "SampleDate": 0,
+              "StreamLength_m": 0,
+              "StreamWidth_m": 13,
+              "NumPasses": 0,
+              "pass1_YOY": 0,
+              "pass2_YOY": 4,
+              "pass3_YOY": 35,
+              "pass1_Adult": 0,
+              "pass2_Adult": 4,
+              "pass3_Adult": 35
+            },
+            "examples": {
+              "Source": [
+                "GA Dept. Natural Resources"
+              ],
+              "State": [
+                "Georgia"
+              ],
+              "StreamName": [
+                "Bear Den",
+                "Big Net",
+                "BoardCamp",
+                "Chattahoochee",
+                "Chester"
+              ],
+              "Latitude": [],
+              "Longitude": [],
+              "COMID": [
+                "2040661",
+                "19679813",
+                "19668253",
+                "2040455",
+                "19669197"
+              ],
+              "SampleDate": [
+                "10/31/1991",
+                "6/27/2017",
+                "9/26/2018",
+                "8/6/2019",
+                "6/24/2020",
+                "12/10/1991"
+              ],
+              "StreamLength_m": [
+                "100",
+                "120",
+                "104",
+                "101",
+                "94"
+              ],
+              "StreamWidth_m": [
+                "5.29",
+                "3.4",
+                "3.0",
+                "3.91",
+                "3.64",
+                "3.6"
+              ],
+              "NumPasses": [
+                "3",
+                "2",
+                "1",
+                "4"
+              ],
+              "pass1_YOY": [
+                "0",
+                "10",
+                "1",
+                "5",
+                "25",
+                "8"
+              ],
+              "pass2_YOY": [
+                "0.0",
+                "7.0",
+                "5.0",
+                "1.0",
+                "4.0",
+                "3.0"
+              ],
+              "pass3_YOY": [
+                "0.0",
+                "1.0",
+                "4.0",
+                "2.0",
+                "6.0",
+                "5.0"
+              ],
+              "pass1_Adult": [
+                "1",
+                "6",
+                "20",
+                "23",
+                "8",
+                "5"
+              ],
+              "pass2_Adult": [
+                "0.0",
+                "1.0",
+                "4.0",
+                "2.0",
+                "5.0",
+                "3.0"
+              ],
+              "pass3_Adult": [
+                "0.0",
+                "1.0",
+                "3.0",
+                "2.0",
+                "6.0",
+                "4.0"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "duck": {
+    "run_id": 47791089933,
+    "job_id": 146533211997,
+    "code_commit": "1c8446449586e07b08ec6f2b64605b2568bd5d6a",
+    "manifest": {
+      "source": "duck",
+      "doi": "10.5066/P1WUVM5S",
+      "root_id": "66df2b70d34eef5af66da40e",
+      "items": [
+        {
+          "id": "66df2b70d34eef5af66da40e",
+          "title": "Trout mark-recapture and stream temperature and streamflow data from Duck Creek, Montana",
+          "summary": "The data release includes a fish sampling dataset and a dataset of estimates of stream temperature and discharge. These datasets were created to assess how Yellowstone cutthroat trout (Oncorhynchus virginalis bouvieri; formally Oncorhynchus clarkii bouvieri) responded to interannual changes in stream temperature and discharge and the occurrence of non-native brown trout (Salmo trutta). Surveys were conducted within occupied Yellowstone cutthroat trout habitat in Duck Creek, MT, a tributary to the Yellowstone River. The fisheries data (2013 - 2022) represent reach-based backpack electrofishing surveys conducted in accordance with standard protocols for sampling coldwater fishes in wadeable streams. A systematic sampling design (random [...]",
+          "has_children": false,
+          "files": [
+            {
+              "item": "66df2b70d34eef5af66da40e",
+              "name": "streamflow and temperature data from Duck Creek, MT.csv",
+              "size": 9384386,
+              "checksum": {
+                "value": "56d828100334c402e0d4b5a83c7f305d",
+                "type": "MD5"
+              },
+              "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__91%2Fed%2F1b%2F91ed1bdc514896659da1d85f369e1c54936bb162",
+              "contentType": "text/csv"
+            },
+            {
+              "item": "66df2b70d34eef5af66da40e",
+              "name": "Fish mark-recapture data from Duck Creek, MT.csv",
+              "size": 579855,
+              "checksum": {
+                "value": "489a100933d5698cce510bf8d8d41ab0",
+                "type": "MD5"
+              },
+              "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__dd%2Fa4%2F7b%2Fdda47b12f3a7358b7c63addec5fb570e61e66f15",
+              "contentType": "text/csv"
+            },
+            {
+              "item": "66df2b70d34eef5af66da40e",
+              "name": "fish mark-recapture and streamflow and temperature data from Duck Creek, MT.xml",
+              "size": 28745,
+              "checksum": {
+                "value": "90ae23c9cb86b621ad2b73d02f317f6f",
+                "type": "MD5"
+              },
+              "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__17%2Fb9%2F8e%2F17b98e9353facfff67213b645727f1e67d2271b2",
+              "contentType": "application/fgdc+xml"
+            }
+          ]
+        }
+      ],
+      "manifest": [
+        {
+          "item": "66df2b70d34eef5af66da40e",
+          "name": "streamflow and temperature data from Duck Creek, MT.csv",
+          "size": 9384386,
+          "checksum": {
+            "value": "56d828100334c402e0d4b5a83c7f305d",
+            "type": "MD5"
+          },
+          "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__91%2Fed%2F1b%2F91ed1bdc514896659da1d85f369e1c54936bb162",
+          "contentType": "text/csv"
+        },
+        {
+          "item": "66df2b70d34eef5af66da40e",
+          "name": "Fish mark-recapture data from Duck Creek, MT.csv",
+          "size": 579855,
+          "checksum": {
+            "value": "489a100933d5698cce510bf8d8d41ab0",
+            "type": "MD5"
+          },
+          "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__dd%2Fa4%2F7b%2Fdda47b12f3a7358b7c63addec5fb570e61e66f15",
+          "contentType": "text/csv"
+        },
+        {
+          "item": "66df2b70d34eef5af66da40e",
+          "name": "fish mark-recapture and streamflow and temperature data from Duck Creek, MT.xml",
+          "size": 28745,
+          "checksum": {
+            "value": "90ae23c9cb86b621ad2b73d02f317f6f",
+            "type": "MD5"
+          },
+          "url": "https://www.sciencebase.gov/catalog/file/get/66df2b70d34eef5af66da40e?f=__disk__17%2Fb9%2F8e%2F17b98e9353facfff67213b645727f1e67d2271b2",
+          "contentType": "application/fgdc+xml"
+        }
+      ],
+      "files": []
+    },
+    "files": [
+      {
+        "item": "66df2b70d34eef5af66da40e",
+        "name": "streamflow and temperature data from Duck Creek, MT.csv",
+        "size": 9384386,
+        "sha256": "8e0b1c4007bab25fb05e79abc5073d5f10aff6b36d1dad02c9903ad45a9871aa",
+        "published_checksum_verified": "md5",
+        "inspection": {
+          "kind": "table_preview",
+          "encoding": "utf-8-sig",
+          "schema": {
+            "preview_rows": 150,
+            "columns": [
+              "date",
+              "stream",
+              "latitude",
+              "longitude",
+              "time",
+              "temp",
+              "discharge",
+              "location"
+            ],
+            "dtypes": {
+              "date": "object",
+              "stream": "object",
+              "latitude": "float64",
+              "longitude": "float64",
+              "time": "object",
+              "temp": "float64",
+              "discharge": "float64",
+              "location": "object"
+            },
+            "missing_preview": {
+              "date": 0,
+              "stream": 0,
+              "latitude": 0,
+              "longitude": 0,
+              "time": 0,
+              "temp": 0,
+              "discharge": 0,
+              "location": 0
+            },
+            "examples": {
+              "date": [
+                "06/16/14",
+                "06/17/14",
+                "06/18/14",
+                "06/19/14",
+                "06/20/14",
+                "06/21/14"
+              ],
+              "stream": [
+                "East Fork Duck Creek"
+              ],
+              "latitude": [
+                "45.871421"
+              ],
+              "longitude": [
+                "-110.24438"
+              ],
+              "time": [
+                "13:51",
+                "14:51",
+                "15:51",
+                "16:51",
+                "17:51",
+                "18:51"
+              ],
+              "temp": [
+                "9.1",
+                "9.9",
+                "10.6",
+                "10.4",
+                "10.1",
+                "9.6"
+              ],
+              "discharge": [
+                "0.415028495",
+                "0.382323527",
+                "0.43687503",
+                "0.432415608",
+                "0.479137293",
+                "0.693219842"
+              ],
+              "location": [
+                "East Fork Duck Creek  below confluence"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "item": "66df2b70d34eef5af66da40e",
+        "name": "Fish mark-recapture data from Duck Creek, MT.csv",
+        "size": 579855,
+        "sha256": "06fd458ed091fdb03c15e9dc8e70d2e90a1bd77451a575546c25f74a0d394014",
+        "published_checksum_verified": "md5",
+        "inspection": {
+          "kind": "table_preview",
+          "encoding": "utf-8-sig",
+          "schema": {
+            "preview_rows": 150,
+            "columns": [
+              "survey_date",
+              "stream",
+              "reach",
+              "pass",
+              "reach_type",
+              "taxa",
+              "PITTag",
+              "len",
+              "wt",
+              "latitude",
+              "longitude",
+              "reach_length"
+            ],
+            "dtypes": {
+              "survey_date": "object",
+              "stream": "object",
+              "reach": "object",
+              "pass": "int64",
+              "reach_type": "object",
+              "taxa": "object",
+              "PITTag": "object",
+              "len": "int64",
+              "wt": "float64",
+              "latitude": "float64",
+              "longitude": "float64",
+              "reach_length": "int64"
+            },
+            "missing_preview": {
+              "survey_date": 0,
+              "stream": 0,
+              "reach": 0,
+              "pass": 0,
+              "reach_type": 0,
+              "taxa": 0,
+              "PITTag": 149,
+              "len": 0,
+              "wt": 136,
+              "latitude": 0,
+              "longitude": 0,
+              "reach_length": 0
+            },
+            "examples": {
+              "survey_date": [
+                "10/07/20",
+                "10/04/18",
+                "10/17/21",
+                "07/26/22",
+                "10/07/19",
+                "10/08/19"
+              ],
+              "stream": [
+                "East Fork Duck Creek",
+                "Henrys Fork"
+              ],
+              "reach": [
+                "B2",
+                "EF1",
+                "B2_5",
+                "EF4",
+                "B3",
+                "A4"
+              ],
+              "pass": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "reach_type": [
+                "sympatric",
+                "allopatric"
+              ],
+              "taxa": [
+                "YCT",
+                "BNT"
+              ],
+              "PITTag": [
+                "pit126057453337"
+              ],
+              "len": [
+                "36",
+                "37",
+                "38",
+                "39",
+                "40",
+                "41"
+              ],
+              "wt": [
+                "1.0",
+                "2.5",
+                "1.1",
+                "1.5",
+                "0.8",
+                "0.7"
+              ],
+              "latitude": [
+                "45.87393",
+                "45.875698",
+                "45.87583",
+                "45.8808433",
+                "45.87774",
+                "45.89194"
+              ],
+              "longitude": [
+                "-110.24597",
+                "-110.247746",
+                "-110.24684",
+                "-110.2551129",
+                "-110.24714",
+                "-110.24738"
+              ],
+              "reach_length": [
+                "100"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "item": "66df2b70d34eef5af66da40e",
+        "name": "fish mark-recapture and streamflow and temperature data from Duck Creek, MT.xml",
+        "size": 28745,
+        "sha256": "7c4640edf7afb9d4c2525e66dde9ecaaf665017767d44206f9628f0ea1052376",
+        "published_checksum_verified": "md5",
+        "inspection": {
+          "kind": "text_preview",
+          "text": "<?xml version='1.0' encoding='UTF-8'?>\n<metadata>\n  <idinfo>\n    <citation>\n      <citeinfo>\n        <origin>Robert Al-Chokhachy</origin>\n        <origin>Kadie B. Heinle</origin>\n        <origin>Adam J. Sepulveda</origin>\n        <origin>Christine Verhille</origin>\n        <pubdate>20241219</pubdate>\n        <title>Trout mark-recapture and stream temperature and streamflow data from Duck Creek, Montana</title>\n        <geoform>tabular digital data</geoform>\n        <pubinfo>\n          <pubplace>Reston, VA</pubplace>\n          <publish>U.S. Geological Survey</publish>\n        </pubinfo>\n        <onlink>https://doi.org/10.5066/P1WUVM5S</onlink>\n        <lworkcit>\n          <citeinfo>\n            <origin>Robert Al-Chokhachy</origin>\n            <origin>Kadie B. Heinle</origin>\n            <origin>Adam Sepulveda</origin>\n            <origin>Christine Verhille</origin>\n            <pubdate>2024</pubdate>\n            <title>Brown trout (Salmo trutta) may reduce climate resilience of native Yellowstone cutthroat trout (Oncorhynchus virginalis bouvieri) in headwater systems</title>\n            <geoform>Publication</geoform>\n          </citeinfo>\n        </lworkcit>\n      </citeinfo>\n    </citation>\n    <descript>\n      <abstract>The data release includes a fish sampling dataset and a dataset of estimates of stream temperature and discharge. These datasets were created to assess how Yellowstone cutthroat trout (Oncorhynchus virginalis bouvieri; formally Oncorhynchus clarkii bouvieri) responded to interannual changes in stream temperature and discharge and the occurrence of non-native brown trout (Salmo trutta). Surveys were conducted within occupied Yellowstone cutthroat trout habitat in Duck Creek, MT, a tributary to the Yellowstone River. \n\nThe fisheries data (2013 - 2022) represent reach-based backpack electrofishing surveys conducted in accordance with standard protocols for sampling coldwater fishes in wadeable streams. A systematic sampling design (random start) was used as the basis for the sampling design for fish sampling. Data were collected and managed by the U.S. Geological Survey and in cooperation with Montana Fish, Wildlife &amp; Parks and Montana State University, and/or affiliated field crews with support from the U.S. Geological Survey. \n\nThe streamflow and temperature dataset (2014 - 2022) was created to quantify continuous measures of stream temperature and discharge as part of a project evaluating how interannual climatic conditions and the occurrence of non-native brown trout (Salmo trutta) affect native Yellowstone cutthroat trout (YCT; Oncorhnchus virginalis bouvieri). Stream temperature and discharge monitoring were completed at 3 locations within 2 tributaries occupied by Yellowstone cutthroat trout in the Duck Creek watershed, a tributary to the Yellowstone River. Data were collected in accordance standard protocols for estimating discharge and unbiased temperature monitoring.  \n\nAll data will also be stored in a centralized database (Cutthroat Trout Conservation Efforts Database: https://conservationefforts.org/cutr/home/).</abstract>\n      <purpose>Fish sampling and stream temperature and discharge data were collected for estimating temporal trends in demographics and vital rates for Yellowstone cutthroat trout (Oncorhynchus virginalis bouvieri)  and brown trout (Salmo trutta).</purpose>\n    </descript>\n    <timeperd>\n      <timeinfo>\n        <rngdates>\n          <begdate>20120601</begdate>\n          <enddate>20221007</enddate>\n        </rngdates>\n      </timeinfo>\n      <current>observed</current>\n    </timeperd>\n    <status>\n      <progress>Complete</progress>\n      <update>As needed</update>\n    </status>\n    <spdom>\n      <descgeog>Yellowstone River Basin in central Montana</descgeog>\n      <bounding>\n        <westbc>-110.4552</westbc>\n        <eastbc>-109.9951</eastbc>\n        <northbc>45.9817</northbc>\n        <southbc>45.6980</southbc>\n      </bounding>\n    </spdom>\n    <keywords>\n      <theme>\n        <themekt>ISO 19115 Topic Category</themekt>\n        <themekey>biota</themekey>\n      </theme>\n      <theme>\n        <themekt>USGS Thesaurus</themekt>\n        <themekey>fish</themekey>\n        <themekey>stream discharge</themekey>\n      </theme>\n      <theme>\n        <themekt>USGS Metadata Identifier</themekt>\n        <themekey>USGS:66df2b70d34eef5af66da40e</themekey>\n      </theme>\n      <place>\n        <placekt>Common Geographic Areas</placekt>\n        <placekey>Montana</placekey>\n      </place>\n    </keywords>\n    <taxonomy>\n      <keywtax>\n        <taxonkt>USGS Biocomplexity Thesaurus</taxonkt>\n        <taxonkey>Fishes</taxonkey>\n      </keywtax>\n      <taxonsys>\n        <classsys>\n          <classcit>\n            <citeinfo>\n              <origin>Integrated Taxonomic Information System (ITIS)</origin>\n              <pubdate>2024</pubdate>\n              <title>Integrated Taxonomic Information System (ITIS)</title>\n              <geoform>ONLINE_REFERENCE</geoform>\n              <pubinfo>\n                <pubplace>Washington, D.C.</pubplace>\n                <publish>Integrated Taxonomic Information System (ITIS)</publish>\n              </pubinfo>\n              <onlink>http://itis.gov</onlink>\n            </citeinfo>\n          </classcit>\n        </classsys>\n        <taxonpro>expert knowledge</taxonpro>\n      </taxonsys>\n      <taxoncl>\n        <taxonrn>Kingdom</taxonrn>\n        <taxonrv>Animalia</taxonrv>\n        <common>animals</common>\n        <taxoncl>\n          <taxonrn>Subkingdom</taxonrn>\n          <taxonrv>Bilateria</taxonrv>\n          <taxoncl>\n            <taxonrn>Infrakingdom</taxonrn>\n            <taxonrv>Deuterostomia</taxonrv>\n            <taxoncl>\n              <taxonrn>Phylum</taxonrn>\n              <taxonrv>Chordata</taxonrv>\n              <common>chordates</common>\n              <taxoncl>\n                <taxonrn>Subphylum</taxonrn>\n                <taxonrv>Vertebrata</taxonrv>\n                <common>vertebrates</common>\n                <taxoncl>\n                  <taxonrn>Infraphylum</taxonrn>\n                  <taxonrv>Gnathostomata</taxonrv>\n                  <taxoncl>\n                    <taxonrn>Superclass</taxonrn>\n                    <taxonrv>Actinopterygii</taxonrv>\n                    <common>ray-finned fishes</common>\n                    <common>spiny rayed fishes</common>\n                    <taxoncl>\n                      <taxonrn>Class</taxonrn>\n                      <taxonrv>Teleostei</taxonrv>\n                      <taxoncl>\n                        <taxonrn>Superorder</taxonrn>\n                        <taxonrv>Protacanthopterygii</taxonrv>\n                        <taxoncl>\n                          <taxonrn>Order</taxonrn>\n                          <taxonrv>Salmoniformes</taxonrv>\n                          <common>salmons</common>\n                          <taxoncl>\n                            <taxonrn>Family</taxonrn>\n                            <taxonrv>Salmonidae</taxonrv>\n                            <common>salmonids</common>\n                            <common>trouts and salmons</common>\n                            <common>salmons</common>\n                            <common>trouts</common>\n                            <taxoncl>\n                              <taxonrn>Subfamily</taxonrn>\n                              <taxonrv>Salmoninae</taxonrv>\n                              <taxoncl>\n                                <taxonrn>Genus</taxonrn>\n                                <taxonrv>Oncorhynchus</taxonrv>\n                                <common>Pacific salmon</common>\n                                <taxoncl>\n                                  <taxonrn>Species</taxonrn>\n                                  <taxonrv>Oncorhynchus clarkii</taxonrv>\n                                  <common>cutthroat trout</common>\n                                  <taxoncl>\n                                    <taxonrn>Subspecies</taxonrn>\n                                    <taxonrv>Oncorhynchus clarkii bouvieri</taxonrv>\n                                    <common>Yellowstone cutthroat trout</common>\n                                    <common>TSN: 553416</common>\n                                  </taxoncl>\n                                </taxoncl>\n                                <taxoncl>\n                                  <taxonrn>Genus</taxonrn>\n                                  <taxonrv>Salmo</taxonrv>\n                                  <common>Antlantic salmon</common>\n                                </taxoncl>\n                                <taxoncl>\n                                  <taxonrn>Species</taxonrn>\n                                  <taxonrv>Salmo trutta Linnaeus</taxonrv>\n                                  <common>Brown trout</common>\n                                  <common>TSN: 161997</common>\n                                </taxoncl>\n                              </taxoncl>\n                            </taxoncl>\n                          </taxoncl>\n                        </taxoncl>\n                      </taxoncl>\n                    </taxoncl>\n                  </taxoncl>\n                </taxoncl>\n              </taxoncl>\n            </taxoncl>\n          </taxoncl>\n        </taxoncl>\n      </taxoncl>\n    </taxonomy>\n    <accconst>None.  Please see 'Distribution Info' for details.</accconst>\n    <useconst>None.  Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>\n    <ptcontac>\n      <cntinfo>\n        <cntperp>\n          <cntper>Robert Al-Chokhachy</cntper>\n          <cntorg>U.S. Geological Survey MIDCONTINENT REGION</cntorg>\n        </cntperp>\n        <cntpos>Research Fish Biologist</cntpos>\n        <cntaddr>\n          <addrtype>mailing and physical</addrtype>\n          <address>Suite 2</address>\n          <city>Bozeman</city>\n          <state>MT</state>\n          <postal>59715</postal>\n          <country>USA</country>\n        </cntaddr>\n        <cntvoice>406-599-9058</cntvoice>\n        <cntfax>406-994-6556</cntfax>\n        <cntemail>ral-chokhachy@usgs.gov</cntemail>\n      </cntinfo>\n    </ptcontac>\n  </idinfo>\n  <dataqual>\n    <attracc>\n      <attraccr>No estimates of \"true\" values were obtained. No tests to assess accuracy of the values were conducted in this study. However, we used sampling protocols that have been, and are currently being used, for sampling coldwater fishes in wadeable streams.</attraccr>\n    </attracc>\n    <logic>All datasets were assessed and validated for consistency.</logic>\n    <complete>The inferences from these data are limited to the specific dataset as sites were not randomly selected.</complete>\n    <posacc>\n      <horizpa>\n        <horizpar>3 meters</horizpar>\n      </horizpa>\n      <vertacc>\n        <vertaccr>Not relevant</vertaccr>\n      </vertacc>\n    </posacc>\n    <lineage>\n      <procstep>\n        <procdesc>FISH SAMPLING \n\nAll sampling was conducted under the Office of Research Compliance IACUC/AACUC Program at Montana State University (#109) and through annual Scientific Collection Permits from Montana Fish, Wildlife &amp; Parks. From 2013 to 2022, we performed mark-recapture sampling and measured the weight and length of captured YCT and brown trout within our study area while measuring temperature and streamflow. Our field methods largely followed those outlined in (Al-Chokhachy and Sepulveda 2019). Briefly, we used a systematic sampling design to designate 100 m sample reaches separated by approximately 450 m across areas of the streams that included both allopatric sections above the natural barrier in the Henry’s Fork and sympatric sections (i.e., both YCT and brown trout) below the barrier in the Henry’s Fork and in East Fork Duck Creek We conducted mark-recapture sampling in each reach twice a year, once in mid to late July, after YCT spawning and fry emergence, and once in mid to late October at the onset of winter when growth was expected to decrease. \n\nWe used standard backpack electrofishing procedures for wadable streams to sample individuals in each reach (Dunham et al. 2009). Sampling occurred via single or multi-pass electrofishing surveys; when multi-pass sampling was used, blocknets were deployed for closure of sample reaches. Upon completion of sampling, we placed captured fish in a submerged pass-through holding tank and then anesthetized fish using Aqui-S 20E (AQUI-S New Zealand). Once individuals lost equilibrium, we measured total length (TL), weighed, and checked all fish for any previous marks for recaptures. We tagged any unmarked fish ≥ 80 and &lt; 120 mm with a 12-mm passive integrated transponder (PIT) tag (half duplex) and fish ≥ 120 mm with a 23-mm PIT tag by making an incision with a scalpel slightly larger than the diameter of the tags on the ventral side anterior to the pectoral fins and then inserted the tag through the incision. After marking was completed, we placed fish in a flow-through recovery tank until they regained equilibrium and then released them near the point of capture.\n\nSTREAM TEMPERATURE AND FLOW DATA\n\nContinuous streamflow and stream temperature were monitored at three sites from 2012 through 2022.  Discharge was measured using a Hach FH950 Portable Flow Meter and stage and temperature were recorded by HOBO (Onset) Water Level Logger (U20L-04). Streamflow was estimated using standard stage-discharge approaches (Turnipseed and Sauer 2010; https://pubs.usgs.gov/tm/tm3-a8/.). Loggers were placed in perforated PVC housing to minimize bias in temperatures associated with thermal gains.\n\nREFERENCES\nAl-Chokhachy, R., and Sepulveda, A.J. 2019. Impacts of Nonnative Brown Trout on Yellowstone Cutthroat Trout in a Tributary Stream. North Am. J. Fish. Manag. 39(1): 17–28. doi:10.1002/nafm.10244.\nDunham, J.B., Rosenberger, A.E., Thurow, R.F., Dolloff, C.A., and Howell, P.J. 2009. Coldwater Fish in Wadeable Streams. In Standard Methods for Sampling North American Freshwater Fishes. American Fisheries Society. pp. 1–20.\nTurnipseed, D. P., and Sauer, V. B. 2010, Discharge measurements at gaging stations: U.S. Geological Survey Techniques and Methods book 3, chap. A8, 87 p. (Also available at http://pubs.usgs.gov/tm/tm3-a8/.\n\nAny use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government.</procdesc>\n        <procdate>20240815</procdate>\n      </procstep>\n    </lineage>\n  </dataqual>\n  <spref>\n    <horizsys>\n      <geograph>\n        <latres>0.0198444464</latres>\n        <longres>0.0198575728</longres>\n        <geogunit>Decimal seconds</geogunit>\n      </geograph>\n      <geodetic>\n        <horizdn>WGS_1984</horizdn>\n        <ellips>WGS_84</ellips>\n        <semiaxis>6378137.0</semiaxis>\n        <denflat>298.257223563</denflat>\n      </geodetic>\n    </horizsys>\n  </spref>\n  <eainfo>\n    <detailed>\n      <enttyp>\n        <enttypl>Fish mark-recapture data from Duck Creek_MT.csv</enttypl>\n        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>\n        <enttypds>Producer Defined</enttypds>\n      </enttyp>\n      <attr>\n        <attrlabl>survey_date</attrlabl>\n        <attrdef>Date of sampling with date in MM/DD/YYYY</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <rdom>\n            <rdommin>06/10/2013</rdommin>\n            <rdommax>10/07/2022</rdommax>\n          </rdom>\n        </attrdomv>\n      </attr>\n      <attr>\n        <attrlabl>stream</attrlabl>\n        <attrdef>The name of stream where the sampling occurred and fish were captured</attrdef>\n        <attrdefs>Producer Defined</attrdefs>\n        <attrdomv>\n          <edom>\n            <edomv>East Fork Duck Creek</edomv>\n            <edomvd>Occurs within East Fork Duck Creek</edomvd>\n            <edomvds>Producer defined</edomvds>\n          </edom>\n        </attrdomv>\n        <attrdomv>\n          <edom>\n            <edomv>Henrys Fork</edomv>\n            <edomvd>Occurs within Henrys Fork</edomvd>\n            <edomvds>Produce"
+        }
+      }
+    ]
+  }
+}

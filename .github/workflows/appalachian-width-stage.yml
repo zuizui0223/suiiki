@@ -1,0 +1,30 @@
+name: Appalachian life-stage response to measured width changes
+on:
+  push:
+    branches: [main]
+    paths: [scripts/appalachian_width_stage.py, .github/workflows/appalachian-width-stage.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 requests==2.32.5
+      - run: python scripts/appalachian_width_stage.py --self-test
+      - run: python -u scripts/appalachian_width_stage.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appalachian-width-stage
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

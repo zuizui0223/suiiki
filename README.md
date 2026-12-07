@@ -36,7 +36,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Chinook size-structured seasonal recovery](docs/estuary_chinook_size_contract.md): completed fixed size-event decomposition: all 36,085 events and archived seasonal contrasts reproduced; known-small-present event changes account for a majority of the spring/summer vs fall recovery contrast in all three cycles at both 70 and 100 FL boundaries. 14.0% of positive events unknown-size; no causal attribution, genetic stock, survival or movement inference.
 
-- [Independent stream fish life-stage source gate](docs/stream_lifestage_contract.md): Duck Creek 2013–2022 mark–recapture/hydroclimate and Appalachian 173-site stage counts; source acquisition and schema only, no new effect. Estuary analysis frozen; high-flow timing is not drought recovery.
+- [Independent stream fish life-stage source gate](docs/stream_lifestage_contract.md): Duck Creek 2013–2022 mark–recapture/hydroclimate and Appalachian 173-site stage counts; both sources acquired with published MD5 verification. Appalachian release actually 745 sites/8,130 surveys per metadata; new paired measured-width/age-stage diagnostic fixed, no result yet. Estuary frozen; measured width alone is not a drought event.
 
 ## Earlier structural evidence and independent test
 
