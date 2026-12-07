@@ -43,9 +43,19 @@ def inspect(name,b,depth=0):
                 # archive is hashed in full; no large member is extracted
                 # or materialized, and no author code is executed.
                 if suff in (".csv",".tsv",".tab"):
-                    with z.open(x) as f:
-                        d=pd.read_csv(f,sep="," if suff==".csv" else "\t",nrows=100,encoding="utf-8-sig",low_memory=False)
-                    a["inspection"]={"kind":"table_preview","first_100_rows_schema":schema(d)}
+                    # Byte-level checksum is unaffected by text decoding.
+                    # Probe explicit encodings and preserve any parse failure.
+                    errors=[]
+                    for enc in ("utf-8-sig","cp1252","latin-1"):
+                        try:
+                            with z.open(x) as f:
+                                d=pd.read_csv(f,sep="," if suff==".csv" else "\t",nrows=100,encoding=enc,low_memory=False)
+                            a["inspection"]={"kind":"table_preview","encoding":enc,"first_100_rows_schema":schema(d)}
+                            break
+                        except (UnicodeError,pd.errors.ParserError,ValueError) as exc:
+                            errors.append({"encoding":enc,"error":str(exc)[:400]})
+                    else:
+                        a["inspection"]={"kind":"schema_requires_review","errors":errors}
                 elif suff in (".txt",".md",".r",".rmd"):
                     with z.open(x) as f:v=f.read(16000)
                     a["inspection"]={"kind":"text_preview","text":v.decode("utf-8",errors="replace")[:6000]}
@@ -100,8 +110,12 @@ def main(out,raw):
         b=bytes(b)
         require(len(b)==f["size"] and hashlib.md5(b).hexdigest()==f["md5"],"File identity")
         (raw/f["name"]).write_bytes(b)
-        rc={"name":f["name"],"size":len(b),"sha256":digest(b),"md5_verified":True,"inspection":inspect(f["name"],b)}
-        result["files"].append(rc);record(out/"source_receipt.json",result);emit("ESTUARY_FILE",rc)
+        rc={"name":f["name"],"size":len(b),"sha256":digest(b),"md5_verified":True,"inspection":{"kind":"not_inspected"}}
+        result["files"].append(rc);record(out/"source_receipt.json",result)
+        try:rc["inspection"]=inspect(f["name"],b)
+        except (UnicodeError,pd.errors.ParserError,ValueError,KeyError,zipfile.BadZipFile) as exc:
+            rc["inspection"]={"kind":"schema_requires_review","error_type":type(exc).__name__,"error":str(exc)[:500]}
+        record(out/"source_receipt.json",result);emit("ESTUARY_FILE",rc)
     emit("ESTUARY_ACQUIRED",{"files":len(result["files"]),"scope":"Source verification only. No biological model estimated."})
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);p.add_argument("--raw",type=Path,required=True)
