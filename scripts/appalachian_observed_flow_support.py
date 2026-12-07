@@ -63,7 +63,7 @@ def acquire(raw,out):
     from dbfread import DBF
     raw.mkdir(parents=True,exist_ok=True)
     p=raw/"SWIM_gage_loc.dbf"
-    b=fetch(PINNED_DBF["url"],cap=PINNED_DBF["size"])
+    b=p.read_bytes() if p.exists() else fetch(PINNED_DBF["url"],cap=PINNED_DBF["size"])
     require(len(b)==PINNED_DBF["size"] and sha(b)==PINNED_DBF["sha256"] and hashlib.md5(b).hexdigest()==PINNED_DBF["md5"],"Pinned DBF changed")
     p.write_bytes(b)
     g=pd.DataFrame(iter(DBF(str(p),encoding="latin1",char_decode_errors="strict")))
@@ -75,9 +75,19 @@ def acquire(raw,out):
     counts={k:{str(a):int(b) for a,b in g[k].value_counts(dropna=False).items()} for k in ("qc_final","gage_type")}
     receipt={"rows":len(g),"indexed":int((g.comid>0).sum()),"fields":list(g.columns),"duplicate_gage_rows":int(g.gage_no.duplicated(keep=False).sum()),"code_counts":counts,"pinned_dbf":PINNED_DBF,"metadata_status":"UNVERIFIED_XML_NO_QC_INTERPRETATION"}
     emit("GAUGE_SWIM_FRAME",receipt);write(out/"dbf_receipt.json",receipt)
-    require(not g.gage_no.duplicated().any(),"Duplicate streamgage ID")
     require(len(g)==13248 and int((g.comid>0).sum())==12422,"SWIM published indexed inventory discrepancy")
-    require(g.loc[g.comid>0,"gage_no"].str.fullmatch(r"\d{8,15}").all(),"Malformed gage identifiers")
+    require(receipt["duplicate_gage_rows"]==12,"Pinned duplicate inventory changed")
+    # The official source has duplicate IDs. Keep all rows in the
+    # inventory, quarantine entire duplicate identities and malformed
+    # IDs rather than choose a record or halt unrelated reaches.
+    g["duplicate_id"]=g.gage_no.duplicated(keep=False)
+    g["malformed_id"]=~g.gage_no.str.fullmatch(r"\d{8,15}")
+    g["id_eligible"]=~(g.duplicate_id|g.malformed_id)
+    conflicts=g.loc[~g.id_eligible,["gage_no","comid","gage_type","qc_final","lat_nwis","long_nwis","lat_snap","long_snap","duplicate_id","malformed_id"]]
+    diagnosis={"duplicate_rows":int(g.duplicate_id.sum()),"duplicate_ids":int(g.loc[g.duplicate_id,"gage_no"].nunique()),
+        "malformed_indexed_rows":int((g.malformed_id&(g.comid>0)).sum()),"indexed_quarantined_rows":int((~g.id_eligible&(g.comid>0)).sum()),
+        "conflicts":json.loads(conflicts.to_json(orient="records"))}
+    write(out/"gage_id_diagnosis.json",diagnosis);emit("GAUGE_ID_DIAGNOSIS",diagnosis)
     return g,[]
 def distance(lat1,lon1,lat2,lon2):
     a,b,c,d=map(math.radians,(lat1,lon1,lat2,lon2))
@@ -87,28 +97,38 @@ def match(p,g):
     sites=p[["site","comid","lat","lon","state"]].drop_duplicates()
     require(not sites.site.duplicated().any(),"Site identity")
     target=g[g.comid.isin(set(p.comid))].copy()
-    keep=[x for x in ("gage_no","gage_name","gage_type","comid","comid_meas","state","qc_final","movedcomid","checked","reviewed","qc_notes1","rev_notes2","ver_notes3","gage_info","lat_nwis","long_nwis","lat_snap","long_snap") if x in target]
+    keep=[x for x in ("gage_no","gage_name","gage_type","comid","comid_meas","state","qc_final","movedcomid","checked","reviewed","qc_notes1","rev_notes2","ver_notes3","gage_info","lat_nwis","long_nwis","lat_snap","long_snap","id_eligible") if x in target]
     tab=json.loads(target[keep].to_json(orient="records"))
-    emit("GAUGE_EXACT_COMID_CANDIDATES",{"gages":len(target),"comids":int(target.comid.nunique()),"records":tab})
-    r=[]
-    for s in sites.itertuples(index=False):
-        a=target[target.comid==s.comid]
-        for v in a.itertuples(index=False):
-            try:coords=[float(v.lat_nwis),float(v.long_nwis),float(v.lat_snap),float(v.long_snap)]
-            except (ValueError,TypeError):continue
-            if not np.isfinite(coords).all() or not (-90<=coords[0]<=90 and -90<=coords[2]<=90 and -180<=coords[1]<=180 and -180<=coords[3]<=180):continue
-            dn=distance(s.lat,s.lon,*coords[:2]);ds=distance(s.lat,s.lon,*coords[2:])
-            r.append({"site":s.site,"comid":int(s.comid),"gage":v.gage_no,"distance_nwis_km":dn,"distance_snap_km":ds,
-                "within_2km_both":dn<=2 and ds<=2,"qc_final":str(v.qc_final),"gage_type":str(v.gage_type)})
-    z=pd.DataFrame(r,columns=["site","comid","gage","distance_nwis_km","distance_snap_km","within_2km_both","qc_final","gage_type"])
-    strict=z[z.within_2km_both==True].copy()
-    ambiguous=set(strict.loc[strict.site.duplicated(keep=False),"site"])
-    strict=strict[~strict.site.isin(ambiguous)]
+    emit("GAUGE_EXACT_COMID_CANDIDATES",{"records_count":len(target),"unique_ids":int(target.gage_no.nunique()),"comids":int(target.comid.nunique()),"records":tab})
+    r=[];unknown_sites=set()
+    for v in sites.itertuples(index=False):
+        a=target[target.comid==v.comid]
+        for x in a.itertuples(index=False):
+            try:coords=[float(x.lat_nwis),float(x.long_nwis),float(x.lat_snap),float(x.long_snap)]
+            except (ValueError,TypeError):
+                unknown_sites.add(v.site);continue
+            if not np.isfinite(coords).all() or not (-90<=coords[0]<=90 and -90<=coords[2]<=90 and -180<=coords[1]<=180 and -180<=coords[3]<=180):
+                unknown_sites.add(v.site);continue
+            dn=distance(v.lat,v.lon,*coords[:2]);ds=distance(v.lat,v.lon,*coords[2:])
+            r.append({"site":v.site,"comid":int(v.comid),"gage":x.gage_no,"distance_nwis_km":dn,"distance_snap_km":ds,
+                "within_2km_both":dn<=2 and ds<=2,"qc_final":str(x.qc_final),"gage_type":str(x.gage_type),"id_eligible":bool(x.id_eligible)})
+    z=pd.DataFrame(r,columns=["site","comid","gage","distance_nwis_km","distance_snap_km","within_2km_both","qc_final","gage_type","id_eligible"])
+    near=z[z.within_2km_both==True].copy()
+    ambiguous=set(near.loc[near.site.duplicated(keep=False),"site"])
+    disputed=set(near.loc[near.id_eligible!=True,"site"])
+    strict=near[~near.site.isin(ambiguous|disputed|unknown_sites)]
     q=p.merge(strict[["site","gage","distance_nwis_km","distance_snap_km","qc_final","gage_type"]],on="site",how="left",validate="many_to_one")
-    support={"input_sites":len(sites),"input_pairs":len(p),"input_comids":p.comid.nunique(),"exact_comid_gages":len(target),
-        "exact_comid_reaches":int(target.comid.nunique()),"exact_comid_sites":int(z.site.nunique()),"exact_comid_pairs":int(p.site.isin(z.site).sum()),
-        "unique_near_gages":int(strict.gage.nunique()),"unique_near_sites":len(strict),"unique_near_reaches":int(strict.comid.nunique()),"unique_near_pairs":int(q.gage.notna().sum()),"ambiguous_near_sites":len(ambiguous),
-        "scope":"Same SWIM COMID, unique station and raw/snap distance <=2 km; candidates, not certified local flow. No outcome-based station selection."}
+    exact_sites=set(sites.loc[sites.comid.isin(set(target.comid)),"site"])
+    support={"input_sites":len(sites),"input_pairs":len(p),"input_comids":p.comid.nunique(),
+        "exact_comid_gages":int(target.gage_no.nunique()),"exact_comid_records":len(target),"exact_comid_reaches":int(target.comid.nunique()),
+        "exact_comid_sites":len(exact_sites),"exact_comid_pairs":int(p.site.isin(exact_sites).sum()),
+        "exact_comid_valid_coordinate_sites":int(z.site.nunique()),
+        "unique_near_gages":int(strict.gage.nunique()),"unique_near_sites":len(strict),"unique_near_reaches":int(strict.comid.nunique()),"unique_near_pairs":int(q.gage.notna().sum()),
+        "ambiguous_near_sites":len(ambiguous),"invalid_id_near_sites":len(disputed),"unresolved_coordinate_sites":len(unknown_sites),
+        "duplicate_id_records_on_target_reaches":int(target.duplicate_id.sum()),
+        "upper_bound_gate":{"required_gages":10,"required_reaches":20,"required_pairs":40,
+            "passed":bool(strict.gage.nunique()>=10 and strict.comid.nunique()>=20 and q.gage.notna().sum()>=40)},
+        "scope":"Same SWIM COMID, unique undisputed station and raw/snap distance <=2 km; unknown coordinates block uniqueness; candidates only. No outcome-based selection."}
     emit("GAUGE_MATCH_SUPPORT",support)
     return q,z,strict,support
 def corroborate(strict):
@@ -200,15 +220,17 @@ def run(prior,expected,raw,out):
     # and exact matching before the ecological fit. Independent NLDI
     # corroboration required for all flow support. Bound request count.
     require(strict.gage.nunique()<=30,"Candidate gauge query cap")
-    corr=corroborate(strict)
+    # If even the optimistic strict-candidate upper bound fails, no
+    # amount of NLDI or daily data acquisition can meet the macro gate.
+    corr=corroborate(strict) if support["upper_bound_gate"]["passed"] else []
     confirmed={r["gage"] for r in corr if r["status"]=="AGREES"}
     # XML failed the published checksum; even an NLDI match cannot
     # replace the outstanding QC metadata. Do not run daily acquisition
     # or use any station for biological flow estimation in this audit.
     result={"source_doi":DOI,"match":support,"nldi":corr,
-        "confirmed_candidate_gages":len(confirmed),
-        "candidate_pairs_with_nldi_agreement":int(q.gage.isin(confirmed).sum()),
-        "daily_status":"NOT_RUN_UNVERIFIED_QC_METADATA" if confirmed else "NO_CONFIRMED_CANDIDATES",
+        "confirmed_candidate_gages":len(confirmed) if support["upper_bound_gate"]["passed"] else None,
+        "candidate_pairs_with_nldi_agreement":int(q.gage.isin(confirmed).sum()) if support["upper_bound_gate"]["passed"] else None,
+        "daily_status":"NOT_RUN_UNVERIFIED_QC_METADATA" if support["upper_bound_gate"]["passed"] else "NOT_EVALUABLE_INSUFFICIENT_CANDIDATE_UPPER_BOUND",
         "scope":"Attribute-only candidate support. No QC certification, flow or stage model. Do not call no candidates absence of local streamflow."}
     write(out/"gauge_support_summary.json",result)
     emit("GAUGE_FINAL_SUPPORT",result)

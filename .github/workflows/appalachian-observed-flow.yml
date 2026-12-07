@@ -28,6 +28,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          name: verified-swim-dbf
+          path: raw/SWIM_gage_loc.dbf
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
           name: appalachian-observed-flow-support
           path: results/
           if-no-files-found: warn

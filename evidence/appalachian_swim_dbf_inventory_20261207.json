@@ -1,0 +1,57 @@
+{
+  "run_id": 47809856643,
+  "job_id": 146597157941,
+  "code_commit": "624a1839e467f5ff63877f55e30e78d231c437b7",
+  "frame": {
+    "rows": 13248,
+    "indexed": 12422,
+    "fields": [
+      "gage_no",
+      "gage_name",
+      "gage_type",
+      "lat_nwis",
+      "long_nwis",
+      "sqkm_nwis",
+      "lat_snap",
+      "long_snap",
+      "comid",
+      "comid_meas",
+      "reachcode",
+      "reach_meas",
+      "nhdplusreg",
+      "state",
+      "pass",
+      "checked",
+      "qc_notes1",
+      "reviewed",
+      "rev_notes2",
+      "ver_notes3",
+      "gage_info",
+      "qc_final",
+      "movedcomid"
+    ],
+    "duplicate_gage_rows": 12,
+    "code_counts": {
+      "qc_final": {
+        "AutoRef": 6109,
+        "OK": 5734,
+        "Drop": 826,
+        "Move": 520,
+        "OK - Shift": 59
+      },
+      "gage_type": {
+        "CrestStage": 7096,
+        "ContGage": 6152
+      }
+    },
+    "pinned_dbf": {
+      "url": "https://www.sciencebase.gov/catalog/file/get/5ebe92af82ce476925e44b8f?f=__disk__4c%2F16%2Fe5%2F4c16e587516531269ee2fe3e78e3fc79319f02bf",
+      "size": 16295810,
+      "sha256": "ddc9081a6a1280407617c121ad1b8c8f213ed65a451d0cd1be038d189d7efa6e",
+      "md5": "a1ec88ff2096c67afd56bedf053db2b7"
+    },
+    "metadata_status": "UNVERIFIED_XML_NO_QC_INTERPRETATION"
+  },
+  "status": "DUPLICATE_IDENTIFIER_GUARD_FAILED_BEFORE_MATCH",
+  "no_estimates": true
+}
