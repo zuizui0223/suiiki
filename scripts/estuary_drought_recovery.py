@@ -11,6 +11,10 @@ from urllib3.util.retry import Retry
 PINS={"DroughtCycleTimeSeries_1967thru2017_20180828.xlsx":{"id":24432287,"size":19784,"md5":"4c6dda8bb117cc0595905b14672e5bc6","sha256":"3d73041cb497d3dd3c28ebfec48f97f384cb1d77fa38a961b5ebd3233d5d02a7","url":"https://ndownloader.figshare.com/files/24432287"},"DJFMP Beach Seine Survey - EDI dataset.zip":{"id":24433778,"size":6673230,"md5":"aefbaa1edc4a48bb359b4c35fa1029bb","sha256":"0b1b3c9109cd846034929a105551c010b7a43ccf8f74b98831bbe598b6a55cc7","url":"https://ndownloader.figshare.com/files/24433778"},"FMWT 1967-2017 Dataset.zip":{"id":24435194,"size":24042929,"md5":"c5281d2365c85b4d1fd8ce95e0285477","sha256":"29fe7bb1729113ea3692d90d38d9e8ec58d87ad2df61c50dea9f6c57696839cb","url":"https://ndownloader.figshare.com/files/24435194"}}
 PELG=("American Shad","Delta Smelt","Longfin Smelt","Splittail","Striped Bass","Threadfin Shad")
 LITT=("Splittail","Mississippi Silverside","Largemouth Bass","Sacramento Sucker","Bluegill","Redear Sunfish","Chinook Salmon")
+SCIENTIFIC={"American Shad":"alosa sapidissima","Delta Smelt":"hypomesus transpacificus","Longfin Smelt":"spirinchus thaleichthys",
+    "Splittail":"pogonichthys macrolepidotus","Striped Bass":"morone saxatilis","Threadfin Shad":"dorosoma petenense",
+    "Mississippi Silverside":"menidia audens","Largemouth Bass":"micropterus salmoides","Sacramento Sucker":"catostomus occidentalis",
+    "Bluegill":"lepomis macrochirus","Redear Sunfish":"lepomis microlophus","Chinook Salmon":"oncorhynchus tshawytscha"}
 CYCLES=(1,2,3,4,5)
 SEASONS={"shared_fall":(9,10,11,12),"program_all_months":tuple(range(1,13))}
 S=requests.Session()
@@ -38,6 +42,22 @@ def norm(s):
     return s.fillna("").astype(str).str.strip().str.lower().str.replace(r"\s+"," ",regex=True)
 def tax(s):
     return norm(s).replace({"sacramento splittail":"splittail"})
+def source_mapping(o,species):
+    # Explicit common-name aliases and exact binomials. Source age-specific
+    # striped bass codes are combined only when names specify that species
+    # (or the exact scientific name), because this is all-size detection.
+    common=tax(o.CommonName)
+    scientific=norm(o.Genus)+" "+norm(o.Species)
+    mapping={};labels={}
+    for sp in species:
+        mask=common.eq(sp.lower())|scientific.eq(SCIENTIFIC[sp])
+        if sp=="Striped Bass":mask|=common.str.fullmatch(r"striped bass(?:[ -]+age[ -]*[0-3](?:\+)?|[ -]+adult|[ -]+juvenile|[ -]+yoy)")
+        q=o.loc[mask,["OrganismCode","CommonName","Genus","Species"]].drop_duplicates()
+        mapping[sp]=sorted(set(q.OrganismCode.dropna()))
+        labels[sp]=json.loads(q.to_json(orient="records"))
+    emit("RECOVERY_TAXON_MAPPING",labels)
+    require(any(mapping.values()),"No focal taxon matches")
+    return mapping,labels
 def idnum(s):
     a=pd.to_numeric(s,errors="raise")
     require(a.notna().all() and (a%1==0).all(),"Noninteger ID")
@@ -75,8 +95,8 @@ def fmwt(raw):
     flags=f[flag].apply(lambda x:norm(x).isin(["0","0.0","false","no"])).all(axis=1)
     # Do not let missing or erroneous catch counts become target absences.
     o["tax"]=tax(o.CommonName)
-    mapping={sp:sorted(set(o.loc[o.tax==sp.lower(),"OrganismCode"].dropna())) for sp in PELG}
-    require(all(mapping.values()),"Unresolved focal taxon common names: "+str(mapping))
+    mapping,labels=source_mapping(o,PELG)
+    resolved=tuple(sp for sp in PELG if mapping[sp])
     flat={code:sp for sp,cs in mapping.items() for code in cs}
     require(len(flat)==sum(map(len,mapping.values())),"Overlapping focal code")
     c["n"]=pd.to_numeric(c.Catch,errors="coerce")
@@ -86,14 +106,14 @@ def fmwt(raw):
     p=c[c.SampleRowID.isin(valid.SampleRowID)&(c.n>0)&c.OrganismCode.isin(flat)].copy()
     p["species"]=p.OrganismCode.map(flat)
     d=valid[["SampleRowID","StationCode","year","month"]].rename(columns={"StationCode":"station"})
-    for sp in PELG:d[sp]=d.SampleRowID.isin(set(p.loc[p.species==sp,"SampleRowID"])).astype("int8")
+    for sp in resolved:d[sp]=d.SampleRowID.isin(set(p.loc[p.species==sp,"SampleRowID"])).astype("int8")
     # Sample.csv defines surveyed tows (including no catch rows); no
     # unsampled date/station rows are added.
     audit={"raw_samples":len(f),"selected_calendar_index_samples":int(base.sum()),"selected_quality_samples":len(d),
         "excluded_quality_flags":int((base&~flags).sum()),"excluded_bad_catch_samples":int((base&flags&f.SampleRowID.isin(bad)).sum()),
         "selected_stations":d.station.nunique(),"selected_years":sorted(map(int,d.year.unique())),
         "samples_without_catch_rows":int((~d.SampleRowID.isin(c.SampleRowID)).sum()),
-        "focal_code_mapping":mapping,"flag_values":{k:sorted(f[k].fillna("[missing]").unique().tolist())[:20] for k in flag}}
+        "focal_code_mapping":mapping,"taxon_labels":labels,"unresolved_focal_species":[sp for sp in PELG if not mapping[sp]],"flag_values":{k:sorted(f[k].fillna("[missing]").unique().tolist())[:20] for k in flag}}
     emit("RECOVERY_FMWT_FRAME",audit)
     return d.drop(columns="SampleRowID"),audit
 def beach(raw):
@@ -105,11 +125,11 @@ def beach(raw):
         allowed=set(station.loc[station.Region.isin(["1","2","3","4","5"]),"StationCode"].dropna())
         taxonomy=zcsv(z,"DJFMP_Fish_Taxonomy.csv",["OrganismCode","CommonName","Genus","Species"])
         taxonomy["tax"]=tax(taxonomy.CommonName)
-        mapping={sp:sorted(set(taxonomy.loc[taxonomy.tax==sp.lower(),"OrganismCode"].dropna())) for sp in LITT}
-        require(all(mapping.values()),"Unresolved littoral focal common names: "+str(mapping))
+        mapping,labels=source_mapping(taxonomy,LITT)
+        resolved=tuple(sp for sp in LITT if mapping[sp])
         flat={code:sp for sp,cs in mapping.items() for code in cs}
         require(len(flat)==sum(map(len,mapping.values())),"Overlapping focal code")
-        events=set();detections={sp:set() for sp in LITT};bad=set();raw_rows=0;eligible_rows=0;invalid_rows=0
+        events=set();detections={sp:set() for sp in resolved};bad=set();raw_rows=0;eligible_rows=0;invalid_rows=0
         with z.open(name) as stream:
             for chunk in pd.read_csv(stream,usecols=use,dtype=str,encoding="utf-8-sig",chunksize=125000):
                 raw_rows+=len(chunk)
@@ -125,15 +145,17 @@ def beach(raw):
                 invalid=d.n.isna()|(d.n<0)
                 invalid_rows+=int(invalid.sum())
                 bad.update(d.loc[invalid&d.OrganismCode.isin(flat),keys].drop_duplicates().itertuples(index=False,name=None))
-                for sp,codes in mapping.items():
+                for sp in resolved:
+                    codes=mapping[sp]
                     detections[sp].update(d.loc[d.OrganismCode.isin(codes)&(d.n>0),keys].drop_duplicates().itertuples(index=False,name=None))
     valid=sorted(events-bad)
     require(bool(valid),"No valid beach-seine events")
     d=pd.DataFrame(valid,columns=["station","date","time","year","month"])
-    for sp in LITT:d[sp]=np.fromiter((k in detections[sp] for k in valid),dtype=np.int8,count=len(valid))
+    for sp in resolved:d[sp]=np.fromiter((k in detections[sp] for k in valid),dtype=np.int8,count=len(valid))
     audit={"raw_rows":raw_rows,"eligible_rows":eligible_rows,"invalid_count_rows":invalid_rows,
         "event_candidates":len(events),"invalid_focal_event_keys":len(bad),"valid_events":len(d),"selected_stations":d.station.nunique(),
-        "selected_years":sorted(map(int,d.year.unique())),"focal_code_mapping":mapping,
+        "selected_years":sorted(map(int,d.year.unique())),"focal_code_mapping":mapping,"taxon_labels":labels,
+        "unresolved_focal_species":[sp for sp in LITT if not mapping[sp]],
         "scope":"SEIN, gear condition code 1, regions 1–5, 1995–2017; event = station/date/time; no imputed absent surveys."}
     emit("RECOVERY_BEACH_FRAME",audit);return d.drop(columns=["date","time"]),audit
 def trajectory(p,d,r):
@@ -194,7 +216,9 @@ def main(raw,out):
     results=[];support=[];frames={}
     for program,loader,species in (("FMWT",fmwt,PELG),("DJFMP",beach,LITT)):
         d,a=loader(raw);frames[program]=a
-        r,s=analyze(d,program,species,ph);results.extend(r);support.extend(s)
+        available=tuple(sp for sp in species if sp in d.columns)
+        require(bool(available),"No identified focal taxa")
+        r,s=analyze(d,program,available,ph);results.extend(r);support.extend(s)
         pd.DataFrame(results).to_csv(out/"species_cycle_recovery.csv",index=False)
         write(out/"support.json",support);write(out/"frame_receipt.json",frames)
     # Both programs have three shared late cycles; report all five FMWT
