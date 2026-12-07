@@ -1,0 +1,28 @@
+name: Duck Creek matched size and observed recapture diagnostic
+on:
+  push:
+    branches: [main]
+    paths: [scripts/duck_creek_size_matched.py, .github/workflows/duck-creek-size-matched.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python scripts/duck_creek_stage_support.py --self-test
+      - run: python scripts/duck_creek_size_matched.py --self-test
+      - run: python -u scripts/duck_creek_size_matched.py --raw raw --out results --expected evidence/duck_creek_stage_support_20261207.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duck-creek-size-matched
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

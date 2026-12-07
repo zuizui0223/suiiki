@@ -1,0 +1,819 @@
+{
+  "run_id": 47795584040,
+  "job_id": 146548412482,
+  "code_commit": "cc2249ace6a8d95bbe9980df295efbd79c5e947d",
+  "fish_frame": {
+    "raw_rows": 6288,
+    "eligible_fish_rows": 6288,
+    "date_range": [
+      "2013-06-10",
+      "2022-10-07"
+    ],
+    "taxa": {
+      "YCT": 3813,
+      "BNT": 2475
+    },
+    "reach_count": 16,
+    "nonempty_reach_dates": 189,
+    "year_months": [
+      {
+        "year": 2013,
+        "month": 6,
+        "rows": 18
+      },
+      {
+        "year": 2013,
+        "month": 10,
+        "rows": 17
+      },
+      {
+        "year": 2014,
+        "month": 6,
+        "rows": 177
+      },
+      {
+        "year": 2014,
+        "month": 10,
+        "rows": 262
+      },
+      {
+        "year": 2015,
+        "month": 6,
+        "rows": 70
+      },
+      {
+        "year": 2015,
+        "month": 7,
+        "rows": 252
+      },
+      {
+        "year": 2015,
+        "month": 10,
+        "rows": 342
+      },
+      {
+        "year": 2016,
+        "month": 5,
+        "rows": 71
+      },
+      {
+        "year": 2016,
+        "month": 7,
+        "rows": 200
+      },
+      {
+        "year": 2016,
+        "month": 10,
+        "rows": 203
+      },
+      {
+        "year": 2017,
+        "month": 7,
+        "rows": 258
+      },
+      {
+        "year": 2017,
+        "month": 10,
+        "rows": 413
+      },
+      {
+        "year": 2018,
+        "month": 7,
+        "rows": 270
+      },
+      {
+        "year": 2018,
+        "month": 10,
+        "rows": 329
+      },
+      {
+        "year": 2019,
+        "month": 7,
+        "rows": 275
+      },
+      {
+        "year": 2019,
+        "month": 8,
+        "rows": 114
+      },
+      {
+        "year": 2019,
+        "month": 10,
+        "rows": 403
+      },
+      {
+        "year": 2020,
+        "month": 7,
+        "rows": 341
+      },
+      {
+        "year": 2020,
+        "month": 10,
+        "rows": 483
+      },
+      {
+        "year": 2021,
+        "month": 7,
+        "rows": 292
+      },
+      {
+        "year": 2021,
+        "month": 10,
+        "rows": 579
+      },
+      {
+        "year": 2022,
+        "month": 5,
+        "rows": 84
+      },
+      {
+        "year": 2022,
+        "month": 7,
+        "rows": 215
+      },
+      {
+        "year": 2022,
+        "month": 10,
+        "rows": 620
+      }
+    ],
+    "reach_types": [
+      {
+        "stream": "East Fork Duck Creek",
+        "reach_type": "sympatric",
+        "rows": 3061
+      },
+      {
+        "stream": "Henrys Fork",
+        "reach_type": "allopatric",
+        "rows": 2332
+      },
+      {
+        "stream": "Henrys Fork",
+        "reach_type": "sympatric",
+        "rows": 895
+      }
+    ],
+    "reach_lengths": {
+      "100": 6269,
+      "175": 19
+    },
+    "tag_rows": 5332,
+    "unique_tags": 2979,
+    "ambiguous_tag_count": 41,
+    "valid_tag_rows": 5197,
+    "valid_unique_tags": 2938,
+    "documented_untagged_rows": 956,
+    "unrecognized_nonempty_tag_values": {},
+    "ambiguous_site_month_year": 0,
+    "tagged_below_80_rows": 28,
+    "scope": "PIT-format records only; metadata tagging threshold 80 mm, not age classes. Fish-row file does not certify visits with no fish."
+  },
+  "hydro_frame": {
+    "raw_rows": 98463,
+    "valid_timestamp_location_rows": 98463,
+    "conflicting_or_missing_hour_bins": 6882,
+    "valid_hour_bins": 83039,
+    "complete_days": 3380,
+    "locations": [
+      {
+        "stream": "East Fork Duck Creek",
+        "location": "East Fork Duck Creek  above confluence",
+        "rows": 18394,
+        "coords": [
+          {
+            "latitude": "45.8757",
+            "longitude": "-110.24775"
+          }
+        ],
+        "date_range": [
+          "2017-07-14",
+          "2022-10-07"
+        ],
+        "complete_days": 465,
+        "years": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2022
+        ]
+      },
+      {
+        "stream": "East Fork Duck Creek",
+        "location": "East Fork Duck Creek  below confluence",
+        "rows": 40812,
+        "coords": [
+          {
+            "latitude": "45.871421",
+            "longitude": "-110.24438"
+          }
+        ],
+        "date_range": [
+          "2014-06-16",
+          "2022-10-06"
+        ],
+        "complete_days": 1493,
+        "years": [
+          2014,
+          2015,
+          2016,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "location": "NA",
+        "rows": 39257,
+        "coords": [
+          {
+            "latitude": "45.90132",
+            "longitude": "-110.24998"
+          }
+        ],
+        "date_range": [
+          "2013-06-01",
+          "2022-10-07"
+        ],
+        "complete_days": 1422,
+        "years": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2022
+        ]
+      }
+    ],
+    "scope": "Stage-discharge estimates from source, daily joint flow/temperature support >=20 hourly bins."
+  },
+  "summary": {
+    "eligible_reach_year_intervals": 72,
+    "unique_reaches": 14,
+    "interval_exclusions": {
+      "missing_nonempty_month": 16
+    },
+    "hydro_support": {
+      "AMBIGUOUS_OR_MISSING_LOGGER": 36,
+      "SUPPORTED_STREAM_PROXY": 29,
+      "INCOMPLETE_DAILY_COVERAGE": 7
+    },
+    "risk_rows": 1970,
+    "unique_risk_tags": 1553,
+    "groups": [
+      {
+        "taxa": "BNT",
+        "reach_type": "sympatric",
+        "size_class": "120+",
+        "rows": 751,
+        "tags": 542,
+        "reach_years": 42,
+        "same_reach_recaptures": 327,
+        "observed_recapture_fraction": 0.43541944074567246,
+        "other_reach_detections": 2,
+        "valid_growth_pairs": 327,
+        "median_growth_mm": 10
+      },
+      {
+        "taxa": "BNT",
+        "reach_type": "sympatric",
+        "size_class": "80-119",
+        "rows": 147,
+        "tags": 147,
+        "reach_years": 30,
+        "same_reach_recaptures": 26,
+        "observed_recapture_fraction": 0.17687074829931973,
+        "other_reach_detections": 0,
+        "valid_growth_pairs": 26,
+        "median_growth_mm": 21
+      },
+      {
+        "taxa": "YCT",
+        "reach_type": "allopatric",
+        "size_class": "120+",
+        "rows": 494,
+        "tags": 412,
+        "reach_years": 30,
+        "same_reach_recaptures": 205,
+        "observed_recapture_fraction": 0.4149797570850202,
+        "other_reach_detections": 15,
+        "valid_growth_pairs": 205,
+        "median_growth_mm": 4
+      },
+      {
+        "taxa": "YCT",
+        "reach_type": "allopatric",
+        "size_class": "80-119",
+        "rows": 154,
+        "tags": 154,
+        "reach_years": 29,
+        "same_reach_recaptures": 54,
+        "observed_recapture_fraction": 0.35064935064935066,
+        "other_reach_detections": 0,
+        "valid_growth_pairs": 54,
+        "median_growth_mm": 17.5
+      },
+      {
+        "taxa": "YCT",
+        "reach_type": "sympatric",
+        "size_class": "120+",
+        "rows": 358,
+        "tags": 309,
+        "reach_years": 41,
+        "same_reach_recaptures": 150,
+        "observed_recapture_fraction": 0.41899441340782123,
+        "other_reach_detections": 6,
+        "valid_growth_pairs": 150,
+        "median_growth_mm": 3
+      },
+      {
+        "taxa": "YCT",
+        "reach_type": "sympatric",
+        "size_class": "80-119",
+        "rows": 66,
+        "tags": 66,
+        "reach_years": 21,
+        "same_reach_recaptures": 14,
+        "observed_recapture_fraction": 0.21212121212121213,
+        "other_reach_detections": 0,
+        "valid_growth_pairs": 14,
+        "median_growth_mm": 12
+      }
+    ],
+    "stream_proxy_years": [
+      {
+        "stream": "Henrys Fork",
+        "year": 2015,
+        "rows": 177,
+        "tags": 177,
+        "reach_years": 5,
+        "discharge_minmax": [
+          0.02452932006335034,
+          0.0246523158236532
+        ],
+        "temperature_minmax": [
+          10.442929292929295,
+          10.466964285714287
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2016,
+        "rows": 126,
+        "tags": 126,
+        "reach_years": 5,
+        "discharge_minmax": [
+          0.0351294279494382,
+          0.03527142543960674
+        ],
+        "temperature_minmax": [
+          10.452247191011235,
+          10.527668539325843
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2017,
+        "rows": 115,
+        "tags": 115,
+        "reach_years": 5,
+        "discharge_minmax": [
+          0.036455858232974904,
+          0.036455858232974904
+        ],
+        "temperature_minmax": [
+          9.41912724014337,
+          9.41912724014337
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2018,
+        "rows": 95,
+        "tags": 95,
+        "reach_years": 4,
+        "discharge_minmax": [
+          0.03803482172041062,
+          0.038041691780952375
+        ],
+        "temperature_minmax": [
+          9.977053682500001,
+          10.026761961594204
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2019,
+        "rows": 87,
+        "tags": 87,
+        "reach_years": 1,
+        "discharge_minmax": [
+          0.0314332318818408,
+          0.0314332318818408
+        ],
+        "temperature_minmax": [
+          9.816905472636817,
+          9.816905472636817
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2020,
+        "rows": 106,
+        "tags": 106,
+        "reach_years": 4,
+        "discharge_minmax": [
+          0.02451896485222222,
+          0.024592568883223684
+        ],
+        "temperature_minmax": [
+          10.878420504385964,
+          10.900577222222221
+        ]
+      },
+      {
+        "stream": "Henrys Fork",
+        "year": 2022,
+        "rows": 108,
+        "tags": 107,
+        "reach_years": 5,
+        "discharge_minmax": [
+          0.017999964450000003,
+          0.018099277018779347
+        ],
+        "temperature_minmax": [
+          11.493825231481482,
+          11.546460680751174
+        ]
+      }
+    ]
+  },
+  "metadata_fields": [
+    {
+      "field": "survey_date",
+      "definition": "Date of sampling with date in MM/DD/YYYY",
+      "codes": []
+    },
+    {
+      "field": "stream",
+      "definition": "The name of stream where the sampling occurred and fish were captured",
+      "codes": [
+        {
+          "code": "East Fork Duck Creek",
+          "definition": "Occurs within East Fork Duck Creek"
+        },
+        {
+          "code": "Henrys Fork",
+          "definition": "Occurs within Henrys Fork"
+        }
+      ]
+    },
+    {
+      "field": "reach",
+      "definition": "Sample site (reach) information where fish were captured; sites beginning with \"A\" occurred above an impassible waterfall and all other sites (beginning with either \"B\" or \"EF\") occurred below the impassible waterfall",
+      "codes": []
+    },
+    {
+      "field": "pass",
+      "definition": "The number corresponds to the pass of electrofishing survey conducted when the fish was captured. Some years and some sites, multi-pass sampling (with block nets) occurred.",
+      "codes": []
+    },
+    {
+      "field": "reach_type",
+      "definition": "Identifying if the fish was captured in a reach that contained Yellowstone cutthroat trout only (allopatric) or Yellowstone cutthroat trout and non-native brown trout (sympatric)",
+      "codes": [
+        {
+          "code": "sympatric",
+          "definition": "Yellowstone cutthroat trout are sympatric (co-occur) with non-native brown trout"
+        },
+        {
+          "code": "allopatric",
+          "definition": "Yellowstone cutthroat trout are the only species present"
+        }
+      ]
+    },
+    {
+      "field": "taxa",
+      "definition": "The type of species.",
+      "codes": [
+        {
+          "code": "YCT",
+          "definition": "Yellowstone cutthroat trout (Oncorhynchus virginalis bouvieri)"
+        },
+        {
+          "code": "BNT",
+          "definition": "Brown trout (Salmo trutta)"
+        }
+      ]
+    },
+    {
+      "field": "PITTag",
+      "definition": "Unique, individual-specific passive integrated transponder (PIT) tag surgically implanted into fish.",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No data (i.e., no PIT-tag) was implanted into fish."
+        }
+      ]
+    },
+    {
+      "field": "len",
+      "definition": "The total length of the individual fish.",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "wt",
+      "definition": "The weight (grams) of the individual fish when captured.",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "latitude",
+      "definition": "The latitude in decimal degrees (WGS 84) of the location where the individual fish was captured.",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "longitude",
+      "definition": "The longitude in decimal degrees (WGS 84) of the location where the individual fish was captured.",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "reach_length",
+      "definition": "The length of the sample reach where the fish was captured.",
+      "codes": []
+    },
+    {
+      "field": "date",
+      "definition": "Date estimated discharge and measured temperature with date in MM/DD/YY",
+      "codes": []
+    },
+    {
+      "field": "stream",
+      "definition": "The name of stream where the data were captured",
+      "codes": [
+        {
+          "code": "East Fork Duck Creek",
+          "definition": "Estimates collected in the East Fork Duck Creek"
+        },
+        {
+          "code": "Henrys Fork",
+          "definition": "Estimates collected in the East Fork Henrys Fork"
+        }
+      ]
+    },
+    {
+      "field": "latitude",
+      "definition": "Latitude (WGS 84) of location where data were collected",
+      "codes": []
+    },
+    {
+      "field": "longitude",
+      "definition": "Longitude (WGS 84) of location where data were collected.",
+      "codes": []
+    },
+    {
+      "field": "time",
+      "definition": "Time of measurement in 24-hour format",
+      "codes": []
+    },
+    {
+      "field": "temp",
+      "definition": "Stream temperature",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "discharge",
+      "definition": "stream discharge",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "No Data"
+        }
+      ]
+    },
+    {
+      "field": "location",
+      "definition": "If the location on the East Fork Duck Creek is above or below the confluence with Henrys Fork",
+      "codes": [
+        {
+          "code": "NA",
+          "definition": "Not on the East Fork Duck Creek"
+        },
+        {
+          "code": "East Fork Duck Creek below confluence",
+          "definition": "The location on the East Fork Duck Creek is below the confluence with Henrys Fork"
+        },
+        {
+          "code": "East Fork Duck Creek above confluence",
+          "definition": "The location on the East Fork Duck Creek is below the confluence with Henrys Fork"
+        }
+      ]
+    }
+  ],
+  "first_run": {
+    "run_id": 47792776622,
+    "job_id": 146538911501,
+    "status": "FAILED_HYDRO_COLUMN_COLLISION",
+    "fish_frame": {
+      "raw_rows": 6288,
+      "eligible_fish_rows": 6288,
+      "date_range": [
+        "2013-06-10",
+        "2022-10-07"
+      ],
+      "taxa": {
+        "YCT": 3813,
+        "BNT": 2475
+      },
+      "reach_count": 16,
+      "nonempty_reach_dates": 189,
+      "year_months": [
+        {
+          "year": 2013,
+          "month": 6,
+          "rows": 18
+        },
+        {
+          "year": 2013,
+          "month": 10,
+          "rows": 17
+        },
+        {
+          "year": 2014,
+          "month": 6,
+          "rows": 177
+        },
+        {
+          "year": 2014,
+          "month": 10,
+          "rows": 262
+        },
+        {
+          "year": 2015,
+          "month": 6,
+          "rows": 70
+        },
+        {
+          "year": 2015,
+          "month": 7,
+          "rows": 252
+        },
+        {
+          "year": 2015,
+          "month": 10,
+          "rows": 342
+        },
+        {
+          "year": 2016,
+          "month": 5,
+          "rows": 71
+        },
+        {
+          "year": 2016,
+          "month": 7,
+          "rows": 200
+        },
+        {
+          "year": 2016,
+          "month": 10,
+          "rows": 203
+        },
+        {
+          "year": 2017,
+          "month": 7,
+          "rows": 258
+        },
+        {
+          "year": 2017,
+          "month": 10,
+          "rows": 413
+        },
+        {
+          "year": 2018,
+          "month": 7,
+          "rows": 270
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "rows": 329
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "rows": 275
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "rows": 114
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "rows": 403
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "rows": 341
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "rows": 483
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "rows": 292
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "rows": 579
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "rows": 84
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "rows": 215
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "rows": 620
+        }
+      ],
+      "reach_types": [
+        {
+          "stream": "East Fork Duck Creek",
+          "reach_type": "sympatric",
+          "rows": 3061
+        },
+        {
+          "stream": "Henrys Fork",
+          "reach_type": "allopatric",
+          "rows": 2332
+        },
+        {
+          "stream": "Henrys Fork",
+          "reach_type": "sympatric",
+          "rows": 895
+        }
+      ],
+      "reach_lengths": {
+        "100": 6269,
+        "175": 19
+      },
+      "tag_rows": 5332,
+      "unique_tags": 2979,
+      "ambiguous_tag_count": 41,
+      "valid_tag_rows": 5197,
+      "valid_unique_tags": 2938,
+      "unrecognized_nonempty_tag_values": {
+        "NA": 956
+      },
+      "ambiguous_site_month_year": 0,
+      "tagged_below_80_rows": 28,
+      "scope": "PIT-format records only; metadata tagging threshold 80 mm, not age classes. Fish-row file does not certify visits with no fish."
+    },
+    "cause": "pandas DataFrame.T is transpose, not temperature column; no individual/flow outcome estimated before correction"
+  }
+}
