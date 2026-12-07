@@ -1,0 +1,30 @@
+name: Tailwater paired species and seasonal flow prediction
+on:
+  push:
+    branches: [main]
+    paths: [scripts/tailwater_paired_flow.py, .github/workflows/tailwater-paired-flow.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 requests==2.32.5
+      - run: python scripts/tailwater_paired_flow.py --self-test
+      - run: python -u scripts/tailwater_paired_flow.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tailwater-paired-flow
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
