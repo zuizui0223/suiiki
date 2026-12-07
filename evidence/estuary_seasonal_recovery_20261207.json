@@ -1,0 +1,1315 @@
+{
+  "run_id": 47738336597,
+  "job_id": 146363525335,
+  "code_commit": "3f847d1aa3066382b2b9df5de41ac38f604fc11b",
+  "prior_comparison": {
+    "archived_summary_sha256": "22cf3194d9b37a9d0b3848da0adb39933c25453a8bebcd1aab547f71327b4663",
+    "paired_fall_vs_all_months": [
+      {
+        "mode": "all_years",
+        "rows": [
+          {
+            "cycle": 3,
+            "species": "Bluegill",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -0.08664688532172699,
+            "all_months_drought_change_pp": -0.8969512846877005,
+            "fall_recovery_change_pp": -0.4250618662383368,
+            "all_months_recovery_change_pp": 0.32223280834392243
+          },
+          {
+            "cycle": 3,
+            "species": "Chinook Salmon",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "restored",
+            "fall_drought_change_pp": 5.481204840753011,
+            "all_months_drought_change_pp": -6.241877279149138,
+            "fall_recovery_change_pp": -2.100016813252112,
+            "all_months_recovery_change_pp": 6.506630714964057
+          },
+          {
+            "cycle": 3,
+            "species": "Largemouth Bass",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 1.452439989204695,
+            "all_months_drought_change_pp": 4.0214253339253405,
+            "fall_recovery_change_pp": 4.351500623559446,
+            "all_months_recovery_change_pp": 3.8504062809618294
+          },
+          {
+            "cycle": 3,
+            "species": "Redear Sunfish",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 0.8941910604314689,
+            "all_months_drought_change_pp": 0.45833462178067674,
+            "fall_recovery_change_pp": 2.981988599635657,
+            "all_months_recovery_change_pp": 2.5914784803673747
+          },
+          {
+            "cycle": 3,
+            "species": "Sacramento Sucker",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 1.2697573726609401,
+            "all_months_drought_change_pp": 0.9201446037843036,
+            "fall_recovery_change_pp": 3.3443753958459803,
+            "all_months_recovery_change_pp": 2.553575539686656
+          },
+          {
+            "cycle": 3,
+            "species": "Splittail",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -0.6066068060952973,
+            "all_months_drought_change_pp": -4.884578379978357,
+            "fall_recovery_change_pp": -0.4185520361990949,
+            "all_months_recovery_change_pp": 4.800589585311806
+          },
+          {
+            "cycle": 4,
+            "species": "Bluegill",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 3.399392509562006,
+            "all_months_drought_change_pp": 5.127864672640792,
+            "fall_recovery_change_pp": 8.627979835606952,
+            "all_months_recovery_change_pp": 5.194581952044645
+          },
+          {
+            "cycle": 4,
+            "species": "Chinook Salmon",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -6.197363723846774,
+            "all_months_drought_change_pp": -13.813153264645809,
+            "fall_recovery_change_pp": -1.765890653602518,
+            "all_months_recovery_change_pp": 7.672760904104184
+          },
+          {
+            "cycle": 4,
+            "species": "Largemouth Bass",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 8.16129433184518,
+            "all_months_drought_change_pp": 6.998125423498553,
+            "fall_recovery_change_pp": 11.77579365079365,
+            "all_months_recovery_change_pp": 10.271025823264646
+          },
+          {
+            "cycle": 4,
+            "species": "Redear Sunfish",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 3.2149312551854927,
+            "all_months_drought_change_pp": 3.5747357948850422,
+            "fall_recovery_change_pp": 9.325433276704459,
+            "all_months_recovery_change_pp": 8.467615303436208
+          },
+          {
+            "cycle": 4,
+            "species": "Sacramento Sucker",
+            "fall_state": "no_rebound",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": -0.22954975815145662,
+            "all_months_drought_change_pp": 2.8147849248595422,
+            "fall_recovery_change_pp": -1.9139593927729501,
+            "all_months_recovery_change_pp": 2.004933706426251
+          },
+          {
+            "cycle": 4,
+            "species": "Splittail",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "restored",
+            "fall_drought_change_pp": 0.34034115601912207,
+            "all_months_drought_change_pp": -3.1033773440489814,
+            "fall_recovery_change_pp": 0.48022598870056493,
+            "all_months_recovery_change_pp": 6.94651741293532
+          },
+          {
+            "cycle": 5,
+            "species": "Bluegill",
+            "fall_state": "no_rebound",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": -1.5126899418108715,
+            "all_months_drought_change_pp": 2.44928454331656,
+            "fall_recovery_change_pp": -0.24439136072497425,
+            "all_months_recovery_change_pp": 1.9811490892447354
+          },
+          {
+            "cycle": 5,
+            "species": "Chinook Salmon",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": 3.4077201425920816,
+            "all_months_drought_change_pp": -9.489126741778081,
+            "fall_recovery_change_pp": -3.356391000353848,
+            "all_months_recovery_change_pp": 6.97168555412413
+          },
+          {
+            "cycle": 5,
+            "species": "Largemouth Bass",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -4.0719112537294375,
+            "all_months_drought_change_pp": -3.296575764660875,
+            "fall_recovery_change_pp": -1.5526325526325517,
+            "all_months_recovery_change_pp": 0.8610089673919435
+          },
+          {
+            "cycle": 5,
+            "species": "Redear Sunfish",
+            "fall_state": "no_rebound",
+            "all_months_state": "no_rebound",
+            "fall_drought_change_pp": -1.2785798288190666,
+            "all_months_drought_change_pp": -0.29401679569651673,
+            "fall_recovery_change_pp": -3.5259927030261937,
+            "all_months_recovery_change_pp": -2.651560086050575
+          },
+          {
+            "cycle": 5,
+            "species": "Sacramento Sucker",
+            "fall_state": "restored",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -0.9770399930827733,
+            "all_months_drought_change_pp": -10.280931509967806,
+            "fall_recovery_change_pp": 2.8845769006196815,
+            "all_months_recovery_change_pp": 3.503790211549912
+          },
+          {
+            "cycle": 5,
+            "species": "Splittail",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -1.4039529494074947,
+            "all_months_drought_change_pp": -13.431073654477904,
+            "fall_recovery_change_pp": -0.7845992391446939,
+            "all_months_recovery_change_pp": 5.7242178625157365
+          }
+        ],
+        "state_changed": 11,
+        "recovery_sign_changed": 9,
+        "opposite_recovery_both_ge_1pp": 4
+      },
+      {
+        "mode": "half_each_phase",
+        "rows": [
+          {
+            "cycle": 3,
+            "species": "Bluegill",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "restored",
+            "fall_drought_change_pp": 0.19270524164861635,
+            "all_months_drought_change_pp": -0.8627794537562898,
+            "fall_recovery_change_pp": 3.000921087459553,
+            "all_months_recovery_change_pp": 3.6655025877690983
+          },
+          {
+            "cycle": 3,
+            "species": "Chinook Salmon",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": 4.963351883056452,
+            "all_months_drought_change_pp": -7.4846452080242685,
+            "fall_recovery_change_pp": -1.5634232220770676,
+            "all_months_recovery_change_pp": 5.054762530559801
+          },
+          {
+            "cycle": 3,
+            "species": "Largemouth Bass",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 0.6345013604629003,
+            "all_months_drought_change_pp": 3.6449161127407095,
+            "fall_recovery_change_pp": 6.909009259970805,
+            "all_months_recovery_change_pp": 5.509018000475854
+          },
+          {
+            "cycle": 3,
+            "species": "Redear Sunfish",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 0.8282531292564729,
+            "all_months_drought_change_pp": 0.1250324299992528,
+            "fall_recovery_change_pp": 4.1078814348045105,
+            "all_months_recovery_change_pp": 3.860520806705322
+          },
+          {
+            "cycle": 3,
+            "species": "Sacramento Sucker",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "restored",
+            "fall_drought_change_pp": 0.5996704188765967,
+            "all_months_drought_change_pp": -0.3559210303607646,
+            "fall_recovery_change_pp": 2.65904661577738,
+            "all_months_recovery_change_pp": 2.270258215588525
+          },
+          {
+            "cycle": 3,
+            "species": "Splittail",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -0.9239779544127367,
+            "all_months_drought_change_pp": -4.813471390368863,
+            "fall_recovery_change_pp": -0.44354043392504955,
+            "all_months_recovery_change_pp": 4.423673169402097
+          },
+          {
+            "cycle": 4,
+            "species": "Bluegill",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 3.615322585910827,
+            "all_months_drought_change_pp": 5.089938967709903,
+            "fall_recovery_change_pp": 7.365534792005376,
+            "all_months_recovery_change_pp": 4.922458835636181
+          },
+          {
+            "cycle": 4,
+            "species": "Chinook Salmon",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -5.5813727734683605,
+            "all_months_drought_change_pp": -13.004622122540837,
+            "fall_recovery_change_pp": -1.3738773481420528,
+            "all_months_recovery_change_pp": 8.122160406643156
+          },
+          {
+            "cycle": 4,
+            "species": "Largemouth Bass",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 7.2700527617807005,
+            "all_months_drought_change_pp": 5.934853665765,
+            "fall_recovery_change_pp": 12.24644024276377,
+            "all_months_recovery_change_pp": 10.85034013605442
+          },
+          {
+            "cycle": 4,
+            "species": "Redear Sunfish",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 2.776149504090683,
+            "all_months_drought_change_pp": 3.1243323931131743,
+            "fall_recovery_change_pp": 10.654501748251741,
+            "all_months_recovery_change_pp": 8.95350578540235
+          },
+          {
+            "cycle": 4,
+            "species": "Sacramento Sucker",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": 1.7391488209502939,
+            "all_months_drought_change_pp": 3.115290907778592,
+            "fall_recovery_change_pp": -2.210069342422284,
+            "all_months_recovery_change_pp": 2.8423987752805413
+          },
+          {
+            "cycle": 4,
+            "species": "Splittail",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "restored",
+            "fall_drought_change_pp": 0.2952960030165913,
+            "all_months_drought_change_pp": -3.3690291987705763,
+            "fall_recovery_change_pp": 0.7843137254901958,
+            "all_months_recovery_change_pp": 8.341543513957305
+          },
+          {
+            "cycle": 5,
+            "species": "Bluegill",
+            "fall_state": "no_rebound",
+            "all_months_state": "no_drought_decline",
+            "fall_drought_change_pp": -2.8081884049556334,
+            "all_months_drought_change_pp": 0.7102016055999305,
+            "fall_recovery_change_pp": -3.7728274783858318,
+            "all_months_recovery_change_pp": 0.4750182133408165
+          },
+          {
+            "cycle": 5,
+            "species": "Chinook Salmon",
+            "fall_state": "no_drought_decline",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": 3.148172822609427,
+            "all_months_drought_change_pp": -8.263373278628153,
+            "fall_recovery_change_pp": -3.3671786230105765,
+            "all_months_recovery_change_pp": 5.594036801152141
+          },
+          {
+            "cycle": 5,
+            "species": "Largemouth Bass",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -7.113973236066257,
+            "all_months_drought_change_pp": -6.541653517670951,
+            "fall_recovery_change_pp": -2.6934931993071594,
+            "all_months_recovery_change_pp": 1.4927295733981687
+          },
+          {
+            "cycle": 5,
+            "species": "Redear Sunfish",
+            "fall_state": "no_rebound",
+            "all_months_state": "no_rebound",
+            "fall_drought_change_pp": -4.141227069317647,
+            "all_months_drought_change_pp": -1.6529278512525336,
+            "fall_recovery_change_pp": -4.455563736775484,
+            "all_months_recovery_change_pp": -3.712341569249458
+          },
+          {
+            "cycle": 5,
+            "species": "Sacramento Sucker",
+            "fall_state": "restored",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -1.5411650592909123,
+            "all_months_drought_change_pp": -9.051761683558885,
+            "fall_recovery_change_pp": 2.875889766108644,
+            "all_months_recovery_change_pp": 2.270306704429487
+          },
+          {
+            "cycle": 5,
+            "species": "Splittail",
+            "fall_state": "no_rebound",
+            "all_months_state": "partial_rebound",
+            "fall_drought_change_pp": -1.5942481291318498,
+            "all_months_drought_change_pp": -12.619287769723819,
+            "fall_recovery_change_pp": -0.6021342998087186,
+            "all_months_recovery_change_pp": 4.814055211584282
+          }
+        ],
+        "state_changed": 11,
+        "recovery_sign_changed": 8,
+        "opposite_recovery_both_ge_1pp": 5
+      }
+    ]
+  },
+  "support": [
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "site_ids": [
+        "AM001S",
+        "DS002S",
+        "LP003E",
+        "MK004W",
+        "MS001N",
+        "SF014E",
+        "SJ005N",
+        "SJ032S",
+        "SR017E",
+        "SR024E",
+        "SR043W",
+        "SR049E",
+        "SR060E",
+        "SR071E",
+        "SR080E",
+        "SR090W",
+        "SR138E",
+        "SR144W",
+        "SS011N",
+        "TM001N"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 68,
+        "May-Aug": 74,
+        "Sep-Dec": 66
+      },
+      "status": "OK",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 4,
+      "stations": 2,
+      "site_ids": [
+        "SR080E",
+        "SR090W"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 8,
+        "May-Aug": 8,
+        "Sep-Dec": 8
+      },
+      "status": "INSUFFICIENT_STATIONS",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "site_ids": [
+        "AM001S",
+        "DS002S",
+        "LP003E",
+        "MK004W",
+        "MR010W",
+        "MS001N",
+        "OR014W",
+        "SF014E",
+        "SJ001S",
+        "SJ005N",
+        "SJ026S",
+        "SJ032S",
+        "SJ041N",
+        "SJ051E",
+        "SJ056E",
+        "SR014W",
+        "SR017E",
+        "SR024E",
+        "SR043W",
+        "SR049E",
+        "SR060E",
+        "SR071E",
+        "SR080E",
+        "SR090W",
+        "SR138E",
+        "SR144W",
+        "SS011N",
+        "TM001N"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 102,
+        "May-Aug": 99,
+        "Sep-Dec": 107
+      },
+      "status": "OK",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "site_ids": [
+        "DS002S",
+        "LP003E",
+        "MK004W",
+        "MS001N",
+        "SJ001S",
+        "SJ005N",
+        "SJ032S",
+        "SJ056E",
+        "SR080E",
+        "SR090W",
+        "TM001N"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 44,
+        "May-Aug": 44,
+        "Sep-Dec": 44
+      },
+      "status": "OK",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "site_ids": [
+        "AM001S",
+        "DS002S",
+        "MK004W",
+        "MR010W",
+        "MS001N",
+        "SF014E",
+        "SJ001S",
+        "SJ005N",
+        "SJ032S",
+        "SJ041N",
+        "SJ056E",
+        "SR012W",
+        "SR017E",
+        "SR024E",
+        "SR049E",
+        "SR060E",
+        "SR071E",
+        "SR080E",
+        "SR090W"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 57,
+        "May-Aug": 74,
+        "Sep-Dec": 71
+      },
+      "status": "OK",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 4,
+      "stations": 3,
+      "site_ids": [
+        "MK004W",
+        "SF014E",
+        "SJ005N"
+      ],
+      "months_per_block": {
+        "Jan-Apr": 12,
+        "May-Aug": 12,
+        "Sep-Dec": 12
+      },
+      "status": "INSUFFICIENT_STATIONS",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "minimum_months_per_block": 2,
+      "block": "Jan-Apr",
+      "rows": 18,
+      "states": {
+        "restored": 2,
+        "no_drought_decline": 10,
+        "no_rebound": 3,
+        "partial_rebound": 3
+      },
+      "declines": 8,
+      "rebounds": 5,
+      "restored": 2,
+      "declines_ge_1pp": 7,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 4,
+      "median_drought_change_pp": 0.6890736302938683,
+      "median_recovery_change_pp": 2.1323164682539675
+    },
+    {
+      "minimum_months_per_block": 2,
+      "block": "May-Aug",
+      "rows": 18,
+      "states": {
+        "restored": 5,
+        "no_drought_decline": 7,
+        "partial_rebound": 5,
+        "no_rebound": 1
+      },
+      "declines": 11,
+      "rebounds": 10,
+      "restored": 5,
+      "declines_ge_1pp": 9,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 8,
+      "median_drought_change_pp": -1.3703399122806992,
+      "median_recovery_change_pp": 6.367768379281534
+    },
+    {
+      "minimum_months_per_block": 2,
+      "block": "Sep-Dec",
+      "rows": 18,
+      "states": {
+        "no_rebound": 4,
+        "no_drought_decline": 14
+      },
+      "declines": 4,
+      "rebounds": 0,
+      "restored": 0,
+      "declines_ge_1pp": 2,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 0,
+      "median_drought_change_pp": 0.7903821189221214,
+      "median_recovery_change_pp": 0.17037736568986575
+    },
+    {
+      "minimum_months_per_block": 4,
+      "block": "Jan-Apr",
+      "rows": 6,
+      "states": {
+        "no_rebound": 1,
+        "no_drought_decline": 3,
+        "restored": 1,
+        "partial_rebound": 1
+      },
+      "declines": 3,
+      "rebounds": 2,
+      "restored": 1,
+      "declines_ge_1pp": 2,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 1,
+      "median_drought_change_pp": 1.1095824945256767,
+      "median_recovery_change_pp": 0.3409090909090914
+    },
+    {
+      "minimum_months_per_block": 4,
+      "block": "May-Aug",
+      "rows": 6,
+      "states": {
+        "restored": 2,
+        "no_drought_decline": 4
+      },
+      "declines": 2,
+      "rebounds": 2,
+      "restored": 2,
+      "declines_ge_1pp": 2,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 2,
+      "median_drought_change_pp": 7.65151515151515,
+      "median_recovery_change_pp": 8.233901515151512
+    },
+    {
+      "minimum_months_per_block": 4,
+      "block": "Sep-Dec",
+      "rows": 6,
+      "states": {
+        "no_drought_decline": 4,
+        "no_rebound": 2
+      },
+      "declines": 2,
+      "rebounds": 0,
+      "restored": 0,
+      "declines_ge_1pp": 1,
+      "rebounds_ge_1pp_among_declines_ge_1pp": 0,
+      "median_drought_change_pp": 3.9234014091968645,
+      "median_recovery_change_pp": 4.217723564314472
+    }
+  ],
+  "paired_counts": [
+    {
+      "minimum_months_per_block": 2,
+      "pairs": 18,
+      "opposite_season_recovery": 11,
+      "opposite_recovery_ge_1pp": 7
+    },
+    {
+      "minimum_months_per_block": 4,
+      "pairs": 6,
+      "opposite_season_recovery": 5,
+      "opposite_recovery_ge_1pp": 3
+    }
+  ],
+  "paired": [
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Splittail",
+      "states": {
+        "Jan-Apr": "restored",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -2.003187512378689,
+        "May-Aug": -9.211805555555557,
+        "Sep-Dec": -0.43124111194763387
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 5.546006944444443,
+        "May-Aug": 9.239583333333334,
+        "Sep-Dec": -0.35616987179487164
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Largemouth Bass",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 0.1828879068462401,
+        "May-Aug": 8.222222222222221,
+        "Sep-Dec": 1.8534026737151745
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 0.8978174603174613,
+        "May-Aug": 5.746527777777777,
+        "Sep-Dec": 2.1160740301365304
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Sacramento Sucker",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 2.619674408003231,
+        "May-Aug": 1.0891203703703722,
+        "Sep-Dec": 1.473931052016092
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 3.337671009546006,
+        "May-Aug": 0.7638888888888862,
+        "Sep-Dec": 4.027579191641692
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Bluegill",
+      "states": {
+        "Jan-Apr": "no_rebound",
+        "May-Aug": "partial_rebound",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -3.2834542171245595,
+        "May-Aug": -0.9687499999999988,
+        "Sep-Dec": 0.4845500830066754
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -1.111133658008658,
+        "May-Aug": 0.48784722222222215,
+        "Sep-Dec": -2.068507881007882
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Redear Sunfish",
+      "states": {
+        "Jan-Apr": "restored",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -0.9380611672278336,
+        "May-Aug": -0.7442129629629628,
+        "Sep-Dec": 0.32318406231449726
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 0.9756944444444441,
+        "May-Aug": 4.055555555555555,
+        "Sep-Dec": 1.1953515234765233
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 3,
+      "species": "Chinook Salmon",
+      "states": {
+        "Jan-Apr": "partial_rebound",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -14.69245251276503,
+        "May-Aug": -8.042824074074073,
+        "Sep-Dec": 6.094065349349168
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 14.097058323620837,
+        "May-Aug": 8.902777777777777,
+        "Sep-Dec": -1.761751269563769
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Splittail",
+      "states": {
+        "Jan-Apr": "no_rebound",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -3.2235863095238084,
+        "May-Aug": -6.657986111111114,
+        "Sep-Dec": 0.1527205433455434
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -0.7862103174603177,
+        "May-Aug": 22.17261904761904,
+        "Sep-Dec": 0.6969246031746031
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Largemouth Bass",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 5.161210317460319,
+        "May-Aug": 6.702628968253954,
+        "Sep-Dec": 8.437350719716791
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 4.823908730158727,
+        "May-Aug": 14.54613095238096,
+        "Sep-Dec": 11.474127311180885
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Sacramento Sucker",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 3.18443647126683,
+        "May-Aug": 6.1197916666666625,
+        "Sep-Dec": 0.04249986950879692
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 2.5037202380952364,
+        "May-Aug": 6.45337301587301,
+        "Sep-Dec": -1.6120309089059093
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Bluegill",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 3.749114229024942,
+        "May-Aug": 8.162202380952381,
+        "Sep-Dec": 3.622275954865241
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 1.760912698412699,
+        "May-Aug": 4.150545634920635,
+        "Sep-Dec": 5.778553870071727
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Redear Sunfish",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 1.1952593537414964,
+        "May-Aug": 6.300843253968254,
+        "Sep-Dec": 3.1827460733710726
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 5.060763888888888,
+        "May-Aug": 9.518849206349206,
+        "Sep-Dec": 8.228837135087137
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 4,
+      "species": "Chinook Salmon",
+      "states": {
+        "Jan-Apr": "partial_rebound",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -30.119015409193956,
+        "May-Aug": -6.712549603174605,
+        "Sep-Dec": -6.322628471065969
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 16.123511904761905,
+        "May-Aug": 8.736359126984127,
+        "Sep-Dec": -1.5137235449735453
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Splittail",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "partial_rebound",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 5.464912280701754,
+        "May-Aug": -34.05357142857142,
+        "Sep-Dec": -1.7762018683071312
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 4.783625730994152,
+        "May-Aug": 13.841583124477857,
+        "Sep-Dec": -1.0746753246753247
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Largemouth Bass",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "partial_rebound",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 2.4412546517809677,
+        "May-Aug": -7.948830409356739,
+        "Sep-Dec": -0.8846095425042749
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -2.2438862307283385,
+        "May-Aug": 2.6418128654970783,
+        "Sep-Dec": -1.2885900649058564
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Sacramento Sucker",
+      "states": {
+        "Jan-Apr": "no_rebound",
+        "May-Aug": "partial_rebound",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -6.512391117654278,
+        "May-Aug": -23.67397660818714,
+        "Sep-Dec": 0.8252300674901292
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -5.29316443790128,
+        "May-Aug": 9.967836257309939,
+        "Sep-Dec": 1.2867807287311934
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Bluegill",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 4.026847421584262,
+        "May-Aug": 2.826023391812868,
+        "Sep-Dec": 0.9505749442200493
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -0.45959595959596256,
+        "May-Aug": 6.2821637426900585,
+        "Sep-Dec": 0.9272621309854484
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Redear Sunfish",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_rebound",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 4.893274853801169,
+        "May-Aug": -1.7719298245613997,
+        "Sep-Dec": 0.7555341703541135
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -2.130116959064328,
+        "May-Aug": -0.99122807017544,
+        "Sep-Dec": -3.212952483035583
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 2,
+      "cycle": 5,
+      "species": "Chinook Salmon",
+      "states": {
+        "Jan-Apr": "partial_rebound",
+        "May-Aug": "partial_rebound",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -22.701789438631543,
+        "May-Aug": -12.837719298245611,
+        "Sep-Dec": 4.120290419663077
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 22.058514584830373,
+        "May-Aug": 5.184210526315789,
+        "Sep-Dec": -4.645532721221168
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Splittail",
+      "states": {
+        "Jan-Apr": "no_rebound",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -3.0823863636363633,
+        "May-Aug": -12.253787878787877,
+        "Sep-Dec": 0.666520979020979
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -0.5965909090909092,
+        "May-Aug": 28.664772727272737,
+        "Sep-Dec": 2.102272727272727
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Largemouth Bass",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 7.66977813852814,
+        "May-Aug": 12.244318181818176,
+        "Sep-Dec": 15.234079367602094
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -0.48295454545454475,
+        "May-Aug": 11.354166666666677,
+        "Sep-Dec": 13.23790792540792
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Sacramento Sucker",
+      "states": {
+        "Jan-Apr": "restored",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -0.25490607876971494,
+        "May-Aug": 3.3333333333333326,
+        "Sep-Dec": -0.7840313095994909
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 2.859848484848487,
+        "May-Aug": 2.5189393939393927,
+        "Sep-Dec": -3.507363848272939
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Bluegill",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 6.961805555555557,
+        "May-Aug": 12.42424242424242,
+        "Sep-Dec": 10.313824433142614
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": -1.2784090909090926,
+        "May-Aug": 2.5378787878787943,
+        "Sep-Dec": 6.333174401356217
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Redear Sunfish",
+      "states": {
+        "Jan-Apr": "no_drought_decline",
+        "May-Aug": "no_drought_decline",
+        "Sep-Dec": "no_drought_decline"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": 2.4740710678210682,
+        "May-Aug": 11.969696969696967,
+        "Sep-Dec": 7.18028183937275
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 1.1647727272727275,
+        "May-Aug": 10.464015151515147,
+        "Sep-Dec": 11.826923076923073
+      },
+      "opposite_season_recovery": false,
+      "opposite_recovery_ge_1pp": false
+    },
+    {
+      "minimum_months_per_block": 4,
+      "cycle": 4,
+      "species": "Chinook Salmon",
+      "states": {
+        "Jan-Apr": "partial_rebound",
+        "May-Aug": "restored",
+        "Sep-Dec": "no_rebound"
+      },
+      "drought_change_pp": {
+        "Jan-Apr": -38.381768168699985,
+        "May-Aug": -4.393939393939392,
+        "Sep-Dec": -4.972462827576464
+      },
+      "recovery_change_pp": {
+        "Jan-Apr": 21.60037878787879,
+        "May-Aug": 6.003787878787878,
+        "Sep-Dec": -1.3094229003319915
+      },
+      "opposite_season_recovery": true,
+      "opposite_recovery_ge_1pp": true
+    }
+  ],
+  "silverside_taxonomy": [
+    {
+      "OrganismCode": "MSS",
+      "CommonName": "inland silverside",
+      "Genus": "Menidia",
+      "Species": "beryllina"
+    },
+    {
+      "OrganismCode": "SIL",
+      "CommonName": "silversides unknown",
+      "Genus": null,
+      "Species": null
+    }
+  ]
+}
