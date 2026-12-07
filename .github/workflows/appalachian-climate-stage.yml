@@ -1,0 +1,37 @@
+name: Appalachian stage response to independent climate drought history
+on:
+  push:
+    branches: [main]
+    paths: [scripts/appalachian_climate_stage.py, .github/workflows/appalachian-climate-stage.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 geopandas==1.0.1 pyogrio==0.10.0 shapely==2.0.7 requests==2.32.5
+      - run: python scripts/appalachian_climate_stage.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: appalachian-width-stage
+          run-id: 47792065015
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -u scripts/appalachian_climate_stage.py --prior prior --expected evidence/appalachian_width_stage_20261207.json --raw raw --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appalachian-climate-stage
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
