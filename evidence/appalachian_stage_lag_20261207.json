@@ -1,0 +1,944 @@
+{
+  "run_id": 47819668435,
+  "job_id": 146630633899,
+  "code_commit": "7da314107163882a39db772d06b6b2d4e76bae46",
+  "summary": {
+    "pair_sha256": "51f7fa74c0acb1076eeae8d757c35fb5a8536026f27d8a84f5ef78d5ba543327",
+    "support": {
+      "input_pairs": 1114,
+      "triplets": 697,
+      "sites": 151,
+      "reaches": 97,
+      "target_years": [
+        1987,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "sources": {
+        "Shenandoah Nat'l Park": 224,
+        "MD Dept. Natural Resources": 175,
+        "Great Smoky Mountain Nat'l Park": 164,
+        "TN Wildlife Resources Agency": 91,
+        "Clemson Univ.": 25,
+        "SC Dept. Natural Resources": 14,
+        "VA Dept. Wildlife Resources": 4
+      },
+      "exclusions": {
+        "no_second_interval": 417,
+        "consecutive_pair_chain": 697
+      },
+      "zero_yoy_middle": 125,
+      "zero_adult_middle": 14,
+      "scope": "Exact shared middle survey and identical recorded effort across all three surveys. Overlapping triplets are not independent cohorts."
+    },
+    "scope": "New cross-lag predictive question on existing brook trout observations. Not individual cohort tracking, survival, maturation probability, recruitment, drought mediation or causal inference. Ridge fixed; overlapping sequences and shared watersheds limit independence.",
+    "status": "EVALUATED",
+    "primary": {
+      "target": "Adult",
+      "predictor_stage": "YOY",
+      "descriptive_full_panel_coef": 0.1843144822934989,
+      "modes": {
+        "held_reach": {
+          "status": "EVALUATED",
+          "rows": 697,
+          "reaches": 97,
+          "mse": {
+            "zero": 0.5699256306944513,
+            "baseline": 0.528728689287442,
+            "innovation": 0.49603514655316805
+          },
+          "better_than_baseline_reaches": 60,
+          "better_than_zero_reaches": 65,
+          "improvement_vs_baseline_pct": 6.183425147278165,
+          "improvement_vs_zero_pct": 12.964934398765005,
+          "innovation_beats_baseline_folds": 4,
+          "gate": true,
+          "folds": [
+            {
+              "fold": "reach_1",
+              "train_rows": 584,
+              "train_reaches": 77,
+              "test_rows": 113,
+              "test_reaches": 20,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "rows": 113,
+              "reaches": 20,
+              "mse": {
+                "zero": 1.0884352497911698,
+                "baseline": 0.8975710061808059,
+                "innovation": 0.8330697269862322
+              },
+              "better_than_baseline_reaches": 11,
+              "better_than_zero_reaches": 17,
+              "status": "EVALUATED",
+              "innovation_coef": 0.16542839528786651,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_2",
+              "train_rows": 522,
+              "train_reaches": 77,
+              "test_rows": 175,
+              "test_reaches": 20,
+              "train_target_years": [
+                1990,
+                2020
+              ],
+              "test_target_years": [
+                1987,
+                1993,
+                1994,
+                1995,
+                1996,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 175,
+              "reaches": 20,
+              "mse": {
+                "zero": 0.41216742232263465,
+                "baseline": 0.495488855985455,
+                "innovation": 0.5248643773908066
+              },
+              "better_than_baseline_reaches": 16,
+              "better_than_zero_reaches": 12,
+              "status": "EVALUATED",
+              "innovation_coef": 0.21762096902401348,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_3",
+              "train_rows": 553,
+              "train_reaches": 78,
+              "test_rows": 144,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 144,
+              "reaches": 19,
+              "mse": {
+                "zero": 0.6067636741467798,
+                "baseline": 0.541403656627525,
+                "innovation": 0.4719815610666331
+              },
+              "better_than_baseline_reaches": 11,
+              "better_than_zero_reaches": 14,
+              "status": "EVALUATED",
+              "innovation_coef": 0.16689100068050394,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_4",
+              "train_rows": 554,
+              "train_reaches": 78,
+              "test_rows": 143,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 143,
+              "reaches": 19,
+              "mse": {
+                "zero": 0.2979314957130366,
+                "baseline": 0.26483162728105286,
+                "innovation": 0.24084081269128374
+              },
+              "better_than_baseline_reaches": 13,
+              "better_than_zero_reaches": 13,
+              "status": "EVALUATED",
+              "innovation_coef": 0.18928321427459574,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_5",
+              "train_rows": 575,
+              "train_reaches": 78,
+              "test_rows": 122,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2019,
+                2020
+              ],
+              "rows": 122,
+              "reaches": 19,
+              "mse": {
+                "zero": 0.42534339514469377,
+                "baseline": 0.4266850117522986,
+                "innovation": 0.39016326456400563
+              },
+              "better_than_baseline_reaches": 9,
+              "better_than_zero_reaches": 9,
+              "status": "EVALUATED",
+              "innovation_coef": 0.18321294648405925,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 1,
+                "passes": 0
+              }
+            }
+          ]
+        },
+        "future_year": {
+          "status": "EVALUATED",
+          "rows": 443,
+          "reaches": 88,
+          "mse": {
+            "zero": 0.6269512254388455,
+            "baseline": 0.6226392131166908,
+            "innovation": 0.5937378067461563
+          },
+          "better_than_baseline_reaches": 54,
+          "better_than_zero_reaches": 54,
+          "improvement_vs_baseline_pct": 4.641758142065166,
+          "improvement_vs_zero_pct": 5.297608066630843,
+          "innovation_beats_baseline_folds": 2,
+          "gate": true,
+          "folds": [
+            {
+              "fold": "future_1",
+              "train_rows": 175,
+              "train_reaches": 35,
+              "test_rows": 183,
+              "test_reaches": 47,
+              "train_target_years": [
+                1987,
+                2000
+              ],
+              "test_target_years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008
+              ],
+              "rows": 183,
+              "reaches": 47,
+              "mse": {
+                "zero": 0.6466740811271549,
+                "baseline": 0.7191664332141747,
+                "innovation": 0.6171791808434048
+              },
+              "better_than_baseline_reaches": 31,
+              "better_than_zero_reaches": 31,
+              "status": "EVALUATED",
+              "innovation_coef": 0.2555769143142604,
+              "unseen_category_rows": {
+                "source": 47,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "future_2",
+              "train_rows": 392,
+              "train_reaches": 51,
+              "test_rows": 151,
+              "test_reaches": 44,
+              "train_target_years": [
+                1987,
+                2006
+              ],
+              "test_target_years": [
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "rows": 151,
+              "reaches": 44,
+              "mse": {
+                "zero": 0.6072951742115039,
+                "baseline": 0.6031344960077775,
+                "innovation": 0.644633633425159
+              },
+              "better_than_baseline_reaches": 20,
+              "better_than_zero_reaches": 21,
+              "status": "EVALUATED",
+              "innovation_coef": 0.19796004984004859,
+              "unseen_category_rows": {
+                "source": 14,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "future_3",
+              "train_rows": 548,
+              "train_reaches": 71,
+              "test_rows": 109,
+              "test_reaches": 43,
+              "train_target_years": [
+                1987,
+                2012
+              ],
+              "test_target_years": [
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 109,
+              "reaches": 43,
+              "mse": {
+                "zero": 0.4715617554575905,
+                "baseline": 0.4807194097941908,
+                "innovation": 0.417866793773969
+              },
+              "better_than_baseline_reaches": 29,
+              "better_than_zero_reaches": 25,
+              "status": "EVALUATED",
+              "innovation_coef": 0.13318381063919338,
+              "unseen_category_rows": {
+                "source": 4,
+                "month": 0,
+                "passes": 0
+              }
+            }
+          ]
+        }
+      },
+      "joint_gate": true
+    },
+    "reverse_stage_companion": {
+      "target": "YOY",
+      "predictor_stage": "Adult",
+      "descriptive_full_panel_coef": -0.048685808135810284,
+      "modes": {
+        "held_reach": {
+          "status": "EVALUATED",
+          "rows": 697,
+          "reaches": 97,
+          "mse": {
+            "zero": 1.9009093067759213,
+            "baseline": 1.1914117685680894,
+            "innovation": 1.2054662583967464
+          },
+          "better_than_baseline_reaches": 45,
+          "better_than_zero_reaches": 67,
+          "improvement_vs_baseline_pct": -1.1796500756030337,
+          "improvement_vs_zero_pct": 36.58475687925882,
+          "innovation_beats_baseline_folds": 2,
+          "gate": false,
+          "folds": [
+            {
+              "fold": "reach_1",
+              "train_rows": 584,
+              "train_reaches": 77,
+              "test_rows": 113,
+              "test_reaches": 20,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "rows": 113,
+              "reaches": 20,
+              "mse": {
+                "zero": 1.9230196204821286,
+                "baseline": 1.352234735612916,
+                "innovation": 1.3519011909474223
+              },
+              "better_than_baseline_reaches": 10,
+              "better_than_zero_reaches": 15,
+              "status": "EVALUATED",
+              "innovation_coef": -0.0019132628845088967,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_2",
+              "train_rows": 522,
+              "train_reaches": 77,
+              "test_rows": 175,
+              "test_reaches": 20,
+              "train_target_years": [
+                1990,
+                2020
+              ],
+              "test_target_years": [
+                1987,
+                1993,
+                1994,
+                1995,
+                1996,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 175,
+              "reaches": 20,
+              "mse": {
+                "zero": 2.0312539241021668,
+                "baseline": 1.1820987185344844,
+                "innovation": 1.2456248012717017
+              },
+              "better_than_baseline_reaches": 7,
+              "better_than_zero_reaches": 13,
+              "status": "EVALUATED",
+              "innovation_coef": -0.17101493531881687,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_3",
+              "train_rows": 553,
+              "train_reaches": 78,
+              "test_rows": 144,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 144,
+              "reaches": 19,
+              "mse": {
+                "zero": 1.9131731435339203,
+                "baseline": 1.2740415474481537,
+                "innovation": 1.2726544165602747
+              },
+              "better_than_baseline_reaches": 12,
+              "better_than_zero_reaches": 13,
+              "status": "EVALUATED",
+              "innovation_coef": -0.03610846713522355,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_4",
+              "train_rows": 554,
+              "train_reaches": 78,
+              "test_rows": 143,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 143,
+              "reaches": 19,
+              "mse": {
+                "zero": 1.4913892992867392,
+                "baseline": 0.8130104353730229,
+                "innovation": 0.8179124066922064
+              },
+              "better_than_baseline_reaches": 10,
+              "better_than_zero_reaches": 14,
+              "status": "EVALUATED",
+              "innovation_coef": -0.061186377186782895,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "reach_5",
+              "train_rows": 575,
+              "train_reaches": 78,
+              "test_rows": 122,
+              "test_reaches": 19,
+              "train_target_years": [
+                1987,
+                2020
+              ],
+              "test_target_years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2019,
+                2020
+              ],
+              "rows": 122,
+              "reaches": 19,
+              "mse": {
+                "zero": 2.137686602736102,
+                "baseline": 1.3276991997133851,
+                "innovation": 1.3294177672791987
+              },
+              "better_than_baseline_reaches": 6,
+              "better_than_zero_reaches": 12,
+              "status": "EVALUATED",
+              "innovation_coef": 0.006902101564409754,
+              "unseen_category_rows": {
+                "source": 0,
+                "month": 1,
+                "passes": 0
+              }
+            }
+          ]
+        },
+        "future_year": {
+          "status": "EVALUATED",
+          "rows": 443,
+          "reaches": 88,
+          "mse": {
+            "zero": 2.1824660320215967,
+            "baseline": 1.4613265875017953,
+            "innovation": 1.4616208967852282
+          },
+          "better_than_baseline_reaches": 46,
+          "better_than_zero_reaches": 58,
+          "improvement_vs_baseline_pct": -0.020139870577184915,
+          "improvement_vs_zero_pct": 33.02892804103149,
+          "innovation_beats_baseline_folds": 2,
+          "gate": false,
+          "folds": [
+            {
+              "fold": "future_1",
+              "train_rows": 175,
+              "train_reaches": 35,
+              "test_rows": 183,
+              "test_reaches": 47,
+              "train_target_years": [
+                1987,
+                2000
+              ],
+              "test_target_years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008
+              ],
+              "rows": 183,
+              "reaches": 47,
+              "mse": {
+                "zero": 2.838704883829502,
+                "baseline": 1.7626690969845487,
+                "innovation": 1.7611672952718722
+              },
+              "better_than_baseline_reaches": 26,
+              "better_than_zero_reaches": 34,
+              "status": "EVALUATED",
+              "innovation_coef": 0.03741649932228402,
+              "unseen_category_rows": {
+                "source": 47,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "future_2",
+              "train_rows": 392,
+              "train_reaches": 51,
+              "test_rows": 151,
+              "test_reaches": 44,
+              "train_target_years": [
+                1987,
+                2006
+              ],
+              "test_target_years": [
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "rows": 151,
+              "reaches": 44,
+              "mse": {
+                "zero": 2.510762444657628,
+                "baseline": 1.2793395036391821,
+                "innovation": 1.2875474324712028
+              },
+              "better_than_baseline_reaches": 21,
+              "better_than_zero_reaches": 32,
+              "status": "EVALUATED",
+              "innovation_coef": -0.06731053498283049,
+              "unseen_category_rows": {
+                "source": 14,
+                "month": 0,
+                "passes": 0
+              }
+            },
+            {
+              "fold": "future_3",
+              "train_rows": 548,
+              "train_reaches": 71,
+              "test_rows": 109,
+              "test_reaches": 43,
+              "train_target_years": [
+                1987,
+                2012
+              ],
+              "test_target_years": [
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "rows": 109,
+              "reaches": 43,
+              "mse": {
+                "zero": 1.0917610410837697,
+                "baseline": 1.1573490162600961,
+                "innovation": 1.1534144930344203
+              },
+              "better_than_baseline_reaches": 27,
+              "better_than_zero_reaches": 19,
+              "status": "EVALUATED",
+              "innovation_coef": -0.02765399427259291,
+              "unseen_category_rows": {
+                "source": 4,
+                "month": 0,
+                "passes": 0
+              }
+            }
+          ]
+        }
+      },
+      "joint_gate": false
+    }
+  },
+  "derived": {
+    "primary_fold_coefficient_range": [
+      0.13318381063919338,
+      0.2555769143142604
+    ],
+    "positive_primary_folds": 8,
+    "primary_folds": 8
+  }
+}
