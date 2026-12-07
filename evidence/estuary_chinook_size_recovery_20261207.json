@@ -1,0 +1,2932 @@
+{
+  "run_id": 47765264288,
+  "job_id": 146448856911,
+  "code_commit": "0827c8a0e6b81099411ec32c8fc5d4781eaa4235",
+  "frame": {
+    "frame": {
+      "raw_rows": 837572,
+      "eligible_rows": 603385,
+      "invalid_count_rows": 0,
+      "event_candidates": 36085,
+      "invalid_focal_event_keys": 0,
+      "valid_events": 36085,
+      "selected_stations": 51,
+      "selected_years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "positive_events": 8550,
+    "size_rows": {
+      "raw_rows": 837572,
+      "eligible_rows": 603385,
+      "invalid_count_rows": 0,
+      "chinook_positive_count_rows": 70874,
+      "chinook_invalid_or_nonpositive_fl_rows": 1217,
+      "chinook_positive_fl_gt_200_rows": 7,
+      "chinook_positive_fl_gt_300_rows": 4
+    },
+    "positive_fl_range": [
+      21,
+      700
+    ],
+    "largest_recorded_fl": [
+      [
+        700,
+        1
+      ],
+      [
+        600,
+        1
+      ],
+      [
+        500,
+        2
+      ],
+      [
+        222,
+        1
+      ],
+      [
+        214,
+        1
+      ],
+      [
+        205,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        197,
+        1
+      ],
+      [
+        196,
+        1
+      ],
+      [
+        195,
+        1
+      ],
+      [
+        193,
+        1
+      ],
+      [
+        190,
+        2
+      ],
+      [
+        189,
+        3
+      ],
+      [
+        187,
+        2
+      ],
+      [
+        184,
+        1
+      ]
+    ],
+    "race_by_length_row_labels": {
+      "Fall": 57523,
+      "Spring": 6439,
+      "LateFall": 616,
+      "Winter": 3620,
+      "[missing]": 2666,
+      "Adult": 6,
+      "n/p": 4
+    },
+    "stage_row_labels": {
+      "1": 741,
+      "2": 19606,
+      "3": 13131,
+      "4": 11882,
+      "5": 1135,
+      "6": 4,
+      "n/p": 24375
+    },
+    "mark_row_labels": {
+      "others": 70781,
+      "SD": 16,
+      "Colored": 5,
+      "BsmrkBr": 17,
+      "PeLC": 3,
+      "Frz BarLftRear": 2,
+      "MdjetLgtBlUC": 2,
+      "ReCa": 1,
+      "OrUC": 3,
+      "BuUC": 1,
+      "OrLC": 6,
+      "ReUC": 2,
+      "PkDo": 2,
+      "PKC": 5,
+      "ReSd": 1,
+      "OrCa": 11,
+      "OrSd": 3,
+      "OrLC/UC": 2,
+      "BuCa": 1,
+      "PuLC": 5,
+      "PuUC": 3,
+      "PkLC": 1,
+      "PuAn": 1
+    },
+    "year_length_audit": {
+      "1995": {
+        "positive_rows": 4570,
+        "unknown_size_rows": 85
+      },
+      "1996": {
+        "positive_rows": 4908,
+        "unknown_size_rows": 125
+      },
+      "1997": {
+        "positive_rows": 2605,
+        "unknown_size_rows": 25
+      },
+      "1998": {
+        "positive_rows": 3460,
+        "unknown_size_rows": 47
+      },
+      "1999": {
+        "positive_rows": 4328,
+        "unknown_size_rows": 87
+      },
+      "2000": {
+        "positive_rows": 3704,
+        "unknown_size_rows": 87
+      },
+      "2001": {
+        "positive_rows": 3290,
+        "unknown_size_rows": 58
+      },
+      "2002": {
+        "positive_rows": 3044,
+        "unknown_size_rows": 58
+      },
+      "2003": {
+        "positive_rows": 4753,
+        "unknown_size_rows": 82
+      },
+      "2004": {
+        "positive_rows": 4443,
+        "unknown_size_rows": 92
+      },
+      "2005": {
+        "positive_rows": 4572,
+        "unknown_size_rows": 51
+      },
+      "2006": {
+        "positive_rows": 4500,
+        "unknown_size_rows": 56
+      },
+      "2007": {
+        "positive_rows": 1828,
+        "unknown_size_rows": 41
+      },
+      "2008": {
+        "positive_rows": 1488,
+        "unknown_size_rows": 17
+      },
+      "2009": {
+        "positive_rows": 1178,
+        "unknown_size_rows": 10
+      },
+      "2010": {
+        "positive_rows": 2391,
+        "unknown_size_rows": 27
+      },
+      "2011": {
+        "positive_rows": 3092,
+        "unknown_size_rows": 33
+      },
+      "2012": {
+        "positive_rows": 2832,
+        "unknown_size_rows": 31
+      },
+      "2013": {
+        "positive_rows": 2038,
+        "unknown_size_rows": 39
+      },
+      "2014": {
+        "positive_rows": 3338,
+        "unknown_size_rows": 102
+      },
+      "2015": {
+        "positive_rows": 846,
+        "unknown_size_rows": 13
+      },
+      "2016": {
+        "positive_rows": 2366,
+        "unknown_size_rows": 44
+      },
+      "2017": {
+        "positive_rows": 1300,
+        "unknown_size_rows": 7
+      }
+    },
+    "event_size_counts": {
+      "70": {
+        "small_only": 4630,
+        "large_only": 814,
+        "mixed": 1908,
+        "unknown": 1198
+      },
+      "100": {
+        "small_only": 6822,
+        "large_only": 100,
+        "mixed": 430,
+        "unknown": 1198
+      }
+    },
+    "scope": "Positive-record row labels are not numbers of fish; no age, race, hatchery, or life-stage assignment. All finite positive FL values preserved, extreme values audited."
+  },
+  "contrasts": [
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "equal_block_detection_index": {
+        "pre": 0.34740971997023223,
+        "drought": 0.29193901584526577,
+        "recovery": 0.36273263195138195,
+        "resistance_ratio": 0.8403305925645389,
+        "recovery_to_baseline_ratio": 1.0441061694602634,
+        "recovered_fraction_of_loss": 1.2762343154438727,
+        "drought_change_pp": -5.547070412496646,
+        "recovery_change_pp": 7.079361610611618,
+        "remaining_deficit_pp": -1.5322911981149712,
+        "state": "restored"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 14.097058323620837,
+        "May-Aug": 8.902777777777777,
+        "Sep-Dec": -1.761751269563769
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 0.09359303890555393,
+          "large_only": 0.7751736111111112,
+          "mixed": 9.7571279993155,
+          "unknown": 3.47116367428867
+        },
+        "May-Aug": {
+          "small_only": 2.701388888888889,
+          "large_only": 1.8194444444444444,
+          "mixed": 4.059027777777777,
+          "unknown": 0.32291666666666663
+        },
+        "Sep-Dec": {
+          "small_only": -1.0586739649239645,
+          "large_only": 0.006376436063935953,
+          "mixed": -0.3192606005106007,
+          "unknown": -0.39019314019314033
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 13.261669320263076,
+      "contrast_components_pp": {
+        "small_only": 2.456164928821186,
+        "large_only": 1.2909325917138417,
+        "mixed": 7.227338489057239,
+        "unknown": 2.2872333106708087
+      },
+      "small_only_fraction_of_contrast": 0.1852078248602011,
+      "unknown_fraction_of_contrast": 0.17246948747063437
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "equal_block_detection_index": {
+        "pre": 0.34740971997023223,
+        "drought": 0.29193901584526577,
+        "recovery": 0.36273263195138195,
+        "resistance_ratio": 0.8403305925645389,
+        "recovery_to_baseline_ratio": 1.0441061694602634,
+        "recovered_fraction_of_loss": 1.2762343154438727,
+        "drought_change_pp": -5.547070412496646,
+        "recovery_change_pp": 7.079361610611618,
+        "remaining_deficit_pp": -1.5322911981149712,
+        "state": "restored"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 14.097058323620837,
+        "May-Aug": 8.902777777777777,
+        "Sep-Dec": -1.761751269563769
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 9.680765415140414,
+          "large_only": -0.0798611111111111,
+          "mixed": 1.0249903453028448,
+          "unknown": 3.47116367428867
+        },
+        "May-Aug": {
+          "small_only": 8.501736111111107,
+          "large_only": 0,
+          "mixed": 0.078125,
+          "unknown": 0.32291666666666663
+        },
+        "Sep-Dec": {
+          "small_only": -0.5326045482295483,
+          "large_only": -0.6132417929292928,
+          "mixed": -0.22571178821178817,
+          "unknown": -0.39019314019314033
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 13.261669320263076,
+      "contrast_components_pp": {
+        "small_only": 9.623855311355308,
+        "large_only": 0.5733112373737372,
+        "mixed": 0.7772694608632106,
+        "unknown": 2.2872333106708087
+      },
+      "small_only_fraction_of_contrast": 0.7256895854468792,
+      "unknown_fraction_of_contrast": 0.17246948747063437
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "equal_block_detection_index": {
+        "pre": 0.308003824465878,
+        "drought": 0.1641565128544295,
+        "recovery": 0.24197700447700446,
+        "resistance_ratio": 0.5329690731571273,
+        "recovery_to_baseline_ratio": 0.7856298696830362,
+        "recovered_fraction_of_loss": 0.5409937158421069,
+        "drought_change_pp": -14.384731161144849,
+        "recovery_change_pp": 7.782049162257495,
+        "remaining_deficit_pp": 6.602681998887353,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 16.123511904761905,
+        "May-Aug": 8.736359126984127,
+        "Sep-Dec": -1.5137235449735453
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 9.967757936507942,
+          "large_only": -0.8134920634920637,
+          "mixed": 5.10168650793651,
+          "unknown": 1.8675595238095248
+        },
+        "May-Aug": {
+          "small_only": 0.21577380952380937,
+          "large_only": 2.7418154761904767,
+          "mixed": 5.853174603174602,
+          "unknown": -0.0744047619047619
+        },
+        "Sep-Dec": {
+          "small_only": 0.17757994320494358,
+          "large_only": -0.7913354007104008,
+          "mixed": -0.6422570485070486,
+          "unknown": -0.257711038961039
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 13.943659060846562,
+      "contrast_components_pp": {
+        "small_only": 4.914185929810933,
+        "large_only": 1.7554971070596073,
+        "mixed": 6.119687604062604,
+        "unknown": 1.1542884199134205
+      },
+      "small_only_fraction_of_contrast": 0.35243158975464633,
+      "unknown_fraction_of_contrast": 0.08278231810433696
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "equal_block_detection_index": {
+        "pre": 0.308003824465878,
+        "drought": 0.1641565128544295,
+        "recovery": 0.24197700447700446,
+        "resistance_ratio": 0.5329690731571273,
+        "recovery_to_baseline_ratio": 0.7856298696830362,
+        "recovered_fraction_of_loss": 0.5409937158421069,
+        "drought_change_pp": -14.384731161144849,
+        "recovery_change_pp": 7.782049162257495,
+        "remaining_deficit_pp": 6.602681998887353,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 16.123511904761905,
+        "May-Aug": 8.736359126984127,
+        "Sep-Dec": -1.5137235449735453
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 14.133184523809527,
+          "large_only": 0.20461309523809526,
+          "mixed": -0.08184523809523815,
+          "unknown": 1.8675595238095248
+        },
+        "May-Aug": {
+          "small_only": 8.805803571428573,
+          "large_only": 0,
+          "mixed": 0.004960317460317508,
+          "unknown": -0.0744047619047619
+        },
+        "Sep-Dec": {
+          "small_only": -0.6510792448292446,
+          "large_only": -0.31125992063492064,
+          "mixed": -0.29367334054834054,
+          "unknown": -0.257711038961039
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 13.943659060846562,
+      "contrast_components_pp": {
+        "small_only": 12.120573292448295,
+        "large_only": 0.41356646825396826,
+        "mixed": 0.25523088023088025,
+        "unknown": 1.1542884199134205
+      },
+      "small_only_fraction_of_contrast": 0.8692534175970033,
+      "unknown_fraction_of_contrast": 0.08278231810433696
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "cutoff": 70,
+      "equal_block_detection_index": {
+        "pre": 0.2793299923981742,
+        "drought": 0.12016942443078805,
+        "recovery": 0.2078185703185703,
+        "resistance_ratio": 0.43020594888174823,
+        "recovery_to_baseline_ratio": 0.7439894604025653,
+        "recovered_fraction_of_loss": 0.5506963628437326,
+        "drought_change_pp": -15.916056796738614,
+        "recovery_change_pp": 8.764914588778224,
+        "remaining_deficit_pp": 7.1511422079603895,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 21.60037878787879,
+        "May-Aug": 6.003787878787878,
+        "Sep-Dec": -1.3094229003319915
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 15.388257575757573,
+          "large_only": 0.9185606060606054,
+          "mixed": 3.2670454545454546,
+          "unknown": 2.0265151515151523
+        },
+        "May-Aug": {
+          "small_only": 0,
+          "large_only": 3.8257575757575752,
+          "mixed": 2.178030303030303,
+          "unknown": 0
+        },
+        "Sep-Dec": {
+          "small_only": 0.025804372395281383,
+          "large_only": -0.7954545454545454,
+          "mixed": -0.30303030303030304,
+          "unknown": -0.2367424242424242
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 15.111506233665326,
+      "contrast_components_pp": {
+        "small_only": 7.668324415483505,
+        "large_only": 3.167613636363636,
+        "mixed": 3.025568181818182,
+        "unknown": 1.2500000000000004
+      },
+      "small_only_fraction_of_contrast": 0.5074493764493215,
+      "unknown_fraction_of_contrast": 0.08271842532912158
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "cutoff": 100,
+      "equal_block_detection_index": {
+        "pre": 0.2793299923981742,
+        "drought": 0.12016942443078805,
+        "recovery": 0.2078185703185703,
+        "resistance_ratio": 0.43020594888174823,
+        "recovery_to_baseline_ratio": 0.7439894604025653,
+        "recovered_fraction_of_loss": 0.5506963628437326,
+        "drought_change_pp": -15.916056796738614,
+        "recovery_change_pp": 8.764914588778224,
+        "remaining_deficit_pp": 7.1511422079603895,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 21.60037878787879,
+        "May-Aug": 6.003787878787878,
+        "Sep-Dec": -1.3094229003319915
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 19.87689393939394,
+          "large_only": 0.2840909090909091,
+          "mixed": -0.587121212121212,
+          "unknown": 2.0265151515151523
+        },
+        "May-Aug": {
+          "small_only": 6.003787878787878,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "Sep-Dec": {
+          "small_only": -0.9306350215441123,
+          "large_only": 0,
+          "mixed": -0.14204545454545456,
+          "unknown": -0.2367424242424242
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 15.111506233665326,
+      "contrast_components_pp": {
+        "small_only": 13.870975930635023,
+        "large_only": 0.14204545454545456,
+        "mixed": -0.15151515151515146,
+        "unknown": 1.2500000000000004
+      },
+      "small_only_fraction_of_contrast": 0.9179082294082203,
+      "unknown_fraction_of_contrast": 0.08271842532912158
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "equal_block_detection_index": {
+        "pre": 0.2666835357624831,
+        "drought": 0.1619528080384362,
+        "recovery": 0.2372767826715195,
+        "resistance_ratio": 0.6072846138603643,
+        "recovery_to_baseline_ratio": 0.8897316513864051,
+        "recovered_fraction_of_loss": 0.7192156138889159,
+        "drought_change_pp": -10.47307277240469,
+        "recovery_change_pp": 7.53239746330833,
+        "remaining_deficit_pp": 2.9406753090963607,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 22.058514584830373,
+        "May-Aug": 5.184210526315789,
+        "Sep-Dec": -4.645532721221168
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 6.607468554836982,
+          "large_only": 2.1388888888888884,
+          "mixed": 14.398059542796382,
+          "unknown": -1.0859024016918752
+        },
+        "May-Aug": {
+          "small_only": 0.5438596491228069,
+          "large_only": 1.3596491228070173,
+          "mixed": 3.017543859649123,
+          "unknown": 0.2631578947368421
+        },
+        "Sep-Dec": {
+          "small_only": -3.6978797821228975,
+          "large_only": 0.12135014108698317,
+          "mixed": -1.0177429639503945,
+          "unknown": -0.05126011623485959
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 18.26689527679425,
+      "contrast_components_pp": {
+        "small_only": 7.273543884102792,
+        "large_only": 1.6279188647609697,
+        "mixed": 9.725544665173148,
+        "unknown": -0.360112137242657
+      },
+      "small_only_fraction_of_contrast": 0.3981817256785228,
+      "unknown_fraction_of_contrast": -0.01971392137448411
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "equal_block_detection_index": {
+        "pre": 0.2666835357624831,
+        "drought": 0.1619528080384362,
+        "recovery": 0.2372767826715195,
+        "resistance_ratio": 0.6072846138603643,
+        "recovery_to_baseline_ratio": 0.8897316513864051,
+        "recovered_fraction_of_loss": 0.7192156138889159,
+        "drought_change_pp": -10.47307277240469,
+        "recovery_change_pp": 7.53239746330833,
+        "remaining_deficit_pp": 2.9406753090963607,
+        "state": "partial_rebound"
+      },
+      "all_size_recovery_pp": {
+        "Jan-Apr": 22.058514584830373,
+        "May-Aug": 5.184210526315789,
+        "Sep-Dec": -4.645532721221168
+      },
+      "class_recovery_pp": {
+        "Jan-Apr": {
+          "small_only": 22.816399974294704,
+          "large_only": 0.3289473684210526,
+          "mixed": -0.0009303561935141216,
+          "unknown": -1.0859024016918752
+        },
+        "May-Aug": {
+          "small_only": 4.118421052631578,
+          "large_only": 0.5394736842105263,
+          "mixed": 0.2631578947368421,
+          "unknown": 0.2631578947368421
+        },
+        "Sep-Dec": {
+          "small_only": -4.118688978086892,
+          "large_only": -0.012820512820512896,
+          "mixed": -0.4627631140789036,
+          "unknown": -0.05126011623485959
+        }
+      },
+      "spring_summer_vs_fall_contrast_pp": 18.26689527679425,
+      "contrast_components_pp": {
+        "small_only": 17.586099491550033,
+        "large_only": 0.4470310391363024,
+        "mixed": 0.5938768833505675,
+        "unknown": -0.360112137242657
+      },
+      "small_only_fraction_of_contrast": 0.9627306241740444,
+      "unknown_fraction_of_contrast": -0.01971392137448411
+    }
+  ],
+  "phases": [
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "Jan-Apr",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.7997410315379065,
+        "drought": 0.6528165064102562,
+        "recovery": 0.7937870896464646,
+        "resistance_ratio": 0.8162848730605786,
+        "recovery_to_baseline_ratio": 0.992555162663103,
+        "recovered_fraction_of_loss": 0.9594761876121835,
+        "drought_change_pp": -14.69245251276503,
+        "recovery_change_pp": 14.097058323620837,
+        "remaining_deficit_pp": 0.5953941891441938,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.45622808167530493,
+          "drought": 0.43885127603877594,
+          "recovery": 0.4397872064278315,
+          "resistance_ratio": 0.9619120209069113,
+          "recovery_to_baseline_ratio": 0.9639634737364231,
+          "recovered_fraction_of_loss": 0.053860899904874054,
+          "drought_change_pp": -1.7376805636528991,
+          "recovery_change_pp": 0.09359303890555393,
+          "remaining_deficit_pp": 1.6440875247473452,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.02146080953646743,
+          "drought": 0.01173611111111111,
+          "recovery": 0.019487847222222222,
+          "resistance_ratio": 0.54686246067132,
+          "recovery_to_baseline_ratio": 0.9080667338810012,
+          "recovered_fraction_of_loss": 0.7971184063558334,
+          "drought_change_pp": -0.972469842535632,
+          "recovery_change_pp": 0.7751736111111112,
+          "remaining_deficit_pp": 0.1972962314245208,
+          "state": "partial_rebound"
+        },
+        "mixed": {
+          "pre": 0.17158780535304335,
+          "drought": 0.08866424663299664,
+          "recovery": 0.18623552662615164,
+          "resistance_ratio": 0.5167281349077762,
+          "recovery_to_baseline_ratio": 1.085365747542318,
+          "recovered_fraction_of_loss": 1.1766412524884464,
+          "drought_change_pp": -8.292355872004672,
+          "recovery_change_pp": 9.7571279993155,
+          "remaining_deficit_pp": -1.464772127310829,
+          "state": "restored"
+        },
+        "unknown": {
+          "pre": 0.15046433497309078,
+          "drought": 0.11356487262737265,
+          "recovery": 0.14827650937025935,
+          "resistance_ratio": 0.7547627326281855,
+          "recovery_to_baseline_ratio": 0.9854595070438273,
+          "recovered_fraction_of_loss": 0.9407084693448031,
+          "drought_change_pp": -3.689946234571813,
+          "recovery_change_pp": 3.47116367428867,
+          "remaining_deficit_pp": 0.2187825602831428,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.5704697691926295,
+          "large_only": 0.02683469859636709,
+          "mixed": 0.21455421015860476,
+          "unknown": 0.18814132205239864
+        },
+        "drought": {
+          "small_only": 0.672242922367199,
+          "large_only": 0.01797765680841358,
+          "mixed": 0.13581802200521637,
+          "unknown": 0.17396139881917125
+        },
+        "recovery": {
+          "small_only": 0.5540367337338569,
+          "large_only": 0.024550471375015287,
+          "mixed": 0.23461647216900047,
+          "unknown": 0.18679632272212748
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "Jan-Apr",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.7997410315379065,
+        "drought": 0.6528165064102562,
+        "recovery": 0.7937870896464646,
+        "resistance_ratio": 0.8162848730605786,
+        "recovery_to_baseline_ratio": 0.992555162663103,
+        "recovered_fraction_of_loss": 0.9594761876121835,
+        "drought_change_pp": -14.69245251276503,
+        "recovery_change_pp": 14.097058323620837,
+        "remaining_deficit_pp": 0.5953941891441938,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.6043781124186987,
+          "drought": 0.5112870173807674,
+          "recovery": 0.6080946715321716,
+          "resistance_ratio": 0.8459720940829837,
+          "recovery_to_baseline_ratio": 1.0061493939590225,
+          "recovered_fraction_of_loss": 1.0399238951046665,
+          "drought_change_pp": -9.309109503793122,
+          "recovery_change_pp": 9.680765415140414,
+          "remaining_deficit_pp": -0.3716559113472906,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0.006438563264221158,
+          "drought": 0.002361111111111111,
+          "recovery": 0.0015625,
+          "resistance_ratio": 0.3667139723906593,
+          "recovery_to_baseline_ratio": 0.24267836408205395,
+          "recovered_fraction_of_loss": -0.19586032677341808,
+          "drought_change_pp": -0.40774521531100477,
+          "recovery_change_pp": -0.0798611111111111,
+          "remaining_deficit_pp": 0.4876063264221159,
+          "state": "no_rebound"
+        },
+        "mixed": {
+          "pre": 0.03846002088189587,
+          "drought": 0.02560350529100529,
+          "recovery": 0.03585340874403374,
+          "resistance_ratio": 0.6657174048248509,
+          "recovery_to_baseline_ratio": 0.9322254102288038,
+          "recovered_fraction_of_loss": 0.7972536089242536,
+          "drought_change_pp": -1.2856515590890583,
+          "recovery_change_pp": 1.0249903453028448,
+          "remaining_deficit_pp": 0.26066121378621326,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0.15046433497309078,
+          "drought": 0.11356487262737265,
+          "recovery": 0.14827650937025935,
+          "resistance_ratio": 0.7547627326281855,
+          "recovery_to_baseline_ratio": 0.9854595070438273,
+          "recovered_fraction_of_loss": 0.9407084693448031,
+          "drought_change_pp": -3.689946234571813,
+          "recovery_change_pp": 3.47116367428867,
+          "remaining_deficit_pp": 0.2187825602831428,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.7557172741987191,
+          "large_only": 0.008050810212700685,
+          "mixed": 0.04809059353618138,
+          "unknown": 0.18814132205239864
+        },
+        "drought": {
+          "small_only": 0.7832017302875213,
+          "large_only": 0.0036168066951837974,
+          "mixed": 0.03922006419812402,
+          "unknown": 0.17396139881917125
+        },
+        "recovery": {
+          "small_only": 0.7660677270563869,
+          "large_only": 0.0019684119587985533,
+          "mixed": 0.04516753826268712,
+          "unknown": 0.18679632272212748
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "May-Aug",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.1400810185185185,
+        "drought": 0.05965277777777778,
+        "recovery": 0.14868055555555554,
+        "resistance_ratio": 0.4258448318598695,
+        "recovery_to_baseline_ratio": 1.0613897380814674,
+        "recovered_fraction_of_loss": 1.1069218592603252,
+        "drought_change_pp": -8.042824074074073,
+        "recovery_change_pp": 8.902777777777777,
+        "remaining_deficit_pp": -0.859953703703703,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.02462962962962963,
+          "drought": 0.021666666666666664,
+          "recovery": 0.04868055555555555,
+          "resistance_ratio": 0.8796992481203006,
+          "recovery_to_baseline_ratio": 1.9765037593984962,
+          "recovered_fraction_of_loss": 9.117187499999991,
+          "drought_change_pp": -0.2962962962962966,
+          "recovery_change_pp": 2.701388888888889,
+          "remaining_deficit_pp": -2.4050925925925926,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0.047870370370370376,
+          "drought": 0.015277777777777779,
+          "recovery": 0.03347222222222222,
+          "resistance_ratio": 0.3191489361702128,
+          "recovery_to_baseline_ratio": 0.6992263056092842,
+          "recovered_fraction_of_loss": 0.5582386363636362,
+          "drought_change_pp": -3.2592592592592595,
+          "recovery_change_pp": 1.8194444444444444,
+          "remaining_deficit_pp": 1.4398148148148153,
+          "state": "partial_rebound"
+        },
+        "mixed": {
+          "pre": 0.06445601851851854,
+          "drought": 0.022708333333333334,
+          "recovery": 0.0632986111111111,
+          "resistance_ratio": 0.3523074160531513,
+          "recovery_to_baseline_ratio": 0.9820434548392885,
+          "recovered_fraction_of_loss": 0.972276129747712,
+          "drought_change_pp": -4.174768518518521,
+          "recovery_change_pp": 4.059027777777777,
+          "remaining_deficit_pp": 0.11574074074074403,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0.0031249999999999997,
+          "drought": 0,
+          "recovery": 0.003229166666666666,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 1.0333333333333332,
+          "recovered_fraction_of_loss": 1.0333333333333332,
+          "drought_change_pp": -0.3125,
+          "recovery_change_pp": 0.32291666666666663,
+          "remaining_deficit_pp": -0.010416666666666647,
+          "state": "restored"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.17582417582417584,
+          "large_only": 0.3417334545154095,
+          "mixed": 0.4601338511112949,
+          "unknown": 0.022308518549120054
+        },
+        "drought": {
+          "small_only": 0.3632130384167636,
+          "large_only": 0.2561117578579744,
+          "mixed": 0.3806752037252619,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 0.3274170948155068,
+          "large_only": 0.2251284446520318,
+          "mixed": 0.4257356375525455,
+          "unknown": 0.021718822979915925
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "May-Aug",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.1400810185185185,
+        "drought": 0.05965277777777778,
+        "recovery": 0.14868055555555554,
+        "resistance_ratio": 0.4258448318598695,
+        "recovery_to_baseline_ratio": 1.0613897380814674,
+        "recovered_fraction_of_loss": 1.1069218592603252,
+        "drought_change_pp": -8.042824074074073,
+        "recovery_change_pp": 8.902777777777777,
+        "remaining_deficit_pp": -0.859953703703703,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.13167824074074072,
+          "drought": 0.05965277777777778,
+          "recovery": 0.14467013888888886,
+          "resistance_ratio": 0.45301924936274945,
+          "recovery_to_baseline_ratio": 1.098663971169904,
+          "recovered_fraction_of_loss": 1.1803792383094969,
+          "drought_change_pp": -7.202546296296294,
+          "recovery_change_pp": 8.501736111111107,
+          "remaining_deficit_pp": -1.2991898148148135,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0.0010416666666666667,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": 0,
+          "drought_change_pp": -0.10416666666666667,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0.10416666666666667,
+          "state": "no_rebound"
+        },
+        "mixed": {
+          "pre": 0.0042361111111111115,
+          "drought": 0,
+          "recovery": 0.00078125,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0.1844262295081967,
+          "recovered_fraction_of_loss": 0.1844262295081967,
+          "drought_change_pp": -0.42361111111111116,
+          "recovery_change_pp": 0.078125,
+          "remaining_deficit_pp": 0.34548611111111116,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0.0031249999999999997,
+          "drought": 0,
+          "recovery": 0.003229166666666666,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 1.0333333333333332,
+          "recovered_fraction_of_loss": 1.0333333333333332,
+          "drought_change_pp": -0.3125,
+          "recovery_change_pp": 0.32291666666666663,
+          "remaining_deficit_pp": -0.010416666666666647,
+          "state": "restored"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.9400148723456994,
+          "large_only": 0.007436172849706685,
+          "mixed": 0.030240436255473853,
+          "unknown": 0.022308518549120054
+        },
+        "drought": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 0.9730266230733301,
+          "large_only": 0,
+          "mixed": 0.0052545539467538545,
+          "unknown": 0.021718822979915925
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "Sep-Dec",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.10240710985427168,
+        "drought": 0.16334776334776335,
+        "recovery": 0.14573025065212566,
+        "resistance_ratio": 1.595082251419965,
+        "recovery_to_baseline_ratio": 1.4230481737010652,
+        "recovered_fraction_of_loss": null,
+        "drought_change_pp": 6.094065349349168,
+        "recovery_change_pp": -1.761751269563769,
+        "remaining_deficit_pp": -4.332314079785399,
+        "state": "no_drought_decline"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.04979241512982455,
+          "drought": 0.08498196248196249,
+          "recovery": 0.07439522283272285,
+          "resistance_ratio": 1.7067250556211762,
+          "recovery_to_baseline_ratio": 1.4941075390448728,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 3.5189547352137946,
+          "recovery_change_pp": -1.0586739649239645,
+          "remaining_deficit_pp": -2.46028077028983,
+          "state": "no_drought_decline"
+        },
+        "large_only": {
+          "pre": 0.023250700839016057,
+          "drought": 0.017380050505050506,
+          "recovery": 0.017443814865689865,
+          "resistance_ratio": 0.747506521432926,
+          "recovery_to_baseline_ratio": 0.7502489919107345,
+          "recovered_fraction_of_loss": 0.010861549745254117,
+          "drought_change_pp": -0.5870650333965551,
+          "recovery_change_pp": 0.006376436063935953,
+          "remaining_deficit_pp": 0.5806885973326191,
+          "state": "partial_rebound"
+        },
+        "mixed": {
+          "pre": 0.02766937420470029,
+          "drought": 0.05121843434343435,
+          "recovery": 0.048025828338328344,
+          "resistance_ratio": 1.8510875585590114,
+          "recovery_to_baseline_ratio": 1.7357034525981447,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 2.3549060138734057,
+          "recovery_change_pp": -0.3192606005106007,
+          "remaining_deficit_pp": -2.0356454133628055,
+          "state": "no_drought_decline"
+        },
+        "unknown": {
+          "pre": 0.001694619680730792,
+          "drought": 0.009767316017316018,
+          "recovery": 0.005865384615384615,
+          "resistance_ratio": 5.763721576220534,
+          "recovery_to_baseline_ratio": 3.4611805127007687,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.8072696336585226,
+          "recovery_change_pp": -0.39019314019314033,
+          "remaining_deficit_pp": -0.41707649346538234,
+          "state": "no_drought_decline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.4862202946717334,
+          "large_only": 0.2270418613717591,
+          "mixed": 0.270189972591499,
+          "unknown": 0.016547871365008595
+        },
+        "drought": {
+          "small_only": 0.5202517667844524,
+          "large_only": 0.10639907243816255,
+          "mixed": 0.3135545494699647,
+          "unknown": 0.059794611307420496
+        },
+        "recovery": {
+          "small_only": 0.5104995188014363,
+          "large_only": 0.11969934030601645,
+          "mixed": 0.3295529111040325,
+          "unknown": 0.04024822978851482
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "stations": 20,
+      "block": "Sep-Dec",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.10240710985427168,
+        "drought": 0.16334776334776335,
+        "recovery": 0.14573025065212566,
+        "resistance_ratio": 1.595082251419965,
+        "recovery_to_baseline_ratio": 1.4230481737010652,
+        "recovered_fraction_of_loss": null,
+        "drought_change_pp": 6.094065349349168,
+        "recovery_change_pp": -1.761751269563769,
+        "remaining_deficit_pp": -4.332314079785399,
+        "state": "no_drought_decline"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.07590564289273527,
+          "drought": 0.12228941197691198,
+          "recovery": 0.1169633664946165,
+          "resistance_ratio": 1.6110714212607766,
+          "recovery_to_baseline_ratio": 1.5409047606631991,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 4.638376908417671,
+          "recovery_change_pp": -0.5326045482295483,
+          "remaining_deficit_pp": -4.105772360188123,
+          "state": "no_drought_decline"
+        },
+        "large_only": {
+          "pre": 0.010774228664853665,
+          "drought": 0.008762626262626262,
+          "recovery": 0.002630208333333333,
+          "resistance_ratio": 0.8132949963472188,
+          "recovery_to_baseline_ratio": 0.24412033707,
+          "recovered_fraction_of_loss": -3.048523864607954,
+          "drought_change_pp": -0.20116024022274037,
+          "recovery_change_pp": -0.6132417929292928,
+          "remaining_deficit_pp": 0.8144020331520332,
+          "state": "no_rebound"
+        },
+        "mixed": {
+          "pre": 0.01403261861595195,
+          "drought": 0.022528409090909092,
+          "recovery": 0.02027129120879121,
+          "resistance_ratio": 1.6054315810521158,
+          "recovery_to_baseline_ratio": 1.4445836349993355,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.8495790474957142,
+          "recovery_change_pp": -0.22571178821178817,
+          "remaining_deficit_pp": -0.6238672592839261,
+          "state": "no_drought_decline"
+        },
+        "unknown": {
+          "pre": 0.001694619680730792,
+          "drought": 0.009767316017316018,
+          "recovery": 0.005865384615384615,
+          "resistance_ratio": 5.763721576220534,
+          "recovery_to_baseline_ratio": 3.4611805127007687,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.8072696336585226,
+          "recovery_change_pp": -0.39019314019314033,
+          "remaining_deficit_pp": -0.41707649346538234,
+          "state": "no_drought_decline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.7412145797372002,
+          "large_only": 0.10520977186238054,
+          "mixed": 0.1370277770354107,
+          "unknown": 0.016547871365008595
+        },
+        "drought": {
+          "small_only": 0.7486445450530036,
+          "large_only": 0.053643992932862185,
+          "mixed": 0.13791685070671378,
+          "unknown": 0.059794611307420496
+        },
+        "recovery": {
+          "small_only": 0.8026018343564171,
+          "large_only": 0.018048471896284137,
+          "mixed": 0.13910146395878395,
+          "unknown": 0.04024822978851482
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "Jan-Apr",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.6988340032982887,
+        "drought": 0.39764384920634915,
+        "recovery": 0.5588789682539682,
+        "resistance_ratio": 0.5690104478740136,
+        "recovery_to_baseline_ratio": 0.799730645069109,
+        "recovered_fraction_of_loss": 0.5353266594445227,
+        "drought_change_pp": -30.119015409193956,
+        "recovery_change_pp": 16.123511904761905,
+        "remaining_deficit_pp": 13.99550350443205,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.42753526855089363,
+          "drought": 0.24739583333333331,
+          "recovery": 0.34707341269841274,
+          "resistance_ratio": 0.5786559648561097,
+          "recovery_to_baseline_ratio": 0.8118006588668071,
+          "recovered_fraction_of_loss": 0.5533356937901772,
+          "drought_change_pp": -18.013943521756033,
+          "recovery_change_pp": 9.967757936507942,
+          "remaining_deficit_pp": 8.04618558524809,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.02002108134920635,
+          "drought": 0.02807539682539683,
+          "recovery": 0.019940476190476192,
+          "resistance_ratio": 1.4022917311861258,
+          "recovery_to_baseline_ratio": 0.9959739857541035,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.8054315476190479,
+          "recovery_change_pp": -0.8134920634920637,
+          "remaining_deficit_pp": 0.008060515873015844,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.138870250533197,
+          "drought": 0.0734375,
+          "recovery": 0.1244543650793651,
+          "resistance_ratio": 0.5288209657434494,
+          "recovery_to_baseline_ratio": 0.8961916940562747,
+          "recovered_fraction_of_loss": 0.7796839451748545,
+          "drought_change_pp": -6.543275053319698,
+          "recovery_change_pp": 5.10168650793651,
+          "remaining_deficit_pp": 1.4415885453831891,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0.11240740286499214,
+          "drought": 0.04873511904761905,
+          "recovery": 0.0674107142857143,
+          "resistance_ratio": 0.43355791349572215,
+          "recovery_to_baseline_ratio": 0.5996999536291974,
+          "recovered_fraction_of_loss": 0.2933080787813611,
+          "drought_change_pp": -6.367228381737308,
+          "recovery_change_pp": 1.8675595238095248,
+          "remaining_deficit_pp": 4.499668857927784,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.611783723363566,
+          "large_only": 0.028649266141476802,
+          "mixed": 0.19871707712814587,
+          "unknown": 0.1608499333668119
+        },
+        "drought": {
+          "small_only": 0.622154306742344,
+          "large_only": 0.07060437846940687,
+          "mixed": 0.18468159421193792,
+          "unknown": 0.12255972057631137
+        },
+        "recovery": {
+          "small_only": 0.62101712967072,
+          "large_only": 0.03567941776870508,
+          "mixed": 0.22268571935741552,
+          "unknown": 0.1206177332031597
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "Jan-Apr",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.6988340032982887,
+        "drought": 0.39764384920634915,
+        "recovery": 0.5588789682539682,
+        "resistance_ratio": 0.5690104478740136,
+        "recovery_to_baseline_ratio": 0.799730645069109,
+        "recovered_fraction_of_loss": 0.5353266594445227,
+        "drought_change_pp": -30.119015409193956,
+        "recovery_change_pp": 16.123511904761905,
+        "remaining_deficit_pp": 13.99550350443205,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.5608451877983128,
+          "drought": 0.3287078373015872,
+          "recovery": 0.4700396825396825,
+          "resistance_ratio": 0.5860937108009827,
+          "recovery_to_baseline_ratio": 0.8380916744331857,
+          "recovered_fraction_of_loss": 0.6088285445477625,
+          "drought_change_pp": -23.21373504967256,
+          "recovery_change_pp": 14.133184523809527,
+          "remaining_deficit_pp": 9.080550525863035,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.0011160714285714285,
+          "drought": 0.0031622023809523806,
+          "recovery": 0.005208333333333333,
+          "resistance_ratio": 2.833333333333333,
+          "recovery_to_baseline_ratio": 4.666666666666667,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.2046130952380952,
+          "recovery_change_pp": 0.20461309523809526,
+          "remaining_deficit_pp": -0.4092261904761904,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.02446534120641263,
+          "drought": 0.017038690476190478,
+          "recovery": 0.016220238095238097,
+          "resistance_ratio": 0.6964419720303943,
+          "recovery_to_baseline_ratio": 0.6629884275223841,
+          "recovered_fraction_of_loss": -0.11020477610745257,
+          "drought_change_pp": -0.7426650730222153,
+          "recovery_change_pp": -0.08184523809523815,
+          "remaining_deficit_pp": 0.8245103111174535,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.11240740286499214,
+          "drought": 0.04873511904761905,
+          "recovery": 0.0674107142857143,
+          "resistance_ratio": 0.43355791349572215,
+          "recovery_to_baseline_ratio": 0.5996999536291974,
+          "recovered_fraction_of_loss": 0.2933080787813611,
+          "drought_change_pp": -6.367228381737308,
+          "recovery_change_pp": 1.8675595238095248,
+          "remaining_deficit_pp": 4.499668857927784,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.8025442167257035,
+          "large_only": 0.0015970479732009364,
+          "mixed": 0.0350088019342841,
+          "unknown": 0.1608499333668119
+        },
+        "drought": {
+          "small_only": 0.8266388074596144,
+          "large_only": 0.007952348281669058,
+          "mixed": 0.04284912368240505,
+          "unknown": 0.12255972057631137
+        },
+        "recovery": {
+          "small_only": 0.8410402059110677,
+          "large_only": 0.009319250909736398,
+          "mixed": 0.029022809976036217,
+          "unknown": 0.1206177332031597
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "May-Aug",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.12554563492063492,
+        "drought": 0.058420138888888876,
+        "recovery": 0.14578373015873014,
+        "resistance_ratio": 0.46532990912682726,
+        "recovery_to_baseline_ratio": 1.1612011062821017,
+        "recovered_fraction_of_loss": 1.301496397561426,
+        "drought_change_pp": -6.712549603174605,
+        "recovery_change_pp": 8.736359126984127,
+        "remaining_deficit_pp": -2.023809523809522,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.040054563492063495,
+          "drought": 0.007762896825396825,
+          "recovery": 0.009920634920634918,
+          "resistance_ratio": 0.19380804953560368,
+          "recovery_to_baseline_ratio": 0.2476780185758513,
+          "recovered_fraction_of_loss": 0.0668202764976958,
+          "drought_change_pp": -3.229166666666667,
+          "recovery_change_pp": 0.21577380952380937,
+          "remaining_deficit_pp": 3.0133928571428577,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.029873511904761903,
+          "drought": 0.031063988095238092,
+          "recovery": 0.05848214285714286,
+          "resistance_ratio": 1.0398505603985055,
+          "recovery_to_baseline_ratio": 1.9576587795765878,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.11904761904761897,
+          "recovery_change_pp": 2.7418154761904767,
+          "remaining_deficit_pp": -2.8608630952380953,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.05279017857142857,
+          "drought": 0.018849206349206348,
+          "recovery": 0.07738095238095237,
+          "resistance_ratio": 0.35705896171012447,
+          "recovery_to_baseline_ratio": 1.4658210007047214,
+          "recovered_fraction_of_loss": 1.7245158933138467,
+          "drought_change_pp": -3.3940972222222228,
+          "recovery_change_pp": 5.853174603174602,
+          "remaining_deficit_pp": -2.45907738095238,
+          "state": "restored"
+        },
+        "unknown": {
+          "pre": 0.0028273809523809523,
+          "drought": 0.000744047619047619,
+          "recovery": 0,
+          "resistance_ratio": 0.2631578947368421,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.35714285714285715,
+          "drought_change_pp": -0.20833333333333334,
+          "recovery_change_pp": -0.0744047619047619,
+          "remaining_deficit_pp": 0.28273809523809523,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.31904385618332676,
+          "large_only": 0.23794942710391148,
+          "mixed": 0.42048597392335046,
+          "unknown": 0.0225207427894113
+        },
+        "drought": {
+          "small_only": 0.13288049246444494,
+          "large_only": 0.5317342390150712,
+          "mixed": 0.3226491190829973,
+          "unknown": 0.012736149437486735
+        },
+        "recovery": {
+          "small_only": 0.06805035726437562,
+          "large_only": 0.40115685607349444,
+          "mixed": 0.5307927866621299,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "May-Aug",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.12554563492063492,
+        "drought": 0.058420138888888876,
+        "recovery": 0.14578373015873014,
+        "resistance_ratio": 0.46532990912682726,
+        "recovery_to_baseline_ratio": 1.1612011062821017,
+        "recovered_fraction_of_loss": 1.301496397561426,
+        "drought_change_pp": -6.712549603174605,
+        "recovery_change_pp": 8.736359126984127,
+        "remaining_deficit_pp": -2.023809523809522,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.12216021825396824,
+          "drought": 0.05593998015873015,
+          "recovery": 0.14399801587301586,
+          "resistance_ratio": 0.4579230534971069,
+          "recovery_to_baseline_ratio": 1.1787635773017968,
+          "recovered_fraction_of_loss": 1.3297752808988768,
+          "drought_change_pp": -6.622023809523808,
+          "recovery_change_pp": 8.805803571428573,
+          "remaining_deficit_pp": -2.1837797619047623,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        },
+        "mixed": {
+          "pre": 0.0005580357142857143,
+          "drought": 0.0017361111111111108,
+          "recovery": 0.0017857142857142859,
+          "resistance_ratio": 3.1111111111111107,
+          "recovery_to_baseline_ratio": 3.2000000000000006,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.11780753968253965,
+          "recovery_change_pp": 0.004960317460317508,
+          "remaining_deficit_pp": -0.12276785714285716,
+          "state": "no_drought_decline"
+        },
+        "unknown": {
+          "pre": 0.0028273809523809523,
+          "drought": 0.000744047619047619,
+          "recovery": 0,
+          "resistance_ratio": 0.2631578947368421,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.35714285714285715,
+          "drought_change_pp": -0.20833333333333334,
+          "recovery_change_pp": -0.0744047619047619,
+          "remaining_deficit_pp": 0.28273809523809523,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.97303437376531,
+          "large_only": 0,
+          "mixed": 0.004444883445278546,
+          "unknown": 0.0225207427894113
+        },
+        "drought": {
+          "small_only": 0.9575461685417109,
+          "large_only": 0,
+          "mixed": 0.02971768202080238,
+          "unknown": 0.012736149437486735
+        },
+        "recovery": {
+          "small_only": 0.9877509356924125,
+          "large_only": 0,
+          "mixed": 0.012249064307587617,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "Sep-Dec",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.09963183517871017,
+        "drought": 0.036405550468050475,
+        "recovery": 0.021268315018315023,
+        "resistance_ratio": 0.36540078181586877,
+        "recovery_to_baseline_ratio": 0.21346906819658523,
+        "recovered_fraction_of_loss": -0.2394136476468208,
+        "drought_change_pp": -6.322628471065969,
+        "recovery_change_pp": -1.5137235449735453,
+        "remaining_deficit_pp": 7.836352016039514,
+        "state": "no_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.052791764287299994,
+          "drought": 0.019492515586265587,
+          "recovery": 0.021268315018315023,
+          "resistance_ratio": 0.36923402446231296,
+          "recovery_to_baseline_ratio": 0.4028718362691943,
+          "recovered_fraction_of_loss": 0.05332851344463734,
+          "drought_change_pp": -3.329924870103441,
+          "recovery_change_pp": 0.17757994320494358,
+          "remaining_deficit_pp": 3.152344926898497,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.011315451661433804,
+          "drought": 0.007913354007104008,
+          "recovery": 0,
+          "resistance_ratio": 0.6993405339775266,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -2.3260220049923626,
+          "drought_change_pp": -0.34020976543297965,
+          "recovery_change_pp": -0.7913354007104008,
+          "remaining_deficit_pp": 1.1315451661433804,
+          "state": "no_rebound"
+        },
+        "mixed": {
+          "pre": 0.03166988021898736,
+          "drought": 0.006422570485070485,
+          "recovery": 0,
+          "resistance_ratio": 0.20279743531268227,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.2543863307718088,
+          "drought_change_pp": -2.5247309733916876,
+          "recovery_change_pp": -0.6422570485070486,
+          "remaining_deficit_pp": 3.166988021898736,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.003854739010989011,
+          "drought": 0.0025771103896103896,
+          "recovery": 0,
+          "resistance_ratio": 0.6685563879327798,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -2.0171044593769087,
+          "drought_change_pp": -0.12776286213786214,
+          "recovery_change_pp": -0.257711038961039,
+          "remaining_deficit_pp": 0.3854739010989011,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.5298684320388871,
+          "large_only": 0.11357265116252467,
+          "mixed": 0.3178690843361554,
+          "unknown": 0.03868983246243276
+        },
+        "drought": {
+          "small_only": 0.5354270251557445,
+          "large_only": 0.21736669011635382,
+          "mixed": 0.1764173430286938,
+          "unknown": 0.07078894169920773
+        },
+        "recovery": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "stations": 28,
+      "block": "Sep-Dec",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.09963183517871017,
+        "drought": 0.036405550468050475,
+        "recovery": 0.021268315018315023,
+        "resistance_ratio": 0.36540078181586877,
+        "recovery_to_baseline_ratio": 0.21346906819658523,
+        "recovered_fraction_of_loss": -0.2394136476468208,
+        "drought_change_pp": -6.322628471065969,
+        "recovery_change_pp": -1.5137235449735453,
+        "remaining_deficit_pp": 7.836352016039514,
+        "state": "no_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.08087508969205397,
+          "drought": 0.02777910746660747,
+          "recovery": 0.021268315018315023,
+          "resistance_ratio": 0.3434816279324236,
+          "recovery_to_baseline_ratio": 0.262977328362761,
+          "recovered_fraction_of_loss": -0.12262307194257194,
+          "drought_change_pp": -5.30959822254465,
+          "recovery_change_pp": -0.6510792448292446,
+          "remaining_deficit_pp": 5.960677467373894,
+          "state": "no_rebound"
+        },
+        "large_only": {
+          "pre": 0.0018043154761904763,
+          "drought": 0.003112599206349206,
+          "recovery": 0,
+          "resistance_ratio": 1.7250859106529208,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.130828373015873,
+          "recovery_change_pp": -0.31125992063492064,
+          "remaining_deficit_pp": 0.18043154761904762,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.013097690999476715,
+          "drought": 0.0029367334054834055,
+          "recovery": 0,
+          "resistance_ratio": 0.22421764306401298,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.28902132287408294,
+          "drought_change_pp": -1.016095759399331,
+          "recovery_change_pp": -0.29367334054834054,
+          "remaining_deficit_pp": 1.3097690999476714,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.003854739010989011,
+          "drought": 0.0025771103896103896,
+          "recovery": 0,
+          "resistance_ratio": 0.6685563879327798,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -2.0171044593769087,
+          "drought_change_pp": -0.12776286213786214,
+          "recovery_change_pp": -0.257711038961039,
+          "remaining_deficit_pp": 0.3854739010989011,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.8117394359642967,
+          "large_only": 0.018109828780671015,
+          "mixed": 0.13146090279259953,
+          "unknown": 0.03868983246243276
+        },
+        "drought": {
+          "small_only": 0.7630459396840167,
+          "large_only": 0.0854979300225339,
+          "mixed": 0.08066718859424153,
+          "unknown": 0.07078894169920773
+        },
+        "recovery": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "Jan-Apr",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.6943290453233635,
+        "drought": 0.3105113636363636,
+        "recovery": 0.5265151515151515,
+        "resistance_ratio": 0.4472106787521067,
+        "recovery_to_baseline_ratio": 0.758307829783993,
+        "recovered_fraction_of_loss": 0.562777063655283,
+        "drought_change_pp": -38.381768168699985,
+        "recovery_change_pp": 21.60037878787879,
+        "remaining_deficit_pp": 16.7813893808212,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.46131551529278797,
+          "drought": 0.21732954545454544,
+          "recovery": 0.37121212121212116,
+          "resistance_ratio": 0.4711082507524392,
+          "recovery_to_baseline_ratio": 0.8046816309148416,
+          "recovered_fraction_of_loss": 0.6307025599037378,
+          "drought_change_pp": -24.398596983824252,
+          "recovery_change_pp": 15.388257575757573,
+          "remaining_deficit_pp": 9.010339408066681,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.02672032828282828,
+          "drought": 0.02263257575757576,
+          "recovery": 0.031818181818181815,
+          "resistance_ratio": 0.8470171293561727,
+          "recovery_to_baseline_ratio": 1.190785587714117,
+          "recovered_fraction_of_loss": 2.2471042471042493,
+          "drought_change_pp": -0.4087752525252519,
+          "recovery_change_pp": 0.9185606060606054,
+          "remaining_deficit_pp": -0.5097853535353535,
+          "state": "restored"
+        },
+        "mixed": {
+          "pre": 0.11844301531801532,
+          "drought": 0.030587121212121208,
+          "recovery": 0.06325757575757575,
+          "resistance_ratio": 0.2582433512858134,
+          "recovery_to_baseline_ratio": 0.5340760329997627,
+          "recovered_fraction_of_loss": 0.37186411768886357,
+          "drought_change_pp": -8.785589410589411,
+          "recovery_change_pp": 3.2670454545454546,
+          "remaining_deficit_pp": 5.518543956043957,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0.08785018642973187,
+          "drought": 0.039962121212121206,
+          "recovery": 0.060227272727272727,
+          "resistance_ratio": 0.45488942979176755,
+          "recovery_to_baseline_ratio": 0.6855679557999151,
+          "recovered_fraction_of_loss": 0.4231774957510516,
+          "drought_change_pp": -4.7888065217610665,
+          "recovery_change_pp": 2.0265151515151523,
+          "remaining_deficit_pp": 2.7622913702459146,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.6644047493043356,
+          "large_only": 0.038483667740536576,
+          "mixed": 0.17058628918923296,
+          "unknown": 0.12652529376589483
+        },
+        "drought": {
+          "small_only": 0.6999085086916743,
+          "large_only": 0.0728880756328149,
+          "mixed": 0.09850564196401342,
+          "unknown": 0.1286977737114974
+        },
+        "recovery": {
+          "small_only": 0.7050359712230215,
+          "large_only": 0.06043165467625899,
+          "mixed": 0.12014388489208631,
+          "unknown": 0.11438848920863309
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "Jan-Apr",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.6943290453233635,
+        "drought": 0.3105113636363636,
+        "recovery": 0.5265151515151515,
+        "resistance_ratio": 0.4472106787521067,
+        "recovery_to_baseline_ratio": 0.758307829783993,
+        "recovered_fraction_of_loss": 0.562777063655283,
+        "drought_change_pp": -38.381768168699985,
+        "recovery_change_pp": 21.60037878787879,
+        "remaining_deficit_pp": 16.7813893808212,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.5744171705819433,
+          "drought": 0.26183712121212116,
+          "recovery": 0.4606060606060606,
+          "resistance_ratio": 0.45583094416703,
+          "recovery_to_baseline_ratio": 0.8018668037715857,
+          "recovered_fraction_of_loss": 0.6358977157840626,
+          "drought_change_pp": -31.258004936982214,
+          "recovery_change_pp": 19.87689393939394,
+          "remaining_deficit_pp": 11.381110997588273,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.002840909090909091,
+          "drought": 0.002840909090909091,
+          "recovery": 0.005681818181818182,
+          "resistance_ratio": 1,
+          "recovery_to_baseline_ratio": 2,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0.2840909090909091,
+          "remaining_deficit_pp": -0.2840909090909091,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.029220779220779217,
+          "drought": 0.005871212121212121,
+          "recovery": 0,
+          "resistance_ratio": 0.20092592592592595,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.2514484356894554,
+          "drought_change_pp": -2.3349567099567095,
+          "recovery_change_pp": -0.587121212121212,
+          "remaining_deficit_pp": 2.922077922077922,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.08785018642973187,
+          "drought": 0.039962121212121206,
+          "recovery": 0.060227272727272727,
+          "resistance_ratio": 0.45488942979176755,
+          "recovery_to_baseline_ratio": 0.6855679557999151,
+          "recovered_fraction_of_loss": 0.4231774957510516,
+          "drought_change_pp": -4.7888065217610665,
+          "recovery_change_pp": 2.0265151515151523,
+          "remaining_deficit_pp": 2.7622913702459146,
+          "state": "partial_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.827298201696899,
+          "large_only": 0.004091589009625862,
+          "mixed": 0.042084915527580286,
+          "unknown": 0.12652529376589483
+        },
+        "drought": {
+          "small_only": 0.843244891735285,
+          "large_only": 0.009149130832570906,
+          "mixed": 0.018908203720646537,
+          "unknown": 0.1286977737114974
+        },
+        "recovery": {
+          "small_only": 0.874820143884892,
+          "large_only": 0.01079136690647482,
+          "mixed": 0,
+          "unknown": 0.11438848920863309
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "May-Aug",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.06685606060606059,
+        "drought": 0.022916666666666665,
+        "recovery": 0.08295454545454545,
+        "resistance_ratio": 0.3427762039660057,
+        "recovery_to_baseline_ratio": 1.2407932011331448,
+        "recovered_fraction_of_loss": 1.366379310344828,
+        "drought_change_pp": -4.393939393939392,
+        "recovery_change_pp": 6.003787878787878,
+        "remaining_deficit_pp": -1.6098484848484862,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.016287878787878785,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": 0,
+          "drought_change_pp": -1.6287878787878785,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 1.6287878787878785,
+          "state": "no_rebound"
+        },
+        "large_only": {
+          "pre": 0.02859848484848485,
+          "drought": 0.02196969696969697,
+          "recovery": 0.060227272727272727,
+          "resistance_ratio": 0.7682119205298013,
+          "recovery_to_baseline_ratio": 2.1059602649006623,
+          "recovered_fraction_of_loss": 5.77142857142857,
+          "drought_change_pp": -0.662878787878788,
+          "recovery_change_pp": 3.8257575757575752,
+          "remaining_deficit_pp": -3.162878787878788,
+          "state": "restored"
+        },
+        "mixed": {
+          "pre": 0.02196969696969697,
+          "drought": 0.0009469696969696969,
+          "recovery": 0.022727272727272728,
+          "resistance_ratio": 0.043103448275862065,
+          "recovery_to_baseline_ratio": 1.0344827586206897,
+          "recovered_fraction_of_loss": 1.0360360360360361,
+          "drought_change_pp": -2.102272727272727,
+          "recovery_change_pp": 2.178030303030303,
+          "remaining_deficit_pp": -0.0757575757575759,
+          "state": "restored"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.2436260623229462,
+          "large_only": 0.42776203966005677,
+          "mixed": 0.32861189801699725,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 0,
+          "large_only": 0.9586776859504132,
+          "mixed": 0.04132231404958678,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 0,
+          "large_only": 0.726027397260274,
+          "mixed": 0.27397260273972607,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "May-Aug",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.06685606060606059,
+        "drought": 0.022916666666666665,
+        "recovery": 0.08295454545454545,
+        "resistance_ratio": 0.3427762039660057,
+        "recovery_to_baseline_ratio": 1.2407932011331448,
+        "recovered_fraction_of_loss": 1.366379310344828,
+        "drought_change_pp": -4.393939393939392,
+        "recovery_change_pp": 6.003787878787878,
+        "remaining_deficit_pp": -1.6098484848484862,
+        "state": "restored"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.06543560606060604,
+          "drought": 0.022916666666666665,
+          "recovery": 0.08295454545454545,
+          "resistance_ratio": 0.3502170767004342,
+          "recovery_to_baseline_ratio": 1.267727930535456,
+          "recovered_fraction_of_loss": 1.412026726057907,
+          "drought_change_pp": -4.251893939393938,
+          "recovery_change_pp": 6.003787878787878,
+          "remaining_deficit_pp": -1.7518939393939406,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        },
+        "mixed": {
+          "pre": 0.0014204545454545455,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": 0,
+          "drought_change_pp": -0.14204545454545456,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0.14204545454545456,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.9787535410764873,
+          "large_only": 0,
+          "mixed": 0.021246458923512755,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "Sep-Dec",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.07680487126509854,
+        "drought": 0.0270802429893339,
+        "recovery": 0.013986013986013986,
+        "resistance_ratio": 0.35258496685534624,
+        "recovery_to_baseline_ratio": 0.18209800700973863,
+        "recovered_fraction_of_loss": -0.2633348796636843,
+        "drought_change_pp": -4.972462827576464,
+        "recovery_change_pp": -1.3094229003319915,
+        "remaining_deficit_pp": 6.281885727908455,
+        "state": "no_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.037954942784488244,
+          "drought": 0.013727970262061172,
+          "recovery": 0.013986013986013986,
+          "resistance_ratio": 0.3616912384774201,
+          "recovery_to_baseline_ratio": 0.36848992410363773,
+          "recovered_fraction_of_loss": 0.01065109244309998,
+          "drought_change_pp": -2.4226972522427075,
+          "recovery_change_pp": 0.025804372395281383,
+          "remaining_deficit_pp": 2.396892879847426,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.007528409090909091,
+          "drought": 0.007954545454545454,
+          "recovery": 0,
+          "resistance_ratio": 1.0566037735849056,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.04261363636363629,
+          "recovery_change_pp": -0.7954545454545454,
+          "remaining_deficit_pp": 0.7528409090909091,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.026812486755668576,
+          "drought": 0.0030303030303030303,
+          "recovery": 0,
+          "resistance_ratio": 0.11301835066314307,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.12741904045888675,
+          "drought_change_pp": -2.378218372536555,
+          "recovery_change_pp": -0.30303030303030304,
+          "remaining_deficit_pp": 2.6812486755668576,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.004509032634032634,
+          "drought": 0.002367424242424242,
+          "recovery": 0,
+          "resistance_ratio": 0.5250403877221324,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -1.1054421768707479,
+          "drought_change_pp": -0.21416083916083922,
+          "recovery_change_pp": -0.2367424242424242,
+          "remaining_deficit_pp": 0.4509032634032634,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.49417363976151374,
+          "large_only": 0.09801994283571086,
+          "mixed": 0.3490987786845316,
+          "unknown": 0.05870763871824386
+        },
+        "drought": {
+          "small_only": 0.5069367460058689,
+          "large_only": 0.2937398108901206,
+          "mixed": 0.11190088033909357,
+          "unknown": 0.08742256276491683
+        },
+        "recovery": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "stations": 11,
+      "block": "Sep-Dec",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.07680487126509854,
+        "drought": 0.0270802429893339,
+        "recovery": 0.013986013986013986,
+        "resistance_ratio": 0.35258496685534624,
+        "recovery_to_baseline_ratio": 0.18209800700973863,
+        "recovered_fraction_of_loss": -0.2633348796636843,
+        "drought_change_pp": -4.972462827576464,
+        "recovery_change_pp": -1.3094229003319915,
+        "remaining_deficit_pp": 6.281885727908455,
+        "state": "no_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.06344167196439925,
+          "drought": 0.02329236420145511,
+          "recovery": 0.013986013986013986,
+          "resistance_ratio": 0.3671461277774298,
+          "recovery_to_baseline_ratio": 0.22045468779357422,
+          "recovered_fraction_of_loss": -0.2317935410092035,
+          "drought_change_pp": -4.014930776294413,
+          "recovery_change_pp": -0.9306350215441123,
+          "remaining_deficit_pp": 4.945565797838526,
+          "state": "no_rebound"
+        },
+        "large_only": {
+          "pre": 0.0007102272727272727,
+          "drought": 0,
+          "recovery": 0,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": 0,
+          "drought_change_pp": -0.07102272727272728,
+          "recovery_change_pp": 0,
+          "remaining_deficit_pp": 0.07102272727272728,
+          "state": "no_rebound"
+        },
+        "mixed": {
+          "pre": 0.008143939393939394,
+          "drought": 0.0014204545454545455,
+          "recovery": 0,
+          "resistance_ratio": 0.1744186046511628,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -0.2112676056338028,
+          "drought_change_pp": -0.6723484848484849,
+          "recovery_change_pp": -0.14204545454545456,
+          "remaining_deficit_pp": 0.8143939393939394,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.004509032634032634,
+          "drought": 0.002367424242424242,
+          "recovery": 0,
+          "resistance_ratio": 0.5250403877221324,
+          "recovery_to_baseline_ratio": 0,
+          "recovered_fraction_of_loss": -1.1054421768707479,
+          "drought_change_pp": -0.21416083916083922,
+          "recovery_change_pp": -0.2367424242424242,
+          "remaining_deficit_pp": 0.4509032634032634,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.826011044864914,
+          "large_only": 0.00924716441846329,
+          "mixed": 0.10603415199837905,
+          "unknown": 0.05870763871824386
+        },
+        "drought": {
+          "small_only": 0.8601238995761329,
+          "large_only": 0,
+          "mixed": 0.05245353765895011,
+          "unknown": 0.08742256276491683
+        },
+        "recovery": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "Jan-Apr",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.6179824561403509,
+        "drought": 0.39096456175403543,
+        "recovery": 0.6115497076023392,
+        "resistance_ratio": 0.6326467003542944,
+        "recovery_to_baseline_ratio": 0.9895907262834162,
+        "recovered_fraction_of_loss": 0.9716641344269316,
+        "drought_change_pp": -22.701789438631543,
+        "recovery_change_pp": 22.058514584830373,
+        "remaining_deficit_pp": 0.6432748538011679,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.35409356725146196,
+          "drought": 0.24240484661537293,
+          "recovery": 0.30847953216374274,
+          "resistance_ratio": 0.6845785098468832,
+          "recovery_to_baseline_ratio": 0.8711808422791084,
+          "recovered_fraction_of_loss": 0.5915967626100612,
+          "drought_change_pp": -11.168872063608903,
+          "recovery_change_pp": 6.607468554836982,
+          "remaining_deficit_pp": 4.561403508771922,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0.02456140350877193,
+          "drought": 0.02576023391812866,
+          "recovery": 0.047149122807017545,
+          "resistance_ratio": 1.048809523809524,
+          "recovery_to_baseline_ratio": 1.9196428571428572,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.11988304093567305,
+          "recovery_change_pp": 2.1388888888888884,
+          "remaining_deficit_pp": -2.2587719298245617,
+          "state": "no_drought_decline"
+        },
+        "mixed": {
+          "pre": 0.139766081871345,
+          "drought": 0.0744404572036151,
+          "recovery": 0.21842105263157893,
+          "resistance_ratio": 0.5326074553062001,
+          "recovery_to_baseline_ratio": 1.5627615062761506,
+          "recovered_fraction_of_loss": 2.2040446786433647,
+          "drought_change_pp": -6.532562466772991,
+          "recovery_change_pp": 14.398059542796382,
+          "remaining_deficit_pp": -7.865497076023392,
+          "state": "restored"
+        },
+        "unknown": {
+          "pre": 0.09956140350877192,
+          "drought": 0.04835902401691875,
+          "recovery": 0.0375,
+          "resistance_ratio": 0.4857205936501091,
+          "recovery_to_baseline_ratio": 0.37665198237885467,
+          "recovered_fraction_of_loss": -0.2120804565078179,
+          "drought_change_pp": -5.1202379491853165,
+          "recovery_change_pp": -1.0859024016918752,
+          "remaining_deficit_pp": 6.206140350877192,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.5729832032174118,
+          "large_only": 0.0397444996451384,
+          "mixed": 0.2261651289330494,
+          "unknown": 0.16110716820440027
+        },
+        "drought": {
+          "small_only": 0.620017439759349,
+          "large_only": 0.06588892303322111,
+          "mixed": 0.19040205810379116,
+          "unknown": 0.1236915791036388
+        },
+        "recovery": {
+          "small_only": 0.5044226631604113,
+          "large_only": 0.07709777671527612,
+          "mixed": 0.3571599330623954,
+          "unknown": 0.061319627061917285
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "Jan-Apr",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.6179824561403509,
+        "drought": 0.39096456175403543,
+        "recovery": 0.6115497076023392,
+        "resistance_ratio": 0.6326467003542944,
+        "recovery_to_baseline_ratio": 0.9895907262834162,
+        "recovered_fraction_of_loss": 0.9716641344269316,
+        "drought_change_pp": -22.701789438631543,
+        "recovery_change_pp": 22.058514584830373,
+        "remaining_deficit_pp": 0.6432748538011679,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.5037280701754385,
+          "drought": 0.33214301780091254,
+          "recovery": 0.5603070175438596,
+          "resistance_ratio": 0.6593696827044673,
+          "recovery_to_baseline_ratio": 1.1123204179364388,
+          "recovered_fraction_of_loss": 1.3297428685391766,
+          "drought_change_pp": -17.158505237452598,
+          "recovery_change_pp": 22.816399974294704,
+          "remaining_deficit_pp": -5.657894736842106,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0.003289473684210526,
+          "drought": 0.0025584795321637425,
+          "recovery": 0.005847953216374269,
+          "resistance_ratio": 0.7777777777777778,
+          "recovery_to_baseline_ratio": 1.7777777777777777,
+          "recovered_fraction_of_loss": 4.5,
+          "drought_change_pp": -0.07309941520467836,
+          "recovery_change_pp": 0.3289473684210526,
+          "remaining_deficit_pp": -0.25584795321637427,
+          "state": "restored"
+        },
+        "mixed": {
+          "pre": 0.011403508771929825,
+          "drought": 0.007904040404040405,
+          "recovery": 0.007894736842105263,
+          "resistance_ratio": 0.6931235431235432,
+          "recovery_to_baseline_ratio": 0.6923076923076923,
+          "recovered_fraction_of_loss": -0.002658564375237467,
+          "drought_change_pp": -0.34994683678894206,
+          "recovery_change_pp": -0.0009303561935141216,
+          "remaining_deficit_pp": 0.3508771929824562,
+          "state": "no_rebound"
+        },
+        "unknown": {
+          "pre": 0.09956140350877192,
+          "drought": 0.04835902401691875,
+          "recovery": 0.0375,
+          "resistance_ratio": 0.4857205936501091,
+          "recovery_to_baseline_ratio": 0.37665198237885467,
+          "recovered_fraction_of_loss": -0.2120804565078179,
+          "drought_change_pp": -5.1202379491853165,
+          "recovery_change_pp": -1.0859024016918752,
+          "remaining_deficit_pp": 6.206140350877192,
+          "state": "no_rebound"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.8151171043293115,
+          "large_only": 0.00532292405961675,
+          "mixed": 0.0184528034066714,
+          "unknown": 0.16110716820440027
+        },
+        "drought": {
+          "small_only": 0.8495476324267752,
+          "large_only": 0.006544019029973718,
+          "mixed": 0.020216769439612314,
+          "unknown": 0.1236915791036388
+        },
+        "recovery": {
+          "small_only": 0.9162084628257231,
+          "large_only": 0.009562514941429595,
+          "mixed": 0.012909395170929955,
+          "unknown": 0.061319627061917285
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "May-Aug",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.15679824561403508,
+        "drought": 0.028421052631578948,
+        "recovery": 0.08026315789473684,
+        "resistance_ratio": 0.18125874125874128,
+        "recovery_to_baseline_ratio": 0.5118881118881119,
+        "recovered_fraction_of_loss": 0.4038264434574651,
+        "drought_change_pp": -12.837719298245611,
+        "recovery_change_pp": 5.184210526315789,
+        "remaining_deficit_pp": 7.653508771929824,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.010964912280701754,
+          "drought": 0.0077192982456140355,
+          "recovery": 0.013157894736842105,
+          "resistance_ratio": 0.7040000000000001,
+          "recovery_to_baseline_ratio": 1.2,
+          "recovered_fraction_of_loss": 1.6756756756756759,
+          "drought_change_pp": -0.32456140350877183,
+          "recovery_change_pp": 0.5438596491228069,
+          "remaining_deficit_pp": -0.21929824561403508,
+          "state": "restored"
+        },
+        "large_only": {
+          "pre": 0.08464912280701754,
+          "drought": 0.016008771929824563,
+          "recovery": 0.029605263157894735,
+          "resistance_ratio": 0.18911917098445596,
+          "recovery_to_baseline_ratio": 0.349740932642487,
+          "recovered_fraction_of_loss": 0.19808306709265175,
+          "drought_change_pp": -6.864035087719297,
+          "recovery_change_pp": 1.3596491228070173,
+          "remaining_deficit_pp": 5.504385964912281,
+          "state": "partial_rebound"
+        },
+        "mixed": {
+          "pre": 0.06118421052631579,
+          "drought": 0.00469298245614035,
+          "recovery": 0.034868421052631576,
+          "resistance_ratio": 0.07670250896057347,
+          "recovery_to_baseline_ratio": 0.5698924731182795,
+          "recovered_fraction_of_loss": 0.5341614906832298,
+          "drought_change_pp": -5.649122807017544,
+          "recovery_change_pp": 3.017543859649123,
+          "remaining_deficit_pp": 2.6315789473684217,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0.002631578947368421,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0.2631578947368421,
+          "remaining_deficit_pp": -0.2631578947368421,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.06993006993006994,
+          "large_only": 0.5398601398601399,
+          "mixed": 0.39020979020979024,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 0.2716049382716049,
+          "large_only": 0.5632716049382717,
+          "mixed": 0.16512345679012344,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 0.16393442622950818,
+          "large_only": 0.3688524590163934,
+          "mixed": 0.4344262295081967,
+          "unknown": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "May-Aug",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.15679824561403508,
+        "drought": 0.028421052631578948,
+        "recovery": 0.08026315789473684,
+        "resistance_ratio": 0.18125874125874128,
+        "recovery_to_baseline_ratio": 0.5118881118881119,
+        "recovered_fraction_of_loss": 0.4038264434574651,
+        "drought_change_pp": -12.837719298245611,
+        "recovery_change_pp": 5.184210526315789,
+        "remaining_deficit_pp": 7.653508771929824,
+        "state": "partial_rebound"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.1508771929824561,
+          "drought": 0.027236842105263157,
+          "recovery": 0.06842105263157894,
+          "resistance_ratio": 0.1805232558139535,
+          "recovery_to_baseline_ratio": 0.4534883720930233,
+          "recovered_fraction_of_loss": 0.3330968428520752,
+          "drought_change_pp": -12.364035087719296,
+          "recovery_change_pp": 4.118421052631578,
+          "remaining_deficit_pp": 8.245614035087717,
+          "state": "partial_rebound"
+        },
+        "large_only": {
+          "pre": 0,
+          "drought": 0.0011842105263157893,
+          "recovery": 0.006578947368421052,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.11842105263157893,
+          "recovery_change_pp": 0.5394736842105263,
+          "remaining_deficit_pp": -0.6578947368421052,
+          "state": "zero_baseline"
+        },
+        "mixed": {
+          "pre": 0.0059210526315789476,
+          "drought": 0,
+          "recovery": 0.002631578947368421,
+          "resistance_ratio": 0,
+          "recovery_to_baseline_ratio": 0.4444444444444444,
+          "recovered_fraction_of_loss": 0.4444444444444444,
+          "drought_change_pp": -0.5921052631578948,
+          "recovery_change_pp": 0.2631578947368421,
+          "remaining_deficit_pp": 0.32894736842105265,
+          "state": "partial_rebound"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0,
+          "recovery": 0.002631578947368421,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0,
+          "recovery_change_pp": 0.2631578947368421,
+          "remaining_deficit_pp": -0.2631578947368421,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 0.9622377622377621,
+          "large_only": 0,
+          "mixed": 0.03776223776223776,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 0.9583333333333333,
+          "large_only": 0.041666666666666664,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "recovery": {
+          "small_only": 0.8524590163934425,
+          "large_only": 0.08196721311475409,
+          "mixed": 0.03278688524590164,
+          "unknown": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "Sep-Dec",
+      "cutoff": 70,
+      "all_size": {
+        "pre": 0.02526990553306343,
+        "drought": 0.0664728097296942,
+        "recovery": 0.020017482517482522,
+        "resistance_ratio": 2.6305127909053887,
+        "recovery_to_baseline_ratio": 0.7921471052312176,
+        "recovered_fraction_of_loss": null,
+        "drought_change_pp": 4.120290419663077,
+        "recovery_change_pp": -4.645532721221168,
+        "remaining_deficit_pp": 0.5252423015580907,
+        "state": "no_drought_decline"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.02526990553306343,
+          "drought": 0.04738089572332688,
+          "recovery": 0.0104020979020979,
+          "resistance_ratio": 1.8749929896387296,
+          "recovery_to_baseline_ratio": 0.4116397621070518,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 2.211099019026345,
+          "recovery_change_pp": -3.6978797821228975,
+          "remaining_deficit_pp": 1.4867807630965528,
+          "state": "no_drought_decline"
+        },
+        "large_only": {
+          "pre": 0,
+          "drought": 0.0052811004784689,
+          "recovery": 0.006494601889338732,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.5281100478468901,
+          "recovery_change_pp": 0.12135014108698317,
+          "remaining_deficit_pp": -0.6494601889338733,
+          "state": "zero_baseline"
+        },
+        "mixed": {
+          "pre": 0,
+          "drought": 0.01329821236554983,
+          "recovery": 0.003120782726045884,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 1.329821236554983,
+          "recovery_change_pp": -1.0177429639503945,
+          "remaining_deficit_pp": -0.31207827260458837,
+          "state": "zero_baseline"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0.0005126011623485959,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.05126011623485959,
+          "recovery_change_pp": -0.05126011623485959,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 0.7127861138410893,
+          "large_only": 0.07944752899635246,
+          "mixed": 0.20005491598182526,
+          "unknown": 0.0077114411807330425
+        },
+        "recovery": {
+          "small_only": 0.5196506550218338,
+          "large_only": 0.32444648739753307,
+          "mixed": 0.15590285758063277,
+          "unknown": 0
+        }
+      }
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "stations": 19,
+      "block": "Sep-Dec",
+      "cutoff": 100,
+      "all_size": {
+        "pre": 0.02526990553306343,
+        "drought": 0.0664728097296942,
+        "recovery": 0.020017482517482522,
+        "resistance_ratio": 2.6305127909053887,
+        "recovery_to_baseline_ratio": 0.7921471052312176,
+        "recovered_fraction_of_loss": null,
+        "drought_change_pp": 4.120290419663077,
+        "recovery_change_pp": -4.645532721221168,
+        "remaining_deficit_pp": 0.5252423015580907,
+        "state": "no_drought_decline"
+      },
+      "classes": {
+        "small_only": {
+          "pre": 0.02526990553306343,
+          "drought": 0.055890607116165204,
+          "recovery": 0.014703717335296282,
+          "resistance_ratio": 2.2117457876143347,
+          "recovery_to_baseline_ratio": 0.5818667313994417,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 3.0620701583101777,
+          "recovery_change_pp": -4.118688978086892,
+          "remaining_deficit_pp": 1.0566188197767148,
+          "state": "no_drought_decline"
+        },
+        "large_only": {
+          "pre": 0,
+          "drought": 0.0033333333333333335,
+          "recovery": 0.0032051282051282046,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.33333333333333337,
+          "recovery_change_pp": -0.012820512820512896,
+          "remaining_deficit_pp": -0.3205128205128205,
+          "state": "zero_baseline"
+        },
+        "mixed": {
+          "pre": 0,
+          "drought": 0.0067362681178470656,
+          "recovery": 0.0021086369770580296,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.6736268117847065,
+          "recovery_change_pp": -0.4627631140789036,
+          "remaining_deficit_pp": -0.21086369770580296,
+          "state": "zero_baseline"
+        },
+        "unknown": {
+          "pre": 0,
+          "drought": 0.0005126011623485959,
+          "recovery": 0,
+          "resistance_ratio": null,
+          "recovery_to_baseline_ratio": null,
+          "recovered_fraction_of_loss": null,
+          "drought_change_pp": 0.05126011623485959,
+          "recovery_change_pp": -0.05126011623485959,
+          "remaining_deficit_pp": 0,
+          "state": "zero_baseline"
+        }
+      },
+      "conditional_event_shares": {
+        "pre": {
+          "small_only": 1,
+          "large_only": 0,
+          "mixed": 0,
+          "unknown": 0
+        },
+        "drought": {
+          "small_only": 0.8408040421856607,
+          "large_only": 0.05014581671645953,
+          "mixed": 0.10133869991714663,
+          "unknown": 0.0077114411807330425
+        },
+        "recovery": {
+          "small_only": 0.7345437830383817,
+          "large_only": 0.16011644832605526,
+          "mixed": 0.10533976863556269,
+          "unknown": 0
+        }
+      }
+    }
+  ],
+  "derived": [
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "contrast_pp": 13.261669320263076,
+      "small_only_pp": 2.456164928821186,
+      "mixed_pp": 7.227338489057239,
+      "known_small_present_pp": 9.683503417878425,
+      "known_small_present_fraction": 0.7301873681228488,
+      "large_only_pp": 1.2909325917138417,
+      "unknown_pp": 2.2872333106708087,
+      "recovery_to_baseline": 1.0441061694602634,
+      "state": "restored"
+    },
+    {
+      "cycle": 3,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "contrast_pp": 13.261669320263076,
+      "small_only_pp": 9.623855311355308,
+      "mixed_pp": 0.7772694608632106,
+      "known_small_present_pp": 10.40112477221852,
+      "known_small_present_fraction": 0.7842998133218563,
+      "large_only_pp": 0.5733112373737372,
+      "unknown_pp": 2.2872333106708087,
+      "recovery_to_baseline": 1.0441061694602634,
+      "state": "restored"
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "contrast_pp": 13.943659060846562,
+      "small_only_pp": 4.914185929810933,
+      "mixed_pp": 6.119687604062604,
+      "known_small_present_pp": 11.033873533873537,
+      "known_small_present_fraction": 0.7913183681359774,
+      "large_only_pp": 1.7554971070596073,
+      "unknown_pp": 1.1542884199134205,
+      "recovery_to_baseline": 0.7856298696830362,
+      "state": "partial_rebound"
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "contrast_pp": 13.943659060846562,
+      "small_only_pp": 12.120573292448295,
+      "mixed_pp": 0.25523088023088025,
+      "known_small_present_pp": 12.375804172679175,
+      "known_small_present_fraction": 0.8875578582834197,
+      "large_only_pp": 0.41356646825396826,
+      "unknown_pp": 1.1542884199134205,
+      "recovery_to_baseline": 0.7856298696830362,
+      "state": "partial_rebound"
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "cutoff": 70,
+      "contrast_pp": 15.111506233665326,
+      "small_only_pp": 7.668324415483505,
+      "mixed_pp": 3.025568181818182,
+      "known_small_present_pp": 10.693892597301687,
+      "known_small_present_fraction": 0.7076655650300362,
+      "large_only_pp": 3.167613636363636,
+      "unknown_pp": 1.2500000000000004,
+      "recovery_to_baseline": 0.7439894604025653,
+      "state": "partial_rebound"
+    },
+    {
+      "cycle": 4,
+      "minimum_months_per_block": 4,
+      "cutoff": 100,
+      "contrast_pp": 15.111506233665326,
+      "small_only_pp": 13.870975930635023,
+      "mixed_pp": -0.15151515151515146,
+      "known_small_present_pp": 13.71946077911987,
+      "known_small_present_fraction": 0.907881753610751,
+      "large_only_pp": 0.14204545454545456,
+      "unknown_pp": 1.2500000000000004,
+      "recovery_to_baseline": 0.7439894604025653,
+      "state": "partial_rebound"
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "cutoff": 70,
+      "contrast_pp": 18.26689527679425,
+      "small_only_pp": 7.273543884102792,
+      "mixed_pp": 9.725544665173148,
+      "known_small_present_pp": 16.99908854927594,
+      "known_small_present_fraction": 0.9305953908254514,
+      "large_only_pp": 1.6279188647609697,
+      "unknown_pp": -0.360112137242657,
+      "recovery_to_baseline": 0.8897316513864051,
+      "state": "partial_rebound"
+    },
+    {
+      "cycle": 5,
+      "minimum_months_per_block": 2,
+      "cutoff": 100,
+      "contrast_pp": 18.26689527679425,
+      "small_only_pp": 17.586099491550033,
+      "mixed_pp": 0.5938768833505675,
+      "known_small_present_pp": 18.1799763749006,
+      "known_small_present_fraction": 0.9952417255052604,
+      "large_only_pp": 0.4470310391363024,
+      "unknown_pp": -0.360112137242657,
+      "recovery_to_baseline": 0.8897316513864051,
+      "state": "partial_rebound"
+    }
+  ],
+  "scope": "Source reconstruction matched frozen event frame and all-size phase differences and states. Derived known-small-present contributions sum exclusive small_only and mixed changes; arithmetic decomposition, not causal attribution or fish counts."
+}

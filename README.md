@@ -34,7 +34,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Time-scale separation and estuary drought source audit](docs/drought_resistance_recovery_contract.md): McRae acquisition closed (EDI 403; custodian downloads returned nonmatching HTML). Independent published seasonal flow-manipulation evidence reviewed; pinned estuary drought time-series Figshare v3: all six files verified; matched station-month comparison completed: late-cycle fall median D/P 0.531 vs 1.047 (FMWT/DJFMP); among declined cases rebound 11/18 vs 1/9, but DJFMP all-months 9/10. Gear/taxa and seasonal coverage differ. Fixed-site seasonal diagnostic completed: 11/18 species-cycle cases have opposite recovery signs across three calendar blocks, 7/18 with both signs >=1 pp; strict all-12-month sensitivity evaluable in only one cycle. No population or movement inference.
 
-- [Chinook size-structured seasonal recovery](docs/estuary_chinook_size_contract.md): fixed size-event decomposition on previous matched sites and cycles, 70/100 recorded FL cutoffs; verify all-size contrasts exactly and keep missing sizes explicit. No genetic stock, survival or movement inference.
+- [Chinook size-structured seasonal recovery](docs/estuary_chinook_size_contract.md): completed fixed size-event decomposition: all 36,085 events and archived seasonal contrasts reproduced; known-small-present event changes account for a majority of the spring/summer vs fall recovery contrast in all three cycles at both 70 and 100 FL boundaries. 14.0% of positive events unknown-size; no causal attribution, genetic stock, survival or movement inference.
 
 ## Earlier structural evidence and independent test
 
