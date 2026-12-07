@@ -1,0 +1,52 @@
+{
+  "run_id": 47804077559,
+  "job_id": 146577330187,
+  "code_commit": "b3eb2ce4f968864c73514f1f468df3f66bbf35be",
+  "prior": {
+    "pairs": 1114,
+    "reaches": 132,
+    "sites": 201,
+    "pair_sha256": "51f7fa74c0acb1076eeae8d757c35fb5a8536026f27d8a84f5ef78d5ba543327",
+    "archive_summary_sha256": "a166d8c6140f8a2ba83d6e943ade4457ecfd9b3bf29a6a82a38fe51fc83b2a1a"
+  },
+  "pdsi": {
+    "rows": 544208,
+    "divisions": 344,
+    "years": [
+      1895,
+      2026
+    ],
+    "elements": {
+      "05": 45408
+    },
+    "range": [
+      -9.83,
+      13.79
+    ]
+  },
+  "sources": {
+    "pdsi": {
+      "url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/climdiv-pdsidv-v1.0.0-20261105",
+      "final_url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/climdiv-pdsidv-v1.0.0-20261105",
+      "bytes": 4449984,
+      "sha256": "0873704f4fa13b2ae526c4d45a26e8e3d407927622e772361c0f4d71df5b8002",
+      "local_file": "pdsi.txt"
+    },
+    "shape": {
+      "url": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/CONUS_CLIMATE_DIVISIONS.shp.zip",
+      "final_url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/CONUS_CLIMATE_DIVISIONS.shp.zip",
+      "bytes": 35544701,
+      "sha256": "edcfadfd390f41eafb8cd4e112d3ead7444a25e505f43fa29107f0c64516aeb3",
+      "local_file": "climate_divisions.zip"
+    },
+    "readme": {
+      "url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/drought-readme.txt",
+      "final_url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/drought-readme.txt",
+      "bytes": 15950,
+      "sha256": "85f762d53065be63e17a775840f7c4fe084c68a4d9f20cbcadaafc04ced17489",
+      "local_file": "drought-readme.txt"
+    }
+  },
+  "status": "GEOMETRY_CODE_GUARD_FAILED_BEFORE_JOIN",
+  "no_fitted_model": true
+}

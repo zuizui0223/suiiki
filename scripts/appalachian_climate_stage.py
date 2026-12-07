@@ -41,22 +41,20 @@ def fetch(url,cap):
         for c in r.iter_content(65536):
             b.extend(c);require(len(b)<=cap,"Byte cap")
     return bytes(b),r.url
+# Source version was verified before the geometry join failed.
+PINNED={"pdsi":{"url":"https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/climdiv-pdsidv-v1.0.0-20261105","final_url":"https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/climdiv-pdsidv-v1.0.0-20261105","bytes":4449984,"sha256":"0873704f4fa13b2ae526c4d45a26e8e3d407927622e772361c0f4d71df5b8002","local_file":"pdsi.txt"},"shape":{"url":"https://www.ncei.noaa.gov/pub/data/cirs/climdiv/CONUS_CLIMATE_DIVISIONS.shp.zip","final_url":"https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/CONUS_CLIMATE_DIVISIONS.shp.zip","bytes":35544701,"sha256":"edcfadfd390f41eafb8cd4e112d3ead7444a25e505f43fa29107f0c64516aeb3","local_file":"climate_divisions.zip"},"readme":{"url":"https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/drought-readme.txt","final_url":"https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/drought-readme.txt","bytes":15950,"sha256":"85f762d53065be63e17a775840f7c4fe084c68a4d9f20cbcadaafc04ced17489","local_file":"drought-readme.txt"}}
+PRIOR_PAIR_SHA="51f7fa74c0acb1076eeae8d757c35fb5a8536026f27d8a84f5ef78d5ba543327"
+PRIOR_SUMMARY_SHA="a166d8c6140f8a2ba83d6e943ade4457ecfd9b3bf29a6a82a38fe51fc83b2a1a"
 def acquire(raw,out):
     raw.mkdir(parents=True,exist_ok=True)
-    # Do not guess a monthly release date. Select the single advertised
-    # current full divisional PDSI file (not county or state).
-    index,base=fetch(BASE,1024**2)
-    lp=Links();lp.feed(index.decode("utf-8",errors="strict"))
-    matches=sorted(set(urljoin(base,h) for h in lp.href if re.fullmatch(INDEX_PATTERN,Path(urlparse(h).path).name)))
-    require(len(matches)==1,"Expected unique official current PDSI version: "+str(matches))
-    u=matches[0]
-    require(urlparse(u).hostname=="www.ncei.noaa.gov","Nonofficial link")
     sources={}
-    for key,url,cap,name in (("pdsi",u,12*1024**2,"pdsi.txt"),("shape",SHAPE,55*1024**2,"climate_divisions.zip"),("readme",urljoin(base,"drought-readme.txt"),256*1024,"drought-readme.txt")):
-        b,final=fetch(url,cap);(raw/name).write_bytes(b)
-        sources[key]={"url":url,"final_url":final,"bytes":len(b),"sha256":digest(b),"local_file":name}
+    for key,p in PINNED.items():
+        b,final=fetch(p["url"],p["bytes"])
+        require(len(b)==p["bytes"] and digest(b)==p["sha256"] and final==p["final_url"],"Pinned NOAA source changed: "+key)
+        (raw/p["local_file"]).write_bytes(b)
+        sources[key]=p
         write(out/"climate_source_receipt.json",sources)
-        emit("APP_CLIMATE_SOURCE",{"key":key,**sources[key]})
+        emit("APP_CLIMATE_SOURCE",{"key":key,**p})
     return sources
 def parse_index(path):
     # Official nClimDiv fixed-width: state (2), division (2), element
@@ -77,7 +75,7 @@ def parse_index(path):
             if value<=-99:continue
             require(math.isfinite(value) and abs(value)<=30,"Unexpected PDSI value")
             rows.append((div,year,month,value))
-    require(len(elements)==1,"Mixed index element codes")
+    require(set(elements)=={"05"},"Unexpected index element code")
     d=pd.DataFrame(rows,columns=["division","year","month","pdsi"])
     require(len(d)>10000 and not d.duplicated(["division","year","month"]).any(),"PDSI duplicate/incomplete table")
     require(d.year.min()<=1958 and d.year.max()>=2021,"Fish years outside climate archive")
@@ -93,14 +91,42 @@ def shape_frame(path,index):
     require(g.crs is not None,"Unknown climate division CRS")
     g.columns=[str(x).upper() if x!="geometry" else x for x in g.columns]
     require({"STATE_CODE","CLIMDIV","STATE","geometry"}<=set(g.columns),"Climate division attributes: "+str(g.columns.tolist()))
+    # Official NOAA PSL state-code list, not federal FIPS.
+    # https://psl.noaa.gov/data/usclimdivs/index.html
+    # Validate state identity and all 344 division IDs before joining fish.
+    official_states="Alabama|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming".split("|")
+    state_lookup={name.casefold():i for i,name in enumerate(official_states,1)}
+    cols=[x for x in ("STATE","STATE_CODE","STATE_FIPS","CLIMDIV","CD_2DIG","CD_NEW","FIPS_CD","NCDC_GEO_I","NAME","ST_ABBRV") if x in g]
+    att=g[cols].drop_duplicates().copy()
+    emit("APP_CLIMATE_GEOMETRY_CODE_PREVIEW",{"fields":cols,"rows":len(g),"unique_attribute_rows":len(att),"sample":json.loads(att.head(20).to_json(orient="records")),
+        "appalachian_sample":json.loads(att[att.STATE.astype(str).str.casefold().isin(["virginia","north carolina","tennessee","maryland","georgia","south carolina","west virginia"])].head(30).to_json(orient="records"))})
+    official=g.STATE.astype(str).str.strip().str.casefold().map(state_lookup)
     state=pd.to_numeric(g.STATE_CODE,errors="coerce")
     div=pd.to_numeric(g.CLIMDIV,errors="coerce")
-    require(state.notna().all() and div.notna().all() and ((state%1)==0).all() and ((div%1)==0).all(),"Noninteger division code")
-    g["division"]=[f"{int(a):02d}{int(b):02d}" for a,b in zip(state,div)]
-    if "CD_2DIG" in g:
-        z=g.CD_2DIG.astype(str).str.strip().str.zfill(4)
-        require((z==g.division).all(),"Climate division code cross-check")
-    require(g.division.isin(set(index.division)).all(),"Geometry/data division code mismatch")
+    require(official.notna().all() and state.notna().all() and (state==official).all(),"NOAA state-code/name mismatch")
+    require(div.notna().all() and ((div%1)==0).all(),"Noninteger CLIMDIV")
+    # CLIMDIV may be a within-state integer or the combined NOAA code.
+    # Require a single representation across the full verified geometry.
+    if div.between(1,10).all():
+        g["division"]=[f"{int(a):02d}{int(b):02d}" for a,b in zip(state,div)]
+        representation="within_state_CLIMDIV"
+    elif ((div//100)==state).all() and (div%100).between(1,10).all():
+        g["division"]=[f"{int(v):04d}" for v in div]
+        representation="combined_CLIMDIV"
+    else:
+        raise ValueError("Unrecognized CLIMDIV representation")
+    require(set(g.division)==set(index.division) and g.division.nunique()==344,"Full geometry/PDSI division inventory mismatch")
+    # CD_2DIG is not necessarily a combined code. Require its agreement
+    # with the local division number or the full code; never silently ignore.
+    require("CD_2DIG" in g,"Missing CD_2DIG cross-check")
+    local=pd.to_numeric(g.CD_2DIG,errors="coerce")
+    require(local.notna().all() and ((local%1)==0).all(),"Noninteger CD_2DIG")
+    full=g.division.astype(int)
+    if (local==full%100).all():cd_rep="two_digit_local"
+    elif (local==full).all():cd_rep="combined"
+    else:
+        raise ValueError("CD_2DIG unresolved against verified state/CLIMDIV")
+    emit("APP_CLIMATE_CODE_VALIDATION",{"state_code_agreement":int((state==official).sum()),"geometry_rows":len(g),"climdiv_representation":representation,"cd_2dig_representation":cd_rep,"exact_division_inventory":sorted(set(g.division))})
     require(g.geometry.notna().all() and (~g.geometry.is_empty).all(),"Missing polygon")
     # Official geometry may contain repeated parts or topology issues;
     # repair only if needed, dissolve by exact code/state, never nearest join.
@@ -116,6 +142,7 @@ def old_pairs(prior,expected):
     exp=json.loads(expected.read_text())
     require(exp["run_id"]==47792065015 and old==exp["summary"],"Archived width-run summary mismatch")
     p=prior/"exact_coordinates_pairs.csv"
+    require(digest(p.read_bytes())==PRIOR_PAIR_SHA and digest((prior/"appalachian_width_stage_summary.json").read_bytes())==PRIOR_SUMMARY_SHA,"Pinned prior artifact changed")
     d=pd.read_csv(p,dtype={"site":str,"source":str,"state":str,"date0":str,"date1":str})
     require(len(d)==1114 and d.comid.nunique()==132 and not d.duplicated(["site","year0","month"]).any(),"Frozen pair identity")
     require((d.width0==d.width1).all() and (d.length>0).all() and d.passes.isin([1,2,3]).all(),"Frozen width/effort gate")
