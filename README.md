@@ -36,6 +36,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Chinook size-structured seasonal recovery](docs/estuary_chinook_size_contract.md): completed fixed size-event decomposition: all 36,085 events and archived seasonal contrasts reproduced; known-small-present event changes account for a majority of the spring/summer vs fall recovery contrast in all three cycles at both 70 and 100 FL boundaries. 14.0% of positive events unknown-size; no causal attribution, genetic stock, survival or movement inference.
 
+- [Independent stream fish life-stage source gate](docs/stream_lifestage_contract.md): Duck Creek 2013–2022 mark–recapture/hydroclimate and Appalachian 173-site stage counts; source acquisition and schema only, no new effect. Estuary analysis frozen; high-flow timing is not drought recovery.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
