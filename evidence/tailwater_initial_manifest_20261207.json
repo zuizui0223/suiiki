@@ -1,0 +1,69 @@
+{
+  "run_id": 47810872734,
+  "job_id": 146600605300,
+  "code_commit": "e1277de51d4d087d460682e993f91e7e42917334",
+  "manifest": {
+    "source": "tailwater",
+    "doi": "10.5066/F79P2ZQ2",
+    "root_id": "556cb83ae4b0d9246a9f979e",
+    "items": [
+      {
+        "id": "556cb83ae4b0d9246a9f979e",
+        "title": "Flow management and fish density regulate salmonid recruitment and adult size in tailwaters across western North America—Data",
+        "summary": "This data is a compilation of fishery monitoring data collected by state agencies over several decades in tailwaters downriver of dams in Colorado, Utah, Montana, Wyoming, Idaho, New Mexico, Arizona, California, and Oregon. Specifically, the data contained herein is summary data used in four generalized linear mixed models that were developed to assess the biological and hydrologic factors that influence rainbow and brown trout recruitment and adult size in tailwaters across the western United States.",
+        "has_children": false,
+        "files": [
+          {
+            "item": "556cb83ae4b0d9246a9f979e",
+            "name": "USGS_2015_KDibble_Fishery_Monitoring_Western_US_Metadata.xml",
+            "size": 51752,
+            "checksum": {
+              "value": "6dbe1a3ba7778c2f4227757350830374",
+              "type": "MD5"
+            },
+            "url": "https://www.sciencebase.gov/catalog/file/get/556cb83ae4b0d9246a9f979e?f=__disk__16%2F5f%2F34%2F165f3422725c868d46e4b8718565ce5a2a565a38",
+            "contentType": "application/fgdc+xml"
+          },
+          {
+            "item": "556cb83ae4b0d9246a9f979e",
+            "name": "USGS_2015_KDibble_Fishery_Monitoring_Western_US_Data.csv",
+            "size": 148408,
+            "checksum": {
+              "value": "c4cabd4cf2df4a6f93360c5403891fd8",
+              "type": "MD5"
+            },
+            "url": "https://www.sciencebase.gov/catalog/file/get/556cb83ae4b0d9246a9f979e?f=__disk__a8%2F5b%2F08%2Fa85b08e8e562b225d2516eeb1ca85e1b189dd626",
+            "contentType": "text/csv"
+          }
+        ]
+      }
+    ],
+    "manifest": [
+      {
+        "item": "556cb83ae4b0d9246a9f979e",
+        "name": "USGS_2015_KDibble_Fishery_Monitoring_Western_US_Metadata.xml",
+        "size": 51752,
+        "checksum": {
+          "value": "6dbe1a3ba7778c2f4227757350830374",
+          "type": "MD5"
+        },
+        "url": "https://www.sciencebase.gov/catalog/file/get/556cb83ae4b0d9246a9f979e?f=__disk__16%2F5f%2F34%2F165f3422725c868d46e4b8718565ce5a2a565a38",
+        "contentType": "application/fgdc+xml"
+      },
+      {
+        "item": "556cb83ae4b0d9246a9f979e",
+        "name": "USGS_2015_KDibble_Fishery_Monitoring_Western_US_Data.csv",
+        "size": 148408,
+        "checksum": {
+          "value": "c4cabd4cf2df4a6f93360c5403891fd8",
+          "type": "MD5"
+        },
+        "url": "https://www.sciencebase.gov/catalog/file/get/556cb83ae4b0d9246a9f979e?f=__disk__a8%2F5b%2F08%2Fa85b08e8e562b225d2516eeb1ca85e1b189dd626",
+        "contentType": "text/csv"
+      }
+    ],
+    "files": []
+  },
+  "status": "XML_MD5_MISMATCH_BEFORE_CSV",
+  "no_data_verified": true
+}
