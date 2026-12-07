@@ -57,7 +57,8 @@ def main(out,raw):
     require("drought" in str(m.get("title","")).lower() and "fish" in str(m.get("title","")).lower(),"Dataset title mismatch")
     manifest=[];seen=set();total=0
     for f in m.get("files",[]):
-        name=f.get("name");size=f.get("size");md5=f.get("computed_md5") or f.get("supplied_md5");url=f.get("downloadUrl")
+        name=f.get("name");size=f.get("size");md5=f.get("computed_md5") or f.get("supplied_md5");url=f.get("download_url") or f.get("downloadUrl")
+        emit("ESTUARY_FILE_LINK_SCHEMA",{"name":name,"keys":sorted(f),"download_host":urlparse(url).hostname if isinstance(url,str) else None})
         require(isinstance(name,str) and name==Path(name).name and name not in seen,"File name")
         seen.add(name)
         require(isinstance(size,int) and 0<size<=CAP,"File size");total+=size
