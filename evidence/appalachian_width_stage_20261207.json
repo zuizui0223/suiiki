@@ -1,0 +1,372 @@
+{
+  "run_id": 47792065015,
+  "job_id": 146536504235,
+  "code_commit": "2e77a374a6beefb7eee4bd9432486ff7d77175d9",
+  "summary": {
+    "source_doi": "10.5066/P9DQID6G",
+    "source_sha256": "445c57856ab3b07e1c27a26b31f734c7a0542ea3faa0cfe46da4d5891391b1ae",
+    "qc": {
+      "rows": 7939,
+      "source_counts": [
+        {
+          "source": "Great Smoky Mountain Nat'l Park",
+          "n": 1962
+        },
+        {
+          "source": "Shenandoah Nat'l Park",
+          "n": 1724
+        },
+        {
+          "source": "MD Dept. Natural Resources",
+          "n": 1366
+        },
+        {
+          "source": "VA Dept. Wildlife Resources",
+          "n": 1152
+        },
+        {
+          "source": "GA Dept. Natural Resources",
+          "n": 610
+        },
+        {
+          "source": "NC Wildlife Resources Commission",
+          "n": 496
+        },
+        {
+          "source": "Clemson Univ.",
+          "n": 373
+        },
+        {
+          "source": "TN Wildlife Resources Agency",
+          "n": 225
+        },
+        {
+          "source": "SC Dept. Natural Resources",
+          "n": 24
+        },
+        {
+          "source": "WV Dept. Natural Resources",
+          "n": 7
+        }
+      ],
+      "year_range": [
+        1958,
+        2021
+      ],
+      "pass_counts": {
+        "3.0": 5188,
+        "1.0": 2269,
+        "nan": 241,
+        "2.0": 200,
+        "4.0": 41
+      },
+      "finite_first_pass_counts": 7939,
+      "positive_complete_dimensions": 5818,
+      "eligible_with_comid": 5211,
+      "eligible_with_exact_coordinates": 4234,
+      "missing_width": 2041,
+      "missing_or_invalid_coords": 1106,
+      "metadata_reported_surveys": 8130,
+      "csv_minus_metadata_surveys": -191,
+      "scope": "Count/effort/location eligibility only; NumPasses outside 1-3 excluded, no unsampled years zero-filled."
+    },
+    "panels": {
+      "exact_coordinates": {
+        "frame": {
+          "mode": "exact_coordinates",
+          "eligible_events": 4234,
+          "ambiguous_site_month_year_rows": 224,
+          "unique_events": 4010,
+          "sites": 741,
+          "reach_ids": 549,
+          "accounting": {
+            "adjacent_years": 1151,
+            "pair_pass_number_differs": 34,
+            "adjacent_triplet_after_pair_gate": 705,
+            "equal_length_pass_triplet": 697,
+            "pair_length_differs": 3
+          },
+          "pairs": 1114,
+          "pair_reaches": 132,
+          "triplets": 0,
+          "triplet_reaches": 0,
+          "pair_sources": {
+            "Clemson Univ.": 46,
+            "Great Smoky Mountain Nat'l Park": 333,
+            "MD Dept. Natural Resources": 293,
+            "SC Dept. Natural Resources": 18,
+            "Shenandoah Nat'l Park": 293,
+            "TN Wildlife Resources Agency": 113,
+            "VA Dept. Wildlife Resources": 18
+          }
+        },
+        "descriptive": {
+          "n_pairs": 1114,
+          "width_contraction_pairs": 0,
+          "width_contraction_reaches": 0,
+          "width_ratio_quantiles": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stage": {
+            "YOY": {
+              "declined": 0,
+              "increased": 0,
+              "unchanged": 0,
+              "median_length_change": null,
+              "median_area_change": null,
+              "median_log1p_length_change": null,
+              "median_log1p_area_change": null,
+              "length_declines_area_increases": 0
+            },
+            "Adult": {
+              "declined": 0,
+              "increased": 0,
+              "unchanged": 0,
+              "median_length_change": null,
+              "median_area_change": null,
+              "median_log1p_length_change": null,
+              "median_log1p_area_change": null,
+              "length_declines_area_increases": 0
+            }
+          },
+          "triplet_states": {
+            "YOY": {},
+            "Adult": {},
+            "joint": {
+              "pairs_with_both_declines": 0,
+              "YOY_restored_adult_not": 0,
+              "Adult_restored_YOY_not": 0
+            }
+          }
+        },
+        "models": {
+          "YOY_log1p_length_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            }
+          },
+          "Adult_log1p_length_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            }
+          },
+          "stage_difference": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            }
+          },
+          "YOY_log1p_area_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            }
+          },
+          "Adult_log1p_area_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1114,
+              "reaches": 132
+            }
+          },
+          "yoy_share_change_pp": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1095,
+              "reaches": 128
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 1095,
+              "reaches": 128
+            }
+          }
+        }
+      },
+      "reach_only": {
+        "frame": {
+          "mode": "reach_only",
+          "eligible_events": 2838,
+          "ambiguous_site_month_year_rows": 765,
+          "unique_events": 2073,
+          "sites": 626,
+          "reach_ids": 608,
+          "accounting": {
+            "adjacent_years": 494,
+            "adjacent_triplet_after_pair_gate": 255,
+            "equal_length_pass_triplet": 252,
+            "pair_pass_number_differs": 13,
+            "pair_length_differs": 7
+          },
+          "pairs": 474,
+          "pair_reaches": 131,
+          "triplets": 0,
+          "triplet_reaches": 0,
+          "pair_sources": {
+            "GA Dept. Natural Resources": 35,
+            "Great Smoky Mountain Nat'l Park": 143,
+            "MD Dept. Natural Resources": 94,
+            "NC Wildlife Resources Commission": 56,
+            "SC Dept. Natural Resources": 10,
+            "Shenandoah Nat'l Park": 46,
+            "TN Wildlife Resources Agency": 72,
+            "VA Dept. Wildlife Resources": 18
+          }
+        },
+        "descriptive": {
+          "n_pairs": 474,
+          "width_contraction_pairs": 0,
+          "width_contraction_reaches": 0,
+          "width_ratio_quantiles": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stage": {
+            "YOY": {
+              "declined": 0,
+              "increased": 0,
+              "unchanged": 0,
+              "median_length_change": null,
+              "median_area_change": null,
+              "median_log1p_length_change": null,
+              "median_log1p_area_change": null,
+              "length_declines_area_increases": 0
+            },
+            "Adult": {
+              "declined": 0,
+              "increased": 0,
+              "unchanged": 0,
+              "median_length_change": null,
+              "median_area_change": null,
+              "median_log1p_length_change": null,
+              "median_log1p_area_change": null,
+              "length_declines_area_increases": 0
+            }
+          },
+          "triplet_states": {
+            "YOY": {},
+            "Adult": {},
+            "joint": {
+              "pairs_with_both_declines": 0,
+              "YOY_restored_adult_not": 0,
+              "Adult_restored_YOY_not": 0
+            }
+          }
+        },
+        "models": {
+          "YOY_log1p_length_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            }
+          },
+          "Adult_log1p_length_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            }
+          },
+          "stage_difference": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            }
+          },
+          "YOY_log1p_area_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            }
+          },
+          "Adult_log1p_area_change": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 474,
+              "reaches": 131
+            }
+          },
+          "yoy_share_change_pp": {
+            "primary_adjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 464,
+              "reaches": 127
+            },
+            "unadjusted": {
+              "status": "INSUFFICIENT_SUPPORT",
+              "pairs": 464,
+              "reaches": 127
+            }
+          }
+        }
+      }
+    },
+    "scope": "Observed same-month adjacent-year width and stage counts, fixed length and pass number. Not a drought manipulation, population abundance, movement or causal recovery. Exact coordinates primary; COMID-only sensitivity may conflate locations. Clustered exploratory intervals; not a new independent test of the original Lu et al. model."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "run_id": 47791817475,
+  "job_id": 146535659277,
+  "code_commit": "8f7b7bb152ef2034407a2b1433c21514d36f53ed",
+  "qc": {
+    "rows": 7939,
+    "source_counts": [
+      {
+        "source": "Great Smoky Mountain Nat'l Park",
+        "n": 1962
+      },
+      {
+        "source": "Shenandoah Nat'l Park",
+        "n": 1724
+      },
+      {
+        "source": "MD Dept. Natural Resources",
+        "n": 1366
+      },
+      {
+        "source": "VA Dept. Wildlife Resources",
+        "n": 1152
+      },
+      {
+        "source": "GA Dept. Natural Resources",
+        "n": 610
+      },
+      {
+        "source": "NC Wildlife Resources Commission",
+        "n": 496
+      },
+      {
+        "source": "Clemson Univ.",
+        "n": 373
+      },
+      {
+        "source": "TN Wildlife Resources Agency",
+        "n": 225
+      },
+      {
+        "source": "SC Dept. Natural Resources",
+        "n": 24
+      },
+      {
+        "source": "WV Dept. Natural Resources",
+        "n": 7
+      }
+    ],
+    "year_range": [
+      1958,
+      2021
+    ],
+    "pass_counts": {
+      "3.0": 5188,
+      "1.0": 2269,
+      "nan": 241,
+      "2.0": 200,
+      "4.0": 41
+    },
+    "finite_first_pass_counts": 7939,
+    "positive_complete_dimensions": 5818,
+    "eligible_with_comid": 5211,
+    "eligible_with_exact_coordinates": 4234,
+    "missing_width": 2041,
+    "missing_coords": 0,
+    "scope": "Count/effort/location eligibility only; NumPasses outside 1-3 excluded, no unsampled years zero-filled."
+  },
+  "scope": "MD5 and SHA verified raw CSV. Old missing_coords count is invalid due to nullable boolean summation and explicitly superseded. No fitted effects; NumPy serialization stopped before pairs."
+}
