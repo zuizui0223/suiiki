@@ -1,0 +1,2112 @@
+{
+  "run_id": 47737123178,
+  "job_id": 146359666478,
+  "code_commit": "4a87a35f80d25c8ab79b0d24c5e7ec99cd1324aa",
+  "phases": {
+    "1": {
+      "pre": [
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975
+      ],
+      "drought": [
+        1976,
+        1977
+      ],
+      "recovery": [
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986
+      ]
+    },
+    "2": {
+      "pre": [
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986
+      ],
+      "drought": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "recovery": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ]
+    },
+    "3": {
+      "pre": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "drought": [
+        2001,
+        2002
+      ],
+      "recovery": [
+        2003,
+        2004,
+        2005,
+        2006
+      ]
+    },
+    "4": {
+      "pre": [
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "drought": [
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "recovery": [
+        2011
+      ]
+    },
+    "5": {
+      "pre": [
+        2011
+      ],
+      "drought": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "recovery": [
+        2017
+      ]
+    }
+  },
+  "frames": {
+    "FMWT": {
+      "raw_samples": 27804,
+      "selected_calendar_index_samples": 18429,
+      "selected_quality_samples": 18365,
+      "excluded_quality_flags": 59,
+      "excluded_bad_catch_samples": 5,
+      "selected_stations": 111,
+      "selected_years": [
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1975,
+        1976,
+        1977,
+        1978,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "samples_without_catch_rows": 2360,
+      "focal_code_mapping": {
+        "American Shad": [
+          "19"
+        ],
+        "Delta Smelt": [
+          "24"
+        ],
+        "Longfin Smelt": [
+          "25"
+        ],
+        "Splittail": [
+          "29"
+        ],
+        "Striped Bass": [
+          "109",
+          "33",
+          "34",
+          "35"
+        ],
+        "Threadfin Shad": [
+          "20"
+        ]
+      },
+      "taxon_labels": {
+        "American Shad": [
+          {
+            "OrganismCode": "19",
+            "CommonName": "American Shad",
+            "Genus": "Alosa",
+            "Species": "sapidissima"
+          }
+        ],
+        "Delta Smelt": [
+          {
+            "OrganismCode": "24",
+            "CommonName": "Delta Smelt",
+            "Genus": "Hypomesus",
+            "Species": "transpacificus"
+          }
+        ],
+        "Longfin Smelt": [
+          {
+            "OrganismCode": "25",
+            "CommonName": "Longfin Smelt",
+            "Genus": "Spirinchus",
+            "Species": "thaleichthys"
+          }
+        ],
+        "Splittail": [
+          {
+            "OrganismCode": "29",
+            "CommonName": "Splittail",
+            "Genus": "Pogonichthys",
+            "Species": "macrolepidotus"
+          }
+        ],
+        "Striped Bass": [
+          {
+            "OrganismCode": "109",
+            "CommonName": "Striped Bass age-3+",
+            "Genus": "Morone",
+            "Species": "saxatilis"
+          },
+          {
+            "OrganismCode": "33",
+            "CommonName": "Striped Bass age-0",
+            "Genus": "Morone",
+            "Species": "saxatilis"
+          },
+          {
+            "OrganismCode": "34",
+            "CommonName": "Striped Bass age-1",
+            "Genus": "Morone",
+            "Species": "saxatilis"
+          },
+          {
+            "OrganismCode": "35",
+            "CommonName": "Striped Bass age-2",
+            "Genus": "Morone",
+            "Species": "saxatilis"
+          }
+        ],
+        "Threadfin Shad": [
+          {
+            "OrganismCode": "20",
+            "CommonName": "Threadfin Shad",
+            "Genus": "Dorosoma",
+            "Species": "petenense"
+          }
+        ]
+      },
+      "unresolved_focal_species": [],
+      "flag_values": {
+        "NetErrors": [
+          "0",
+          "1"
+        ],
+        "TowErrors": [
+          "0",
+          "1"
+        ],
+        "DataErrors": [
+          "0",
+          "1"
+        ],
+        "SampleErrors": [
+          "0",
+          "1"
+        ],
+        "OtherErrors": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    "DJFMP": {
+      "raw_rows": 837572,
+      "eligible_rows": 603385,
+      "invalid_count_rows": 0,
+      "event_candidates": 36085,
+      "invalid_focal_event_keys": 0,
+      "valid_events": 36085,
+      "selected_stations": 51,
+      "selected_years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "focal_code_mapping": {
+        "Splittail": [
+          "SPLT"
+        ],
+        "Mississippi Silverside": [],
+        "Largemouth Bass": [
+          "LMB"
+        ],
+        "Sacramento Sucker": [
+          "SASU"
+        ],
+        "Bluegill": [
+          "BGS"
+        ],
+        "Redear Sunfish": [
+          "RES"
+        ],
+        "Chinook Salmon": [
+          "CHN"
+        ]
+      },
+      "taxon_labels": {
+        "Splittail": [
+          {
+            "OrganismCode": "SPLT",
+            "CommonName": "splittail",
+            "Genus": "Pogonichthys",
+            "Species": "macrolepidotus"
+          }
+        ],
+        "Mississippi Silverside": [],
+        "Largemouth Bass": [
+          {
+            "OrganismCode": "LMB",
+            "CommonName": "largemouth bass",
+            "Genus": "Micropterus",
+            "Species": "salmoides"
+          }
+        ],
+        "Sacramento Sucker": [
+          {
+            "OrganismCode": "SASU",
+            "CommonName": "Sacramento sucker",
+            "Genus": "Catostomus",
+            "Species": "occidentalis"
+          }
+        ],
+        "Bluegill": [
+          {
+            "OrganismCode": "BGS",
+            "CommonName": "bluegill",
+            "Genus": "Lepomis",
+            "Species": "macrochirus"
+          }
+        ],
+        "Redear Sunfish": [
+          {
+            "OrganismCode": "RES",
+            "CommonName": "redear sunfish",
+            "Genus": "Lepomis",
+            "Species": "microlophus"
+          }
+        ],
+        "Chinook Salmon": [
+          {
+            "OrganismCode": "CHN",
+            "CommonName": "Chinook salmon",
+            "Genus": "Oncorhynchus",
+            "Species": "tshawytscha"
+          }
+        ]
+      },
+      "unresolved_focal_species": [
+        "Mississippi Silverside"
+      ],
+      "scope": "SEIN, gear condition code 1, regions 1–5, 1995–2017; event = station/date/time; no imputed absent surveys."
+    }
+  },
+  "support": [
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 1,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          1967,
+          1968,
+          1969,
+          1970,
+          1971,
+          1972,
+          1973,
+          1975
+        ],
+        "drought": [
+          1976,
+          1977
+        ],
+        "recovery": [
+          1978,
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [
+          1974
+        ],
+        "drought": [],
+        "recovery": [
+          1979
+        ]
+      },
+      "strata": 28,
+      "stations": 25,
+      "station_month_years": 504,
+      "events": 504,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 1,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          1967,
+          1968,
+          1969,
+          1970,
+          1971,
+          1972,
+          1973,
+          1975
+        ],
+        "drought": [
+          1976,
+          1977
+        ],
+        "recovery": [
+          1978,
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [
+          1974
+        ],
+        "drought": [],
+        "recovery": [
+          1979
+        ]
+      },
+      "strata": 286,
+      "stations": 81,
+      "station_month_years": 4355,
+      "events": 4355,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 2,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          1978,
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986
+        ],
+        "drought": [
+          1987,
+          1988,
+          1989,
+          1990,
+          1991,
+          1992,
+          1993,
+          1994
+        ],
+        "recovery": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [
+          1979
+        ],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 205,
+      "stations": 83,
+      "station_month_years": 4510,
+      "events": 4542,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 2,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          1978,
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986
+        ],
+        "drought": [
+          1987,
+          1988,
+          1989,
+          1990,
+          1991,
+          1992,
+          1993,
+          1994
+        ],
+        "recovery": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [
+          1979
+        ],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 371,
+      "stations": 96,
+      "station_month_years": 7842,
+      "events": 7891,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 3,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 324,
+      "stations": 104,
+      "station_month_years": 3888,
+      "events": 3936,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 3,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 420,
+      "stations": 105,
+      "station_month_years": 4934,
+      "events": 5002,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 4,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 394,
+      "stations": 105,
+      "station_month_years": 3546,
+      "events": 3567,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 4,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 420,
+      "stations": 105,
+      "station_month_years": 3754,
+      "events": 3776,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 5,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 343,
+      "stations": 111,
+      "station_month_years": 2401,
+      "events": 2462,
+      "status": "OK"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "cycle": 5,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 397,
+      "stations": 111,
+      "station_month_years": 2717,
+      "events": 2782,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 3,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 85,
+      "stations": 30,
+      "station_month_years": 1020,
+      "events": 4597,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 3,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 130,
+      "stations": 33,
+      "station_month_years": 1495,
+      "events": 6027,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 4,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 118,
+      "stations": 33,
+      "station_month_years": 1062,
+      "events": 4683,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 4,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 136,
+      "stations": 37,
+      "station_month_years": 1194,
+      "events": 5036,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 5,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 99,
+      "stations": 30,
+      "station_month_years": 693,
+      "events": 2933,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "cycle": 5,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 129,
+      "stations": 36,
+      "station_month_years": 864,
+      "events": 3342,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 3,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 270,
+      "stations": 35,
+      "station_month_years": 3240,
+      "events": 12986,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 3,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000
+        ],
+        "drought": [
+          2001,
+          2002
+        ],
+        "recovery": [
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 439,
+      "stations": 42,
+      "station_month_years": 4935,
+      "events": 17828,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 4,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 335,
+      "stations": 35,
+      "station_month_years": 3015,
+      "events": 11856,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 4,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2003,
+          2004,
+          2005,
+          2006
+        ],
+        "drought": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "recovery": [
+          2011
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 406,
+      "stations": 39,
+      "station_month_years": 3549,
+      "events": 13366,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 5,
+      "mode": "all_years",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 282,
+      "stations": 36,
+      "station_month_years": 1974,
+      "events": 7507,
+      "status": "OK"
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "cycle": 5,
+      "mode": "half_each_phase",
+      "phase_years": {
+        "pre": [
+          2011
+        ],
+        "drought": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "recovery": [
+          2017
+        ]
+      },
+      "missing_globally_scheduled_years": {
+        "pre": [],
+        "drought": [],
+        "recovery": []
+      },
+      "strata": 344,
+      "stations": 40,
+      "station_month_years": 2329,
+      "events": 8397,
+      "status": "OK"
+    }
+  ],
+  "summaries": [
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "species_cycle_rows": 18,
+      "states": {
+        "no_rebound": 7,
+        "restored": 7,
+        "partial_rebound": 4
+      },
+      "declined_rows": 18,
+      "rebounded_rows": 11,
+      "restored_rows": 7,
+      "median_resistance_ratio": 0.5313435032128317,
+      "median_recovery_to_baseline": 0.6992434347189118
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "half_each_phase",
+      "species_cycle_rows": 18,
+      "states": {
+        "no_rebound": 7,
+        "restored": 7,
+        "partial_rebound": 4
+      },
+      "declined_rows": 18,
+      "rebounded_rows": 11,
+      "restored_rows": 7,
+      "median_resistance_ratio": 0.5324883394481306,
+      "median_recovery_to_baseline": 0.7129407613818801
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "species_cycle_rows": 18,
+      "states": {
+        "no_drought_decline": 9,
+        "no_rebound": 8,
+        "restored": 1
+      },
+      "declined_rows": 9,
+      "rebounded_rows": 1,
+      "restored_rows": 1,
+      "median_resistance_ratio": 1.0471440166225945,
+      "median_recovery_to_baseline": 1.1007627869244914
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "half_each_phase",
+      "species_cycle_rows": 18,
+      "states": {
+        "no_drought_decline": 11,
+        "no_rebound": 6,
+        "restored": 1
+      },
+      "declined_rows": 7,
+      "rebounded_rows": 1,
+      "restored_rows": 1,
+      "median_resistance_ratio": 1.0981450130987471,
+      "median_recovery_to_baseline": 1.2253155798278272
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "mode": "all_years",
+      "species_cycle_rows": 18,
+      "states": {
+        "no_drought_decline": 8,
+        "partial_rebound": 7,
+        "restored": 2,
+        "no_rebound": 1
+      },
+      "declined_rows": 10,
+      "rebounded_rows": 9,
+      "restored_rows": 2,
+      "median_resistance_ratio": 0.9268492126531194,
+      "median_recovery_to_baseline": 1.0846751234177052
+    },
+    {
+      "program": "DJFMP",
+      "season": "program_all_months",
+      "mode": "half_each_phase",
+      "species_cycle_rows": 18,
+      "states": {
+        "partial_rebound": 7,
+        "no_drought_decline": 7,
+        "restored": 3,
+        "no_rebound": 1
+      },
+      "declined_rows": 11,
+      "rebounded_rows": 10,
+      "restored_rows": 3,
+      "median_resistance_ratio": 0.8777976372909182,
+      "median_recovery_to_baseline": 1.089953472551271
+    }
+  ],
+  "primary": [
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "American Shad",
+      "pre": 0.6160714285714286,
+      "drought": 0.2857142857142857,
+      "recovery": 0.6785714285714286,
+      "resistance_ratio": 0.46376811594202894,
+      "recovery_to_baseline_ratio": 1.1014492753623188,
+      "recovered_fraction_of_loss": 1.1891891891891893,
+      "drought_change_pp": -33.03571428571429,
+      "recovery_change_pp": 39.28571428571429,
+      "remaining_deficit_pp": -6.25,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "Delta Smelt",
+      "pre": 0.36607142857142855,
+      "drought": 0.21428571428571427,
+      "recovery": 0.20535714285714285,
+      "resistance_ratio": 0.5853658536585366,
+      "recovery_to_baseline_ratio": 0.5609756097560976,
+      "recovered_fraction_of_loss": -0.058823529411764684,
+      "drought_change_pp": -15.178571428571427,
+      "recovery_change_pp": -0.8928571428571425,
+      "remaining_deficit_pp": 16.07142857142857,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "Longfin Smelt",
+      "pre": 0.42410714285714285,
+      "drought": 0.125,
+      "recovery": 0.5401785714285714,
+      "resistance_ratio": 0.2947368421052632,
+      "recovery_to_baseline_ratio": 1.2736842105263158,
+      "recovered_fraction_of_loss": 1.3880597014925373,
+      "drought_change_pp": -29.910714285714285,
+      "recovery_change_pp": 41.51785714285714,
+      "remaining_deficit_pp": -11.607142857142854,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "Splittail",
+      "pre": 0.03125,
+      "drought": 0,
+      "recovery": 0.09375,
+      "resistance_ratio": 0,
+      "recovery_to_baseline_ratio": 3,
+      "recovered_fraction_of_loss": 3,
+      "drought_change_pp": -3.125,
+      "recovery_change_pp": 9.375,
+      "remaining_deficit_pp": -6.25,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "Striped Bass",
+      "pre": 0.7410714285714286,
+      "drought": 0.4642857142857143,
+      "recovery": 0.7321428571428571,
+      "resistance_ratio": 0.6265060240963856,
+      "recovery_to_baseline_ratio": 0.9879518072289155,
+      "recovered_fraction_of_loss": 0.9677419354838707,
+      "drought_change_pp": -27.67857142857143,
+      "recovery_change_pp": 26.785714285714278,
+      "remaining_deficit_pp": 0.8928571428571508,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 1,
+      "species": "Threadfin Shad",
+      "pre": 0.44642857142857145,
+      "drought": 0.19642857142857142,
+      "recovery": 0.15625,
+      "resistance_ratio": 0.43999999999999995,
+      "recovery_to_baseline_ratio": 0.35,
+      "recovered_fraction_of_loss": -0.1607142857142857,
+      "drought_change_pp": -25,
+      "recovery_change_pp": -4.017857142857142,
+      "remaining_deficit_pp": 29.017857142857146,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "American Shad",
+      "pre": 0.6865853658536586,
+      "drought": 0.6359756097560976,
+      "recovery": 0.6008130081300811,
+      "resistance_ratio": 0.9262877442273534,
+      "recovery_to_baseline_ratio": 0.875074008288928,
+      "recovered_fraction_of_loss": -0.6947791164658671,
+      "drought_change_pp": -5.0609756097561025,
+      "recovery_change_pp": -3.5162601626016476,
+      "remaining_deficit_pp": 8.57723577235775,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "Delta Smelt",
+      "pre": 0.2176829268292683,
+      "drought": 0.17682926829268292,
+      "recovery": 0.2711382113821137,
+      "resistance_ratio": 0.8123249299719888,
+      "recovery_to_baseline_ratio": 1.2455648926237155,
+      "recovered_fraction_of_loss": 2.3084577114427827,
+      "drought_change_pp": -4.085365853658537,
+      "recovery_change_pp": 9.430894308943078,
+      "remaining_deficit_pp": -5.34552845528454,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "Longfin Smelt",
+      "pre": 0.5463414634146342,
+      "drought": 0.21890243902439024,
+      "recovery": 0.43902439024390255,
+      "resistance_ratio": 0.40066964285714285,
+      "recovery_to_baseline_ratio": 0.8035714285714287,
+      "recovered_fraction_of_loss": 0.6722532588454379,
+      "drought_change_pp": -32.743902439024396,
+      "recovery_change_pp": 22.01219512195123,
+      "remaining_deficit_pp": 10.731707317073164,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "Splittail",
+      "pre": 0.0798780487804878,
+      "drought": 0.02804878048780488,
+      "recovery": 0.08292682926829271,
+      "resistance_ratio": 0.3511450381679389,
+      "recovery_to_baseline_ratio": 1.038167938931298,
+      "recovered_fraction_of_loss": 1.0588235294117654,
+      "drought_change_pp": -5.182926829268293,
+      "recovery_change_pp": 5.487804878048784,
+      "remaining_deficit_pp": -0.30487804878049085,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "Striped Bass",
+      "pre": 0.6878048780487804,
+      "drought": 0.5597560975609757,
+      "recovery": 0.44227642276422774,
+      "resistance_ratio": 0.8138297872340426,
+      "recovery_to_baseline_ratio": 0.6430260047281325,
+      "recovered_fraction_of_loss": -0.9174603174603179,
+      "drought_change_pp": -12.804878048780477,
+      "recovery_change_pp": -11.747967479674791,
+      "remaining_deficit_pp": 24.55284552845527,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 2,
+      "species": "Threadfin Shad",
+      "pre": 0.20121951219512196,
+      "drought": 0.24573170731707317,
+      "recovery": 0.34756097560975596,
+      "resistance_ratio": 1.2212121212121212,
+      "recovery_to_baseline_ratio": 1.7272727272727264,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 4.45121951219512,
+      "recovery_change_pp": 10.182926829268279,
+      "remaining_deficit_pp": -14.6341463414634,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "American Shad",
+      "pre": 0.5969650205761319,
+      "drought": 0.4567901234567901,
+      "recovery": 0.5200617283950617,
+      "resistance_ratio": 0.765187419215855,
+      "recovery_to_baseline_ratio": 0.8711762171477808,
+      "recovered_fraction_of_loss": 0.45137614678899013,
+      "drought_change_pp": -14.017489711934179,
+      "recovery_change_pp": 6.327160493827161,
+      "remaining_deficit_pp": 7.690329218107017,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Delta Smelt",
+      "pre": 0.2283950617283952,
+      "drought": 0.17592592592592593,
+      "recovery": 0.08179012345679013,
+      "resistance_ratio": 0.7702702702702698,
+      "recovery_to_baseline_ratio": 0.35810810810810795,
+      "recovered_fraction_of_loss": -1.7941176470588194,
+      "drought_change_pp": -5.246913580246925,
+      "recovery_change_pp": -9.41358024691358,
+      "remaining_deficit_pp": 14.660493827160506,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Longfin Smelt",
+      "pre": 0.3665123456790124,
+      "drought": 0.23148148148148148,
+      "recovery": 0.16165123456790123,
+      "resistance_ratio": 0.6315789473684209,
+      "recovery_to_baseline_ratio": 0.44105263157894725,
+      "recovered_fraction_of_loss": -0.5171428571428569,
+      "drought_change_pp": -13.503086419753094,
+      "recovery_change_pp": -6.983024691358025,
+      "remaining_deficit_pp": 20.486111111111118,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Splittail",
+      "pre": 0.06481481481481488,
+      "drought": 0.015432098765432098,
+      "recovery": 0.011574074074074073,
+      "resistance_ratio": 0.23809523809523783,
+      "recovery_to_baseline_ratio": 0.17857142857142838,
+      "recovered_fraction_of_loss": -0.07812499999999989,
+      "drought_change_pp": -4.938271604938278,
+      "recovery_change_pp": -0.38580246913580246,
+      "remaining_deficit_pp": 5.3240740740740815,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Striped Bass",
+      "pre": 0.38580246913580263,
+      "drought": 0.30864197530864196,
+      "recovery": 0.1871141975308642,
+      "resistance_ratio": 0.7999999999999996,
+      "recovery_to_baseline_ratio": 0.4849999999999998,
+      "recovered_fraction_of_loss": -1.5749999999999962,
+      "drought_change_pp": -7.716049382716067,
+      "recovery_change_pp": -12.152777777777777,
+      "remaining_deficit_pp": 19.868827160493844,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Threadfin Shad",
+      "pre": 0.3842592592592593,
+      "drought": 0.3117283950617284,
+      "recovery": 0.2361111111111111,
+      "resistance_ratio": 0.8112449799196786,
+      "recovery_to_baseline_ratio": 0.6144578313253011,
+      "recovered_fraction_of_loss": -1.042553191489361,
+      "drought_change_pp": -7.253086419753091,
+      "recovery_change_pp": -7.561728395061729,
+      "remaining_deficit_pp": 14.81481481481482,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "American Shad",
+      "pre": 0.5244289340101523,
+      "drought": 0.2785532994923858,
+      "recovery": 0.41116751269035534,
+      "resistance_ratio": 0.5311554748941318,
+      "recovery_to_baseline_ratio": 0.7840290381125227,
+      "recovered_fraction_of_loss": 0.5393548387096774,
+      "drought_change_pp": -24.587563451776656,
+      "recovery_change_pp": 13.261421319796957,
+      "remaining_deficit_pp": 11.326142131979699,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Delta Smelt",
+      "pre": 0.07043147208121828,
+      "drought": 0.037436548223350255,
+      "recovery": 0.13451776649746192,
+      "resistance_ratio": 0.5315315315315315,
+      "recovery_to_baseline_ratio": 1.9099099099099097,
+      "recovered_fraction_of_loss": 2.9423076923076916,
+      "drought_change_pp": -3.2994923857868024,
+      "recovery_change_pp": 9.708121827411166,
+      "remaining_deficit_pp": -6.408629441624364,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Longfin Smelt",
+      "pre": 0.1805203045685279,
+      "drought": 0.06979695431472081,
+      "recovery": 0.20050761421319796,
+      "resistance_ratio": 0.38664323374340953,
+      "recovery_to_baseline_ratio": 1.1107205623901582,
+      "recovered_fraction_of_loss": 1.1805157593123208,
+      "drought_change_pp": -11.07233502538071,
+      "recovery_change_pp": 13.071065989847714,
+      "remaining_deficit_pp": -1.9987309644670048,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Splittail",
+      "pre": 0.00951776649746193,
+      "drought": 0.0012690355329949238,
+      "recovery": 0.015228426395939087,
+      "resistance_ratio": 0.1333333333333333,
+      "recovery_to_baseline_ratio": 1.5999999999999999,
+      "recovered_fraction_of_loss": 1.6923076923076923,
+      "drought_change_pp": -0.8248730964467006,
+      "recovery_change_pp": 1.3959390862944163,
+      "remaining_deficit_pp": -0.5710659898477157,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Striped Bass",
+      "pre": 0.17385786802030456,
+      "drought": 0.12024111675126904,
+      "recovery": 0.21573604060913706,
+      "resistance_ratio": 0.6916058394160585,
+      "recovery_to_baseline_ratio": 1.2408759124087592,
+      "recovered_fraction_of_loss": 1.7810650887573969,
+      "drought_change_pp": -5.361675126903552,
+      "recovery_change_pp": 9.549492385786802,
+      "remaining_deficit_pp": -4.18781725888325,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Threadfin Shad",
+      "pre": 0.2439720812182741,
+      "drought": 0.1024746192893401,
+      "recovery": 0.13451776649746192,
+      "resistance_ratio": 0.4200260078023407,
+      "recovery_to_baseline_ratio": 0.5513654096228868,
+      "recovered_fraction_of_loss": 0.22645739910313897,
+      "drought_change_pp": -14.149746192893401,
+      "recovery_change_pp": 3.204314720812182,
+      "remaining_deficit_pp": 10.945431472081218,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "American Shad",
+      "pre": 0.446064139941691,
+      "drought": 0.2218658892128283,
+      "recovery": 0.5072886297376094,
+      "resistance_ratio": 0.49738562091503336,
+      "recovery_to_baseline_ratio": 1.1372549019607843,
+      "recovered_fraction_of_loss": 1.2730819245773737,
+      "drought_change_pp": -22.41982507288627,
+      "recovery_change_pp": 28.542274052478106,
+      "remaining_deficit_pp": -6.122448979591838,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Delta Smelt",
+      "pre": 0.15451895043731778,
+      "drought": 0.027988338192419828,
+      "recovery": 0.0058309037900874635,
+      "resistance_ratio": 0.18113207547169813,
+      "recovery_to_baseline_ratio": 0.03773584905660377,
+      "recovered_fraction_of_loss": -0.17511520737327194,
+      "drought_change_pp": -12.653061224489795,
+      "recovery_change_pp": -2.2157434402332363,
+      "remaining_deficit_pp": 14.868804664723031,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Longfin Smelt",
+      "pre": 0.16909620991253643,
+      "drought": 0.04227405247813408,
+      "recovery": 0.10058309037900874,
+      "resistance_ratio": 0.24999999999999983,
+      "recovery_to_baseline_ratio": 0.5948275862068966,
+      "recovered_fraction_of_loss": 0.4597701149425289,
+      "drought_change_pp": -12.682215743440233,
+      "recovery_change_pp": 5.830903790087466,
+      "remaining_deficit_pp": 6.851311953352769,
+      "state": "partial_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Splittail",
+      "pre": 0.01749271137026239,
+      "drought": 0.0029154518950437317,
+      "recovery": 0,
+      "resistance_ratio": 0.16666666666666666,
+      "recovery_to_baseline_ratio": 0,
+      "recovered_fraction_of_loss": -0.19999999999999998,
+      "drought_change_pp": -1.457725947521866,
+      "recovery_change_pp": -0.2915451895043732,
+      "remaining_deficit_pp": 1.749271137026239,
+      "state": "no_rebound"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Striped Bass",
+      "pre": 0.22157434402332363,
+      "drought": 0.12040816326530618,
+      "recovery": 0.27988338192419826,
+      "resistance_ratio": 0.5434210526315791,
+      "recovery_to_baseline_ratio": 1.263157894736842,
+      "recovered_fraction_of_loss": 1.5763688760806918,
+      "drought_change_pp": -10.116618075801744,
+      "recovery_change_pp": 15.947521865889208,
+      "remaining_deficit_pp": -5.830903790087463,
+      "state": "restored"
+    },
+    {
+      "program": "FMWT",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Threadfin Shad",
+      "pre": 0.17784256559766765,
+      "drought": 0.1728862973760934,
+      "recovery": 0.19970845481049562,
+      "resistance_ratio": 0.9721311475409842,
+      "recovery_to_baseline_ratio": 1.1229508196721312,
+      "recovered_fraction_of_loss": 5.4117647058824385,
+      "drought_change_pp": -0.4956268221574245,
+      "recovery_change_pp": 2.682215743440222,
+      "remaining_deficit_pp": -2.1865889212827976,
+      "state": "restored"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Splittail",
+      "pre": 0.018124891590364737,
+      "drought": 0.012058823529411764,
+      "recovery": 0.007873303167420815,
+      "resistance_ratio": 0.6653183810391606,
+      "recovery_to_baseline_ratio": 0.4343917384645927,
+      "recovered_fraction_of_loss": -0.6899890208837203,
+      "drought_change_pp": -0.6066068060952973,
+      "recovery_change_pp": -0.4185520361990949,
+      "remaining_deficit_pp": 1.0251588422943922,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Largemouth Bass",
+      "pre": 0.04142585899938841,
+      "drought": 0.05595025889143536,
+      "recovery": 0.09946526512702981,
+      "resistance_ratio": 1.3506119183252514,
+      "recovery_to_baseline_ratio": 2.4010429120733083,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 1.452439989204695,
+      "recovery_change_pp": 4.351500623559446,
+      "remaining_deficit_pp": -5.803940612764141,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Sacramento Sucker",
+      "pre": 0.11959170562149349,
+      "drought": 0.1322892793481029,
+      "recovery": 0.1657330333065627,
+      "resistance_ratio": 1.1061743677006923,
+      "recovery_to_baseline_ratio": 1.3858238114866095,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 1.2697573726609401,
+      "recovery_change_pp": 3.3443753958459803,
+      "remaining_deficit_pp": -4.614132768506921,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Bluegill",
+      "pre": 0.07289622014767444,
+      "drought": 0.07202975129445717,
+      "recovery": 0.0677791326320738,
+      "resistance_ratio": 0.9881136655444965,
+      "recovery_to_baseline_ratio": 0.9298031159196684,
+      "recovered_fraction_of_loss": -4.905679698237822,
+      "drought_change_pp": -0.08664688532172699,
+      "recovery_change_pp": -0.4250618662383368,
+      "remaining_deficit_pp": 0.5117087515600638,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Redear Sunfish",
+      "pre": 0.03025552594606303,
+      "drought": 0.03919743655037772,
+      "recovery": 0.06901732254673429,
+      "resistance_ratio": 1.2955463613574447,
+      "recovery_to_baseline_ratio": 2.2811476709997534,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 0.8941910604314689,
+      "recovery_change_pp": 2.981988599635657,
+      "remaining_deficit_pp": -3.8761796600671263,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 3,
+      "species": "Chinook Salmon",
+      "pre": 0.09121269482309548,
+      "drought": 0.1460247432306256,
+      "recovery": 0.12502457509810447,
+      "resistance_ratio": 1.6009256552921343,
+      "recovery_to_baseline_ratio": 1.3706927017186172,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 5.481204840753011,
+      "recovery_change_pp": -2.100016813252112,
+      "remaining_deficit_pp": -3.381188027500899,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Splittail",
+      "pre": 0.0066248370273794014,
+      "drought": 0.010028248587570622,
+      "recovery": 0.014830508474576272,
+      "resistance_ratio": 1.5137351373513734,
+      "recovery_to_baseline_ratio": 2.238622386223862,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 0.34034115601912207,
+      "recovery_change_pp": 0.48022598870056493,
+      "remaining_deficit_pp": -0.8205671447196871,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Largemouth Bass",
+      "pre": 0.09786945046478944,
+      "drought": 0.17948239378324124,
+      "recovery": 0.29724033029117775,
+      "resistance_ratio": 1.83389600054834,
+      "recovery_to_baseline_ratio": 3.0371104453898625,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 8.16129433184518,
+      "recovery_change_pp": 11.77579365079365,
+      "remaining_deficit_pp": -19.93708798263883,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Sacramento Sucker",
+      "pre": 0.13388619972306415,
+      "drought": 0.13159070214154958,
+      "recovery": 0.11245110821382008,
+      "resistance_ratio": 0.9828548604242807,
+      "recovery_to_baseline_ratio": 0.8399006652397236,
+      "recovered_fraction_of_loss": -8.337884597160508,
+      "drought_change_pp": -0.22954975815145662,
+      "recovery_change_pp": -1.9139593927729501,
+      "remaining_deficit_pp": 2.1435091509244066,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Bluegill",
+      "pre": 0.0717406181389232,
+      "drought": 0.10573454323454326,
+      "recovery": 0.19201434159061279,
+      "resistance_ratio": 1.4738448870037892,
+      "recovery_to_baseline_ratio": 2.6765080448398666,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 3.399392509562006,
+      "recovery_change_pp": 8.627979835606952,
+      "remaining_deficit_pp": -12.027372345168958,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Redear Sunfish",
+      "pre": 0.05593055720174362,
+      "drought": 0.08807986975359855,
+      "recovery": 0.18133420252064314,
+      "resistance_ratio": 1.5748076572148415,
+      "recovery_to_baseline_ratio": 3.242131163946103,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 3.2149312551854927,
+      "recovery_change_pp": 9.325433276704459,
+      "remaining_deficit_pp": -12.540364531889953,
+      "state": "no_drought_decline"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 4,
+      "species": "Chinook Salmon",
+      "pre": 0.09802672021951682,
+      "drought": 0.03605308298104908,
+      "recovery": 0.0183941764450239,
+      "resistance_ratio": 0.3677883224116176,
+      "recovery_to_baseline_ratio": 0.18764451573849225,
+      "recovered_fraction_of_loss": -0.28494223226039894,
+      "drought_change_pp": -6.197363723846774,
+      "recovery_change_pp": -1.765890653602518,
+      "remaining_deficit_pp": 7.963254377449291,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Splittail",
+      "pre": 0.025252525252525252,
+      "drought": 0.011212995758450306,
+      "recovery": 0.003367003367003367,
+      "resistance_ratio": 0.4440346320346321,
+      "recovery_to_baseline_ratio": 0.13333333333333333,
+      "recovered_fraction_of_loss": -0.5588500949948612,
+      "drought_change_pp": -1.4039529494074947,
+      "recovery_change_pp": -0.7845992391446939,
+      "remaining_deficit_pp": 2.1885521885521886,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Largemouth Bass",
+      "pre": 0.19368039368039372,
+      "drought": 0.15296128114309934,
+      "recovery": 0.13743495561677382,
+      "resistance_ratio": 0.7897613084962642,
+      "recovery_to_baseline_ratio": 0.7095966349777529,
+      "recovered_fraction_of_loss": -0.38130314142050753,
+      "drought_change_pp": -4.0719112537294375,
+      "recovery_change_pp": -1.5526325526325517,
+      "remaining_deficit_pp": 5.62454380636199,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Sacramento Sucker",
+      "pre": 0.1070966070966071,
+      "drought": 0.09732620716577936,
+      "recovery": 0.12617197617197617,
+      "resistance_ratio": 0.9087702197510862,
+      "recovery_to_baseline_ratio": 1.1781136638452236,
+      "recovered_fraction_of_loss": 2.952363179646531,
+      "drought_change_pp": -0.9770399930827733,
+      "recovery_change_pp": 2.8845769006196815,
+      "remaining_deficit_pp": -1.9075369075369082,
+      "state": "restored"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Bluegill",
+      "pre": 0.11994301994301992,
+      "drought": 0.10481612052491121,
+      "recovery": 0.10237220691766147,
+      "resistance_ratio": 0.8738826200532979,
+      "recovery_to_baseline_ratio": 0.853506998292142,
+      "recovered_fraction_of_loss": -0.16156077591975554,
+      "drought_change_pp": -1.5126899418108715,
+      "recovery_change_pp": -0.24439136072497425,
+      "remaining_deficit_pp": 1.7570813025358456,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Redear Sunfish",
+      "pre": 0.10502460502460503,
+      "drought": 0.09223880673641437,
+      "recovery": 0.05697887970615243,
+      "resistance_ratio": 0.8782590204914817,
+      "recovery_to_baseline_ratio": 0.5425288644770765,
+      "recovered_fraction_of_loss": -2.757741537564301,
+      "drought_change_pp": -1.2785798288190666,
+      "recovery_change_pp": -3.5259927030261937,
+      "remaining_deficit_pp": 4.804572531845261,
+      "state": "no_rebound"
+    },
+    {
+      "program": "DJFMP",
+      "season": "shared_fall",
+      "mode": "all_years",
+      "cycle": 5,
+      "species": "Chinook Salmon",
+      "pre": 0.021924371924371924,
+      "drought": 0.05600157335029274,
+      "recovery": 0.022437663346754257,
+      "resistance_ratio": 2.5543068482632045,
+      "recovery_to_baseline_ratio": 1.0234119100037589,
+      "recovered_fraction_of_loss": null,
+      "drought_change_pp": 3.4077201425920816,
+      "recovery_change_pp": -3.356391000353848,
+      "remaining_deficit_pp": -0.0513291422382333,
+      "state": "no_drought_decline"
+    }
+  ]
+}
