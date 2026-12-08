@@ -1,0 +1,43 @@
+name: Appalachian climate-stage carryover integration
+on:
+  push:
+    branches: [main]
+    paths: [scripts/appalachian_climate_stage_path.py, .github/workflows/appalachian-climate-stage-path.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - run: python scripts/appalachian_climate_stage_path.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: appalachian-stage-lag
+          run-id: 47819668435
+          github-token: ${{ github.token }}
+          path: stage
+      - uses: actions/download-artifact@v4
+        with:
+          name: appalachian-climate-stage
+          run-id: 47806641307
+          github-token: ${{ github.token }}
+          path: climate
+      - run: python -u scripts/appalachian_climate_stage_path.py --stage stage --climate climate --expected-stage evidence/appalachian_stage_lag_20261207.json --expected-climate evidence/appalachian_climate_stage_20261207.json --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appalachian-climate-stage-path
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
