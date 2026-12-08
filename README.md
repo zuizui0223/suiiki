@@ -46,7 +46,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Appalachian life-stage carryover](docs/appalachian_stage_lag_contract.md): completed 697 triplets/97 reaches; adding YOY innovation to prior stage history improves subsequent age-1+ catch-change prediction 6.18% held-reach and 4.64% purged forward-year, both fixed gates pass; reverse-stage companion fails. No causal cohort, survival, or hydrological mediation inference.
 
-- [Climate-stage carryover integration](docs/appalachian_climate_stage_path_contract.md): join frozen three-survey and PDSI artifacts; descriptive common-cell path decomposition and fixed climate-conditioned held predictions, no causal mediation, no new result yet.
+- [Climate-stage carryover integration](docs/appalachian_climate_stage_path_contract.md): completed: all 697 triplets linked, 9 climate divisions. YOY gain conditional on climate +6.93% held reach / +5.38% forward year, both gates pass. Descriptive climate→stage product positive overall but baseline deletion sensitivity reverses sign and 9 divisions below CI threshold; neither path gate passes. No causal hydrological mediation.
 
 ## Earlier structural evidence and independent test
 

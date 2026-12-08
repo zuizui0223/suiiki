@@ -11,3 +11,28 @@ All equations use the same complete triplets aggregated to climate division x mi
 ## Climate-conditioned held predictions
 
 Reuse original stage holdout assignments made on all 697 triplets, then restrict to complete linked triplets. Verify original stored predictions and scores and compute reference errors on the same subset, without refitting. New fixed ridge models share the same adult-history features, penalty, training-only scaling and reach weights as the completed test; append only prior PDSI and drying01, measured before middle survey (retrospective index release, not real-time availability). Compare climate+history versus climate+history+YOY innovation, and latter versus old history+YOY predictions; no future climate used in forecasts. Five original held-reach folds and three original purged future-year folds, unchanged support thresholds and joint YOY-increment gate. Report every fold including failures, and all old/new MSE on the common subset. Does not establish independent replication, causal mediation, cohort survival or true recruitment. No further predictor, threshold or model search after outcomes. If the climate link is unresolved, retain the positive biological carryover as separate evidence and pursue genuinely new systems with direct hydrology and life-stage monitoring, not additional variants of these records.
+
+
+## Completed integration (2026-12-08)
+
+Run [48074161458](https://github.com/zuizui0223/suiiki/actions/runs/48074161458) succeeded. Both earlier artifact summaries exactly matched archived receipts; all stage log catches and held prediction errors reproduced without refitting old models. Exact shared dates/counts/effort and intermediate PDSI agreement validated; all 697 triplets/151 sites/97 reaches have complete climate linkage. There are 9 climate divisions, 32 middle years (1986, 1989–2019), 134 division-years and 209 division-year-month cells. All source and prediction artifact hashes in evidence/appalachian_climate_stage_path_20261208.json.
+
+### Descriptive path coefficients
+
+| Common control set | Drying01 → YOY change (a) | YOY change → subsequent age1+ change (b) | Total drying coefficient | Conditional drying coefficient | a*b |
+|---|---:|---:|---:|---:|---:|
+| Baseline controls | +0.140348 | +0.054762 | -0.029496 | -0.037181 | +0.007686 |
+| Retrospective, adds middle age1+ and subsequent drying | +0.094871 | +0.259642 | -0.094333 | -0.118965 | +0.024632 |
+
+Both algebraic identities hold to numerical precision. Primary baseline-control leave-one-division-out a range +0.101226 to +0.199876, b range -0.069321 to +0.157836, product -0.008481 to +0.025118; leave-year-out a,b,product all positive. Retrospective product ranges +0.0082219 to +0.0596863 (division removal) and +0.0140156 to +0.0348199 (year removal), and both component directions positive, but conditioning on middle adult and later climate can change estimand or induce bias. Both joint positive-path gates fail: there are only nine climate divisions, below the fixed 10-cluster interval threshold, so individual two-way intervals are unavailable; baseline-control b/product also change sign. Do not characterize this as significant mediation or demographic compensation. A positive product alongside a negative total is a descriptive opposing association, not proof of compensation; not a mediated percentage. The original 10-division PDSI panel and this 9-division triplet subset have different support; do not reuse prior CIs.
+
+### Predictive carryover conditional on antecedent climate
+
+| Validation | Test triplets / reaches | Zero-change MSE | Original history | Original history+YOY | History+climate | History+climate+YOY | YOY gain given climate | Climate gain given YOY |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Held reach | 697 / 97 | 0.569926 | 0.528729 | 0.496035 | 0.529174 | 0.492516 | +6.9274% | +0.7094% |
+| Purged forward year | 443 / 88 | 0.626951 | 0.622639 | 0.593738 | 0.608878 | 0.576096 | +5.3840% | +2.9713% |
+
+Both fixed incremental YOY gates pass (60/97 and 54/88 reaches; 4/5 and 2/3 folds; combined model also beats zero-change by 13.5823% and 8.1115%). All eight combined-model training folds have positive YOY coefficients (0.147297 to 0.261077) and negative drying coefficients (-0.057020 to -0.031462). These are penalized predictive slopes, not causal estimates or p-values. Incremental climate gain given YOY is small, reported descriptively without a separately preregistered climate-gain gate. One held reach fold and one forward block failed the YOY increment, retained. Original frozen split membership unchanged, complete linkage means no training/test exclusions. No realized later PDSI used in prediction; retrospective climate index release still precludes a claim of genuine live forecasting. Spatial and forward validation remain separate and reuse the earlier data, not independent replication.
+
+Interpretation: the one-year age-class predictive relationship survives conditioning on the recorded regional climate history. The full climate→YOY→older-stage pathway is not established. PDSI is not local discharge, and the observational catch data do not establish cohort identity, juvenile survival, maturation, recruitment, growth compensation or causal hydrological mediation. No further search over climate windows, model specifications, cutoffs, age definitions, lag or holdouts on these opened outcomes. Freeze integration. The most useful next independent test is a genuinely new age-resolved fish series with directly matched flow and a documented sampling/age framework; a new source must not reuse these Appalachian observations or the earlier tailwater models as independent evidence.
