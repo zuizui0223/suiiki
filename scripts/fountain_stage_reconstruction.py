@@ -38,7 +38,19 @@ def reconstruct(raw):
     req((len(s),len(c),len(b))==(262,1588,7002),"Source inventory")
     req(s.SIDNO.notna().all() and not s.SIDNO.duplicated().any(),"Survey ID identity")
     for d in (s,c,b):d["date"]=pd.to_datetime(d.CollectionDate,format="mixed",errors="raise")
-    req((s.date.dt.year==s.CollectionYear).all() and (s.date.dt.month==s.CollectionMonth).all() and (s.date.dt.dayofyear==s.CollectionDayOfYear).all(),"Survey date cross-check")
+    # Diagnose independent source date fields, never rewrite them.
+    ym=s.date.dt.year.eq(s.CollectionYear)&s.date.dt.month.eq(s.CollectionMonth)
+    day1=s.date.dt.dayofyear.eq(s.CollectionDayOfYear)
+    day0=(s.date.dt.dayofyear-1).eq(s.CollectionDayOfYear)
+    # If the entire year/month-consistent table uses zero-based days,
+    # accept that single convention. Otherwise retain the calendar
+    # one-based primary and quarantine discrepancies; no per-row choice.
+    convention="zero_based" if ym.any() and day0[ym].all() else "one_based"
+    s["date_ok"]=ym&(day0 if convention=="zero_based" else day1)
+    date_audit={"year_month_conflict_rows":int((~ym).sum()),"one_based_day_conflict_rows":int((~day1).sum()),
+        "zero_based_day_conflict_rows":int((~day0).sum()),"convention":convention,"quarantined_rows":int((~s.date_ok).sum()),
+        "discrepancies":json.loads(s.loc[~s.date_ok,["SIDNO","SiteNumber","CollectionDate","CollectionYear","CollectionMonth","CollectionDayOfYear"]].assign(parsed_day=s.loc[~s.date_ok,"date"].dt.dayofyear).to_json(orient="records"))}
+    emit("FOUNTAIN_DATE_DIAGNOSIS",date_audit)
     req((c.Count>=0).all() and (c.Count%1==0).all() and (b.Abundance>=0).all() and (b.Abundance%1==0).all(),"Count validity")
     S=s.set_index("SIDNO")
     keys=["SiteNumber","StudyReachName","Assemblage","MethodCode","date"]
@@ -69,7 +81,8 @@ def reconstruct(raw):
         # counts as a caveat and stricter sensitivity, not assign them.
         unresolved=int(c.loc[(c.SIDNO==sid)&c.ITIS_TaxonName.isin(["Cyprinidae","Osteichthyes"]),"Count"].sum())
         r.update({"focal_count":total,"small":sm,"large":lg,"unknown":u,"unresolved_higher_taxon_count":unresolved,"has_count_table":sid in counts,"has_bin_table":sid in bins})
-        if sid not in counts or sid not in bins:why="missing_count_or_bin_visit"
+        if not z.date_ok:why="survey_date_field_conflict"
+        elif sid not in counts or sid not in bins:why="missing_count_or_bin_visit"
         elif not a.identity_ok.all() or not v.identity_ok.all():why="focal_identity_conflict"
         elif len(a)>1:why="duplicate_focal_total_rows"
         elif v.FishFlag.duplicated().any():why="duplicate_focal_bin_rows"
@@ -83,7 +96,7 @@ def reconstruct(raw):
         status[why]+=1
         rows.append(r)
     q=pd.DataFrame(rows)
-    audit={"raw_surveys":len(s),"raw_sites":int(s.SiteNumber.nunique()),"raw_years":sorted(map(int,s.CollectionYear.unique())),"identity_audit":good,"count_samples":len(counts),"bin_samples":len(bins),
+    audit={"raw_surveys":len(s),"date_audit":date_audit,"raw_sites":int(s.SiteNumber.nunique()),"raw_years":sorted(map(int,s.CollectionYear.unique())),"identity_audit":good,"count_samples":len(counts),"bin_samples":len(bins),
         "focal_count_rows":len(fc),"focal_bin_rows":len(fb),"focal_flag_counts":dict(fb.FishFlag.value_counts()),"reconstruction_status":dict(status),
         "eligible_surveys":int(q.eligible.sum()),"eligible_sites":int(q.loc[q.eligible,"site"].nunique()),"eligible_with_unresolved_higher_taxon":int((q.eligible&(q.unresolved_higher_taxon_count>0)).sum()),
         "sample_target_counts":dict(s.SamplingTarget.value_counts()),"coverage_counts":{str(k):int(v) for k,v in s.ChannelCoverage.value_counts(dropna=False).items()}}
@@ -139,7 +152,7 @@ def annual(q):
     keys=["site","year"];dup=d.duplicated(keys,keep=False)
     d=d[~dup].copy()
     for k in STAGES:d[k+"_log"]=np.log1p(100*d[k]/d.length)
-    return d,{"duplicate_eligible_site_year_rows":int(dup.sum()),"annual_surveys":len(d),"sites":int(d.site.nunique()),"year_range":[int(d.year.min()),int(d.year.max())]}
+    return d,{"duplicate_eligible_site_year_rows":int(dup.sum()),"annual_surveys":len(d),"sites":int(d.site.nunique()),"year_range":[int(d.year.min()),int(d.year.max())] if len(d) else None}
 
 def chain(d):
     rr=[];tt=[];ex=Counter()

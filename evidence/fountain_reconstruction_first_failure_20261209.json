@@ -1,0 +1,17 @@
+{
+  "run_id": 48308963317,
+  "job_id": 148320707326,
+  "code_commit": "704a656055ac7913e2e5307ae81b4d24287a3109",
+  "status": "DATE_FIELD_GUARD_FAILED_BEFORE_RECONSTRUCTION",
+  "error_lines": [
+    "2026-12-09T13:09:20.2891908Z Traceback (most recent call last):",
+    "2026-12-09T13:09:20.2901532Z   File \"/home/runner/work/suiiki/suiiki/scripts/fountain_stage_reconstruction.py\", line 265, in <module>",
+    "2026-12-09T13:09:20.2904237Z   File \"/home/runner/work/suiiki/suiiki/scripts/fountain_stage_reconstruction.py\", line 240, in run",
+    "2026-12-09T13:09:20.2906401Z   File \"/home/runner/work/suiiki/suiiki/scripts/fountain_stage_reconstruction.py\", line 41, in reconstruct",
+    "2026-12-09T13:09:20.2907726Z     req((s.date.dt.year==s.CollectionYear).all() and (s.date.dt.month==s.CollectionMonth).all() and (s.date.dt.dayofyear==s.CollectionDayOfYear).all(),\"Survey date cross-check\")",
+    "2026-12-09T13:09:20.2909119Z   File \"/home/runner/work/suiiki/suiiki/scripts/fountain_stage_reconstruction.py\", line 13, in req",
+    "2026-12-09T13:09:20.2910330Z   File \"/home/runner/work/suiiki/suiiki/scripts/appalachian_stage_lag.py\", line 14, in req",
+    "2026-12-09T13:09:20.2911323Z ValueError: Survey date cross-check"
+  ],
+  "no_biological_result": true
+}
