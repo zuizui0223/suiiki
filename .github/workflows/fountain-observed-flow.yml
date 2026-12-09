@@ -1,0 +1,26 @@
+name: Fountain Creek documented gage daily flow support
+on:
+  push:
+    branches: [main]
+    paths: [scripts/fountain_observed_flow.py, .github/workflows/fountain-observed-flow.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -u scripts/fountain_observed_flow.py --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fountain-observed-flow
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
