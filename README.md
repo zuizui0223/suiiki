@@ -48,6 +48,8 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Climate-stage carryover integration](docs/appalachian_climate_stage_path_contract.md): completed: all 697 triplets linked, 9 climate divisions. YOY gain conditional on climate +6.93% held reach / +5.38% forward year, both gates pass. Descriptive climate→stage product positive overall but baseline deletion sensitivity reverses sign and 9 divisions below CI threshold; neither path gate passes. No causal hydrological mediation.
 
+- [Fountain Creek independent non-salmonid source gate](docs/fountain_stage_contract.md): official 2003–2025 fish monitoring and overlapping report-derived CPUE, exact documented flow-gage correspondence to be audited; source only, no new biological effect.
+
 ## Earlier structural evidence and independent test
 
 The [all-cell handoff audit](docs/handoff_sensitivity_contract.md) ([run 46823026275](https://github.com/zuizui0223/suiiki/actions/runs/46823026275)) completed for 52/54 exploratory sites. On matched annual pair-windows, allowing intermediate handoffs at any common wet coarse cell decreased the minimum required capacity by at least 25% for all 289 pairs. The median of window medians for v*T/D changed from 9.776 (anchor-only) to bracket [1.186,1.678] (all-cell). This is representation dependence, not a biological effect. Seven annual and two half-year windows retained at least one certified pooled-but-not-ordered pair under all-cell handoffs; no net sign versus sampled shuffled order was certified.
