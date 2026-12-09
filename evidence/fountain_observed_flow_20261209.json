@@ -1,0 +1,605 @@
+{
+  "run_id": 48305179930,
+  "job_id": 148307581771,
+  "code_commit": "84496e9deb520e173fb1c62cfb86e1bf0e416fa9",
+  "receipts": [
+    {
+      "gage": "07105800",
+      "source": "USGS NWIS daily values",
+      "source_sha256": "254afcd0be279c6779692265b5c98f95f83781f353db8243fa90a64b4cc96e22",
+      "bytes": 1142182,
+      "series": 1,
+      "series_details": [
+        {
+          "ids": [
+            "07105800"
+          ],
+          "parameter": [
+            "00060"
+          ],
+          "statistic": [
+            "00003"
+          ],
+          "unit": "ft3/s",
+          "site_name": "FOUNTAIN CREEK AT SECURITY, CO",
+          "position": {
+            "geogLocation": {
+              "srs": "EPSG:4326",
+              "latitude": 38.729444,
+              "longitude": -104.733333
+            },
+            "localSiteXY": []
+          },
+          "series_name": "USGS:07105800:00060:00003",
+          "no_data": -999999,
+          "accepted": true
+        }
+      ],
+      "qualifier_counts": {
+        "A": 15400,
+        "A;e": 216,
+        "A;R": 90
+      },
+      "invalid": {},
+      "conflicting_days": 0,
+      "approved_days": 15706,
+      "date_range": [
+        "1983-01-01",
+        "2025-12-31"
+      ],
+      "reference_monthly_q20": {
+        "1": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 75
+        },
+        "2": {
+          "expected": 565,
+          "observed": 565,
+          "q20_cfs": 80
+        },
+        "3": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 85
+        },
+        "4": {
+          "expected": 600,
+          "observed": 600,
+          "q20_cfs": 89.80000000000001
+        },
+        "5": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 83
+        },
+        "6": {
+          "expected": 600,
+          "observed": 600,
+          "q20_cfs": 88.80000000000001
+        },
+        "7": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 70.58
+        },
+        "8": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 79.96000000000001
+        },
+        "9": {
+          "expected": 600,
+          "observed": 600,
+          "q20_cfs": 70
+        },
+        "10": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 63.160000000000004
+        },
+        "11": {
+          "expected": 600,
+          "observed": 600,
+          "q20_cfs": 76
+        },
+        "12": {
+          "expected": 620,
+          "observed": 620,
+          "q20_cfs": 62
+        }
+      },
+      "may_august_support": [
+        {
+          "year": 2003,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 123.1869918699187,
+          "high_flow_days_gt_20m3s": 2,
+          "low_flow_days_at_or_below_reference_q20": 47,
+          "low_flow_fraction": 0.3821138211382114
+        },
+        {
+          "year": 2004,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 192.5739837398374,
+          "high_flow_days_gt_20m3s": 6,
+          "low_flow_days_at_or_below_reference_q20": 29,
+          "low_flow_fraction": 0.23577235772357724
+        },
+        {
+          "year": 2005,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 144.79674796747966,
+          "high_flow_days_gt_20m3s": 2,
+          "low_flow_days_at_or_below_reference_q20": 28,
+          "low_flow_fraction": 0.22764227642276422
+        },
+        {
+          "year": 2006,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 170.07073170731707,
+          "high_flow_days_gt_20m3s": 4,
+          "low_flow_days_at_or_below_reference_q20": 58,
+          "low_flow_fraction": 0.4715447154471545
+        },
+        {
+          "year": 2007,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 294.020325203252,
+          "high_flow_days_gt_20m3s": 7,
+          "low_flow_days_at_or_below_reference_q20": 0,
+          "low_flow_fraction": 0
+        },
+        {
+          "year": 2008,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 121.70731707317073,
+          "high_flow_days_gt_20m3s": 2,
+          "low_flow_days_at_or_below_reference_q20": 66,
+          "low_flow_fraction": 0.5365853658536586
+        },
+        {
+          "year": 2009,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 183.5658536585366,
+          "high_flow_days_gt_20m3s": 1,
+          "low_flow_days_at_or_below_reference_q20": 7,
+          "low_flow_fraction": 0.056910569105691054
+        },
+        {
+          "year": 2010,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 178.34959349593495,
+          "high_flow_days_gt_20m3s": 1,
+          "low_flow_days_at_or_below_reference_q20": 17,
+          "low_flow_fraction": 0.13821138211382114
+        },
+        {
+          "year": 2011,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 110.8260162601626,
+          "high_flow_days_gt_20m3s": 0,
+          "low_flow_days_at_or_below_reference_q20": 52,
+          "low_flow_fraction": 0.42276422764227645
+        },
+        {
+          "year": 2012,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 111.66422764227642,
+          "high_flow_days_gt_20m3s": 4,
+          "low_flow_days_at_or_below_reference_q20": 96,
+          "low_flow_fraction": 0.7804878048780488
+        },
+        {
+          "year": 2013,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 127.23821138211382,
+          "high_flow_days_gt_20m3s": 3,
+          "low_flow_days_at_or_below_reference_q20": 75,
+          "low_flow_fraction": 0.6097560975609756
+        },
+        {
+          "year": 2014,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 166.50731707317075,
+          "high_flow_days_gt_20m3s": 3,
+          "low_flow_days_at_or_below_reference_q20": 22,
+          "low_flow_fraction": 0.17886178861788618
+        },
+        {
+          "year": 2015,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 710.2926829268292,
+          "high_flow_days_gt_20m3s": 40,
+          "low_flow_days_at_or_below_reference_q20": 0,
+          "low_flow_fraction": 0
+        },
+        {
+          "year": 2016,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 263.5609756097561,
+          "high_flow_days_gt_20m3s": 2,
+          "low_flow_days_at_or_below_reference_q20": 0,
+          "low_flow_fraction": 0
+        },
+        {
+          "year": 2017,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 235.34634146341463,
+          "high_flow_days_gt_20m3s": 3,
+          "low_flow_days_at_or_below_reference_q20": 0,
+          "low_flow_fraction": 0
+        },
+        {
+          "year": 2018,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 147.16341463414633,
+          "high_flow_days_gt_20m3s": 0,
+          "low_flow_days_at_or_below_reference_q20": 13,
+          "low_flow_fraction": 0.10569105691056911
+        },
+        {
+          "year": 2019,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 150.8609756097561,
+          "high_flow_days_gt_20m3s": 0,
+          "low_flow_days_at_or_below_reference_q20": 14,
+          "low_flow_fraction": 0.11382113821138211
+        },
+        {
+          "year": 2020,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 111.19512195121949,
+          "high_flow_days_gt_20m3s": 0,
+          "low_flow_days_at_or_below_reference_q20": 51,
+          "low_flow_fraction": 0.4146341463414634
+        },
+        {
+          "year": 2021,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 188.1788617886179,
+          "high_flow_days_gt_20m3s": 3,
+          "low_flow_days_at_or_below_reference_q20": 1,
+          "low_flow_fraction": 0.008130081300813009
+        },
+        {
+          "year": 2022,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 126.97317073170734,
+          "high_flow_days_gt_20m3s": 1,
+          "low_flow_days_at_or_below_reference_q20": 44,
+          "low_flow_fraction": 0.35772357723577236
+        },
+        {
+          "year": 2023,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 299.56178861788624,
+          "high_flow_days_gt_20m3s": 4,
+          "low_flow_days_at_or_below_reference_q20": 10,
+          "low_flow_fraction": 0.08130081300813008
+        },
+        {
+          "year": 2024,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 148.4170731707317,
+          "high_flow_days_gt_20m3s": 1,
+          "low_flow_days_at_or_below_reference_q20": 17,
+          "low_flow_fraction": 0.13821138211382114
+        },
+        {
+          "year": 2025,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 237.2,
+          "high_flow_days_gt_20m3s": 2,
+          "low_flow_days_at_or_below_reference_q20": 2,
+          "low_flow_fraction": 0.016260162601626018
+        }
+      ]
+    },
+    {
+      "gage": "07106000",
+      "source": "USGS NWIS daily values",
+      "source_sha256": "e13d59ee39fc4b1af38412b0d217a389dd4e7683b2563d3f26abf048b31f8568",
+      "bytes": 1078113,
+      "series": 1,
+      "series_details": [
+        {
+          "ids": [
+            "07106000"
+          ],
+          "parameter": [
+            "00060"
+          ],
+          "statistic": [
+            "00003"
+          ],
+          "unit": "ft3/s",
+          "site_name": "FOUNTAIN CREEK NEAR FOUNTAIN, CO.",
+          "position": {
+            "geogLocation": {
+              "srs": "EPSG:4326",
+              "latitude": 38.6016647,
+              "longitude": -104.6702503
+            },
+            "localSiteXY": []
+          },
+          "series_name": "USGS:07106000:00060:00003",
+          "no_data": -999999,
+          "accepted": true
+        }
+      ],
+      "qualifier_counts": {
+        "A": 13766,
+        "A;e": 1026,
+        "A;R": 1
+      },
+      "invalid": {},
+      "conflicting_days": 0,
+      "approved_days": 14793,
+      "date_range": [
+        "1985-07-02",
+        "2025-12-31"
+      ],
+      "reference_monthly_q20": {
+        "1": {
+          "expected": 620,
+          "observed": 527,
+          "q20_cfs": null
+        },
+        "2": {
+          "expected": 565,
+          "observed": 480,
+          "q20_cfs": null
+        },
+        "3": {
+          "expected": 620,
+          "observed": 527,
+          "q20_cfs": null
+        },
+        "4": {
+          "expected": 600,
+          "observed": 510,
+          "q20_cfs": null
+        },
+        "5": {
+          "expected": 620,
+          "observed": 527,
+          "q20_cfs": null
+        },
+        "6": {
+          "expected": 600,
+          "observed": 510,
+          "q20_cfs": null
+        },
+        "7": {
+          "expected": 620,
+          "observed": 557,
+          "q20_cfs": null
+        },
+        "8": {
+          "expected": 620,
+          "observed": 558,
+          "q20_cfs": 63
+        },
+        "9": {
+          "expected": 600,
+          "observed": 540,
+          "q20_cfs": 58.80000000000001
+        },
+        "10": {
+          "expected": 620,
+          "observed": 558,
+          "q20_cfs": 58
+        },
+        "11": {
+          "expected": 600,
+          "observed": 540,
+          "q20_cfs": 90
+        },
+        "12": {
+          "expected": 620,
+          "observed": 558,
+          "q20_cfs": 78.12
+        }
+      },
+      "may_august_support": [
+        {
+          "year": 2003,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 139.6357723577236,
+          "high_flow_days_gt_20m3s": 3
+        },
+        {
+          "year": 2004,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 228.21544715447155,
+          "high_flow_days_gt_20m3s": 9
+        },
+        {
+          "year": 2005,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 131.44390243902438,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2006,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 164.61626016260163,
+          "high_flow_days_gt_20m3s": 5
+        },
+        {
+          "year": 2007,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 277.85853658536587,
+          "high_flow_days_gt_20m3s": 7
+        },
+        {
+          "year": 2008,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 108.44634146341463,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2009,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 173.93902439024393,
+          "high_flow_days_gt_20m3s": 1
+        },
+        {
+          "year": 2010,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 155.24227642276426,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2011,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 82.5918699186992,
+          "high_flow_days_gt_20m3s": 0
+        },
+        {
+          "year": 2012,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 92.73170731707317,
+          "high_flow_days_gt_20m3s": 3
+        },
+        {
+          "year": 2013,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 125.72276422764227,
+          "high_flow_days_gt_20m3s": 1
+        },
+        {
+          "year": 2014,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 156.64065040650405,
+          "high_flow_days_gt_20m3s": 3
+        },
+        {
+          "year": 2015,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 910.9837398373984,
+          "high_flow_days_gt_20m3s": 53
+        },
+        {
+          "year": 2016,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 267.54552845528457,
+          "high_flow_days_gt_20m3s": 5
+        },
+        {
+          "year": 2017,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 260.8186991869919,
+          "high_flow_days_gt_20m3s": 5
+        },
+        {
+          "year": 2018,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 188.36341463414635,
+          "high_flow_days_gt_20m3s": 5
+        },
+        {
+          "year": 2019,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 181.0130081300813,
+          "high_flow_days_gt_20m3s": 4
+        },
+        {
+          "year": 2020,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 128.45772357723575,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2021,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 202.31219512195122,
+          "high_flow_days_gt_20m3s": 6
+        },
+        {
+          "year": 2022,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 119.91463414634147,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2023,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 411.7569105691057,
+          "high_flow_days_gt_20m3s": 10
+        },
+        {
+          "year": 2024,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 185.18943089430894,
+          "high_flow_days_gt_20m3s": 2
+        },
+        {
+          "year": 2025,
+          "expected_days": 123,
+          "approved_days": 123,
+          "mean_cfs": 280.1642276422764,
+          "high_flow_days_gt_20m3s": 6
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "gages_with_approved_days": 2,
+    "gages": 2,
+    "flow_years": {
+      "07105800": 23,
+      "07106000": 23
+    },
+    "low_flow_years": {
+      "07105800": 23,
+      "07106000": 0
+    }
+  }
+}

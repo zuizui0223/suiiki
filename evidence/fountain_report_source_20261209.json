@@ -1,0 +1,460 @@
+{
+  "run_id": 48304839688,
+  "job_id": 148306387835,
+  "code_commit": "7dcc76c6e867f1cf86d469c1fa40cc7505ad6109",
+  "manifest": {
+    "source": "report",
+    "id": "6596e740d34e3265ab158ca9",
+    "doi": "10.5066/P91QQ6GT",
+    "title": "Fish Datasets for Evaluation and Review of Ecology-Focused Stream Studies, Fountain Creek Basin, Colorado",
+    "summary": "These data from Evaluation and Review of Ecology-Focused Stream Studies to Support Cooperative Monitoring, Fountain Creek Basin, Colorado were used to describe temporal trends in fish communities in the basin. Fish data were collected at U.S. Geological Survey (USGS) sites between 2003 and 2022. Datasets include fish frequency of occurrence, flathead chub catch per unit of effort, and a list of fish species collected.",
+    "dates": [
+      {
+        "type": "Publication",
+        "dateString": "2024-06-25",
+        "label": "Publication Date"
+      },
+      {
+        "type": "Start",
+        "dateString": "2003",
+        "label": ""
+      },
+      {
+        "type": "End",
+        "dateString": "2022",
+        "label": ""
+      }
+    ],
+    "manifest": [
+      {
+        "name": "figure_4_fhc_cpue_peak_flow.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/6596e740d34e3265ab158ca9?f=__disk__82%2F61%2F95%2F826195a1962781b6945604e0a4bc55fdd9a07806",
+        "size": 3324,
+        "checksum": {
+          "value": "9082025be440ad12bbe2a6d8b51f3a23",
+          "type": "MD5"
+        },
+        "contentType": "text/csv",
+        "origin": "root"
+      },
+      {
+        "name": "fish species.txt",
+        "url": "https://www.sciencebase.gov/catalog/file/get/6596e740d34e3265ab158ca9?f=__disk__7c%2F6d%2Fe3%2F7c6de3c136220bb445d2f954ac38f0ecf2fe3d74",
+        "size": 1175,
+        "checksum": {
+          "value": "6ad91eef93d10a5ad4f4790bde3c7f29",
+          "type": "MD5"
+        },
+        "contentType": "text/plain",
+        "origin": "root"
+      },
+      {
+        "name": "table_2_FreqFishData.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/6596e740d34e3265ab158ca9?f=__disk__ba%2F69%2F97%2Fba699733a86314382fd66506cb7ecc2413e2b57f",
+        "size": 8471,
+        "checksum": {
+          "value": "3392ffc1fb9de8f52b0d9dd78b4588a2",
+          "type": "MD5"
+        },
+        "contentType": "text/csv",
+        "origin": "root"
+      },
+      {
+        "name": "Fish_Metadata.xml",
+        "url": "https://www.sciencebase.gov/catalog/file/get/6596e740d34e3265ab158ca9?f=__disk__1a%2Fcd%2Ffe%2F1acdfe38d375ac0b22aa4f55ff954cc84065d767",
+        "size": 34985,
+        "checksum": {
+          "value": "2d2e377b87c98b9aa2e9b84f28867252",
+          "type": "MD5"
+        },
+        "contentType": "application/fgdc+xml",
+        "origin": "root"
+      }
+    ],
+    "files": []
+  },
+  "files": [
+    {
+      "name": "figure_4_fhc_cpue_peak_flow.csv",
+      "declared_size": 3324,
+      "checksum": {
+        "value": "9082025be440ad12bbe2a6d8b51f3a23",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 3324,
+      "sha256": "5ca904cff7cfcafdb7d685356447edbe1e558104003695aa777b2d18d6394550",
+      "actual_checksum": "9082025be440ad12bbe2a6d8b51f3a23",
+      "inspection": {
+        "kind": "table",
+        "encoding": "utf-8-sig",
+        "schema": {
+          "rows": 40,
+          "columns": [
+            "SIDNO",
+            "SiteID",
+            "SiteName",
+            "CollectionDate",
+            "prop_ageZero",
+            "peak_count"
+          ],
+          "dtypes": {
+            "SIDNO": "object",
+            "SiteID": "object",
+            "SiteName": "object",
+            "CollectionDate": "object",
+            "prop_ageZero": "float64",
+            "peak_count": "int64"
+          },
+          "missing": {
+            "SIDNO": 0,
+            "SiteID": 0,
+            "SiteName": 0,
+            "CollectionDate": 0,
+            "prop_ageZero": 0,
+            "peak_count": 0
+          },
+          "distinct": {
+            "SIDNO": 40,
+            "SiteID": 2,
+            "SiteName": 2,
+            "CollectionDate": 29,
+            "prop_ageZero": 40,
+            "peak_count": 22
+          },
+          "identity_examples": {
+            "SiteID": [
+              "T07105800",
+              "T07106000"
+            ],
+            "SiteName": [
+              "FOUNTAIN_CREEK_AT_SECURITY_CO",
+              "FOUNTAIN_CREEK_NEAR_FOUNTAIN_CO"
+            ],
+            "CollectionDate": [
+              "9/24/2003",
+              "9/21/2004",
+              "10/14/2005",
+              "9/19/2006",
+              "9/17/2007",
+              "9/24/2008",
+              "9/23/2009",
+              "9/21/2010",
+              "9/12/2011",
+              "9/18/2012",
+              "10/29/2013",
+              "10/7/2014",
+              "9/28/2015",
+              "9/21/2016",
+              "10/11/2017"
+            ],
+            "prop_ageZero": [
+              "0.388888889",
+              "0.085106383",
+              "0.353448276",
+              "0.136",
+              "0.166666667",
+              "0.420634921",
+              "0.309090909",
+              "0.695652174",
+              "0.229508197",
+              "0.558394161",
+              "0.353846154",
+              "0.516339869",
+              "0.124378109",
+              "0.025641026",
+              "0.877094972"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "fish species.txt",
+      "declared_size": 1175,
+      "checksum": {
+        "value": "6ad91eef93d10a5ad4f4790bde3c7f29",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 1175,
+      "sha256": "c2eb00167fe863c30994bb5357deb3cb6a9d2baff96050847e9e4141226845b0",
+      "actual_checksum": "6ad91eef93d10a5ad4f4790bde3c7f29",
+      "inspection": {
+        "kind": "text",
+        "text": "All fish were identified in the field to species except for a few occurrences of Young-of-year (YOY) individuals less than (<) 2 centimeters (cm). In these cases, individuals were identified as bony fishes or carps and minnows. The fullest taxonomic classifications of each species are included in this dataset. A plain text file \"fishSpecies.txt\" is available that provides the valid Genus-Species name and associated common name(s) for each individual species addressed in the dataset. The full taxonomic classifications in this metadata record are provided at a higher level of taxonomic hierarchy. Please refer to the \"fishSpecies.txt\" file to determine whether a particular species of interest is referenced in the data.\r\n\r\n[NA, Not available]\r\n\r\nSpecies, CommonName\r\nEtheostoma cragini, Arkansas Darter\r\nSemotilus atromaculatus, Creek Chub\r\nPlatygobio gracilis, Flathead Chub\r\nLepomis cyanellus, Green Sunfish\r\nRhinichthys cataractae, Longnose Dace\r\nCatostomus catostomus, Longnose Sucker\r\nFundulus zebrinus, Plains Killifish\r\nCyprinella lutrensis, Red Shiner\r\nNotropis stramineus, Sand Shiner\r\nGambusia affinis, Western Mosquitofish\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+      }
+    },
+    {
+      "name": "table_2_FreqFishData.csv",
+      "declared_size": 8471,
+      "checksum": {
+        "value": "3392ffc1fb9de8f52b0d9dd78b4588a2",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 8471,
+      "sha256": "a46363dae9f2ea8028dff137247e0c1a06bf270b6899db8f4705d8d241d44575",
+      "actual_checksum": "3392ffc1fb9de8f52b0d9dd78b4588a2",
+      "inspection": {
+        "kind": "table",
+        "encoding": "utf-8-sig",
+        "schema": {
+          "rows": 96,
+          "columns": [
+            "SIDNO",
+            "SiteID",
+            "SiteName",
+            "CollectionYear",
+            "Arkansas Darter",
+            "Creek Chub",
+            "Flathead Chub",
+            "Green Sunfish",
+            "Longnose Dace",
+            "Longnose Sucker",
+            "Plains Killifish",
+            "Red Shiner",
+            "Sand Shiner",
+            "Western Mosquitofish"
+          ],
+          "dtypes": {
+            "SIDNO": "object",
+            "SiteID": "object",
+            "SiteName": "object",
+            "CollectionYear": "int64",
+            "Arkansas Darter": "int64",
+            "Creek Chub": "int64",
+            "Flathead Chub": "int64",
+            "Green Sunfish": "int64",
+            "Longnose Dace": "int64",
+            "Longnose Sucker": "int64",
+            "Plains Killifish": "int64",
+            "Red Shiner": "int64",
+            "Sand Shiner": "int64",
+            "Western Mosquitofish": "int64"
+          },
+          "missing": {
+            "SIDNO": 0,
+            "SiteID": 0,
+            "SiteName": 0,
+            "CollectionYear": 0,
+            "Arkansas Darter": 0,
+            "Creek Chub": 0,
+            "Flathead Chub": 0,
+            "Green Sunfish": 0,
+            "Longnose Dace": 0,
+            "Longnose Sucker": 0,
+            "Plains Killifish": 0,
+            "Red Shiner": 0,
+            "Sand Shiner": 0,
+            "Western Mosquitofish": 0
+          },
+          "distinct": {
+            "SIDNO": 96,
+            "SiteID": 5,
+            "SiteName": 5,
+            "CollectionYear": 20,
+            "Arkansas Darter": 2,
+            "Creek Chub": 2,
+            "Flathead Chub": 2,
+            "Green Sunfish": 2,
+            "Longnose Dace": 2,
+            "Longnose Sucker": 2,
+            "Plains Killifish": 2,
+            "Red Shiner": 2,
+            "Sand Shiner": 2,
+            "Western Mosquitofish": 2
+          },
+          "identity_examples": {
+            "SiteID": [
+              "T07104905",
+              "T07105500",
+              "T07105900",
+              "T07106000",
+              "T07106300"
+            ],
+            "SiteName": [
+              "MONUMENT_CREEK_AT_BIJOU_ST_AT_COLO_SPRINGS_CO",
+              "FOUNTAIN_CREEK_AT_COLORADO_SPRINGS_CO",
+              "JIMMY_CAMP_CREEK_AT_FOUNTAIN_CO",
+              "FOUNTAIN_CREEK_NEAR_FOUNTAIN_CO",
+              "FOUNTAIN_CREEK_NEAR_PINON_CO"
+            ],
+            "CollectionYear": [
+              "2016",
+              "2015",
+              "2014",
+              "2013",
+              "2012",
+              "2011",
+              "2010",
+              "2009",
+              "2008",
+              "2007",
+              "2006",
+              "2005",
+              "2004",
+              "2003",
+              "2017"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Fish_Metadata.xml",
+      "declared_size": 34985,
+      "checksum": {
+        "value": "2d2e377b87c98b9aa2e9b84f28867252",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 34985,
+      "sha256": "721a3d0797a766f62f6297af70f0a60ac36e3c49e6dc4222e19fd4fc69e7f993",
+      "actual_checksum": "2d2e377b87c98b9aa2e9b84f28867252",
+      "inspection": {
+        "kind": "metadata",
+        "title": "Fish Datasets for Evaluation and Review of Ecology-Focused Stream Studies, Fountain Creek Basin, Colorado",
+        "methods": [
+          "Compiled fish data from previously collected datasets in the Fountain Creek Basin (Roberts and others, 2018; Zuellig and others, 2024).",
+          "Examined for trends in fish data. Please refer to Zuellig and others (2024) for more details on the trend analysis completed. Please refer to Zuellig and others (2024) for more details on the trend analysis completed.",
+          "Created a database using historical data that were collected in the field. Description of fish sampling methodology are documented in the associated publication (Zuellig and others, 2024). Sampling method information and fish data are in .csv files, figure_4_fhc_cpue_peak_flow.csv, table_2_FreqFishData.csv, and fish_species.txt."
+        ],
+        "fields": [
+          {
+            "name": "SIDNO",
+            "definition": "Unique sample identification number",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteID",
+            "definition": "U.S. Geological Survey (USGS) site identification (ID) number: unique USGS station number indicating location where the ecological samples were collected. \"T\" appended to beginning of site number to maintain format",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteName",
+            "definition": "USGS site name",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "CollectionDate",
+            "definition": "Date sample was collected (MM/DD/YYYY)",
+            "units": "Date (MM/DD/YYYY)",
+            "codes": []
+          },
+          {
+            "name": "prop_AgeZero",
+            "definition": "Proportion of catch per unit effort of Flathead chub less than (<) 6 millimeter (mm) in total length relative to catch per unit effort of all Flathead chub",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "peak_count",
+            "definition": "The number of days from May thru August greater than or equal to 98% of the site-specific daily average streamflow values from 2003-2022",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SIDNO",
+            "definition": "Unique sample identification number",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteID",
+            "definition": "U.S. Geological Survey (USGS) site identification (ID) number: unique USGS station number indicating location where the ecological samples were collected. \"T\" appended to beginning of site number to maintain format",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteName",
+            "definition": "USGS site name",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "CollectionYear",
+            "definition": "Year in which sample was collected (YYYY)",
+            "units": "Year (YYYY)",
+            "codes": []
+          },
+          {
+            "name": "Arkansas_Darter",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Creek_Chub",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Flathead_Chub",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Green_Sunfish",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Longnose_Dace",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Longnose_Sucker",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Plains_Killifish",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Red_Shiner",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Sand_Shiner",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Western_Mosquitofish",
+            "definition": "Common or vernacular name of taxon representing the occurrence of the species",
+            "units": null,
+            "codes": []
+          }
+        ]
+      }
+    }
+  ],
+  "gate": {
+    "source": "report",
+    "verified": 4,
+    "unverified": 0,
+    "verified_tabular": [
+      "figure_4_fhc_cpue_peak_flow.csv",
+      "table_2_FreqFishData.csv"
+    ],
+    "metadata_verified": [
+      "Fish_Metadata.xml"
+    ]
+  }
+}
