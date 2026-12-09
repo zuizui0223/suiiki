@@ -1,0 +1,3094 @@
+{
+  "run_id": 48304839688,
+  "job_id": 148306388241,
+  "code_commit": "7dcc76c6e867f1cf86d469c1fa40cc7505ad6109",
+  "manifest": {
+    "source": "monitoring",
+    "id": "61b798a3d34e78124560f89b",
+    "doi": "10.5066/P9PUY4FC",
+    "title": "Fish data collected within the greater Fountain Creek Basin, Colorado",
+    "summary": "Invertebrate, fish, and habitat data were collected as part of a cooperative project that began in 2002 between the U.S. Geological Survey and Colorado Springs Utilities. Other entities have contributed to the project through the years including Colorado Parks and Wildlife and Colorado Springs Stormwater Enterprise. Fish samples were collected and analyzed at 12 sites in the Fountain Creek Basin, El Paso and Pueblo Counties, Colorado. The number of sites sampled each year as well as the number of annual visits during which data were collected, and sampling methods used during each visit vary. The fish data were collected between 2003 and 2025 and are intended to be updated annually as new data are collected and available. Users of [...]",
+    "dates": [
+      {
+        "type": "Publication",
+        "dateString": "2022-01-07",
+        "label": "Publication Date"
+      },
+      {
+        "type": "Start",
+        "dateString": "2003",
+        "label": ""
+      },
+      {
+        "type": "End",
+        "dateString": "2025",
+        "label": ""
+      }
+    ],
+    "manifest": [
+      {
+        "name": "fishSpecies.txt",
+        "url": "https://www.sciencebase.gov/catalog/file/get/61b798a3d34e78124560f89b?f=__disk__5a%2Fca%2F28%2F5aca28015f6b3532653522f2c0e6a05259602a95",
+        "size": 1675,
+        "checksum": {
+          "value": "213f809af9933f47338c8dac4c23ef63",
+          "type": "MD5"
+        },
+        "contentType": "text/plain",
+        "origin": "root"
+      },
+      {
+        "name": "Fish data collected within the greater Fountain Creek Basin, Colorado.xml",
+        "url": "https://www.sciencebase.gov/catalog/file/get/61b798a3d34e78124560f89b?f=__disk__9b%2Fa1%2F98%2F9ba198cf2835e4b327ea66efaffde8f17eecb72c",
+        "size": 160594,
+        "checksum": {
+          "value": "0af2b787ff31761fa714c66572cfa256",
+          "type": "MD5"
+        },
+        "contentType": "application/fgdc+xml",
+        "origin": "root"
+      },
+      {
+        "name": "Fish_Bin_Length.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/61b798a3d34e78124560f89b?f=__disk__60%2F6c%2Fe9%2F606ce99c6b0d467245afc04c218e22ac4af57c55",
+        "size": 2966551,
+        "checksum": {
+          "value": "946a2bd1a9417659f337d1c4e9763ac0",
+          "type": "MD5"
+        },
+        "contentType": "text/csv",
+        "origin": "root"
+      },
+      {
+        "name": "Fish_Count.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/61b798a3d34e78124560f89b?f=__disk__6c%2Ffd%2F5c%2F6cfd5c0da1093ed06dffac3c215edc9f812fab59",
+        "size": 572856,
+        "checksum": {
+          "value": "fb92661c2ecd9b3bfaf58c45b3a5a498",
+          "type": "MD5"
+        },
+        "contentType": "text/csv",
+        "origin": "root"
+      },
+      {
+        "name": "Fish_Samp_Info.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/61b798a3d34e78124560f89b?f=__disk__64%2F22%2F32%2F64223267574fc059c24d8945397787c3b6253dd0",
+        "size": 89300,
+        "checksum": {
+          "value": "0e7b8553c7c6b55075a68442f07e3c80",
+          "type": "MD5"
+        },
+        "contentType": "text/csv",
+        "origin": "root"
+      }
+    ],
+    "files": []
+  },
+  "files": [
+    {
+      "name": "fishSpecies.txt",
+      "declared_size": 1675,
+      "checksum": {
+        "value": "213f809af9933f47338c8dac4c23ef63",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 1675,
+      "sha256": "6960d181f8f487eae5301a71cf3b64e17cf961d28807d56975d227999289863e",
+      "actual_checksum": "213f809af9933f47338c8dac4c23ef63",
+      "inspection": {
+        "kind": "text",
+        "text": "All fish were identified in the field to species except for a few occurrences of Young-of-year (YOY) individuals less than (<) 2 centimeters (cm). In these cases, individuals were identified as bony fishes or carps and minnows. The fullest taxonomic classifications of each species are included in this dataset. A plain text file \"fishSpecies.txt\" is available that provides the valid Genus-Species name and associated common name(s) for each individual species addressed in the dataset. The full taxonomic classifications in this metadata record are provided at a higher level of taxonomic hierarchy. Please refer to the \"fishSpecies.txt\" file to determine whether a particular species of interest is referenced in the data.\r\n\r\nSpecies, CommonName\r\nAmeiurus melas, Black Bullhead\r\nCampostoma anomalum, Central Stoneroller\r\nCarassius auratus, Goldfish\r\nCatostomus catostomus, Longnose Sucker\r\nCatostomus commersonii, White Sucker\r\nCatostomus commersoni x Catostomus Catostomus, White-Longnose Hybrid Sucker\r\nCulaea inconstans, Brook Stickleback\r\nCyprinella lutrensis, Red Shiner\r\nCyprinidae, Carps And Minnows\r\nCyprinus carpio, Common Carp\r\nEtheostoma cragini, Arkansas Darter\r\nFundulus zebrinus, Plains Killifish\r\nGambusia affinis, Western Mosquitofish\r\nLepomis cyanellus, Green Sunfish\r\nLepomis macrochirus, Bluegill\r\nMicropterus salmoides, Largemouth Bass\r\nNotropis blennius, River Shiner\r\nNotropis stramineus, Sand Shiner\r\nOncorhynchus mykiss, Rainbow Trout\r\nPimephales promelas, Fathead Minnow\r\nPlatygobio gracilis, Flathead Chub\r\nRhinichthys cataractae, Longnose Dace\r\nSalmo trutta, Brown Trout\r\nSalvelinus fontinalis, Brook Trout\r\nSemotilus atromaculatus, Creek Chub\r\n"
+      }
+    },
+    {
+      "name": "Fish data collected within the greater Fountain Creek Basin, Colorado.xml",
+      "declared_size": 160594,
+      "checksum": {
+        "value": "0af2b787ff31761fa714c66572cfa256",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 160594,
+      "sha256": "f33a97247239aa3b24a37499a2c627bacf17482e0637bb1565ccdd5eef4c8e16",
+      "actual_checksum": "0af2b787ff31761fa714c66572cfa256",
+      "inspection": {
+        "kind": "metadata",
+        "title": "Fish data collected within the greater Fountain Creek Basin, Colorado",
+        "methods": [
+          "Fish data were collected in the field using the Quantitative sampling of stream fish assemblages: Single- Vs multiple-pass electrofishing (Pusey and others, 1998). U.S. Geological Survey (USGS) site numbers were determined using the NWIS database (NWIS, 2025). Fish taxon information was determined according to Integrated Taxonomic Information System (ITIS, 2025).",
+          "Created a database using data that were collected in the field. Sampling method information and fish data are in .csv files, Fish_Samp_Info.csv, Fish_Bin_Length.csv, Fish_Count.csv, and fishSpecies.txt."
+        ],
+        "fields": [
+          {
+            "name": "SIDNO",
+            "definition": "Unique sample identification number.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteNumber",
+            "definition": "USGS site number: unique USGS station number indicating location where the ecological samples were collected. \"T\" appended to beginning of site number to maintain format.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteName",
+            "definition": "USGS site name.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "StudyReachName",
+            "definition": "Name given to identify the longitudinal section of a stream that was selected for sampling.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Assemblage",
+            "definition": "Identifies the sample type.",
+            "units": null,
+            "codes": [
+              {
+                "code": "FISH",
+                "meaning": "Fish sample."
+              }
+            ]
+          },
+          {
+            "name": "StartTime",
+            "definition": "Time sampling activities started in 24-hour format (HH:MM).",
+            "units": "24-hour format (HH:MM)",
+            "codes": []
+          },
+          {
+            "name": "CollectionDate",
+            "definition": "Date sample was collected (MM/DD/YYY).",
+            "units": "MM/DD/YYYY",
+            "codes": []
+          },
+          {
+            "name": "CollectionYear",
+            "definition": "Year in which sample was collected (YYYY).",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "CollectionMonth",
+            "definition": "Month in which sample was collected (MM).",
+            "units": "Month (MM).",
+            "codes": []
+          },
+          {
+            "name": "CollectionDayOfYear",
+            "definition": "Day-of-year when sample was collected. The number of days since the beginning of the year.",
+            "units": "Day-of-year when sample was collected.",
+            "codes": []
+          },
+          {
+            "name": "ReachLengthFished_m",
+            "definition": "Length of stream (distance along thalweg in meters) covered by fishing activities conducted for this sample. Typically, this will be equal to the curvilinear reach length of the assigned study reach.",
+            "units": "Meters",
+            "codes": []
+          },
+          {
+            "name": "ReachWidthFished_m",
+            "definition": "Average stream width sampled in meters.",
+            "units": "Meters",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "AcresSampled",
+            "definition": "Stream area sampled in acres.",
+            "units": "Acres",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "WaterVisibility",
+            "definition": "Water clarity qualitative description.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Poor",
+                "meaning": "Poor water clarity"
+              },
+              {
+                "code": "Good",
+                "meaning": "Good water clarity"
+              },
+              {
+                "code": "Clear",
+                "meaning": "Clear water"
+              },
+              {
+                "code": "Turbid",
+                "meaning": "Turbid water clarity"
+              }
+            ]
+          },
+          {
+            "name": "WaterTemperature_C",
+            "definition": "Temperature, water, unfiltered, degrees centigrade.",
+            "units": "Degrees centigrade.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "SpecificConductivity_µS",
+            "definition": "Specific conductance, water, unfiltered, 25 degrees centigrade, field, microsiemens per centimeter.",
+            "units": "Microsiemens per centimeter.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "Q_ft3.s",
+            "definition": "Daily average discharge from the streamgage record associated with the fish sample site on the day of sampling in cubic feet per second.",
+            "units": "Cubic feet per second.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "SamplingMethodReference",
+            "definition": "Reference (typically a publication) that documents the field methods and procedures used to collect the sample.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Pusey and others, 2006",
+                "meaning": "Reference (typically a publication) that documents the field methods and procedures used to collect the sample."
+              }
+            ]
+          },
+          {
+            "name": "SamplingMethodRefLink",
+            "definition": "The Uniform Resource Locator (URL) to website with documentation about the sample collection method.",
+            "units": null,
+            "codes": [
+              {
+                "code": "https://doi.org/10.1111/j.1442-9993.1998.tb00741.x",
+                "meaning": "Web link to the methods"
+              }
+            ]
+          },
+          {
+            "name": "SamplingTarget",
+            "definition": "The goal or target of the fish capture methods for this sample. \"Sampling Target Comments\" may provide additional details.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Entire fish assemblage",
+                "meaning": "Goal is to evaluate entire fish assemblage."
+              }
+            ]
+          },
+          {
+            "name": "MethodCode",
+            "definition": "Code that identifies method used to collect the specimen(s).",
+            "units": null,
+            "codes": [
+              {
+                "code": "Backpack-P1",
+                "meaning": "Backpack shocker, 1 pass"
+              }
+            ]
+          },
+          {
+            "name": "Pass",
+            "definition": "Number of passes sampled within a sampling reach. Electrofishing may be conducted in separate efforts or passes through the reach. The fish collected from each pass are usually processed separately",
+            "units": null,
+            "codes": [
+              {
+                "code": "Pass 1",
+                "meaning": "First pass"
+              }
+            ]
+          },
+          {
+            "name": "ChannelCoverage",
+            "definition": "General region, section, or area of the stream channel sampled.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Entire width",
+                "meaning": "Entire width of the stream channel sampled."
+              },
+              {
+                "code": "Side channel only",
+                "meaning": "Only the side stream channel was sampled."
+              }
+            ]
+          },
+          {
+            "name": "DirectionFished",
+            "definition": "Electrofishing direction relative to streamflow.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Upstream",
+                "meaning": "Sampled moving upstream."
+              },
+              {
+                "code": "Downstream",
+                "meaning": "Sampled moving downstream."
+              }
+            ]
+          },
+          {
+            "name": "Model",
+            "definition": "Model of electrofishing gear used for fish sampling.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "LR24",
+                "meaning": "Model of electrofishing gear used for fish sampling."
+              }
+            ]
+          },
+          {
+            "name": "WaveForm",
+            "definition": "Electrical wave form used.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Pulsed DC",
+                "meaning": "Electrical wave form used; DC is direct current"
+              }
+            ]
+          },
+          {
+            "name": "OutputVoltage",
+            "definition": "Voltage set on electrofishing gear.",
+            "units": "Volts",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "Frequency_htz",
+            "definition": "The number of cycles per second in hertz that the wave form was applied during sampling.",
+            "units": "Hertz.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "DutyCycle",
+            "definition": "The amount of time in percent that the wave form was applied during sampling.",
+            "units": "Percent.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "NumberBPunits",
+            "definition": "The number of backpack units used during sampling.",
+            "units": "Number of backpack units used.",
+            "codes": []
+          },
+          {
+            "name": "SecondsShockTime",
+            "definition": "Actual amount of time electricity is being transmitted to the water.",
+            "units": "Number of seconds.",
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              }
+            ]
+          },
+          {
+            "name": "NumberNetters",
+            "definition": "Number of netters assisting in electrofishing.",
+            "units": "Number of netters.",
+            "codes": []
+          },
+          {
+            "name": "Comments",
+            "definition": "Additional comments about the fish sample.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "no comment recorded"
+              }
+            ]
+          },
+          {
+            "name": "SIDNO",
+            "definition": "Unique sample identification number.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteNumber",
+            "definition": "USGS site number: unique USGS station number indicating location where the ecological samples were collected. \"T\" appended to beginning of site number to maintain format.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteName",
+            "definition": "USGS site name.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "StudyReachName",
+            "definition": "Name given to identify the longitudinal section of a stream that was selected for sampling.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Assemblage",
+            "definition": "Ecological sample type.",
+            "units": null,
+            "codes": [
+              {
+                "code": "FISH",
+                "meaning": "Fish community sample."
+              }
+            ]
+          },
+          {
+            "name": "CollectionDate",
+            "definition": "Date sample was collected (MM/DD/YYYY).",
+            "units": "MM/DD/YYY",
+            "codes": []
+          },
+          {
+            "name": "MethodCode",
+            "definition": "Code that identifies method used to collect the specimen(s).",
+            "units": null,
+            "codes": [
+              {
+                "code": "Backpack-P1",
+                "meaning": "Backpack shocker, 1 pass"
+              }
+            ]
+          },
+          {
+            "name": "CommonName",
+            "definition": "Common or vernacular name of taxon.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Arkansas Darter",
+                "meaning": "Arkansas Darter"
+              },
+              {
+                "code": "Black Bullhead",
+                "meaning": "Black Bullhead"
+              },
+              {
+                "code": "Bluegill",
+                "meaning": "Bluegill"
+              },
+              {
+                "code": "Bony Fishes",
+                "meaning": "Bony Fishes"
+              },
+              {
+                "code": "Brook Stickleback",
+                "meaning": "Brook Stickleback"
+              },
+              {
+                "code": "Brook Trout",
+                "meaning": "Brook Trout"
+              },
+              {
+                "code": "Brown Trout",
+                "meaning": "Brown Trout"
+              },
+              {
+                "code": "Carps and Minnows",
+                "meaning": "Carps and Minnows"
+              },
+              {
+                "code": "Central Stoneroller",
+                "meaning": "Central Stoneroller"
+              },
+              {
+                "code": "Common Carp",
+                "meaning": "Common Carp"
+              },
+              {
+                "code": "Creek Chub",
+                "meaning": "Creek Chub"
+              },
+              {
+                "code": "Fathead Minnow",
+                "meaning": "Fathead Minnow"
+              },
+              {
+                "code": "Flathead Chub",
+                "meaning": "Flathead Chub"
+              },
+              {
+                "code": "Goldfish",
+                "meaning": "Goldfish"
+              },
+              {
+                "code": "Green Sunfish",
+                "meaning": "Green Sunfish"
+              },
+              {
+                "code": "Largemouth Bass",
+                "meaning": "Largemouth Bass"
+              },
+              {
+                "code": "Longnose Dace",
+                "meaning": "Longnose Dace"
+              },
+              {
+                "code": "Longnose Sucker",
+                "meaning": "Longnose Sucker"
+              },
+              {
+                "code": "Plains Killifish",
+                "meaning": "Plains Killifish"
+              },
+              {
+                "code": "Rainbow Trout",
+                "meaning": "Rainbow Trout"
+              },
+              {
+                "code": "Red Shiner",
+                "meaning": "Red Shiner"
+              },
+              {
+                "code": "Sand Shiner",
+                "meaning": "Sand Shiner"
+              },
+              {
+                "code": "Western Mosquitofish",
+                "meaning": "Western Mosquitofish"
+              },
+              {
+                "code": "White Sucker",
+                "meaning": "White Sucker"
+              },
+              {
+                "code": "River Shiner",
+                "meaning": "River Shiner"
+              },
+              {
+                "code": "White-Longnose Hybrid Sucker",
+                "meaning": "White-Longnose Hybrid Sucker"
+              }
+            ]
+          },
+          {
+            "name": "Count",
+            "definition": "The total number of individual fish counted.",
+            "units": "Numbers of individual fish counted.",
+            "codes": []
+          },
+          {
+            "name": "ITIS_TaxonName",
+            "definition": "Taxon according to ITIS current taxonomic system.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Ameiurus melas",
+                "meaning": "Ameiurus melas species"
+              },
+              {
+                "code": "Campostoma anomalum",
+                "meaning": "Campostoma anomalum species"
+              },
+              {
+                "code": "Carassius auratus",
+                "meaning": "Carassius auratus species"
+              },
+              {
+                "code": "Catostomus catostomus",
+                "meaning": "Catostomus catostomus species"
+              },
+              {
+                "code": "Catostomus commersonii",
+                "meaning": "Catostomus commersonii species"
+              },
+              {
+                "code": "Culaea inconstans",
+                "meaning": "Culaea inconstans species"
+              },
+              {
+                "code": "Cyprinella lutrensis",
+                "meaning": "Cyprinella lutrensis species"
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae genus"
+              },
+              {
+                "code": "Cyprinus carpio",
+                "meaning": "Cyprinus carpio species"
+              },
+              {
+                "code": "Etheostoma cragini",
+                "meaning": "Etheostoma cragini species"
+              },
+              {
+                "code": "Fundulus zebrinus",
+                "meaning": "Fundulus zebrinus species"
+              },
+              {
+                "code": "Gambusia affinis",
+                "meaning": "Gambusia affinis species"
+              },
+              {
+                "code": "Lepomis cyanellus",
+                "meaning": "Lepomis cyanellus species"
+              },
+              {
+                "code": "Lepomis macrochirus",
+                "meaning": "Lepomis macrochirus species"
+              },
+              {
+                "code": "Micropterus salmoides",
+                "meaning": "Micropterus salmoides species"
+              },
+              {
+                "code": "Notropis stramineus",
+                "meaning": "Notropis stramineus species"
+              },
+              {
+                "code": "Oncorhynchus mykiss",
+                "meaning": "Oncorhynchus mykiss species"
+              },
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Pimephales promelas",
+                "meaning": "Pimephales promelas species"
+              },
+              {
+                "code": "Platygobio gracilis",
+                "meaning": "Platygobio gracilis species"
+              },
+              {
+                "code": "Rhinichthys cataractae",
+                "meaning": "Rhinichthys cataractae species"
+              },
+              {
+                "code": "Salmo trutta",
+                "meaning": "Salmo trutta species"
+              },
+              {
+                "code": "Salvelinus fontinalis",
+                "meaning": "Salvelinus fontinalis species"
+              },
+              {
+                "code": "Semotilus atromaculatus",
+                "meaning": "Semotilus atromaculatus species"
+              },
+              {
+                "code": "Catostomus commersonii x Catostomus catostomus",
+                "meaning": "Catostomus commersonii x Catostomus catostomus"
+              },
+              {
+                "code": "Notropis blennius",
+                "meaning": "Notropis blennius"
+              }
+            ]
+          },
+          {
+            "name": "ITIS_TSN",
+            "definition": "Integrated Taxonomic Information System (ITIS) Taxonomic Serial Number (TSN). A TSN is a unique, persistent, non-intelligent identifier for a scientific name in the context of ITIS; https://www.itis.gov",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "ITIS_MatchCode",
+            "definition": "How well the PublishedTaxonName field value corresponds to the ITIS name represented by the ITIS_TSN field value.",
+            "units": null,
+            "codes": [
+              {
+                "code": "exact match",
+                "meaning": "The PublishedTaxonName field value exactly matches the ITIS name represented by the ITIS_TSN field value."
+              }
+            ]
+          },
+          {
+            "name": "ScientificName",
+            "definition": "Complete name of the Taxon, with authority.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Ameiurus melas (Rafinesque, 1820)",
+                "meaning": "Ameiurus melas species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Campostoma anomalum (Rafinesque, 1820)",
+                "meaning": "Campostoma anomalum species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Carassius auratus species (Linnaeus, 1758)",
+                "meaning": "Carassius auratus species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Catostomus catostomus (Forster, 1773)",
+                "meaning": "Catostomus catostomus species (Forster, 1773)"
+              },
+              {
+                "code": "Catostomus commersonii (Lacepède, 1803)",
+                "meaning": "Catostomus commersonii species (Lacepède, 1803)"
+              },
+              {
+                "code": "Culaea inconstans (Kirtland, 1840)",
+                "meaning": "Culaea inconstans species (Kirtland, 1840)"
+              },
+              {
+                "code": "Cyprinella lutrensis (Baird and Girard, 1853)",
+                "meaning": "Cyprinella lutrensis species (Baird and Girard, 1853)"
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae genus"
+              },
+              {
+                "code": "Cyprinus carpio (Linnaeus, 1758)",
+                "meaning": "Cyprinus carpio species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Etheostoma cragini (Gilbert, 1885)",
+                "meaning": "Etheostoma cragini species (Gilbert, 1885)"
+              },
+              {
+                "code": "Fundulus zebrinus (Jordan and Gilbert, 1883)",
+                "meaning": "Fundulus zebrinus species (Jordan and Gilbert, 1883)"
+              },
+              {
+                "code": "Gambusia affinis (Baird and Girard, 1853)",
+                "meaning": "Gambusia affinis species (Baird and Girard, 1853)"
+              },
+              {
+                "code": "Lepomis cyanellus (Rafinesque, 1819)",
+                "meaning": "Lepomis cyanellus species (Rafinesque, 1819)"
+              },
+              {
+                "code": "Lepomis macrochirus (Rafinesque, 1819)",
+                "meaning": "Lepomis macrochirus species (Rafinesque, 1819)"
+              },
+              {
+                "code": "Micropterus salmoides (Lacepède, 1802)",
+                "meaning": "Micropterus salmoides species (Lacepède, 1802)"
+              },
+              {
+                "code": "Notropis stramineus (Cope, 1865)",
+                "meaning": "Notropis stramineus species (Cope, 1865)"
+              },
+              {
+                "code": "Oncorhynchus mykiss (Walbaum, 1792)",
+                "meaning": "Oncorhynchus mykiss species (Walbaum, 1792)"
+              },
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Pimephales promelas (Rafinesque, 1820)",
+                "meaning": "Pimephales promelas species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Platygobio gracilis (Richardson, 1836)",
+                "meaning": "Platygobio gracilis species (Richardson, 1836)"
+              },
+              {
+                "code": "Rhinichthys cataractae (Valenciennes in Cuvier and Valenciennes, 1842)",
+                "meaning": "Rhinichthys cataractae species (Valenciennes in Cuvier and Valenciennes, 1842)"
+              },
+              {
+                "code": "Salmo trutta (Linnaeus, 1758)",
+                "meaning": "Salmo trutta species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Salvelinus fontinalis (Mitchill, 1814)",
+                "meaning": "Salvelinus fontinalis species (Mitchill, 1814)"
+              },
+              {
+                "code": "Semotilus atromaculatus (Mitchill, 1818)",
+                "meaning": "Semotilus atromaculatus species (Mitchill, 1818)"
+              },
+              {
+                "code": "Catostomus (Lesueur, 1817)",
+                "meaning": "Catostomus genus (Lesueur, 1817)"
+              },
+              {
+                "code": "Alburnops blennius (Girard, 1856)",
+                "meaning": "Alburnops blennius species (Girard, 1856)"
+              }
+            ]
+          },
+          {
+            "name": "Phylum",
+            "definition": "Taxonomic phylum name",
+            "units": null,
+            "codes": [
+              {
+                "code": "Chordata",
+                "meaning": "Chordata phylum."
+              }
+            ]
+          },
+          {
+            "name": "Subphylum",
+            "definition": "Taxonomic subphylum name",
+            "units": null,
+            "codes": [
+              {
+                "code": "Vertebrata",
+                "meaning": "Vertebrata subphylum"
+              }
+            ]
+          },
+          {
+            "name": "Superclass",
+            "definition": "Taxonomic Superclass name",
+            "units": null,
+            "codes": [
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Actinopterygii",
+                "meaning": "Actinopterygii superclass"
+              }
+            ]
+          },
+          {
+            "name": "Class",
+            "definition": "Taxonomic Class name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Teleostei",
+                "meaning": "Teleostei class"
+              }
+            ]
+          },
+          {
+            "name": "Subclass",
+            "definition": "Taxonomic subclass name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Neopterygii",
+                "meaning": "Neopterygii subclass"
+              }
+            ]
+          },
+          {
+            "name": "Superorder",
+            "definition": "Taxonomic Superorder name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Protacanthopterygii",
+                "meaning": "Protacanthopterygii superorder"
+              },
+              {
+                "code": "Ostariophysi",
+                "meaning": "Ostariophysi superorder"
+              },
+              {
+                "code": "Acanthopterygii",
+                "meaning": "Acanthopterygii superorder"
+              }
+            ]
+          },
+          {
+            "name": "Order",
+            "definition": "Taxonomic Order name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmoniformes",
+                "meaning": "Salmoniformes order"
+              },
+              {
+                "code": "Cypriniformes",
+                "meaning": "Cypriniformes order"
+              },
+              {
+                "code": "Perciformes",
+                "meaning": "Perciformes order"
+              },
+              {
+                "code": "Gasterosteiformes",
+                "meaning": "Gasterosteiformes order"
+              },
+              {
+                "code": "Cyprinodontiformes",
+                "meaning": "Cyprinodontiformes order"
+              },
+              {
+                "code": "Siluriformes",
+                "meaning": "Siluriformes order"
+              }
+            ]
+          },
+          {
+            "name": "Superfamily",
+            "definition": "Taxonomic Superfamily name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Cyprinoidea",
+                "meaning": "Cyprinoidea superfamily"
+              },
+              {
+                "code": "Cobitoidea",
+                "meaning": "Cobitoidea superfamily"
+              }
+            ]
+          },
+          {
+            "name": "Family",
+            "definition": "Taxonomic Family name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmonidae",
+                "meaning": "Salmonidae family"
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae family"
+              },
+              {
+                "code": "Catostomidae",
+                "meaning": "Catostomidae family"
+              },
+              {
+                "code": "Centrarchidae",
+                "meaning": "Centrarchidae family"
+              },
+              {
+                "code": "Gasterosteidae",
+                "meaning": "Gasterosteidae family"
+              },
+              {
+                "code": "Percidae",
+                "meaning": "Percidae family"
+              },
+              {
+                "code": "Fundulidae",
+                "meaning": "Fundulidae family"
+              },
+              {
+                "code": "Ictaluridae",
+                "meaning": "Ictaluridae family"
+              },
+              {
+                "code": "Poeciliidae",
+                "meaning": "Poeciliidae family"
+              },
+              {
+                "code": "Leuciscidae",
+                "meaning": "Leuciscidae\nfamily"
+              }
+            ]
+          },
+          {
+            "name": "Subfamily",
+            "definition": "Taxonomic subfamily name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmoninae",
+                "meaning": "Salmoninae subfamily"
+              },
+              {
+                "code": "Catostominae",
+                "meaning": "Catostominae subfamily"
+              },
+              {
+                "code": "Poeciliinae",
+                "meaning": "Poeciliinae subfamily"
+              },
+              {
+                "code": "Pogonichthyinae",
+                "meaning": "Pogonichthyinae subfamily"
+              }
+            ]
+          },
+          {
+            "name": "Genus",
+            "definition": "Taxonomic Genus name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Ameiurus",
+                "meaning": "Ameiurus genus"
+              },
+              {
+                "code": "Campostoma",
+                "meaning": "Campostoma genus"
+              },
+              {
+                "code": "Carassius",
+                "meaning": "Carassius genus"
+              },
+              {
+                "code": "Catostomus",
+                "meaning": "Catostomus genus"
+              },
+              {
+                "code": "Culaea",
+                "meaning": "Culaea genus"
+              },
+              {
+                "code": "Cyprinella",
+                "meaning": "Cyprinella genus"
+              },
+              {
+                "code": "Cyprinus",
+                "meaning": "Cyprinus genus"
+              },
+              {
+                "code": "Etheostoma",
+                "meaning": "Etheostoma genus"
+              },
+              {
+                "code": "Fundulus",
+                "meaning": "Fundulus genus"
+              },
+              {
+                "code": "Gambusia",
+                "meaning": "Gambusia genus"
+              },
+              {
+                "code": "Lepomis",
+                "meaning": "Lepomis genus"
+              },
+              {
+                "code": "Micropterus",
+                "meaning": "Micropterus genus"
+              },
+              {
+                "code": "Notropis",
+                "meaning": "Notropis genus"
+              },
+              {
+                "code": "Oncorhynchus",
+                "meaning": "Oncorhynchus genus"
+              },
+              {
+                "code": "Pimephales",
+                "meaning": "Pimephales genus"
+              },
+              {
+                "code": "Platygobio",
+                "meaning": "Platygobio genus"
+              },
+              {
+                "code": "Rhinichthys",
+                "meaning": "Rhinichthys genus"
+              },
+              {
+                "code": "Salmo",
+                "meaning": "Salmo genus"
+              },
+              {
+                "code": "Salvelinus",
+                "meaning": "Salvelinus genus"
+              },
+              {
+                "code": "Semotilus",
+                "meaning": "Semotilus genus"
+              }
+            ]
+          },
+          {
+            "name": "Species",
+            "definition": "Taxonomic species name",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Ameiurus melas",
+                "meaning": "Ameiurus melas species."
+              },
+              {
+                "code": "Campostoma anomalum",
+                "meaning": "Campostoma anomalum species"
+              },
+              {
+                "code": "Carassius auratus",
+                "meaning": "Carassius auratus species"
+              },
+              {
+                "code": "Catostomus catostomus",
+                "meaning": "Catostomus catostomus species"
+              },
+              {
+                "code": "Catostomus commersonii",
+                "meaning": "Catostomus commersonii species"
+              },
+              {
+                "code": "Culaea inconstans",
+                "meaning": "Culaea inconstans species"
+              },
+              {
+                "code": "Cyprinella lutrensis",
+                "meaning": "Cyprinella lutrensis species"
+              },
+              {
+                "code": "Cyprinus carpio",
+                "meaning": "Cyprinus carpio species"
+              },
+              {
+                "code": "Etheostoma cragini",
+                "meaning": "Etheostoma cragini species"
+              },
+              {
+                "code": "Fundulus zebrinus",
+                "meaning": "Fundulus zebrinus species"
+              },
+              {
+                "code": "Gambusia affinis",
+                "meaning": "Gambusia affinis species"
+              },
+              {
+                "code": "Lepomis cyanellus",
+                "meaning": "Lepomis cyanellus species"
+              },
+              {
+                "code": "Lepomis macrochirus",
+                "meaning": "Lepomis macrochirus species"
+              },
+              {
+                "code": "Micropterus salmoides",
+                "meaning": "Micropterus salmoides species"
+              },
+              {
+                "code": "Notropis stramineus",
+                "meaning": "Notropis stramineus species"
+              },
+              {
+                "code": "Oncorhynchus mykiss",
+                "meaning": "Oncorhynchus mykiss species"
+              },
+              {
+                "code": "Pimephales promelas",
+                "meaning": "Pimephales promelas species"
+              },
+              {
+                "code": "Platygobio gracilis",
+                "meaning": "Platygobio gracilis species"
+              },
+              {
+                "code": "Rhinichthys cataractae",
+                "meaning": "Rhinichthys cataractae species"
+              },
+              {
+                "code": "Salmo trutta",
+                "meaning": "Salmo trutta species"
+              },
+              {
+                "code": "Salvelinus fontinalis",
+                "meaning": "Salvelinus fontinalis species"
+              },
+              {
+                "code": "Semotilus atromaculatus",
+                "meaning": "Semotilus atromaculatus species"
+              },
+              {
+                "code": "Notropis blennius",
+                "meaning": "Notropis blennius"
+              }
+            ]
+          },
+          {
+            "name": "TaxonVersionNumber",
+            "definition": "Version of the taxonomic system represented in the retrieval dataset. Integrated Taxonomic Information System (ITIS) maintains separate Taxonomic Systems for each community (fish, invertebrate, algae) to manage taxonomic data",
+            "units": null,
+            "codes": [
+              {
+                "code": "5.5",
+                "meaning": "Version of the ITIS taxonomic system represented in the retrieval dataset"
+              }
+            ]
+          },
+          {
+            "name": "SIDNO",
+            "definition": "Unique sample identification number.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteNumber",
+            "definition": "USGS site number: unique USGS station number indicating location where the ecological samples were collected. \"T\" appended to beginning of site number to maintain format.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "SiteName",
+            "definition": "USGS site name.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "StudyReachName",
+            "definition": "Name given to identify the longitudinal section of a stream that was selected for sampling.",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "Assemblage",
+            "definition": "Ecological sample type.",
+            "units": null,
+            "codes": [
+              {
+                "code": "FISH",
+                "meaning": "Fish community sample."
+              }
+            ]
+          },
+          {
+            "name": "CollectionDate",
+            "definition": "Date sample was collected (MM/DD/YYY).",
+            "units": "MM/DD/YYYY",
+            "codes": []
+          },
+          {
+            "name": "MethodCode",
+            "definition": "Code that identifies method used to collect the specimen(s).",
+            "units": null,
+            "codes": [
+              {
+                "code": "Backpack-P1",
+                "meaning": "Backpack shocker, 1 pass"
+              }
+            ]
+          },
+          {
+            "name": "CommonName",
+            "definition": "Common or vernacular name of taxon.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Arkansas Darter",
+                "meaning": "Arkansas Darter"
+              },
+              {
+                "code": "Black Bullhead",
+                "meaning": "Black Bullhead"
+              },
+              {
+                "code": "Bluegill",
+                "meaning": "Bluegill"
+              },
+              {
+                "code": "Bony Fishes",
+                "meaning": "Bony Fishes"
+              },
+              {
+                "code": "Brook Stickleback",
+                "meaning": "Brook Stickleback"
+              },
+              {
+                "code": "Brook Trout",
+                "meaning": "Brook Trout"
+              },
+              {
+                "code": "Brown Trout",
+                "meaning": "Brown Trout"
+              },
+              {
+                "code": "Carps and Minnows",
+                "meaning": "Carps and Minnows"
+              },
+              {
+                "code": "Central Stoneroller",
+                "meaning": "Central Stoneroller"
+              },
+              {
+                "code": "Common Carp",
+                "meaning": "Common Carp"
+              },
+              {
+                "code": "Creek Chub",
+                "meaning": "Creek Chub"
+              },
+              {
+                "code": "Fathead Minnow",
+                "meaning": "Fathead Minnow"
+              },
+              {
+                "code": "Flathead Chub",
+                "meaning": "Flathead Chub"
+              },
+              {
+                "code": "Goldfish",
+                "meaning": "Goldfish"
+              },
+              {
+                "code": "Green Sunfish",
+                "meaning": "Green Sunfish"
+              },
+              {
+                "code": "Largemouth Bass",
+                "meaning": "Largemouth Bass"
+              },
+              {
+                "code": "Longnose Dace",
+                "meaning": "Longnose Dace"
+              },
+              {
+                "code": "Longnose Sucker",
+                "meaning": "Longnose Sucker"
+              },
+              {
+                "code": "Plains Killifish",
+                "meaning": "Plains Killifish"
+              },
+              {
+                "code": "Rainbow Trout",
+                "meaning": "Rainbow Trout"
+              },
+              {
+                "code": "Red Shiner",
+                "meaning": "Red Shiner"
+              },
+              {
+                "code": "Sand Shiner",
+                "meaning": "Sand Shiner"
+              },
+              {
+                "code": "Western Mosquitofish",
+                "meaning": "Western Mosquitofish"
+              },
+              {
+                "code": "White Sucker",
+                "meaning": "White Sucker"
+              },
+              {
+                "code": "River Shiner",
+                "meaning": "River Shiner"
+              },
+              {
+                "code": "White-Longnose Hybrid Sucker",
+                "meaning": "White-Longnose Hybrid Sucker"
+              }
+            ]
+          },
+          {
+            "name": "ITIS_TaxonName",
+            "definition": "Taxon according to Integrated Taxonomic Information System (ITIS) current taxonomic system.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Ameiurus melas",
+                "meaning": "Ameiurus melas species"
+              },
+              {
+                "code": "Campostoma anomalum",
+                "meaning": "Campostoma anomalum species"
+              },
+              {
+                "code": "Carassius auratus",
+                "meaning": "Carassius auratus species"
+              },
+              {
+                "code": "Catostomus catostomus",
+                "meaning": "Catostomus catostomus species"
+              },
+              {
+                "code": "Catostomus commersonii",
+                "meaning": "Catostomus commersonii species"
+              },
+              {
+                "code": "Culaea inconstans",
+                "meaning": "Culaea inconstans species"
+              },
+              {
+                "code": "Cyprinella lutrensis",
+                "meaning": "Cyprinella lutrensis species"
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae genus"
+              },
+              {
+                "code": "Cyprinus carpio",
+                "meaning": "Cyprinus carpio species"
+              },
+              {
+                "code": "Etheostoma cragini",
+                "meaning": "Etheostoma cragini species"
+              },
+              {
+                "code": "Fundulus zebrinus",
+                "meaning": "Fundulus zebrinus species"
+              },
+              {
+                "code": "Gambusia affinis",
+                "meaning": "Gambusia affinis species"
+              },
+              {
+                "code": "Lepomis cyanellus",
+                "meaning": "Lepomis cyanellus species"
+              },
+              {
+                "code": "Lepomis macrochirus",
+                "meaning": "Lepomis macrochirus species"
+              },
+              {
+                "code": "Micropterus salmoides",
+                "meaning": "Micropterus salmoides species"
+              },
+              {
+                "code": "Notropis stramineus",
+                "meaning": "Notropis stramineus species"
+              },
+              {
+                "code": "Oncorhynchus mykiss",
+                "meaning": "Oncorhynchus mykiss species"
+              },
+              {
+                "code": "Oncorhynchus mykiss x Oncorhynchus clarki",
+                "meaning": "Oncorhynchus mykiss x Oncorhynchus clarki species hybrid"
+              },
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Pimephales promelas",
+                "meaning": "Pimephales promelas species"
+              },
+              {
+                "code": "Platygobio gracilis",
+                "meaning": "Platygobio gracilis species"
+              },
+              {
+                "code": "Rhinichthys cataractae",
+                "meaning": "Rhinichthys cataractae species"
+              },
+              {
+                "code": "Salmo trutta",
+                "meaning": "Salmo trutta species"
+              },
+              {
+                "code": "Salvelinus fontinalis",
+                "meaning": "Salvelinus fontinalis species"
+              },
+              {
+                "code": "Semotilus atromaculatus",
+                "meaning": "Semotilus atromaculatus species"
+              },
+              {
+                "code": "Notropis blennius",
+                "meaning": "Notropis blennius"
+              },
+              {
+                "code": "Catostomus commersonii x Catostomus catostomus",
+                "meaning": "Catostomus commersonii x Catostomus catostomus"
+              }
+            ]
+          },
+          {
+            "name": "Abundance",
+            "definition": "Number of individuals captured.",
+            "units": "Number of individual fish.",
+            "codes": []
+          },
+          {
+            "name": "FishFlag",
+            "definition": "System standard and user-defined designations (flags) to apply consistent comments to multiple fish records. All possible attribute values are listed in the metadata but not necessarily found in the data. This was done to include attribute values in future appended data.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NR",
+                "meaning": "Not reported."
+              },
+              {
+                "code": "TL0-2cm - Total length of specimen(s) from 0-2 centimeters",
+                "meaning": "TL0-2cm - Total length of specimen(s) from 0-2 centimeters"
+              },
+              {
+                "code": "TL0-2cm; YOY - Total length of specimen(s) from 0-2 centimeters; Young-of-the-year",
+                "meaning": "TL0-2cm; YOY - Total length of specimen(s) from 0-2 centimeters; Young-of-the-year"
+              },
+              {
+                "code": "TL2-4cm - Total length of specimen(s) from 2-4 centimeters",
+                "meaning": "TL2-4cm - Total length of specimen(s) from 2-4 centimeters"
+              },
+              {
+                "code": "TL4-6cm - Total length of specimen(s) from 4-6 centimeters",
+                "meaning": "TL4-6cm - Total length of specimen(s) from 4-6 centimeters"
+              },
+              {
+                "code": "TL6-8cm - Total length of specimen(s) from 6-8 centimeters",
+                "meaning": "TL6-8cm - Total length of specimen(s) from 6-8 centimeters"
+              },
+              {
+                "code": "TL8-10cm - Total length of specimen(s) from 8-10 centimeters",
+                "meaning": "TL8-10cm - Total length of specimen(s) from 8-10 centimeters"
+              },
+              {
+                "code": "TL10-12cm - Total length of specimen(s) from 10-12 centimeters",
+                "meaning": "TL10-12cm - Total length of specimen(s) from 10-12 centimeters"
+              },
+              {
+                "code": "TL12-14cm - Total length of specimen(s) from 12-14 centimeters",
+                "meaning": "TL12-14cm - Total length of specimen(s) from 12-14 centimeters"
+              },
+              {
+                "code": "TL14-16cm - Total length of specimen(s) from 14-16 centimeters",
+                "meaning": "TL14-16cm - Total length of specimen(s) from 14-16 centimeters"
+              },
+              {
+                "code": "TL16-18cm - Total length of specimen(s) from 16-18 centimeters",
+                "meaning": "TL16-18cm - Total length of specimen(s) from 16-18 centimeters"
+              },
+              {
+                "code": "TL18-20cm - Total length of specimen(s) from 18-20 centimeters",
+                "meaning": "TL18-20cm - Total length of specimen(s) from 18-20 centimeters"
+              },
+              {
+                "code": "TL20-22cm - Total length of specimen(s) from 20-22 centimeters",
+                "meaning": "TL20-22cm - Total length of specimen(s) from 20-22 centimeters"
+              },
+              {
+                "code": "TL22-24cm - Total length of specimen(s) from 22-24 centimeters",
+                "meaning": "TL22-24cm - Total length of specimen(s) from 22-24 centimeters"
+              },
+              {
+                "code": "TL24-26cm - Total length of specimen(s) from 24-26 centimeters",
+                "meaning": "TL24-26cm - Total length of specimen(s) from 24-26 centimeters"
+              },
+              {
+                "code": "TL26-28cm - Total length of specimen(s) from 26-28 centimeters",
+                "meaning": "TL26-28cm - Total length of specimen(s) from 26-28 centimeters"
+              },
+              {
+                "code": "TL28-30cm - Total length of specimen(s) from 28-30 centimeters",
+                "meaning": "TL28-30cm - Total length of specimen(s) from 28-30 centimeters"
+              },
+              {
+                "code": "TL30-32cm - Total length of specimen(s) from 30-32 centimeters",
+                "meaning": "TL30-32cm - Total length of specimen(s) from 30-32 centimeters"
+              },
+              {
+                "code": "TL32-34cm - Total length of specimen(s) from 32-34 centimeters",
+                "meaning": "TL32-34cm - Total length of specimen(s) from 32-34 centimeters"
+              },
+              {
+                "code": "TL34-36cm - Total length of specimen(s) from 34-36 centimeters",
+                "meaning": "TL34-36cm - Total length of specimen(s) from 34-36 centimeters"
+              },
+              {
+                "code": "TL36-38cm - Total length of specimen(s) from 36-38 centimeters",
+                "meaning": "TL36-38cm - Total length of specimen(s) from 36-38 centimeters"
+              },
+              {
+                "code": "TL38-40cm - Total length of specimen(s) from 38-40 centimeters",
+                "meaning": "TL38-40cm - Total length of specimen(s) from 38-40 centimeters"
+              },
+              {
+                "code": "TL40-42cm - Total length of specimen(s) from 40-42 centimeters",
+                "meaning": "TL40-42cm - Total length of specimen(s) from 40-42 centimeters"
+              },
+              {
+                "code": "TL42-44cm - Total length of specimen(s) from 42-44 centimeters",
+                "meaning": "TL42-44cm - Total length of specimen(s) from 42-44 centimeters"
+              },
+              {
+                "code": "TL44-46cm - Total length of specimen(s) from 44-46 centimeters",
+                "meaning": "TL44-46cm - Total length of specimen(s) from 44-46 centimeters"
+              },
+              {
+                "code": "TL46-48cm - Total length of specimen(s) from 46-48 centimeters",
+                "meaning": "TL46-48cm - Total length of specimen(s) from 46-48 centimeters"
+              },
+              {
+                "code": "TL48-50cm - Total length of specimen(s) from 48-50 centimeters",
+                "meaning": "TL48-50cm - Total length of specimen(s) from 48-50 centimeters"
+              }
+            ]
+          },
+          {
+            "name": "ITIS_TSN",
+            "definition": "Integrated Taxonomic Information System (ITIS) Taxonomic Serial Number (TSN). A TSN is a unique, persistent, non-intelligent identifier for a scientific name in the context of ITIS; https://www.itis.gov",
+            "units": null,
+            "codes": []
+          },
+          {
+            "name": "ITIS_MatchCode",
+            "definition": "How well the PublishedTaxonName field value corresponds to the ITIS name represented by the ITIS_TSN field value.",
+            "units": null,
+            "codes": [
+              {
+                "code": "exact match",
+                "meaning": "The PublishedTaxonName field value exactly matches the ITIS name represented by the ITIS_TSN field value."
+              }
+            ]
+          },
+          {
+            "name": "ScientificName",
+            "definition": "Complete name of the Taxon, with authority.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Ameiurus melas (Rafinesque, 1820)",
+                "meaning": "Ameiurus melas species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Campostoma anomalum (Rafinesque, 1820)",
+                "meaning": "Campostoma anomalum species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Carassius auratus (Linnaeus, 1758)",
+                "meaning": "Carassius auratus species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Catostomus catostomus (Forster, 1773)",
+                "meaning": "Catostomus catostomus species (Forster, 1773)"
+              },
+              {
+                "code": "Catostomus commersonii (Lacepède, 1803)",
+                "meaning": "Catostomus commersonii species (Lacepède, 1803)"
+              },
+              {
+                "code": "Culaea inconstans (Kirtland, 1840)",
+                "meaning": "Culaea inconstans species (Kirtland, 1840)"
+              },
+              {
+                "code": "Cyprinella lutrensis (Baird and Girard, 1853)",
+                "meaning": "Cyprinella lutrensis species (Baird and Girard, 1853)"
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae genus"
+              },
+              {
+                "code": "Cyprinus carpio (Linnaeus, 1758)",
+                "meaning": "Cyprinus carpio species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Etheostoma cragini (Gilbert, 1885)",
+                "meaning": "Etheostoma cragini species (Gilbert, 1885)"
+              },
+              {
+                "code": "Fundulus zebrinus (Jordan and Gilbert, 1883)",
+                "meaning": "Fundulus zebrinus species (Jordan and Gilbert, 1883)"
+              },
+              {
+                "code": "Gambusia affinis (Baird and Girard, 1853)",
+                "meaning": "Gambusia affinis species (Baird and Girard, 1853)"
+              },
+              {
+                "code": "Lepomis cyanellus (Rafinesque, 1819)",
+                "meaning": "Lepomis cyanellus species (Rafinesque, 1819)"
+              },
+              {
+                "code": "Lepomis macrochirus species (Rafinesque, 1819)",
+                "meaning": "Lepomis macrochirus species (Rafinesque, 1819)"
+              },
+              {
+                "code": "Micropterus salmoides (Lacepède, 1802)",
+                "meaning": "Micropterus salmoides species (Lacepède, 1802)"
+              },
+              {
+                "code": "Notropis stramineus (Cope, 1865)",
+                "meaning": "Notropis stramineus species (Cope, 1865)"
+              },
+              {
+                "code": "Oncorhynchus mykiss (Walbaum, 1792)",
+                "meaning": "Oncorhynchus mykiss species (Walbaum, 1792)"
+              },
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Pimephales promelas (Rafinesque, 1820)",
+                "meaning": "Pimephales promelas species (Rafinesque, 1820)"
+              },
+              {
+                "code": "Platygobio gracilis (Richardson, 1836)",
+                "meaning": "Platygobio gracilis species (Richardson, 1836)"
+              },
+              {
+                "code": "Rhinichthys cataractae (Valenciennes in Cuvier and Valenciennes, 1842)",
+                "meaning": "Rhinichthys cataractae species (Valenciennes in Cuvier and Valenciennes, 1842)"
+              },
+              {
+                "code": "Salmo trutta (Linnaeus, 1758)",
+                "meaning": "Salmo trutta species (Linnaeus, 1758)"
+              },
+              {
+                "code": "Salvelinus fontinalis (Mitchill, 1814)",
+                "meaning": "Salvelinus fontinalis species (Mitchill, 1814)"
+              },
+              {
+                "code": "Semotilus atromaculatus (Mitchill, 1818)",
+                "meaning": "Semotilus atromaculatus species (Mitchill, 1818)"
+              },
+              {
+                "code": "Catostomus Lesueur, 1817",
+                "meaning": "Catostomus Lesueur, 1817"
+              },
+              {
+                "code": "Alburnops blennius (Girard, 1856)",
+                "meaning": "Alburnops blennius (Girard, 1856)"
+              }
+            ]
+          },
+          {
+            "name": "Phylum",
+            "definition": "Taxonomic phylum name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Chordata",
+                "meaning": "Chordata phylum"
+              }
+            ]
+          },
+          {
+            "name": "Subphylum",
+            "definition": "Taxonomic subphylum name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Vertebrata",
+                "meaning": "Vertebrata subphylum"
+              }
+            ]
+          },
+          {
+            "name": "Superclass",
+            "definition": "Taxonomic superclass name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "Osteichthyes",
+                "meaning": "Osteichthyes superclass"
+              },
+              {
+                "code": "Actinopterygii",
+                "meaning": "Actinopterygii superclass"
+              }
+            ]
+          },
+          {
+            "name": "Class",
+            "definition": "Taxonomic class name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Teleostei",
+                "meaning": "Teleostei class"
+              }
+            ]
+          },
+          {
+            "name": "Subclass",
+            "definition": "Taxonomic subclass name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Neopterygii",
+                "meaning": "Neopterygii subclass"
+              }
+            ]
+          },
+          {
+            "name": "Superorder",
+            "definition": "Taxonomic superorder name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Protacanthopterygii",
+                "meaning": "Protacanthopterygii superorder"
+              },
+              {
+                "code": "Ostariophysi",
+                "meaning": "Ostariophysi superorder"
+              },
+              {
+                "code": "Acanthopterygii",
+                "meaning": "Acanthopterygii superorder."
+              }
+            ]
+          },
+          {
+            "name": "Order",
+            "definition": "Taxonomic order name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmoniformes",
+                "meaning": "Salmoniformes order"
+              },
+              {
+                "code": "Cypriniformes",
+                "meaning": "Cypriniformes order"
+              },
+              {
+                "code": "Perciformes",
+                "meaning": "Perciformes order"
+              },
+              {
+                "code": "Gasterosteiformes",
+                "meaning": "Gasterosteiformes order."
+              },
+              {
+                "code": "Cyprinodontiformes",
+                "meaning": "Cypriniformes order."
+              },
+              {
+                "code": "Siluriformes",
+                "meaning": "Siluriformes order."
+              }
+            ]
+          },
+          {
+            "name": "Superfamily",
+            "definition": "Taxonomic superfamily name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Cyprinoidea",
+                "meaning": "Cyprinoidea superfamily."
+              },
+              {
+                "code": "Cobitoidea",
+                "meaning": "Cobitoidea superfamily."
+              }
+            ]
+          },
+          {
+            "name": "Family",
+            "definition": "Taxonomic family name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmonidae",
+                "meaning": "Salmonidae family."
+              },
+              {
+                "code": "Cyprinidae",
+                "meaning": "Cyprinidae family."
+              },
+              {
+                "code": "Catostomidae",
+                "meaning": "Catostomidae family."
+              },
+              {
+                "code": "Centrarchidae",
+                "meaning": "Centrarchidae family."
+              },
+              {
+                "code": "Gasterosteidae",
+                "meaning": "Gasterosteidae family."
+              },
+              {
+                "code": "Fundulidae",
+                "meaning": "Fundulidae family."
+              },
+              {
+                "code": "Ictaluridae",
+                "meaning": "Ictaluridae family."
+              },
+              {
+                "code": "Percidae",
+                "meaning": "Percidae family."
+              },
+              {
+                "code": "Poeciliidae",
+                "meaning": "Poeciliidae family."
+              },
+              {
+                "code": "Leuciscidae",
+                "meaning": "Leuciscidae family"
+              }
+            ]
+          },
+          {
+            "name": "Subfamily",
+            "definition": "Taxonomic subfamily name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Salmoninae",
+                "meaning": "Salmoninae subfamily."
+              },
+              {
+                "code": "Catostominae",
+                "meaning": "Catostominae subfamily."
+              },
+              {
+                "code": "Poeciliinae",
+                "meaning": "Poeciliinae subfamily."
+              },
+              {
+                "code": "Pogonichthyinae",
+                "meaning": "Pogonichthyinae subfamily"
+              }
+            ]
+          },
+          {
+            "name": "Genus",
+            "definition": "Taxonomic genus name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Ameiurus",
+                "meaning": "Ameiurus genus."
+              },
+              {
+                "code": "Campostoma",
+                "meaning": "Campostoma genus."
+              },
+              {
+                "code": "Carassius",
+                "meaning": "Carassius genus."
+              },
+              {
+                "code": "Catostomus",
+                "meaning": "Catostomus genus."
+              },
+              {
+                "code": "Culaea",
+                "meaning": "Culaea genus."
+              },
+              {
+                "code": "Cyprinella",
+                "meaning": "Cyprinella genus."
+              },
+              {
+                "code": "Cyprinus",
+                "meaning": "Cyprinus genus."
+              },
+              {
+                "code": "Etheostoma",
+                "meaning": "Etheostoma genus."
+              },
+              {
+                "code": "Fundulus",
+                "meaning": "Fundulus genus."
+              },
+              {
+                "code": "Gambusia",
+                "meaning": "Gambusia genus."
+              },
+              {
+                "code": "Lepomis",
+                "meaning": "Lepomis genus."
+              },
+              {
+                "code": "Micropterus",
+                "meaning": "Micropterus genus."
+              },
+              {
+                "code": "Notropis",
+                "meaning": "Notropis genus."
+              },
+              {
+                "code": "Oncorhynchus",
+                "meaning": "Oncorhynchus genus."
+              },
+              {
+                "code": "Pimephales",
+                "meaning": "Pimephales genus."
+              },
+              {
+                "code": "Platygobio",
+                "meaning": "Platygobio genus."
+              },
+              {
+                "code": "Rhinichthys",
+                "meaning": "Rhinichthys genus."
+              },
+              {
+                "code": "Salmo",
+                "meaning": "Salmo genus."
+              },
+              {
+                "code": "Salvelinus",
+                "meaning": "Salvelinus genus."
+              },
+              {
+                "code": "Semotilus",
+                "meaning": "Semotilus genus."
+              }
+            ]
+          },
+          {
+            "name": "Species",
+            "definition": "Taxonomic species name.",
+            "units": null,
+            "codes": [
+              {
+                "code": "NA",
+                "meaning": "No Data"
+              },
+              {
+                "code": "Ameiurus melas",
+                "meaning": "Ameiurus melas species"
+              },
+              {
+                "code": "Campostoma anomalum",
+                "meaning": "Campostoma anomalum species"
+              },
+              {
+                "code": "Carassius auratus",
+                "meaning": "Carassius auratus species"
+              },
+              {
+                "code": "Catostomus catostomus",
+                "meaning": "Catostomus catostomus species"
+              },
+              {
+                "code": "Catostomus commersonii",
+                "meaning": "Catostomus commersonii species"
+              },
+              {
+                "code": "Culaea inconstans",
+                "meaning": "Culaea inconstans species"
+              },
+              {
+                "code": "Cyprinella lutrensis",
+                "meaning": "Cyprinella lutrensis species"
+              },
+              {
+                "code": "Cyprinus carpio",
+                "meaning": "Cyprinus carpio species"
+              },
+              {
+                "code": "Etheostoma cragini",
+                "meaning": "Etheostoma cragini species"
+              },
+              {
+                "code": "Fundulus zebrinus",
+                "meaning": "Fundulus zebrinus species"
+              },
+              {
+                "code": "Gambusia affinis",
+                "meaning": "Gambusia affinis species"
+              },
+              {
+                "code": "Lepomis cyanellus",
+                "meaning": "Lepomis cyanellus species"
+              },
+              {
+                "code": "Lepomis macrochirus",
+                "meaning": "Lepomis macrochirus species"
+              },
+              {
+                "code": "Micropterus salmoides",
+                "meaning": "Micropterus salmoides species"
+              },
+              {
+                "code": "Notropis stramineus",
+                "meaning": "Notropis stramineus species"
+              },
+              {
+                "code": "Oncorhynchus mykiss",
+                "meaning": "Oncorhynchus mykiss species"
+              },
+              {
+                "code": "Pimephales promelas",
+                "meaning": "Pimephales promelas species"
+              },
+              {
+                "code": "Platygobio gracilis",
+                "meaning": "Platygobio gracilis species"
+              },
+              {
+                "code": "Rhinichthys cataractae",
+                "meaning": "Rhinichthys cataractae species"
+              },
+              {
+                "code": "Salmo trutta",
+                "meaning": "Salmo trutta species"
+              },
+              {
+                "code": "Salvelinus fontinalis",
+                "meaning": "Salvelinus fontinalis species"
+              },
+              {
+                "code": "Semotilus atromaculatus",
+                "meaning": "Semotilus atromaculatus species"
+              },
+              {
+                "code": "Notropis blennius",
+                "meaning": "Notropis blennius"
+              }
+            ]
+          },
+          {
+            "name": "TaxonVersionNumber",
+            "definition": "Version of the taxonomic system represented in the retrieval dataset. Integrated Taxonomic Information System (ITIS) maintains separate Taxonomic Systems for each community (fish, invertebrate, algae) to manage taxonomic data.",
+            "units": null,
+            "codes": [
+              {
+                "code": "5.5",
+                "meaning": "Version of the ITIS taxonomic system represented in the retrieval dataset."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fish_Bin_Length.csv",
+      "declared_size": 2966551,
+      "checksum": {
+        "value": "946a2bd1a9417659f337d1c4e9763ac0",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 2966551,
+      "sha256": "61505af3dc155206f6bfbe7ba31892eb7c0078b9312f2e102c0ef57c3606ad90",
+      "actual_checksum": "946a2bd1a9417659f337d1c4e9763ac0",
+      "inspection": {
+        "kind": "table",
+        "encoding": "cp1252",
+        "schema": {
+          "rows": 7002,
+          "columns": [
+            "SIDNO",
+            "SiteNumber",
+            "SiteName",
+            "StudyReachName",
+            "Assemblage",
+            "CollectionDate",
+            "MethodCode",
+            "CommonName",
+            "ITIS_TaxonName",
+            "Abundance",
+            "FishFlag",
+            "ITIS_TSN",
+            "ITIS_MatchCode",
+            "ScientificName",
+            "Phylum",
+            "Subphylum",
+            "Superclass",
+            "Class",
+            "Subclass",
+            "Superorder",
+            "Order",
+            "Superfamily",
+            "Family",
+            "Subfamily",
+            "Genus",
+            "Species",
+            "TaxonVersionNumber"
+          ],
+          "dtypes": {
+            "SIDNO": "object",
+            "SiteNumber": "object",
+            "SiteName": "object",
+            "StudyReachName": "object",
+            "Assemblage": "object",
+            "CollectionDate": "object",
+            "MethodCode": "object",
+            "CommonName": "object",
+            "ITIS_TaxonName": "object",
+            "Abundance": "int64",
+            "FishFlag": "object",
+            "ITIS_TSN": "int64",
+            "ITIS_MatchCode": "object",
+            "ScientificName": "object",
+            "Phylum": "object",
+            "Subphylum": "object",
+            "Superclass": "object",
+            "Class": "object",
+            "Subclass": "object",
+            "Superorder": "object",
+            "Order": "object",
+            "Superfamily": "object",
+            "Family": "object",
+            "Subfamily": "object",
+            "Genus": "object",
+            "Species": "object",
+            "TaxonVersionNumber": "float64"
+          },
+          "missing": {
+            "SIDNO": 0,
+            "SiteNumber": 0,
+            "SiteName": 0,
+            "StudyReachName": 0,
+            "Assemblage": 0,
+            "CollectionDate": 0,
+            "MethodCode": 0,
+            "CommonName": 0,
+            "ITIS_TaxonName": 0,
+            "Abundance": 0,
+            "FishFlag": 0,
+            "ITIS_TSN": 0,
+            "ITIS_MatchCode": 0,
+            "ScientificName": 0,
+            "Phylum": 0,
+            "Subphylum": 0,
+            "Superclass": 0,
+            "Class": 0,
+            "Subclass": 6,
+            "Superorder": 6,
+            "Order": 6,
+            "Superfamily": 853,
+            "Family": 6,
+            "Subfamily": 4097,
+            "Genus": 13,
+            "Species": 27,
+            "TaxonVersionNumber": 0
+          },
+          "distinct": {
+            "SIDNO": 257,
+            "SiteNumber": 13,
+            "SiteName": 12,
+            "StudyReachName": 12,
+            "Assemblage": 1,
+            "CollectionDate": 87,
+            "MethodCode": 1,
+            "CommonName": 26,
+            "ITIS_TaxonName": 27,
+            "Abundance": 194,
+            "FishFlag": 25,
+            "ITIS_TSN": 26,
+            "ITIS_MatchCode": 1,
+            "ScientificName": 38,
+            "Phylum": 1,
+            "Subphylum": 1,
+            "Superclass": 2,
+            "Class": 1,
+            "Subclass": 1,
+            "Superorder": 3,
+            "Order": 6,
+            "Superfamily": 2,
+            "Family": 10,
+            "Subfamily": 4,
+            "Genus": 20,
+            "Species": 23,
+            "TaxonVersionNumber": 1
+          },
+          "identity_examples": {
+            "SiteNumber": [
+              "T07103707",
+              "T07103747",
+              "T07103970",
+              "T07104905",
+              "T07105500",
+              "T07105530",
+              "T07105800",
+              "T07105900",
+              "T07106000",
+              "T07106300",
+              "T07106500",
+              "T07103700",
+              "T07105900-v2"
+            ],
+            "SiteName": [
+              "FOUNTAIN CR BLW 8TH ST, AT CO SPRGS, CO",
+              "MONUMENT CR AT PALMER LAKE, CO",
+              "MONUMENT CR ABV WOODMEN RD AT CO SPRGS, CO",
+              "MONUMENT CR AT BIJOU ST AT CO SPRGS, CO",
+              "FOUNTAIN CR AT CO SPRGS, CO",
+              "FOUNTAIN CR BLW JANITELL RD BLW CO SPRGS, CO",
+              "FOUNTAIN CR AT SECURITY, CO",
+              "JIMMY CAMP CR AT FOUNTAIN, CO",
+              "FOUNTAIN CR NEAR FOUNTAIN, CO",
+              "FOUNTAIN CR NEAR PINON, CO",
+              "FOUNTAIN CR AT PUEBLO, CO",
+              "FOUNTAIN CR NEAR CO SPRGS, CO"
+            ],
+            "Assemblage": [
+              "FISH"
+            ],
+            "CollectionDate": [
+              "9/19/2016",
+              "9/20/2016",
+              "9/21/2016",
+              "9/22/2016",
+              "9/21/2015",
+              "9/22/2015",
+              "9/28/2015",
+              "9/29/2015",
+              "10/7/2014",
+              "10/6/2014",
+              "10/8/2014",
+              "10/30/2014",
+              "10/9/2014",
+              "10/29/2013",
+              "10/28/2013"
+            ],
+            "MethodCode": [
+              "Backpack-P1"
+            ],
+            "CommonName": [
+              "White Sucker",
+              "Longnose Sucker",
+              "White-Longnose Hybrid Sucker",
+              "Fathead Minnow",
+              "Longnose Dace",
+              "Creek Chub",
+              "Flathead Chub",
+              "Central Stoneroller",
+              "Common Carp",
+              "Sand Shiner",
+              "Red Shiner",
+              "Goldfish",
+              "Carps and Minnows",
+              "River Shiner",
+              "Brown Trout"
+            ],
+            "ITIS_TaxonName": [
+              "Catostomus commersonii",
+              "Catostomus catostomus",
+              "Catostomus commersonii x Catostomus catostomus",
+              "Catostomus",
+              "Pimephales promelas",
+              "Rhinichthys cataractae",
+              "Semotilus atromaculatus",
+              "Platygobio gracilis",
+              "Campostoma anomalum",
+              "Cyprinus carpio",
+              "Notropis stramineus",
+              "Cyprinella lutrensis",
+              "Carassius auratus",
+              "Cyprinidae",
+              "Notropis blennius"
+            ],
+            "ScientificName": [
+              "Catostomus commersonii (Lacepède, 1803)",
+              "Catostomus catostomus (Forster, 1773)",
+              "Catostomus Lesueur, 1817",
+              "Catostomus commersonii (Lacepde, 1803)",
+              "Catostomus Lesueur, 1818",
+              "Catostomus Lesueur, 1819",
+              "Catostomus Lesueur, 1820",
+              "Catostomus Lesueur, 1821",
+              "Pimephales promelas (Rafinesque, 1820)",
+              "Rhinichthys cataractae (Valenciennes in Cuvier and Valenciennes, 1842)",
+              "Semotilus atromaculatus (Mitchill, 1818)",
+              "Platygobio gracilis (Richardson, 1836)",
+              "Campostoma anomalum (Rafinesque, 1820)",
+              "Cyprinus carpio (Linnaeus, 1758)",
+              "Notropis stramineus (Cope, 1865)"
+            ],
+            "Species": [
+              "Catostomus commersonii",
+              "Catostomus catostomus",
+              "Pimephales promelas",
+              "Rhinichthys cataractae",
+              "Semotilus atromaculatus",
+              "Platygobio gracilis",
+              "Campostoma anomalum",
+              "Cyprinus carpio",
+              "Notropis stramineus",
+              "Cyprinella lutrensis",
+              "Carassius auratus",
+              "Notropis blennius",
+              "Salmo trutta",
+              "Oncorhynchus mykiss",
+              "Culaea inconstans"
+            ],
+            "TaxonVersionNumber": [
+              "5.5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Fish_Count.csv",
+      "declared_size": 572856,
+      "checksum": {
+        "value": "fb92661c2ecd9b3bfaf58c45b3a5a498",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 572856,
+      "sha256": "60790f1641fc4be3a52322e4f2930639d0a97cf44687636550b2fb7725550231",
+      "actual_checksum": "fb92661c2ecd9b3bfaf58c45b3a5a498",
+      "inspection": {
+        "kind": "table",
+        "encoding": "cp1252",
+        "schema": {
+          "rows": 1588,
+          "columns": [
+            "SIDNO",
+            "SiteNumber",
+            "SiteName",
+            "StudyReachName",
+            "Assemblage",
+            "CollectionDate",
+            "MethodCode",
+            "CommonName",
+            "Count",
+            "ITIS_TaxonName",
+            "ITIS_TSN",
+            "ITIS_MatchCode",
+            "ScientificName",
+            "Phylum",
+            "Subphylum",
+            "Superclass",
+            "Class",
+            "Subclass",
+            "Superorder",
+            "Order",
+            "Superfamily",
+            "Family",
+            "Subfamily",
+            "Genus",
+            "Species",
+            "TaxonVersionNumber"
+          ],
+          "dtypes": {
+            "SIDNO": "object",
+            "SiteNumber": "object",
+            "SiteName": "object",
+            "StudyReachName": "object",
+            "Assemblage": "object",
+            "CollectionDate": "object",
+            "MethodCode": "object",
+            "CommonName": "object",
+            "Count": "int64",
+            "ITIS_TaxonName": "object",
+            "ITIS_TSN": "int64",
+            "ITIS_MatchCode": "object",
+            "ScientificName": "object",
+            "Phylum": "object",
+            "Subphylum": "object",
+            "Superclass": "object",
+            "Class": "object",
+            "Subclass": "object",
+            "Superorder": "object",
+            "Order": "object",
+            "Superfamily": "object",
+            "Family": "object",
+            "Subfamily": "object",
+            "Genus": "object",
+            "Species": "object",
+            "TaxonVersionNumber": "float64"
+          },
+          "missing": {
+            "SIDNO": 0,
+            "SiteNumber": 0,
+            "SiteName": 0,
+            "StudyReachName": 0,
+            "Assemblage": 0,
+            "CollectionDate": 0,
+            "MethodCode": 0,
+            "CommonName": 0,
+            "Count": 0,
+            "ITIS_TaxonName": 0,
+            "ITIS_TSN": 0,
+            "ITIS_MatchCode": 0,
+            "ScientificName": 0,
+            "Phylum": 0,
+            "Subphylum": 0,
+            "Superclass": 0,
+            "Class": 6,
+            "Subclass": 6,
+            "Superorder": 6,
+            "Order": 6,
+            "Superfamily": 300,
+            "Family": 6,
+            "Subfamily": 1082,
+            "Genus": 13,
+            "Species": 20,
+            "TaxonVersionNumber": 0
+          },
+          "distinct": {
+            "SIDNO": 257,
+            "SiteNumber": 12,
+            "SiteName": 12,
+            "StudyReachName": 12,
+            "Assemblage": 1,
+            "CollectionDate": 87,
+            "MethodCode": 1,
+            "CommonName": 26,
+            "Count": 249,
+            "ITIS_TaxonName": 27,
+            "ITIS_TSN": 26,
+            "ITIS_MatchCode": 1,
+            "ScientificName": 35,
+            "Phylum": 1,
+            "Subphylum": 1,
+            "Superclass": 2,
+            "Class": 2,
+            "Subclass": 1,
+            "Superorder": 3,
+            "Order": 6,
+            "Superfamily": 2,
+            "Family": 10,
+            "Subfamily": 4,
+            "Genus": 20,
+            "Species": 23,
+            "TaxonVersionNumber": 1
+          },
+          "identity_examples": {
+            "SiteNumber": [
+              "T07106300",
+              "T07106000",
+              "T07106500",
+              "T07105800",
+              "T07105900",
+              "T07105530",
+              "T07103747",
+              "T07103700",
+              "T07104905",
+              "T07105500",
+              "T07103970",
+              "T07103707"
+            ],
+            "SiteName": [
+              "FOUNTAIN CR NEAR PINON, CO",
+              "FOUNTAIN CR NEAR FOUNTAIN, CO",
+              "FOUNTAIN CR AT PUEBLO, CO",
+              "FOUNTAIN CR AT SECURITY, CO",
+              "JIMMY CAMP CR AT FOUNTAIN, CO",
+              "FOUNTAIN CR BLW JANITELL RD BLW CO SPRGS, CO",
+              "MONUMENT CR AT PALMER LAKE, CO",
+              "FOUNTAIN CR NEAR CO SPRGS, CO",
+              "MONUMENT CR AT BIJOU ST AT CO SPRGS, CO",
+              "FOUNTAIN CR AT CO SPRGS, CO",
+              "MONUMENT CR ABV WOODMEN RD AT CO SPRGS, CO",
+              "FOUNTAIN CR BLW 8TH ST, AT CO SPRGS, CO"
+            ],
+            "Assemblage": [
+              "FISH"
+            ],
+            "CollectionDate": [
+              "9/27/2024",
+              "9/21/2004",
+              "9/24/2003",
+              "10/14/2005",
+              "9/19/2006",
+              "9/20/2006",
+              "9/17/2007",
+              "9/19/2007",
+              "9/21/2007",
+              "9/22/2008",
+              "9/24/2008",
+              "9/22/2009",
+              "9/23/2009",
+              "9/24/2009",
+              "9/21/2010"
+            ],
+            "MethodCode": [
+              "Backpack-P1"
+            ],
+            "CommonName": [
+              "River Shiner",
+              "Black Bullhead",
+              "Central Stoneroller",
+              "Goldfish",
+              "Longnose Sucker",
+              "White Sucker",
+              "White-Longnose Hybrid Sucker",
+              "Brook Stickleback",
+              "Red Shiner",
+              "Carps And Minnows",
+              "Common Carp",
+              "Arkansas Darter",
+              "Plains Killifish",
+              "Western Mosquitofish",
+              "Green Sunfish"
+            ],
+            "ITIS_TaxonName": [
+              "Notropis blennius",
+              "Ameiurus melas",
+              "Campostoma anomalum",
+              "Carassius auratus",
+              "Catostomus catostomus",
+              "Catostomus commersonii",
+              "Catostomus commersonii x Catostomus catostomus",
+              "Catostomus",
+              "Culaea inconstans",
+              "Cyprinella lutrensis",
+              "Cyprinidae",
+              "Cyprinus carpio",
+              "Etheostoma cragini",
+              "Fundulus zebrinus",
+              "Gambusia affinis"
+            ],
+            "ScientificName": [
+              "Alburnops blennius (Girard, 1856)",
+              "Ameiurus melas (Rafinesque, 1820)",
+              "Campostoma anomalum (Rafinesque, 1820)",
+              "Carassius auratus (Linnaeus, 1758)",
+              "Catostomus catostomus (Forster, 1773)",
+              "Catostomus commersonii (LacepÃ¨de, 1803)",
+              "Catostomus commersonii (Lacepède, 1803)",
+              "Catostomus (Lesueur, 1817)",
+              "Catostomus Lesueur, 1817",
+              "Culaea inconstans (Kirtland, 1840)",
+              "Cyprinella lutrensis (Baird and Girard, 1853)",
+              "Cyprinidae",
+              "Cyprinus carpio (Linnaeus, 1758)",
+              "Cyprinus carpio Linnaeus, 1758",
+              "Etheostoma cragini (Gilbert, 1885)"
+            ],
+            "Species": [
+              "Notropis blennius",
+              "Ameiurus melas",
+              "Campostoma anomalum",
+              "Carassius auratus",
+              "Catostomus catostomus",
+              "Catostomus commersonii",
+              "Culaea inconstans",
+              "Cyprinella lutrensis",
+              "Cyprinus carpio",
+              "Etheostoma cragini",
+              "Fundulus zebrinus",
+              "Gambusia affinis",
+              "Lepomis cyanellus",
+              "Lepomis macrochirus",
+              "Micropterus salmoides"
+            ],
+            "TaxonVersionNumber": [
+              "5.5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Fish_Samp_Info.csv",
+      "declared_size": 89300,
+      "checksum": {
+        "value": "0e7b8553c7c6b55075a68442f07e3c80",
+        "type": "MD5"
+      },
+      "status": "VERIFIED",
+      "bytes": 89300,
+      "sha256": "3cdb0e23fde85e753ab77f1e1ff66dafbd70fe58b6dcb9cded6e4d389efcb760",
+      "actual_checksum": "0e7b8553c7c6b55075a68442f07e3c80",
+      "inspection": {
+        "kind": "table",
+        "encoding": "cp1252",
+        "schema": {
+          "rows": 262,
+          "columns": [
+            "SIDNO",
+            "SiteNumber",
+            "SiteName",
+            "StudyReachName",
+            "Assemblage",
+            "StartTime",
+            "CollectionDate",
+            "CollectionYear",
+            "CollectionMonth",
+            "CollectionDayOfYear",
+            "ReachLengthFished_m",
+            "ReachWidthFished_m",
+            "AcresSampled",
+            "WaterVisibility",
+            "WaterTemperature_C",
+            "SpecificConductivity_µS",
+            "Q_ft3.s",
+            "SamplingMethodReference",
+            "SamplingMethodRefLink",
+            "SamplingTarget",
+            "MethodCode",
+            "Pass",
+            "ChannelCoverage",
+            "DirectionFished",
+            "Model",
+            "WaveForm",
+            "OutputVoltage",
+            "Frequency_htz",
+            "DutyCycle",
+            "NumberBPunits",
+            "SecondsShockTime",
+            "NumberNetters",
+            "Comments"
+          ],
+          "dtypes": {
+            "SIDNO": "object",
+            "SiteNumber": "object",
+            "SiteName": "object",
+            "StudyReachName": "object",
+            "Assemblage": "object",
+            "StartTime": "object",
+            "CollectionDate": "object",
+            "CollectionYear": "int64",
+            "CollectionMonth": "int64",
+            "CollectionDayOfYear": "int64",
+            "ReachLengthFished_m": "int64",
+            "ReachWidthFished_m": "float64",
+            "AcresSampled": "float64",
+            "WaterVisibility": "object",
+            "WaterTemperature_C": "float64",
+            "SpecificConductivity_µS": "float64",
+            "Q_ft3.s": "float64",
+            "SamplingMethodReference": "object",
+            "SamplingMethodRefLink": "object",
+            "SamplingTarget": "object",
+            "MethodCode": "object",
+            "Pass": "object",
+            "ChannelCoverage": "object",
+            "DirectionFished": "object",
+            "Model": "object",
+            "WaveForm": "object",
+            "OutputVoltage": "float64",
+            "Frequency_htz": "float64",
+            "DutyCycle": "float64",
+            "NumberBPunits": "int64",
+            "SecondsShockTime": "float64",
+            "NumberNetters": "int64",
+            "Comments": "object"
+          },
+          "missing": {
+            "SIDNO": 0,
+            "SiteNumber": 0,
+            "SiteName": 0,
+            "StudyReachName": 0,
+            "Assemblage": 0,
+            "StartTime": 0,
+            "CollectionDate": 0,
+            "CollectionYear": 0,
+            "CollectionMonth": 0,
+            "CollectionDayOfYear": 0,
+            "ReachLengthFished_m": 0,
+            "ReachWidthFished_m": 32,
+            "AcresSampled": 32,
+            "WaterVisibility": 199,
+            "WaterTemperature_C": 45,
+            "SpecificConductivity_µS": 54,
+            "Q_ft3.s": 34,
+            "SamplingMethodReference": 0,
+            "SamplingMethodRefLink": 0,
+            "SamplingTarget": 0,
+            "MethodCode": 0,
+            "Pass": 0,
+            "ChannelCoverage": 1,
+            "DirectionFished": 1,
+            "Model": 53,
+            "WaveForm": 0,
+            "OutputVoltage": 53,
+            "Frequency_htz": 161,
+            "DutyCycle": 161,
+            "NumberBPunits": 0,
+            "SecondsShockTime": 52,
+            "NumberNetters": 0,
+            "Comments": 177
+          },
+          "distinct": {
+            "SIDNO": 262,
+            "SiteNumber": 12,
+            "SiteName": 12,
+            "StudyReachName": 12,
+            "Assemblage": 1,
+            "StartTime": 113,
+            "CollectionDate": 87,
+            "CollectionYear": 23,
+            "CollectionMonth": 3,
+            "CollectionDayOfYear": 36,
+            "ReachLengthFished_m": 49,
+            "ReachWidthFished_m": 186,
+            "AcresSampled": 98,
+            "WaterVisibility": 4,
+            "WaterTemperature_C": 113,
+            "SpecificConductivity_µS": 182,
+            "Q_ft3.s": 161,
+            "SamplingMethodReference": 1,
+            "SamplingMethodRefLink": 1,
+            "SamplingTarget": 2,
+            "MethodCode": 1,
+            "Pass": 1,
+            "ChannelCoverage": 2,
+            "DirectionFished": 2,
+            "Model": 1,
+            "WaveForm": 1,
+            "OutputVoltage": 35,
+            "Frequency_htz": 6,
+            "DutyCycle": 3,
+            "NumberBPunits": 2,
+            "SecondsShockTime": 203,
+            "NumberNetters": 15,
+            "Comments": 73
+          },
+          "identity_examples": {
+            "SiteNumber": [
+              "T07103700",
+              "T07103707",
+              "T07105500",
+              "T07103970",
+              "T07104905",
+              "T07105530",
+              "T07105800",
+              "T07106000",
+              "T07106300",
+              "T07106500",
+              "T07103747",
+              "T07105900"
+            ],
+            "SiteName": [
+              "FOUNTAIN CR NEAR CO SPRGS, CO",
+              "FOUNTAIN CR BLW 8TH ST, AT CO SPRGS, CO",
+              "FOUNTAIN CR AT CO SPRGS, CO",
+              "MONUMENT CR ABV WOODMEN RD AT CO SPRGS, CO",
+              "MONUMENT CR AT BIJOU ST AT CO SPRGS, CO",
+              "FOUNTAIN CR BLW JANITELL RD BLW CO SPRGS, CO",
+              "FOUNTAIN CR AT SECURITY, CO",
+              "FOUNTAIN CR NEAR FOUNTAIN, CO",
+              "FOUNTAIN CR NEAR PINON, CO",
+              "FOUNTAIN CR AT PUEBLO, CO",
+              "MONUMENT CR AT PALMER LAKE, CO",
+              "JIMMY CAMP CR AT FOUNTAIN, CO"
+            ],
+            "Assemblage": [
+              "FISH"
+            ],
+            "CollectionDate": [
+              "9/22/2003",
+              "9/23/2003",
+              "9/24/2003",
+              "9/20/2004",
+              "9/21/2004",
+              "10/1/2004",
+              "10/13/2005",
+              "10/14/2005",
+              "9/18/2006",
+              "9/19/2006",
+              "9/20/2006",
+              "9/17/2007",
+              "9/18/2007",
+              "9/19/2007",
+              "9/21/2007"
+            ],
+            "CollectionYear": [
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017"
+            ],
+            "CollectionDayOfYear": [
+              "265",
+              "266",
+              "267",
+              "264",
+              "275",
+              "286",
+              "287",
+              "261",
+              "262",
+              "263",
+              "260",
+              "268",
+              "255",
+              "256",
+              "257"
+            ],
+            "ReachLengthFished_m": [
+              "150",
+              "175",
+              "250",
+              "50",
+              "67",
+              "96",
+              "238",
+              "300",
+              "147",
+              "81",
+              "59",
+              "64",
+              "78",
+              "82",
+              "139"
+            ],
+            "AcresSampled": [
+              "0.22",
+              "0.53",
+              "0.25",
+              "1.13",
+              "0.17",
+              "0.26",
+              "0.59",
+              "1.02",
+              "2.94",
+              "0.19",
+              "0.56",
+              "0.24",
+              "0.21",
+              "0.27",
+              "0.41"
+            ],
+            "SamplingMethodReference": [
+              "Pusey and others, 2006"
+            ],
+            "SamplingMethodRefLink": [
+              "https://doi.org/10.1111/j.1442-9993.1998.tb00741.x"
+            ],
+            "MethodCode": [
+              "Backpack-P1"
+            ],
+            "ChannelCoverage": [
+              "Entire width",
+              "Side channel only"
+            ],
+            "OutputVoltage": [
+              "150.0",
+              "90.0",
+              "225.0",
+              "140.0",
+              "155.0",
+              "205.0",
+              "160.0",
+              "95.0",
+              "180.0",
+              "130.0",
+              "115.0",
+              "190.0",
+              "175.0",
+              "170.0",
+              "135.0"
+            ],
+            "NumberBPunits": [
+              "1",
+              "2"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "gate": {
+    "source": "monitoring",
+    "verified": 5,
+    "unverified": 0,
+    "verified_tabular": [
+      "Fish_Bin_Length.csv",
+      "Fish_Count.csv",
+      "Fish_Samp_Info.csv"
+    ],
+    "metadata_verified": [
+      "Fish data collected within the greater Fountain Creek Basin, Colorado.xml"
+    ]
+  }
+}

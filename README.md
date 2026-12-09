@@ -48,7 +48,7 @@ Does temporal hydrological history change observed fish movement or community re
 
 - [Climate-stage carryover integration](docs/appalachian_climate_stage_path_contract.md): completed: all 697 triplets linked, 9 climate divisions. YOY gain conditional on climate +6.93% held reach / +5.38% forward year, both gates pass. Descriptive climate→stage product positive overall but baseline deletion sensitivity reverses sign and 9 divisions below CI threshold; neither path gate passes. No causal hydrological mediation.
 
-- [Fountain Creek independent non-salmonid source gate](docs/fountain_stage_contract.md): verified report 40 age-proxy shares/2 exact gages (XML 6 mm versus report 6 cm); observed daily means complete May–August 2003–2025 at both, fixed Q20 reference usable only upstream. Raw v6 monitoring acquisition not yet confirmed; no new demographic effect.
+- [Fountain Creek independent non-salmonid source gate](docs/fountain_stage_contract.md): verified report 40 age-proxy shares/2 exact gages (XML 6 mm versus report 6 cm); observed daily means complete May–August 2003–2025 at both, fixed Q20 reference usable only upstream. v6 all five files verified (262 surveys, 7,002 size-bin rows); fixed count/bin reconciliation, exact report share cross-check, observed-flow and size carryover diagnostic implemented; no effect yet.
 
 ## Earlier structural evidence and independent test
 
