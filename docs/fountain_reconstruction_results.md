@@ -14,3 +14,16 @@ The raw audit reveals two capitalization variants of the identical target catego
 ## Prespecified follow-up sensitivities (not independent replication)
 
 Run the same frozen estimator and support gates in four distinct outputs: strict category-corrected primary, calendar-only, additive-bin-only, and combined. For calendar only, retain an entire leap-year group's calendar date only if every row is post-February, its year/month agree, and day-of-year is exactly one below the parsed calendar value; each visit must additionally have both raw tables with fully agreeing site/reach/assemblage/method/date identities. Calendar fields are unchanged, day-of-year remains flagged. For additive bins only, sum all rows for each valid size class rather than dropping repeated flags; retain the existing exact count-total reconciliation, focal identity, unique count record, no-unknown-length and taxonomy rules. All ten repeated-flag visits sum to their independently stored count total; four of five report repeats with known lengths match the published small share by summing (the fifth has NR lengths and remains excluded). This is sensitivity only because measurement-subrecord provenance remains unclear. Keep report agreement and year/protocol diagnostics; do not choose sensitivity based on biological coefficients. Exact survey-month comparisons and all support gates remain fixed.
+
+## Sensitivity results (completed)
+
+[51592399871](https://github.com/zuizui0223/suiiki/actions/runs/51592399871) succeeded for all four panels. Results:
+
+| Panel | Eligible surveys | Pairs | Triplets | Triplet target years | High-flow pairs | Low-flow pairs | Report agreement |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Strict | 168 | 85 | 30 | 6 | 9 | 4 | 33/33 |
+| Calendar | 177 | 92 | 37 | 7 | 10 | 4 | 34/34 |
+| Additive | 169 | 87 | 32 | 6 | 9 | 4 | 37/37 |
+| Combined | 178 | 94 | 39 | 7 | 10 | 4 | 38/38 |
+
+All four panels fail all predeclared minimum-data gates. In the combined diagnostic 252/262 catch records reconstruct and 38/38 evaluable shares agree with the report, but only 39 matched triplets across 7 target years. No fitted carryover or high/low-flow coefficient; this is unresolved rather than a biological null. No month-matching or support threshold relaxation. Preserve the dataset as a validated size-structured catch source and prioritize another independent non-salmonid time series with more matched consecutive years and directly observed flow. 

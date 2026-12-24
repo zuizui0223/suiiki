@@ -1,0 +1,4083 @@
+{
+  "run_id": 51592399871,
+  "job_id": 159460723705,
+  "head_sha": "2eead91d1ba31ae844003aa8bd97883a4a217221",
+  "job_conclusion": "success",
+  "artifact": {
+    "id": 17769314142,
+    "name": "fountain-stage-reconstruction",
+    "size_in_bytes": 62440,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17769314142",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17769314142/zip",
+    "expired": false,
+    "created_at": "2026-12-24T13:14:09Z",
+    "expires_at": "2027-03-24T13:13:47Z",
+    "updated_at": "2026-12-24T13:14:09Z",
+    "digest": "sha256:7087b410ac555b9a3f2afe5e95266ebc6cad765daa0b1e83376eb951842de589",
+    "workflow_run": {
+      "id": 51592399871,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "2eead91d1ba31ae844003aa8bd97883a4a217221"
+    }
+  },
+  "results": [
+    {
+      "sensitivity": {
+        "calendar": false,
+        "additive": false
+      },
+      "reconstruction": {
+        "raw_surveys": 262,
+        "date_audit": {
+          "year_month_conflict_rows": 0,
+          "one_based_day_conflict_rows": 11,
+          "zero_based_day_conflict_rows": 251,
+          "convention": "one_based",
+          "quarantined_rows": 11,
+          "discrepancies": [
+            {
+              "SIDNO": "Fish_07103700_2020",
+              "SiteNumber": "T07103700",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103707_2020",
+              "SiteNumber": "T07103707",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103970_2020",
+              "SiteNumber": "T07103970",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07106000_2020",
+              "SiteNumber": "T07106000",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07104905_2020",
+              "SiteNumber": "T07104905",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105500_2020",
+              "SiteNumber": "T07105500",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105900_2020",
+              "SiteNumber": "T07105900",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105530_2020",
+              "SiteNumber": "T07105530",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07105800_2020",
+              "SiteNumber": "T07105800",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07106300_2020",
+              "SiteNumber": "T07106300",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            },
+            {
+              "SIDNO": "Fish_07106500_2020",
+              "SiteNumber": "T07106500",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            }
+          ],
+          "calendar_sensitivity_candidates": 0
+        },
+        "raw_sites": 12,
+        "raw_years": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "identity_audit": {
+          "count": {
+            "rows": 1588,
+            "orphan_rows": 0,
+            "conflicting_rows": 0,
+            "conflicting_samples": [],
+            "focal_conflicting_rows": 0
+          },
+          "bins": {
+            "rows": 7002,
+            "orphan_rows": 0,
+            "conflicting_rows": 14,
+            "conflicting_samples": [
+              "Fish_07105900-v2_2023"
+            ],
+            "focal_conflicting_rows": 0
+          }
+        },
+        "count_samples": 257,
+        "bin_samples": 257,
+        "focal_count_rows": 135,
+        "focal_bin_rows": 818,
+        "focal_flag_counts": {
+          "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": 123,
+          "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": 121,
+          "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": 119,
+          "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": 119,
+          "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": 115,
+          "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": 85,
+          "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": 78,
+          "TL16-18cm - Total length of specimen(s) from 16-18 centimeters": 24,
+          "TL0-2cm - Total length of specimen(s) from 0-2 centimeters": 22,
+          "TL18-20cm - Total length of specimen(s) from 18-20 centimeters": 6,
+          "TL20-22cm - Total length of specimen(s) from 20-22 centimeters": 2,
+          "TL22-24cm - Total length of specimen(s) from 22-24 centimeters": 2,
+          "NR": 2
+        },
+        "reconstruction_status": {
+          "reconstructed": 234,
+          "unresolved_zero": 2,
+          "duplicate_focal_bin_rows": 10,
+          "missing_count_or_bin_visit": 5,
+          "survey_date_field_conflict": 11
+        },
+        "eligible_surveys": 168,
+        "eligible_sites": 12,
+        "eligible_with_unresolved_higher_taxon": 8,
+        "sample_target_counts": {
+          "Entire fish assemblage": 218,
+          "Entire Fish Assemblage": 44
+        },
+        "coverage_counts": {
+          "Entire width": 187,
+          "Side channel only": 74,
+          "nan": 1
+        },
+        "protocol_by_year": {
+          "2003": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 7,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2004": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 9,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2005": {
+            "surveys": 10,
+            "reconstructed": 9,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 6,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2006": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 8,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 8,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2007": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2008": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2009": {
+            "surveys": 12,
+            "reconstructed": 8,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2010": {
+            "surveys": 12,
+            "reconstructed": 7,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2011": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2012": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2013": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2014": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 4,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 3,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2015": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2016": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2017": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2018": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2019": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2020": {
+            "surveys": 11,
+            "reconstructed": 0,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 0,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2021": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2022": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2023": {
+            "surveys": 11,
+            "reconstructed": 10,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 10,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2024": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2025": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          }
+        },
+        "duplicate_bin_diagnostic": [
+          {
+            "sid": "BDB-000055479",
+            "site": "T07106000",
+            "focal_count": 221,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 8,
+            "all_rows": {
+              "total": 221,
+              "small": 1,
+              "small_share": 0.004524886877828055,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 220,
+              "small": 1,
+              "small_share": 0.004545454545454545,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "NR": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055546",
+            "site": "T07104905",
+            "focal_count": 45,
+            "rows": 5,
+            "distinct_flag_abundance_rows": 5,
+            "all_rows": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                12,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                28,
+                2
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055549",
+            "site": "T07105800",
+            "focal_count": 23,
+            "rows": 6,
+            "distinct_flag_abundance_rows": 6,
+            "all_rows": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                6
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                5,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055551",
+            "site": "T07106000",
+            "focal_count": 504,
+            "rows": 14,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 504,
+              "small": 360,
+              "small_share": 0.7142857142857143,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 503,
+              "small": 360,
+              "small_share": 0.7157057654075547,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                24,
+                23
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                9,
+                4
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                1,
+                1
+              ],
+              "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": [
+                26,
+                21
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                169,
+                144
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                12,
+                10
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                27
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055552",
+            "site": "T07106300",
+            "focal_count": 221,
+            "rows": 15,
+            "distinct_flag_abundance_rows": 15,
+            "all_rows": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                25
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                12,
+                11
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                7,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                34,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                9,
+                7
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                29
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055553",
+            "site": "T07106500",
+            "focal_count": 259,
+            "rows": 11,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                26,
+                4
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                147,
+                12
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                34,
+                16
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055561",
+            "site": "T07105800",
+            "focal_count": 55,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                10,
+                7
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                8
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                14,
+                3
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055563",
+            "site": "T07106000",
+            "focal_count": 230,
+            "rows": 13,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                18
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                6,
+                5
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                2,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                13,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                24,
+                17
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                56,
+                35
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055564",
+            "site": "T07106300",
+            "focal_count": 264,
+            "rows": 12,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 264,
+              "small": 5,
+              "small_share": 0.01893939393939394,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 262,
+              "small": 3,
+              "small_share": 0.011450381679389313,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                47,
+                15
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                2,
+                2
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                53,
+                9
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                97,
+                30
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055565",
+            "site": "T07106500",
+            "focal_count": 88,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                4,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                25,
+                15
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                20,
+                16
+              ]
+            }
+          }
+        ]
+      },
+      "report_check": {
+        "report_rows": 40,
+        "exact_sample_site_date": 40,
+        "evaluable_share": 33,
+        "equal_share": 33,
+        "max_abs_share_diff": 4.5273632065523373e-10,
+        "nonmatching": [
+          {
+            "SIDNO": "BDB-000055561",
+            "SiteID": "T07105800",
+            "date_report": "2009-09-23",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.309090909,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055549",
+            "SiteID": "T07105800",
+            "date_report": "2010-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.695652174,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "Fish_07105800_2020",
+            "SiteID": "T07105800",
+            "date_report": "2020-09-23",
+            "reconstruction": "survey_date_field_conflict",
+            "prop_ageZero": 0.201769912,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055563",
+            "SiteID": "T07106000",
+            "date_report": "2009-09-23",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.126086957,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055551",
+            "SiteID": "T07106000",
+            "date_report": "2010-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.714285714,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055479",
+            "SiteID": "T07106000",
+            "date_report": "2016-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.004524887,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "Fish_07106000_2020",
+            "SiteID": "T07106000",
+            "date_report": "2020-09-21",
+            "reconstruction": "survey_date_field_conflict",
+            "prop_ageZero": 0.044334975,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          }
+        ]
+      },
+      "annual": {
+        "duplicate_eligible_site_year_rows": 0,
+        "annual_surveys": 168,
+        "sites": 12,
+        "year_range": [
+          2003,
+          2025
+        ]
+      },
+      "chain_exclusions": {
+        "adjacent_years": 129,
+        "incomparable_reach_month_bp": 44,
+        "different_month": 40,
+        "different_bp": 9
+      },
+      "pairs": 85,
+      "triplets": 30,
+      "pair_sites": 12,
+      "triplet_sites": 12,
+      "scope": "Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only.",
+      "flow_support": {
+        "pairs": 9,
+        "sites": 2,
+        "by_site": {
+          "T07106000": 5,
+          "T07105800": 4
+        },
+        "low_pairs": 4,
+        "same_length_pairs": 8
+      },
+      "high_flow": {
+        "pairs": 9,
+        "sites": 2,
+        "years": 5,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "low_flow": {
+        "pairs": 4,
+        "sites": 1,
+        "years": 4,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "carryover": {
+        "triplets": 30,
+        "sites": 12,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "same_length_carryover": {
+        "triplets": 19,
+        "sites": 10,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "resolved_taxa_carryover": {
+        "triplets": 30,
+        "sites": 12,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      }
+    },
+    {
+      "sensitivity": {
+        "calendar": true,
+        "additive": false
+      },
+      "reconstruction": {
+        "raw_surveys": 262,
+        "date_audit": {
+          "year_month_conflict_rows": 0,
+          "one_based_day_conflict_rows": 11,
+          "zero_based_day_conflict_rows": 251,
+          "convention": "one_based",
+          "quarantined_rows": 11,
+          "discrepancies": [
+            {
+              "SIDNO": "Fish_07103700_2020",
+              "SiteNumber": "T07103700",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103707_2020",
+              "SiteNumber": "T07103707",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103970_2020",
+              "SiteNumber": "T07103970",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07106000_2020",
+              "SiteNumber": "T07106000",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07104905_2020",
+              "SiteNumber": "T07104905",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105500_2020",
+              "SiteNumber": "T07105500",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105900_2020",
+              "SiteNumber": "T07105900",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105530_2020",
+              "SiteNumber": "T07105530",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07105800_2020",
+              "SiteNumber": "T07105800",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07106300_2020",
+              "SiteNumber": "T07106300",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            },
+            {
+              "SIDNO": "Fish_07106500_2020",
+              "SiteNumber": "T07106500",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            }
+          ],
+          "calendar_sensitivity_candidates": 11
+        },
+        "raw_sites": 12,
+        "raw_years": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "identity_audit": {
+          "count": {
+            "rows": 1588,
+            "orphan_rows": 0,
+            "conflicting_rows": 0,
+            "conflicting_samples": [],
+            "focal_conflicting_rows": 0
+          },
+          "bins": {
+            "rows": 7002,
+            "orphan_rows": 0,
+            "conflicting_rows": 14,
+            "conflicting_samples": [
+              "Fish_07105900-v2_2023"
+            ],
+            "focal_conflicting_rows": 0
+          }
+        },
+        "count_samples": 257,
+        "bin_samples": 257,
+        "focal_count_rows": 135,
+        "focal_bin_rows": 818,
+        "focal_flag_counts": {
+          "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": 123,
+          "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": 121,
+          "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": 119,
+          "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": 119,
+          "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": 115,
+          "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": 85,
+          "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": 78,
+          "TL16-18cm - Total length of specimen(s) from 16-18 centimeters": 24,
+          "TL0-2cm - Total length of specimen(s) from 0-2 centimeters": 22,
+          "TL18-20cm - Total length of specimen(s) from 18-20 centimeters": 6,
+          "TL20-22cm - Total length of specimen(s) from 20-22 centimeters": 2,
+          "TL22-24cm - Total length of specimen(s) from 22-24 centimeters": 2,
+          "NR": 2
+        },
+        "reconstruction_status": {
+          "reconstructed": 243,
+          "unresolved_zero": 2,
+          "duplicate_focal_bin_rows": 10,
+          "missing_count_or_bin_visit": 5,
+          "focal_bin_total_mismatch": 2
+        },
+        "eligible_surveys": 177,
+        "eligible_sites": 12,
+        "eligible_with_unresolved_higher_taxon": 8,
+        "sample_target_counts": {
+          "Entire fish assemblage": 218,
+          "Entire Fish Assemblage": 44
+        },
+        "coverage_counts": {
+          "Entire width": 187,
+          "Side channel only": 74,
+          "nan": 1
+        },
+        "protocol_by_year": {
+          "2003": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 7,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2004": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 9,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2005": {
+            "surveys": 10,
+            "reconstructed": 9,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 6,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2006": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 8,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 8,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2007": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2008": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2009": {
+            "surveys": 12,
+            "reconstructed": 8,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2010": {
+            "surveys": 12,
+            "reconstructed": 7,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2011": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2012": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2013": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2014": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 4,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 3,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2015": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2016": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2017": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2018": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2019": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2020": {
+            "surveys": 11,
+            "reconstructed": 9,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2021": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2022": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2023": {
+            "surveys": 11,
+            "reconstructed": 10,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 10,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2024": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2025": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          }
+        },
+        "duplicate_bin_diagnostic": [
+          {
+            "sid": "BDB-000055479",
+            "site": "T07106000",
+            "focal_count": 221,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 8,
+            "all_rows": {
+              "total": 221,
+              "small": 1,
+              "small_share": 0.004524886877828055,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 220,
+              "small": 1,
+              "small_share": 0.004545454545454545,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "NR": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055546",
+            "site": "T07104905",
+            "focal_count": 45,
+            "rows": 5,
+            "distinct_flag_abundance_rows": 5,
+            "all_rows": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                12,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                28,
+                2
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055549",
+            "site": "T07105800",
+            "focal_count": 23,
+            "rows": 6,
+            "distinct_flag_abundance_rows": 6,
+            "all_rows": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                6
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                5,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055551",
+            "site": "T07106000",
+            "focal_count": 504,
+            "rows": 14,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 504,
+              "small": 360,
+              "small_share": 0.7142857142857143,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 503,
+              "small": 360,
+              "small_share": 0.7157057654075547,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                24,
+                23
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                9,
+                4
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                1,
+                1
+              ],
+              "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": [
+                26,
+                21
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                169,
+                144
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                12,
+                10
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                27
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055552",
+            "site": "T07106300",
+            "focal_count": 221,
+            "rows": 15,
+            "distinct_flag_abundance_rows": 15,
+            "all_rows": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                25
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                12,
+                11
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                7,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                34,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                9,
+                7
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                29
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055553",
+            "site": "T07106500",
+            "focal_count": 259,
+            "rows": 11,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                26,
+                4
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                147,
+                12
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                34,
+                16
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055561",
+            "site": "T07105800",
+            "focal_count": 55,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                10,
+                7
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                8
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                14,
+                3
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055563",
+            "site": "T07106000",
+            "focal_count": 230,
+            "rows": 13,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                18
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                6,
+                5
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                2,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                13,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                24,
+                17
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                56,
+                35
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055564",
+            "site": "T07106300",
+            "focal_count": 264,
+            "rows": 12,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 264,
+              "small": 5,
+              "small_share": 0.01893939393939394,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 262,
+              "small": 3,
+              "small_share": 0.011450381679389313,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                47,
+                15
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                2,
+                2
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                53,
+                9
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                97,
+                30
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055565",
+            "site": "T07106500",
+            "focal_count": 88,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                4,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                25,
+                15
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                20,
+                16
+              ]
+            }
+          }
+        ]
+      },
+      "report_check": {
+        "report_rows": 40,
+        "exact_sample_site_date": 40,
+        "evaluable_share": 34,
+        "equal_share": 34,
+        "max_abs_share_diff": 4.5273632065523373e-10,
+        "nonmatching": [
+          {
+            "SIDNO": "BDB-000055561",
+            "SiteID": "T07105800",
+            "date_report": "2009-09-23",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.309090909,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055549",
+            "SiteID": "T07105800",
+            "date_report": "2010-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.695652174,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "Fish_07105800_2020",
+            "SiteID": "T07105800",
+            "date_report": "2020-09-23",
+            "reconstruction": "focal_bin_total_mismatch",
+            "prop_ageZero": 0.201769912,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055563",
+            "SiteID": "T07106000",
+            "date_report": "2009-09-23",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.126086957,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055551",
+            "SiteID": "T07106000",
+            "date_report": "2010-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.714285714,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055479",
+            "SiteID": "T07106000",
+            "date_report": "2016-09-21",
+            "reconstruction": "duplicate_focal_bin_rows",
+            "prop_ageZero": 0.004524887,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          }
+        ]
+      },
+      "annual": {
+        "duplicate_eligible_site_year_rows": 0,
+        "annual_surveys": 177,
+        "sites": 12,
+        "year_range": [
+          2003,
+          2025
+        ]
+      },
+      "chain_exclusions": {
+        "adjacent_years": 146,
+        "incomparable_reach_month_bp": 54,
+        "different_month": 50,
+        "different_bp": 9
+      },
+      "pairs": 92,
+      "triplets": 37,
+      "pair_sites": 12,
+      "triplet_sites": 12,
+      "scope": "Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only.",
+      "flow_support": {
+        "pairs": 10,
+        "sites": 2,
+        "by_site": {
+          "T07106000": 6,
+          "T07105800": 4
+        },
+        "low_pairs": 4,
+        "same_length_pairs": 9
+      },
+      "high_flow": {
+        "pairs": 10,
+        "sites": 2,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "low_flow": {
+        "pairs": 4,
+        "sites": 1,
+        "years": 4,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "carryover": {
+        "triplets": 37,
+        "sites": 12,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "same_length_carryover": {
+        "triplets": 26,
+        "sites": 11,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "resolved_taxa_carryover": {
+        "triplets": 37,
+        "sites": 12,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      }
+    },
+    {
+      "sensitivity": {
+        "calendar": false,
+        "additive": true
+      },
+      "reconstruction": {
+        "raw_surveys": 262,
+        "date_audit": {
+          "year_month_conflict_rows": 0,
+          "one_based_day_conflict_rows": 11,
+          "zero_based_day_conflict_rows": 251,
+          "convention": "one_based",
+          "quarantined_rows": 11,
+          "discrepancies": [
+            {
+              "SIDNO": "Fish_07103700_2020",
+              "SiteNumber": "T07103700",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103707_2020",
+              "SiteNumber": "T07103707",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103970_2020",
+              "SiteNumber": "T07103970",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07106000_2020",
+              "SiteNumber": "T07106000",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07104905_2020",
+              "SiteNumber": "T07104905",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105500_2020",
+              "SiteNumber": "T07105500",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105900_2020",
+              "SiteNumber": "T07105900",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105530_2020",
+              "SiteNumber": "T07105530",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07105800_2020",
+              "SiteNumber": "T07105800",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07106300_2020",
+              "SiteNumber": "T07106300",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            },
+            {
+              "SIDNO": "Fish_07106500_2020",
+              "SiteNumber": "T07106500",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            }
+          ],
+          "calendar_sensitivity_candidates": 0
+        },
+        "raw_sites": 12,
+        "raw_years": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "identity_audit": {
+          "count": {
+            "rows": 1588,
+            "orphan_rows": 0,
+            "conflicting_rows": 0,
+            "conflicting_samples": [],
+            "focal_conflicting_rows": 0
+          },
+          "bins": {
+            "rows": 7002,
+            "orphan_rows": 0,
+            "conflicting_rows": 14,
+            "conflicting_samples": [
+              "Fish_07105900-v2_2023"
+            ],
+            "focal_conflicting_rows": 0
+          }
+        },
+        "count_samples": 257,
+        "bin_samples": 257,
+        "focal_count_rows": 135,
+        "focal_bin_rows": 818,
+        "focal_flag_counts": {
+          "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": 123,
+          "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": 121,
+          "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": 119,
+          "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": 119,
+          "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": 115,
+          "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": 85,
+          "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": 78,
+          "TL16-18cm - Total length of specimen(s) from 16-18 centimeters": 24,
+          "TL0-2cm - Total length of specimen(s) from 0-2 centimeters": 22,
+          "TL18-20cm - Total length of specimen(s) from 18-20 centimeters": 6,
+          "TL20-22cm - Total length of specimen(s) from 20-22 centimeters": 2,
+          "TL22-24cm - Total length of specimen(s) from 22-24 centimeters": 2,
+          "NR": 2
+        },
+        "reconstruction_status": {
+          "reconstructed": 243,
+          "unresolved_zero": 2,
+          "missing_count_or_bin_visit": 5,
+          "unknown_focal_length": 1,
+          "survey_date_field_conflict": 11
+        },
+        "eligible_surveys": 169,
+        "eligible_sites": 12,
+        "eligible_with_unresolved_higher_taxon": 8,
+        "sample_target_counts": {
+          "Entire fish assemblage": 218,
+          "Entire Fish Assemblage": 44
+        },
+        "coverage_counts": {
+          "Entire width": 187,
+          "Side channel only": 74,
+          "nan": 1
+        },
+        "protocol_by_year": {
+          "2003": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 7,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2004": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 9,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2005": {
+            "surveys": 10,
+            "reconstructed": 9,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 6,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2006": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 8,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 8,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2007": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2008": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2009": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2010": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2011": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2012": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2013": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2014": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 4,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 3,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2015": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2016": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2017": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2018": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2019": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2020": {
+            "surveys": 11,
+            "reconstructed": 0,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 0,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2021": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2022": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2023": {
+            "surveys": 11,
+            "reconstructed": 10,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 10,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2024": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2025": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          }
+        },
+        "duplicate_bin_diagnostic": [
+          {
+            "sid": "BDB-000055479",
+            "site": "T07106000",
+            "focal_count": 221,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 8,
+            "all_rows": {
+              "total": 221,
+              "small": 1,
+              "small_share": 0.004524886877828055,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 220,
+              "small": 1,
+              "small_share": 0.004545454545454545,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "NR": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055546",
+            "site": "T07104905",
+            "focal_count": 45,
+            "rows": 5,
+            "distinct_flag_abundance_rows": 5,
+            "all_rows": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                12,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                28,
+                2
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055549",
+            "site": "T07105800",
+            "focal_count": 23,
+            "rows": 6,
+            "distinct_flag_abundance_rows": 6,
+            "all_rows": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                6
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                5,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055551",
+            "site": "T07106000",
+            "focal_count": 504,
+            "rows": 14,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 504,
+              "small": 360,
+              "small_share": 0.7142857142857143,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 503,
+              "small": 360,
+              "small_share": 0.7157057654075547,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                24,
+                23
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                9,
+                4
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                1,
+                1
+              ],
+              "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": [
+                26,
+                21
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                169,
+                144
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                12,
+                10
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                27
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055552",
+            "site": "T07106300",
+            "focal_count": 221,
+            "rows": 15,
+            "distinct_flag_abundance_rows": 15,
+            "all_rows": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                25
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                12,
+                11
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                7,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                34,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                9,
+                7
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                29
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055553",
+            "site": "T07106500",
+            "focal_count": 259,
+            "rows": 11,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                26,
+                4
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                147,
+                12
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                34,
+                16
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055561",
+            "site": "T07105800",
+            "focal_count": 55,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                10,
+                7
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                8
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                14,
+                3
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055563",
+            "site": "T07106000",
+            "focal_count": 230,
+            "rows": 13,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                18
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                6,
+                5
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                2,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                13,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                24,
+                17
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                56,
+                35
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055564",
+            "site": "T07106300",
+            "focal_count": 264,
+            "rows": 12,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 264,
+              "small": 5,
+              "small_share": 0.01893939393939394,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 262,
+              "small": 3,
+              "small_share": 0.011450381679389313,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                47,
+                15
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                2,
+                2
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                53,
+                9
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                97,
+                30
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055565",
+            "site": "T07106500",
+            "focal_count": 88,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                4,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                25,
+                15
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                20,
+                16
+              ]
+            }
+          }
+        ]
+      },
+      "report_check": {
+        "report_rows": 40,
+        "exact_sample_site_date": 40,
+        "evaluable_share": 37,
+        "equal_share": 37,
+        "max_abs_share_diff": 4.782608753473028e-10,
+        "nonmatching": [
+          {
+            "SIDNO": "Fish_07105800_2020",
+            "SiteID": "T07105800",
+            "date_report": "2020-09-23",
+            "reconstruction": "survey_date_field_conflict",
+            "prop_ageZero": 0.201769912,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055479",
+            "SiteID": "T07106000",
+            "date_report": "2016-09-21",
+            "reconstruction": "unknown_focal_length",
+            "prop_ageZero": 0.004524887,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "Fish_07106000_2020",
+            "SiteID": "T07106000",
+            "date_report": "2020-09-21",
+            "reconstruction": "survey_date_field_conflict",
+            "prop_ageZero": 0.044334975,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          }
+        ]
+      },
+      "annual": {
+        "duplicate_eligible_site_year_rows": 0,
+        "annual_surveys": 169,
+        "sites": 12,
+        "year_range": [
+          2003,
+          2025
+        ]
+      },
+      "chain_exclusions": {
+        "adjacent_years": 131,
+        "incomparable_reach_month_bp": 44,
+        "different_month": 40,
+        "different_bp": 9
+      },
+      "pairs": 87,
+      "triplets": 32,
+      "pair_sites": 12,
+      "triplet_sites": 12,
+      "scope": "Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only.",
+      "flow_support": {
+        "pairs": 9,
+        "sites": 2,
+        "by_site": {
+          "T07106000": 5,
+          "T07105800": 4
+        },
+        "low_pairs": 4,
+        "same_length_pairs": 8
+      },
+      "high_flow": {
+        "pairs": 9,
+        "sites": 2,
+        "years": 5,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "low_flow": {
+        "pairs": 4,
+        "sites": 1,
+        "years": 4,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "carryover": {
+        "triplets": 32,
+        "sites": 12,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "same_length_carryover": {
+        "triplets": 19,
+        "sites": 10,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "resolved_taxa_carryover": {
+        "triplets": 31,
+        "sites": 12,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      }
+    },
+    {
+      "sensitivity": {
+        "calendar": true,
+        "additive": true
+      },
+      "reconstruction": {
+        "raw_surveys": 262,
+        "date_audit": {
+          "year_month_conflict_rows": 0,
+          "one_based_day_conflict_rows": 11,
+          "zero_based_day_conflict_rows": 251,
+          "convention": "one_based",
+          "quarantined_rows": 11,
+          "discrepancies": [
+            {
+              "SIDNO": "Fish_07103700_2020",
+              "SiteNumber": "T07103700",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103707_2020",
+              "SiteNumber": "T07103707",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07103970_2020",
+              "SiteNumber": "T07103970",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07106000_2020",
+              "SiteNumber": "T07106000",
+              "CollectionDate": "9/21/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 264,
+              "parsed_day": 265
+            },
+            {
+              "SIDNO": "Fish_07104905_2020",
+              "SiteNumber": "T07104905",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105500_2020",
+              "SiteNumber": "T07105500",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105900_2020",
+              "SiteNumber": "T07105900",
+              "CollectionDate": "9/22/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 265,
+              "parsed_day": 266
+            },
+            {
+              "SIDNO": "Fish_07105530_2020",
+              "SiteNumber": "T07105530",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07105800_2020",
+              "SiteNumber": "T07105800",
+              "CollectionDate": "9/23/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 266,
+              "parsed_day": 267
+            },
+            {
+              "SIDNO": "Fish_07106300_2020",
+              "SiteNumber": "T07106300",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            },
+            {
+              "SIDNO": "Fish_07106500_2020",
+              "SiteNumber": "T07106500",
+              "CollectionDate": "9/24/2020",
+              "CollectionYear": 2020,
+              "CollectionMonth": 9,
+              "CollectionDayOfYear": 267,
+              "parsed_day": 268
+            }
+          ],
+          "calendar_sensitivity_candidates": 11
+        },
+        "raw_sites": 12,
+        "raw_years": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "identity_audit": {
+          "count": {
+            "rows": 1588,
+            "orphan_rows": 0,
+            "conflicting_rows": 0,
+            "conflicting_samples": [],
+            "focal_conflicting_rows": 0
+          },
+          "bins": {
+            "rows": 7002,
+            "orphan_rows": 0,
+            "conflicting_rows": 14,
+            "conflicting_samples": [
+              "Fish_07105900-v2_2023"
+            ],
+            "focal_conflicting_rows": 0
+          }
+        },
+        "count_samples": 257,
+        "bin_samples": 257,
+        "focal_count_rows": 135,
+        "focal_bin_rows": 818,
+        "focal_flag_counts": {
+          "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": 123,
+          "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": 121,
+          "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": 119,
+          "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": 119,
+          "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": 115,
+          "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": 85,
+          "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": 78,
+          "TL16-18cm - Total length of specimen(s) from 16-18 centimeters": 24,
+          "TL0-2cm - Total length of specimen(s) from 0-2 centimeters": 22,
+          "TL18-20cm - Total length of specimen(s) from 18-20 centimeters": 6,
+          "TL20-22cm - Total length of specimen(s) from 20-22 centimeters": 2,
+          "TL22-24cm - Total length of specimen(s) from 22-24 centimeters": 2,
+          "NR": 2
+        },
+        "reconstruction_status": {
+          "reconstructed": 252,
+          "unresolved_zero": 2,
+          "missing_count_or_bin_visit": 5,
+          "unknown_focal_length": 1,
+          "focal_bin_total_mismatch": 2
+        },
+        "eligible_surveys": 178,
+        "eligible_sites": 12,
+        "eligible_with_unresolved_higher_taxon": 8,
+        "sample_target_counts": {
+          "Entire fish assemblage": 218,
+          "Entire Fish Assemblage": 44
+        },
+        "coverage_counts": {
+          "Entire width": 187,
+          "Side channel only": 74,
+          "nan": 1
+        },
+        "protocol_by_year": {
+          "2003": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 7,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2004": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 9,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2005": {
+            "surveys": 10,
+            "reconstructed": 9,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 6,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2006": {
+            "surveys": 10,
+            "reconstructed": 10,
+            "entire_target": 10,
+            "backpack_p1": 10,
+            "pass1": 10,
+            "whole_width": 8,
+            "positive_effort": 10,
+            "autumn": 10,
+            "eligible": 8,
+            "raw_targets": {
+              "Entire fish assemblage": 10
+            }
+          },
+          "2007": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2008": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 5,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2009": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2010": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2011": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2012": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2013": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 5,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2014": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 4,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 3,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2015": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2016": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 6,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 6,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2017": {
+            "surveys": 12,
+            "reconstructed": 12,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 7,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 7,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2018": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2019": {
+            "surveys": 12,
+            "reconstructed": 11,
+            "entire_target": 12,
+            "backpack_p1": 12,
+            "pass1": 12,
+            "whole_width": 12,
+            "positive_effort": 12,
+            "autumn": 12,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 12
+            }
+          },
+          "2020": {
+            "surveys": 11,
+            "reconstructed": 9,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 9,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2021": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire fish assemblage": 11
+            }
+          },
+          "2022": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2023": {
+            "surveys": 11,
+            "reconstructed": 10,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 10,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2024": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          },
+          "2025": {
+            "surveys": 11,
+            "reconstructed": 11,
+            "entire_target": 11,
+            "backpack_p1": 11,
+            "pass1": 11,
+            "whole_width": 11,
+            "positive_effort": 11,
+            "autumn": 11,
+            "eligible": 11,
+            "raw_targets": {
+              "Entire Fish Assemblage": 11
+            }
+          }
+        },
+        "duplicate_bin_diagnostic": [
+          {
+            "sid": "BDB-000055479",
+            "site": "T07106000",
+            "focal_count": 221,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 8,
+            "all_rows": {
+              "total": 221,
+              "small": 1,
+              "small_share": 0.004524886877828055,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 220,
+              "small": 1,
+              "small_share": 0.004545454545454545,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "NR": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055546",
+            "site": "T07104905",
+            "focal_count": 45,
+            "rows": 5,
+            "distinct_flag_abundance_rows": 5,
+            "all_rows": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 45,
+              "small": 13,
+              "small_share": 0.28888888888888886,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                12,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                28,
+                2
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055549",
+            "site": "T07105800",
+            "focal_count": 23,
+            "rows": 6,
+            "distinct_flag_abundance_rows": 6,
+            "all_rows": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 23,
+              "small": 16,
+              "small_share": 0.6956521739130435,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                6
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                5,
+                1
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055551",
+            "site": "T07106000",
+            "focal_count": 504,
+            "rows": 14,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 504,
+              "small": 360,
+              "small_share": 0.7142857142857143,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 503,
+              "small": 360,
+              "small_share": 0.7157057654075547,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                24,
+                23
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                9,
+                4
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                1,
+                1
+              ],
+              "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": [
+                26,
+                21
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                169,
+                144
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                12,
+                10
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                27
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055552",
+            "site": "T07106300",
+            "focal_count": 221,
+            "rows": 15,
+            "distinct_flag_abundance_rows": 15,
+            "all_rows": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 221,
+              "small": 45,
+              "small_share": 0.20361990950226244,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                25
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                12,
+                11
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                7,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                34,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                9,
+                7
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                33,
+                29
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055553",
+            "site": "T07106500",
+            "focal_count": 259,
+            "rows": 11,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 259,
+              "small": 169,
+              "small_share": 0.6525096525096525,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                26,
+                4
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                147,
+                12
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                34,
+                16
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055561",
+            "site": "T07105800",
+            "focal_count": 55,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 55,
+              "small": 17,
+              "small_share": 0.3090909090909091,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                10,
+                7
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                9,
+                8
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                2,
+                1
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                14,
+                3
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055563",
+            "site": "T07106000",
+            "focal_count": 230,
+            "rows": 13,
+            "distinct_flag_abundance_rows": 13,
+            "all_rows": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 230,
+              "small": 29,
+              "small_share": 0.12608695652173912,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                37,
+                18
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                6,
+                5
+              ],
+              "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": [
+                2,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                13,
+                10
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                24,
+                17
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                56,
+                35
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055564",
+            "site": "T07106300",
+            "focal_count": 264,
+            "rows": 12,
+            "distinct_flag_abundance_rows": 11,
+            "all_rows": {
+              "total": 264,
+              "small": 5,
+              "small_share": 0.01893939393939394,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 262,
+              "small": 3,
+              "small_share": 0.011450381679389313,
+              "equals_count_total": false
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                47,
+                15
+              ],
+              "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                2,
+                2
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                53,
+                9
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                97,
+                30
+              ]
+            }
+          },
+          {
+            "sid": "BDB-000055565",
+            "site": "T07106500",
+            "focal_count": 88,
+            "rows": 9,
+            "distinct_flag_abundance_rows": 9,
+            "all_rows": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "unique_flag_abundance": {
+              "total": 88,
+              "small": 5,
+              "small_share": 0.056818181818181816,
+              "equals_count_total": true
+            },
+            "repeated_flags": {
+              "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": [
+                5,
+                1
+              ],
+              "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": [
+                4,
+                1
+              ],
+              "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": [
+                25,
+                15
+              ],
+              "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": [
+                20,
+                16
+              ]
+            }
+          }
+        ]
+      },
+      "report_check": {
+        "report_rows": 40,
+        "exact_sample_site_date": 40,
+        "evaluable_share": 38,
+        "equal_share": 38,
+        "max_abs_share_diff": 4.782608753473028e-10,
+        "nonmatching": [
+          {
+            "SIDNO": "Fish_07105800_2020",
+            "SiteID": "T07105800",
+            "date_report": "2020-09-23",
+            "reconstruction": "focal_bin_total_mismatch",
+            "prop_ageZero": 0.201769912,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          },
+          {
+            "SIDNO": "BDB-000055479",
+            "SiteID": "T07106000",
+            "date_report": "2016-09-21",
+            "reconstruction": "unknown_focal_length",
+            "prop_ageZero": 0.004524887,
+            "share": null,
+            "share_diff": null,
+            "id_match": true
+          }
+        ]
+      },
+      "annual": {
+        "duplicate_eligible_site_year_rows": 0,
+        "annual_surveys": 178,
+        "sites": 12,
+        "year_range": [
+          2003,
+          2025
+        ]
+      },
+      "chain_exclusions": {
+        "adjacent_years": 148,
+        "incomparable_reach_month_bp": 54,
+        "different_month": 50,
+        "different_bp": 9
+      },
+      "pairs": 94,
+      "triplets": 39,
+      "pair_sites": 12,
+      "triplet_sites": 12,
+      "scope": "Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only.",
+      "flow_support": {
+        "pairs": 10,
+        "sites": 2,
+        "by_site": {
+          "T07106000": 6,
+          "T07105800": 4
+        },
+        "low_pairs": 4,
+        "same_length_pairs": 9
+      },
+      "high_flow": {
+        "pairs": 10,
+        "sites": 2,
+        "years": 6,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "low_flow": {
+        "pairs": 4,
+        "sites": 1,
+        "years": 4,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "carryover": {
+        "triplets": 39,
+        "sites": 12,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "same_length_carryover": {
+        "triplets": 26,
+        "sites": 11,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "resolved_taxa_carryover": {
+        "triplets": 38,
+        "sites": 12,
+        "years": 7,
+        "status": "INSUFFICIENT_SUPPORT"
+      }
+    }
+  ]
+}
