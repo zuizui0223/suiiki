@@ -1,0 +1,357 @@
+{
+  "run_id": 48309335389,
+  "job_id": 148322010514,
+  "head_sha": "ecf30cffc181394f76cac578f115500c7bacabdb",
+  "job_conclusion": "success",
+  "artifact": {
+    "id": 16287886738,
+    "name": "fountain-stage-reconstruction",
+    "size_in_bytes": 11727,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/16287886738",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/16287886738/zip",
+    "expired": false,
+    "created_at": "2026-12-09T13:11:13Z",
+    "expires_at": "2027-03-09T13:10:18Z",
+    "updated_at": "2026-12-09T13:11:13Z",
+    "digest": "sha256:d024e14ee6d09fcb0c5b18827a68ade1311d462873a088b14e9bf4148c8b061e",
+    "workflow_run": {
+      "id": 48309335389,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "ecf30cffc181394f76cac578f115500c7bacabdb"
+    }
+  },
+  "result": {
+    "reconstruction": {
+      "raw_surveys": 262,
+      "date_audit": {
+        "year_month_conflict_rows": 0,
+        "one_based_day_conflict_rows": 11,
+        "zero_based_day_conflict_rows": 251,
+        "convention": "one_based",
+        "quarantined_rows": 11,
+        "discrepancies": [
+          {
+            "SIDNO": "Fish_07103700_2020",
+            "SiteNumber": "T07103700",
+            "CollectionDate": "9/21/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 264,
+            "parsed_day": 265
+          },
+          {
+            "SIDNO": "Fish_07103707_2020",
+            "SiteNumber": "T07103707",
+            "CollectionDate": "9/21/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 264,
+            "parsed_day": 265
+          },
+          {
+            "SIDNO": "Fish_07103970_2020",
+            "SiteNumber": "T07103970",
+            "CollectionDate": "9/21/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 264,
+            "parsed_day": 265
+          },
+          {
+            "SIDNO": "Fish_07106000_2020",
+            "SiteNumber": "T07106000",
+            "CollectionDate": "9/21/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 264,
+            "parsed_day": 265
+          },
+          {
+            "SIDNO": "Fish_07104905_2020",
+            "SiteNumber": "T07104905",
+            "CollectionDate": "9/22/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 265,
+            "parsed_day": 266
+          },
+          {
+            "SIDNO": "Fish_07105500_2020",
+            "SiteNumber": "T07105500",
+            "CollectionDate": "9/22/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 265,
+            "parsed_day": 266
+          },
+          {
+            "SIDNO": "Fish_07105900_2020",
+            "SiteNumber": "T07105900",
+            "CollectionDate": "9/22/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 265,
+            "parsed_day": 266
+          },
+          {
+            "SIDNO": "Fish_07105530_2020",
+            "SiteNumber": "T07105530",
+            "CollectionDate": "9/23/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 266,
+            "parsed_day": 267
+          },
+          {
+            "SIDNO": "Fish_07105800_2020",
+            "SiteNumber": "T07105800",
+            "CollectionDate": "9/23/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 266,
+            "parsed_day": 267
+          },
+          {
+            "SIDNO": "Fish_07106300_2020",
+            "SiteNumber": "T07106300",
+            "CollectionDate": "9/24/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 267,
+            "parsed_day": 268
+          },
+          {
+            "SIDNO": "Fish_07106500_2020",
+            "SiteNumber": "T07106500",
+            "CollectionDate": "9/24/2020",
+            "CollectionYear": 2020,
+            "CollectionMonth": 9,
+            "CollectionDayOfYear": 267,
+            "parsed_day": 268
+          }
+        ]
+      },
+      "raw_sites": 12,
+      "raw_years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "identity_audit": {
+        "count": {
+          "rows": 1588,
+          "orphan_rows": 0,
+          "conflicting_rows": 0,
+          "conflicting_samples": [],
+          "focal_conflicting_rows": 0
+        },
+        "bins": {
+          "rows": 7002,
+          "orphan_rows": 0,
+          "conflicting_rows": 14,
+          "conflicting_samples": [
+            "Fish_07105900-v2_2023"
+          ],
+          "focal_conflicting_rows": 0
+        }
+      },
+      "count_samples": 257,
+      "bin_samples": 257,
+      "focal_count_rows": 135,
+      "focal_bin_rows": 818,
+      "focal_flag_counts": {
+        "TL6-8cm - Total length of specimen(s) from 6-8 centimeters": 123,
+        "TL4-6cm - Total length of specimen(s) from 4-6 centimeters": 121,
+        "TL10-12cm - Total length of specimen(s) from 10-12 centimeters": 119,
+        "TL8-10cm - Total length of specimen(s) from 8-10 centimeters": 119,
+        "TL12-14cm - Total length of specimen(s) from 12-14 centimeters": 115,
+        "TL2-4cm - Total length of specimen(s) from 2-4 centimeters": 85,
+        "TL14-16cm - Total length of specimen(s) from 14-16 centimeters": 78,
+        "TL16-18cm - Total length of specimen(s) from 16-18 centimeters": 24,
+        "TL0-2cm - Total length of specimen(s) from 0-2 centimeters": 22,
+        "TL18-20cm - Total length of specimen(s) from 18-20 centimeters": 6,
+        "TL20-22cm - Total length of specimen(s) from 20-22 centimeters": 2,
+        "TL22-24cm - Total length of specimen(s) from 22-24 centimeters": 2,
+        "NR": 2
+      },
+      "reconstruction_status": {
+        "reconstructed": 234,
+        "unresolved_zero": 2,
+        "duplicate_focal_bin_rows": 10,
+        "missing_count_or_bin_visit": 5,
+        "survey_date_field_conflict": 11
+      },
+      "eligible_surveys": 125,
+      "eligible_sites": 12,
+      "eligible_with_unresolved_higher_taxon": 8,
+      "sample_target_counts": {
+        "Entire fish assemblage": 218,
+        "Entire Fish Assemblage": 44
+      },
+      "coverage_counts": {
+        "Entire width": 187,
+        "Side channel only": 74,
+        "nan": 1
+      }
+    },
+    "report_check": {
+      "report_rows": 40,
+      "exact_sample_site_date": 40,
+      "evaluable_share": 33,
+      "equal_share": 33,
+      "max_abs_share_diff": 4.5273632065523373e-10,
+      "nonmatching": [
+        {
+          "SIDNO": "BDB-000055561",
+          "SiteID": "T07105800",
+          "date_report": "2009-09-23",
+          "reconstruction": "duplicate_focal_bin_rows",
+          "prop_ageZero": 0.309090909,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "BDB-000055549",
+          "SiteID": "T07105800",
+          "date_report": "2010-09-21",
+          "reconstruction": "duplicate_focal_bin_rows",
+          "prop_ageZero": 0.695652174,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "Fish_07105800_2020",
+          "SiteID": "T07105800",
+          "date_report": "2020-09-23",
+          "reconstruction": "survey_date_field_conflict",
+          "prop_ageZero": 0.201769912,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "BDB-000055563",
+          "SiteID": "T07106000",
+          "date_report": "2009-09-23",
+          "reconstruction": "duplicate_focal_bin_rows",
+          "prop_ageZero": 0.126086957,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "BDB-000055551",
+          "SiteID": "T07106000",
+          "date_report": "2010-09-21",
+          "reconstruction": "duplicate_focal_bin_rows",
+          "prop_ageZero": 0.714285714,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "BDB-000055479",
+          "SiteID": "T07106000",
+          "date_report": "2016-09-21",
+          "reconstruction": "duplicate_focal_bin_rows",
+          "prop_ageZero": 0.004524887,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        },
+        {
+          "SIDNO": "Fish_07106000_2020",
+          "SiteID": "T07106000",
+          "date_report": "2020-09-21",
+          "reconstruction": "survey_date_field_conflict",
+          "prop_ageZero": 0.044334975,
+          "share": null,
+          "share_diff": null,
+          "id_match": true
+        }
+      ]
+    },
+    "annual": {
+      "duplicate_eligible_site_year_rows": 0,
+      "annual_surveys": 125,
+      "sites": 12,
+      "year_range": [
+        2003,
+        2021
+      ]
+    },
+    "chain_exclusions": {
+      "adjacent_years": 87,
+      "incomparable_reach_month_bp": 34
+    },
+    "pairs": 53,
+    "triplets": 20,
+    "pair_sites": 11,
+    "triplet_sites": 6,
+    "scope": "Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only.",
+    "flow_support": {
+      "pairs": 3,
+      "sites": 2,
+      "by_site": {
+        "T07106000": 2,
+        "T07105800": 1
+      },
+      "low_pairs": 1,
+      "same_length_pairs": 2
+    },
+    "high_flow": {
+      "pairs": 3,
+      "sites": 2,
+      "years": 2,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    "low_flow": {
+      "pairs": 1,
+      "sites": 1,
+      "years": 1,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    "carryover": {
+      "triplets": 20,
+      "sites": 6,
+      "years": 5,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    "same_length_carryover": {
+      "triplets": 9,
+      "sites": 3,
+      "years": 5,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    "resolved_taxa_carryover": {
+      "triplets": 20,
+      "sites": 6,
+      "years": 5,
+      "status": "INSUFFICIENT_SUPPORT"
+    }
+  }
+}

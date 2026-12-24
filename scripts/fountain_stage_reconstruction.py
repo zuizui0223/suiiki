@@ -33,6 +33,10 @@ def bin_class(s):
     a,b=map(int,m.groups())
     if b-a!=2 or a%2!=0 or a<0:return "unknown"
     return "small" if b<=6 else "large" if a>=6 else "unknown"
+def target_ok(value):
+    # Same literal category, case/outer whitespace normalization only.
+    return str(value).strip().casefold()=="entire fish assemblage"
+
 def reconstruct(raw):
     s=read(raw/"Fish_Samp_Info.csv");c=read(raw/"Fish_Count.csv");b=read(raw/"Fish_Bin_Length.csv")
     req((len(s),len(c),len(b))==(262,1588,7002),"Source inventory")
@@ -92,7 +96,7 @@ def reconstruct(raw):
         else:why="reconstructed"
         r["reconstruction"]=why
         r["share"]=sm/total if why=="reconstructed" and total>0 else None
-        r["eligible"]=bool(why=="reconstructed" and r["target"]=="Entire fish assemblage" and r["method"]=="Backpack-P1" and r["pass"]=="Pass 1" and r["coverage"]=="Entire width" and r["length"]>0 and r["bp"]>0 and z.CollectionMonth>=9)
+        r["eligible"]=bool(why=="reconstructed" and target_ok(r["target"]) and r["method"]=="Backpack-P1" and r["pass"]=="Pass 1" and r["coverage"]=="Entire width" and r["length"]>0 and r["bp"]>0 and z.CollectionMonth>=9)
         status[why]+=1
         rows.append(r)
     q=pd.DataFrame(rows)
@@ -100,6 +104,22 @@ def reconstruct(raw):
         "focal_count_rows":len(fc),"focal_bin_rows":len(fb),"focal_flag_counts":dict(fb.FishFlag.value_counts()),"reconstruction_status":dict(status),
         "eligible_surveys":int(q.eligible.sum()),"eligible_sites":int(q.loc[q.eligible,"site"].nunique()),"eligible_with_unresolved_higher_taxon":int((q.eligible&(q.unresolved_higher_taxon_count>0)).sum()),
         "sample_target_counts":dict(s.SamplingTarget.value_counts()),"coverage_counts":{str(k):int(v) for k,v in s.ChannelCoverage.value_counts(dropna=False).items()}}
+    # Outcome-blind protocol audit: count each exclusion independently, including overlap.
+    audit["protocol_by_year"]={}
+    for y,g in q.groupby("year"):
+        masks={"reconstructed":g.reconstruction.eq("reconstructed"),"entire_target":g.target.map(target_ok),"backpack_p1":g.method.eq("Backpack-P1"),"pass1":g["pass"].eq("Pass 1"),"whole_width":g.coverage.eq("Entire width"),"positive_effort":g.length.gt(0)&g.bp.gt(0),"autumn":g.month.ge(9),"eligible":g.eligible}
+        audit["protocol_by_year"][str(y)]={"surveys":len(g),**{k:int(v.sum()) for k,v in masks.items()},"raw_targets":{str(k):int(v) for k,v in g.target.value_counts().items()}}
+    # Diagnostic only: duplicate bins are still excluded irrespective of agreement.
+    duplicate_audit=[]
+    for sid,g in fb.groupby("SIDNO"):
+        if not g.FishFlag.duplicated().any():continue
+        total=int(fc.loc[fc.SIDNO.eq(sid),"Count"].sum())
+        unique=g.drop_duplicates(subset=["FishFlag","Abundance"])
+        def summarize(v):
+            n=int(v.Abundance.sum());small=int(v.loc[v["class"].eq("small"),"Abundance"].sum())
+            return {"total":n,"small":small,"small_share":small/n if n else None,"equals_count_total":n==total}
+        duplicate_audit.append({"sid":sid,"site":str(g.SiteNumber.iloc[0]),"focal_count":total,"rows":len(g),"distinct_flag_abundance_rows":len(unique),"all_rows":summarize(g),"unique_flag_abundance":summarize(unique),"repeated_flags":{str(k):[int(x) for x in v.Abundance] for k,v in g.groupby("FishFlag") if len(v)>1}})
+    audit["duplicate_bin_diagnostic"]=duplicate_audit
     emit("FOUNTAIN_RECONSTRUCTION",audit)
     return q,audit
 
@@ -162,7 +182,11 @@ def chain(d):
             b=by.get(y+1)
             if b is None:continue
             ex["adjacent_years"]+=1
-            if a.reach!=b.reach or a.month!=b.month or a.bp!=b.bp:ex["incomparable_reach_month_bp"]+=1;continue
+            if a.reach!=b.reach or a.month!=b.month or a.bp!=b.bp:
+                ex["incomparable_reach_month_bp"]+=1
+                for k in ("reach","month","bp"):
+                    if getattr(a,k)!=getattr(b,k):ex["different_"+k]+=1
+                continue
             row={"site":site,"year0":y,"year1":y+1,"month":a.month,"bp":a.bp,"same_length":a.length==b.length,
                  "no_unresolved_taxon":a.unresolved_higher_taxon_count==b.unresolved_higher_taxon_count==0,
                  "length0":a.length,"length1":b.length}
@@ -269,7 +293,8 @@ def run(raw,report,flow,monitoring_receipt,report_receipt,flow_receipt,out):
     write(out/"fountain_stage_summary.json",result);emit("FOUNTAIN_STAGE_RESULT",result)
 def tests():
     req(bin_class("TL4-6cm - Total length")=="small" and bin_class("TL6-8cm")=="large" and bin_class("TL0-2cm; YOY - Young")=="small" and bin_class("NR")=="unknown","Bin labels")
-    print("Size-bin mapping tests passed",flush=True)
+    req(target_ok("Entire fish assemblage") and target_ok("Entire Fish Assemblage") and not target_ok("Target species") and not target_ok("Entire side channel"),"Exact case-normalized target labels")
+    print("Size-bin mapping and target normalization tests passed",flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true")
     for k in ("raw","report","flow","monitoring-receipt","report-receipt","flow-receipt","out"):p.add_argument("--"+k,type=Path)
