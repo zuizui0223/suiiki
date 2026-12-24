@@ -37,7 +37,7 @@ def target_ok(value):
     # Same literal category, case/outer whitespace normalization only.
     return str(value).strip().casefold()=="entire fish assemblage"
 
-def reconstruct(raw):
+def reconstruct(raw, calendar=False, additive=False):
     s=read(raw/"Fish_Samp_Info.csv");c=read(raw/"Fish_Count.csv");b=read(raw/"Fish_Bin_Length.csv")
     req((len(s),len(c),len(b))==(262,1588,7002),"Source inventory")
     req(s.SIDNO.notna().all() and not s.SIDNO.duplicated().any(),"Survey ID identity")
@@ -54,6 +54,16 @@ def reconstruct(raw):
     date_audit={"year_month_conflict_rows":int((~ym).sum()),"one_based_day_conflict_rows":int((~day1).sum()),
         "zero_based_day_conflict_rows":int((~day0).sum()),"convention":convention,"quarantined_rows":int((~s.date_ok).sum()),
         "discrepancies":json.loads(s.loc[~s.date_ok,["SIDNO","SiteNumber","CollectionDate","CollectionYear","CollectionMonth","CollectionDayOfYear"]].assign(parsed_day=s.loc[~s.date_ok,"date"].dt.dayofyear).to_json(orient="records"))}
+    # Separate sensitivity: a systematic omitted leap day cannot change the
+    # observed calendar year/month. Require an entire affected year to have
+    # this pattern; retain the raw date and original discrepancy audit.
+    s["calendar_sensitivity"]=False
+    if calendar:
+        for y,g in s.groupby("CollectionYear"):
+            idx=g.index
+            if (ym.loc[idx].all() and g.date.dt.is_leap_year.all() and g.date.dt.month.ge(3).all() and day0.loc[idx].all()):
+                s.loc[idx,"calendar_sensitivity"]=True
+    date_audit["calendar_sensitivity_candidates"]=int(s.calendar_sensitivity.sum())
     emit("FOUNTAIN_DATE_DIAGNOSIS",date_audit)
     req((c.Count>=0).all() and (c.Count%1==0).all() and (b.Abundance>=0).all() and (b.Abundance%1==0).all(),"Count validity")
     S=s.set_index("SIDNO")
@@ -85,11 +95,14 @@ def reconstruct(raw):
         # counts as a caveat and stricter sensitivity, not assign them.
         unresolved=int(c.loc[(c.SIDNO==sid)&c.ITIS_TaxonName.isin(["Cyprinidae","Osteichthyes"]),"Count"].sum())
         r.update({"focal_count":total,"small":sm,"large":lg,"unknown":u,"unresolved_higher_taxon_count":unresolved,"has_count_table":sid in counts,"has_bin_table":sid in bins})
-        if not z.date_ok:why="survey_date_field_conflict"
+        calendar_ok=bool(z.calendar_sensitivity and sid in counts and sid in bins and c.loc[c.SIDNO==sid,"identity_ok"].all() and b.loc[b.SIDNO==sid,"identity_ok"].all())
+        r["calendar_sensitivity_accepted"]=calendar_ok
+        r["additive_bin_sensitivity"]=bool(additive and v.FishFlag.duplicated().any())
+        if not z.date_ok and not calendar_ok:why="survey_date_field_conflict"
         elif sid not in counts or sid not in bins:why="missing_count_or_bin_visit"
         elif not a.identity_ok.all() or not v.identity_ok.all():why="focal_identity_conflict"
         elif len(a)>1:why="duplicate_focal_total_rows"
-        elif v.FishFlag.duplicated().any():why="duplicate_focal_bin_rows"
+        elif v.FishFlag.duplicated().any() and not additive:why="duplicate_focal_bin_rows"
         elif sm+lg+u!=total:why="focal_bin_total_mismatch"
         elif u>0:why="unknown_focal_length"
         elif total==0 and (unresolved>0 or not c.loc[c.SIDNO==sid,"identity_ok"].all() or not b.loc[b.SIDNO==sid,"identity_ok"].all()):why="unresolved_zero"
@@ -271,13 +284,13 @@ def carry(q):
         m={k:float(np.mean([v[k] for v in valid])) for k in ("zero","baseline","extension")}
         out[target]={"mse":m,"gain_pct":100*(1-m["extension"]/m["baseline"]) if m["baseline"]>0 else None,"better_sites":sum(v["extension"]<v["baseline"] for v in valid),"evaluated_sites":len(valid),"gate":bool(len(valid)==base["sites"] and m["extension"]<min(m["baseline"],m["zero"]) and sum(v["extension"]<v["baseline"] for v in valid)>len(valid)/2),"folds":folds}
     return {**base,"status":"LOCAL_HELD_SITE","directions":out}
-def run(raw,report,flow,monitoring_receipt,report_receipt,flow_receipt,out):
+def run(raw,report,flow,monitoring_receipt,report_receipt,flow_receipt,out,calendar=False,additive=False):
     out.mkdir(parents=True,exist_ok=True)
     verify(raw,monitoring_receipt);verify(report,report_receipt)
-    q,a=reconstruct(raw);q.to_csv(out/"stage_surveys.csv",index=False)
+    q,a=reconstruct(raw,calendar=calendar,additive=additive);q.to_csv(out/"stage_surveys.csv",index=False)
     rr,rz=report_check(q,report);rz.to_csv(out/"report_reconciliation.csv",index=False)
     d,aa=annual(q);p,t,ex=chain(d)
-    result={"reconstruction":a,"report_check":rr,"annual":aa,"chain_exclusions":ex,
+    result={"sensitivity":{"calendar":calendar,"additive":additive},"reconstruction":a,"report_check":rr,"annual":aa,"chain_exclusions":ex,
         "pairs":len(p),"triplets":len(t),"pair_sites":int(p.site.nunique()) if len(p) else 0,"triplet_sites":int(t.site.nunique()) if len(t) else 0,
         "scope":"Size-bin-defined caught fish, not age or cohort survival; matched whole-width single-pass autumn surveys. Local single-basin results, flow at two documented stations only."}
     p.to_csv(out/"stage_pairs.csv",index=False);t.to_csv(out/"stage_triplets.csv",index=False)
@@ -297,7 +310,9 @@ def tests():
     print("Size-bin mapping and target normalization tests passed",flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true")
+    p.add_argument("--calendar-sensitivity",action="store_true")
+    p.add_argument("--additive-bin-sensitivity",action="store_true")
     for k in ("raw","report","flow","monitoring-receipt","report-receipt","flow-receipt","out"):p.add_argument("--"+k,type=Path)
     a=p.parse_args()
     if a.self_test:tests()
-    else:run(a.raw,a.report,a.flow,a.monitoring_receipt,a.report_receipt,a.flow_receipt,a.out)
+    else:run(a.raw,a.report,a.flow,a.monitoring_receipt,a.report_receipt,a.flow_receipt,a.out,calendar=a.calendar_sensitivity,additive=a.additive_bin_sensitivity)

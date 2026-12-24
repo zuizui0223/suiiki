@@ -40,6 +40,9 @@ jobs:
           github-token: ${{ github.token }}
           path: flow
       - run: python -u scripts/fountain_stage_reconstruction.py --raw raw --report report --flow flow --monitoring-receipt evidence/fountain_monitoring_source_20261209.json --report-receipt evidence/fountain_report_source_20261209.json --flow-receipt evidence/fountain_observed_flow_20261209.json --out results
+      - run: python -u scripts/fountain_stage_reconstruction.py --raw raw --report report --flow flow --monitoring-receipt evidence/fountain_monitoring_source_20261209.json --report-receipt evidence/fountain_report_source_20261209.json --flow-receipt evidence/fountain_observed_flow_20261209.json --out results/calendar --calendar-sensitivity
+      - run: python -u scripts/fountain_stage_reconstruction.py --raw raw --report report --flow flow --monitoring-receipt evidence/fountain_monitoring_source_20261209.json --report-receipt evidence/fountain_report_source_20261209.json --flow-receipt evidence/fountain_observed_flow_20261209.json --out results/additive --additive-bin-sensitivity
+      - run: python -u scripts/fountain_stage_reconstruction.py --raw raw --report report --flow flow --monitoring-receipt evidence/fountain_monitoring_source_20261209.json --report-receipt evidence/fountain_report_source_20261209.json --flow-receipt evidence/fountain_observed_flow_20261209.json --out results/combined --calendar-sensitivity --additive-bin-sensitivity
       - uses: actions/upload-artifact@v4
         if: always()
         with:
