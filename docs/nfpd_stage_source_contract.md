@@ -22,3 +22,23 @@ Alternative source: Green/Yampa smallmouth bass, doi:10.5061/dryad.76hdr7t5z, 20
 
 ## First support run: measurement arithmetic gate blocked
 [51923979219](https://github.com/zuizui0223/suiiki/actions/runs/51923979219) completed. 78,038 distinct surveys; 372,531 unique first-pass measurement keys; 6,038,836 individual and 147,932 band rows in first passes, zero orphan rows for each, 36 bad individual rows. 370,677 unique count/type joins; 310,430 first-pass count totals agree. Literal numeric-zero constraints gave 0 size-complete rows, not evidence of no measured fish. Archive this result unchanged. Diagnose null measurement-type totals explicitly: for individual/banded null only accept implied zero when corresponding measured counts are zero; blank bulk only when independently stored count and all length rows already reconcile exactly; reject positive bulk, invalid numeric totals, bad length and key conflicts. This inference is arithmetic, not an imputation or a biological result. Log strict and implied matches. Also explicitly restrict to electric fishing plus standard single-catch/depletion strategy (exclude named part-width or effort-only strategies), retain all-protocol coverage counts. No species-level effects or hydrological fits.
+
+## Completed corrected support audit
+[51924180867](https://github.com/zuizui0223/suiiki/actions/runs/51924180867) succeeded. Independently reconciled first-pass totals plus measured records imply no unmeasured fish for 259,489 rows; nine further rows fail measurement quality, yielding 259,480 complete. 94,653 eligible non-salmonid species-survey rows (88,426 positive, 6,227 explicitly zero), 43 binomial labels, 12 meet the minimum triplet floor. Direct age-label completeness (8,896 rows including zero records) does not meet the triplet floor for any species. Age labels are not all independently validated ages. Size-class definitions must be fixed separately from published data before outcomes; Anguilla, lampreys, migratory or taxonomically complex taxa need biological review rather than automatically pooling. Top support:
+
+| Source species label | Triplets | Sites | Years | Same length | Within 2km same nearest gauge (candidate only) |
+|---|---:|---:|---:|---:|---:|
+| Leuciscus cephalus | 296 | 166 | 19 | 193 | 54 |
+| Rutilus rutilus | 288 | 156 | 19 | 202 | 61 |
+| Leuciscus leuciscus | 267 | 145 | 18 | 171 | 44 |
+| Gobio gobio | 258 | 143 | 19 | 163 | 50 |
+| Perca fluviatilis | 255 | 137 | 19 | 177 | 47 |
+| Esox lucius | 254 | 131 | 17 | 174 | 62 |
+| Anguilla anguilla | 200 | 119 | 19 | 125 | 43 |
+| Cottus gobio | 160 | 91 | 17 | 105 | 21 |
+| Barbatula barbatula | 98 | 65 | 14 | 70 | 21 |
+| Phoxinus phoxinus | 66 | 41 | 13 | 50 | 20 |
+| Barbus barbus | 53 | 33 | 15 | 39 | 15 |
+| Alburnus alburnus | 46 | 32 | 15 | 26 | 8 |
+
+The candidate distance is a screening bound on this fixed nearest-gauge rule, not a valid local-flow exposure. Complete station dates and hydrological reach identity are not yet tested. Next: qualify size thresholds using independent species-level and seasonal age-length literature, acquire official river network/waterbody geometry and map exact compatible reaches before retrieving daily flow. Retain an unconditional size-carryover panel even if flow support is limited, with held-site/forward-year comparisons and explicit zero/missingness treatment. No biological effect yet.
