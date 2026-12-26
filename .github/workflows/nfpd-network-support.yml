@@ -1,0 +1,51 @@
+name: NFPD conservative river-link support audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/nfpd_network_support.py, .github/workflows/nfpd-network-support.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 geopandas==1.0.1 shapely==2.0.7 pyogrio==0.10.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-camels
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/camels
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-stage-support
+          run-id: 51924180867
+          github-token: ${{ github.token }}
+          path: support
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-open-rivers
+          run-id: 51924951200
+          github-token: ${{ github.token }}
+          path: network
+      - run: python -u scripts/nfpd_network_support.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfpd-network-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
