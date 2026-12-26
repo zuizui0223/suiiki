@@ -1,0 +1,484 @@
+{
+  "run_id": 51923657608,
+  "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2",
+  "jobs": [
+    {
+      "job_id": 160536584819,
+      "receipt": {
+        "kind": "types",
+        "retrieved_utc": "2026-12-26T08:45:50.519305+00:00",
+        "files": [
+          {
+            "url": "https://environment.data.gov.uk/ecology/explorer/downloads/FW_Fish_Data_Types.zip",
+            "file": "FW_Fish_Data_Types.zip",
+            "bytes": 4909322,
+            "sha256_observed": "6c5f2bec75634cd88c9ce50f377c442d92d71b0610d0133574bb4f0bd58af914",
+            "publisher_catalog_bytes": null,
+            "http_status": 200,
+            "content_type": "application/zip",
+            "etag": "\"0x8DF59CD05DF62BC\"",
+            "last_modified": "Mon, 14 Dec 2026 10:28:41 GMT",
+            "content_length": "4909322",
+            "final_host": "environment.data.gov.uk",
+            "status": "STRUCTURE_VERIFIED",
+            "zip_crc_verified": true,
+            "csv": [
+              {
+                "member": "FW_Fish_Data_Types.csv",
+                "rows": 657372,
+                "columns": [
+                  "SURVEY_ID",
+                  "SURVEY_SPECIES_ID",
+                  "SPECIES_ID",
+                  "SPECIES_RUN_ID",
+                  "RUN_NUMBER",
+                  "LW_MEASURED_TOTAL",
+                  "BANDED_MEASURED_TOTAL",
+                  "BULK_MEASURED_TOTAL",
+                  "FISH_COUNT"
+                ],
+                "encoding": "utf-8-sig",
+                "uncompressed_bytes": 22456142,
+                "crc32": "bcc7ed3f"
+              }
+            ],
+            "archive_members": [
+              "FW_Fish_Data_Types.csv"
+            ]
+          }
+        ],
+        "source_scope": "source inventory only; observed digest is not publisher checksum"
+      }
+    },
+    {
+      "job_id": 160536584878,
+      "receipt": {
+        "kind": "banded",
+        "retrieved_utc": "2026-12-26T08:45:40.142305+00:00",
+        "files": [
+          {
+            "url": "https://environment.data.gov.uk/ecology/explorer/downloads/FW_Fish_Banded_Measurements.zip",
+            "file": "FW_Fish_Banded_Measurements.zip",
+            "bytes": 1164481,
+            "sha256_observed": "bc3ce5934a7988e28d88cdddcaaf6ee042b91589d72176fe73f0810d6b5c99ca",
+            "publisher_catalog_bytes": null,
+            "http_status": 200,
+            "content_type": "application/zip",
+            "etag": "\"0x8DF59CD05E81404\"",
+            "last_modified": "Mon, 14 Dec 2026 10:28:41 GMT",
+            "content_length": "1164481",
+            "final_host": "environment.data.gov.uk",
+            "status": "STRUCTURE_VERIFIED",
+            "zip_crc_verified": true,
+            "csv": [
+              {
+                "member": "FW_Fish_Banded_Measurements.csv",
+                "rows": 198485,
+                "columns": [
+                  "SURVEY_ID",
+                  "SURVEY_SPECIES_ID",
+                  "SPECIES_ID",
+                  "SPECIES_RUN_ID",
+                  "RUN_NUMBER",
+                  "BANDED_MEASURED_ID",
+                  "BAND_LENGTH_START",
+                  "BAND_LENGTH_END",
+                  "BAND_FISH_COUNT",
+                  "AGE_BAND"
+                ],
+                "encoding": "utf-8-sig",
+                "uncompressed_bytes": 9002100,
+                "crc32": "4436a9c4"
+              }
+            ],
+            "archive_members": [
+              "FW_Fish_Banded_Measurements.csv"
+            ]
+          }
+        ],
+        "source_scope": "source inventory only; observed digest is not publisher checksum"
+      }
+    },
+    {
+      "job_id": 160536584890,
+      "receipt": {
+        "kind": "individual",
+        "retrieved_utc": "2026-12-26T08:45:49.586234+00:00",
+        "files": [
+          {
+            "url": "https://environment.data.gov.uk/ecology/explorer/downloads/FW_Fish_Individual_Lengths.zip",
+            "file": "FW_Fish_Individual_Lengths.zip",
+            "bytes": 36320670,
+            "sha256_observed": "aff13fbba22b5ad497bc67487a5206ca34c4cc6eee9205feed0252237e4cfab4",
+            "publisher_catalog_bytes": null,
+            "http_status": 200,
+            "content_type": "application/zip",
+            "etag": "\"0x8DF59CD05E5554F\"",
+            "last_modified": "Mon, 14 Dec 2026 10:28:41 GMT",
+            "content_length": "36320670",
+            "final_host": "environment.data.gov.uk",
+            "status": "STRUCTURE_VERIFIED",
+            "zip_crc_verified": true,
+            "csv": [
+              {
+                "member": "FW_Fish_Individual_Lengths.csv",
+                "rows": 7595350,
+                "columns": [
+                  "SURVEY_ID",
+                  "SURVEY_SPECIES_ID",
+                  "SPECIES_ID",
+                  "SPECIES_RUN_ID",
+                  "RUN_NUMBER",
+                  "LW_MEASURED_ID",
+                  "FISH_LENGTH",
+                  "FISH_WEIGHT",
+                  "AGE_BAND",
+                  "NALL_AGE"
+                ],
+                "encoding": "utf-8-sig",
+                "uncompressed_bytes": 319736320,
+                "crc32": "5adb7607"
+              }
+            ],
+            "archive_members": [
+              "FW_Fish_Individual_Lengths.csv"
+            ]
+          }
+        ],
+        "source_scope": "source inventory only; observed digest is not publisher checksum"
+      }
+    },
+    {
+      "job_id": 160536584847,
+      "receipt": {
+        "kind": "counts",
+        "retrieved_utc": "2026-12-26T08:45:57.821513+00:00",
+        "files": [
+          {
+            "url": "https://environment.data.gov.uk/ecology/explorer/downloads/FW_Fish_Counts.zip",
+            "file": "FW_Fish_Counts.zip",
+            "bytes": 8604298,
+            "sha256_observed": "d4253349d95ad0adae2351bd18cf17220f5ca9e64777f469139604c99de34b75",
+            "publisher_catalog_bytes": null,
+            "http_status": 200,
+            "content_type": "application/zip",
+            "etag": "\"0x8DF59CD05DA5A66\"",
+            "last_modified": "Mon, 14 Dec 2026 10:28:41 GMT",
+            "content_length": "8604298",
+            "final_host": "environment.data.gov.uk",
+            "status": "STRUCTURE_VERIFIED",
+            "zip_crc_verified": true,
+            "csv": [
+              {
+                "member": "FW_Fish_Counts.csv",
+                "rows": 373946,
+                "columns": [
+                  "DATA_OWNER",
+                  "COUNTRY",
+                  "LOCATION_NAME",
+                  "REGION",
+                  "AREA",
+                  "ABC_SITE",
+                  "TOP_TIER_SITE",
+                  "SITE_PARENT_ID",
+                  "SITE_PARENT_NAME",
+                  "GEO_WATERBODY",
+                  "SITE_ID",
+                  "SITE_NAME",
+                  "SURVEY_ID",
+                  "EVENT_DATE",
+                  "EVENT_DATE_YEAR",
+                  "SAMPLE_CODE",
+                  "SURVEY_RANKED_NGR",
+                  "SURVEY_RANKED_EASTING",
+                  "SURVEY_RANKED_NORTHING",
+                  "SURVEY_LENGTH",
+                  "SURVEY_WIDTH",
+                  "SURVEY_AREA",
+                  "FISHED_WIDTH",
+                  "FISHED_AREA",
+                  "SURVEY_METHOD",
+                  "SURVEY_STRATEGY",
+                  "NO_OF_RUNS",
+                  "SURVEY_SPECIES_ID",
+                  "SPECIES_ID",
+                  "SPECIES_NAME",
+                  "LATIN_NAME",
+                  "RUN1",
+                  "RUN2",
+                  "RUN3",
+                  "RUN4",
+                  "RUN5",
+                  "RUN6",
+                  "ALL_RUNS",
+                  "SPCSNO",
+                  "SPCSNO_SE",
+                  "SPCSPV",
+                  "SPCSPV_SE",
+                  "OBSERVED_ABUNDANCE",
+                  "ZERO_CATCH",
+                  "SURVEY_STATUS",
+                  "IS_THIRD_PARTY",
+                  "IS_SPECIES_SELECTIVE",
+                  "SURVEY_INSERT_DATE"
+                ],
+                "encoding": "utf-8-sig",
+                "uncompressed_bytes": 158196348,
+                "crc32": "0cd5480e"
+              }
+            ],
+            "archive_members": [
+              "FW_Fish_Counts.csv"
+            ]
+          }
+        ],
+        "source_scope": "source inventory only; observed digest is not publisher checksum"
+      }
+    },
+    {
+      "job_id": 160536584999,
+      "receipt": {
+        "kind": "camels",
+        "retrieved_utc": "2026-12-26T08:46:02.702798+00:00",
+        "files": [
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Attributes/camels_gb_v2_topographic_attributes.csv",
+            "file": "camels_gb_v2_topographic_attributes.csv",
+            "bytes": 73887,
+            "sha256_observed": "d11610f1e7e8d74674e1b94063d200307b7f55e3b335f72302fbff980c1433b0",
+            "publisher_catalog_bytes": 73887,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"68f764cc-1209f\"",
+            "last_modified": "Tue, 21 Oct 2025 10:47:40 GMT",
+            "content_length": "73887",
+            "final_host": "catalogue.ceh.ac.uk",
+            "rows": 671,
+            "columns": [
+              "gauge_id",
+              "gauge_name",
+              "gauge_lat",
+              "gauge_lon",
+              "gauge_easting",
+              "gauge_northing",
+              "gauge_elev",
+              "area",
+              "dpsbar",
+              "elev_mean",
+              "elev_min",
+              "elev_10",
+              "elev_50",
+              "elev_90",
+              "elev_max"
+            ],
+            "status": "CATALOG_BYTES_VERIFIED"
+          },
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Attributes/camels_gb_v2_hydrometry_attributes.csv",
+            "file": "camels_gb_v2_hydrometry_attributes.csv",
+            "bytes": 180275,
+            "sha256_observed": "16ab4ca027b32d9447a0ca4dbe6d0e363c2407c8fc35c4670df42e8717cb4154",
+            "publisher_catalog_bytes": 180275,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"69fb1340-2c033\"",
+            "last_modified": "Wed, 06 May 2026 10:09:04 GMT",
+            "content_length": "180275",
+            "final_host": "catalogue.ceh.ac.uk",
+            "rows": 671,
+            "columns": [
+              "gauge_id",
+              "station_type",
+              "daily_flow_period_start",
+              "daily_flow_period_end",
+              "daily_flow_perc_complete",
+              "hourly_flow_period_start",
+              "hourly_flow_period_end",
+              "hourly_flow_perc_complete",
+              "bankfull_flow",
+              "structurefull_flow",
+              "max_gauging_flow_date",
+              "max_gauging_flow",
+              "max_daily_flow",
+              "daily_flow_extrap_dur",
+              "max_hourly_flow",
+              "hourly_flow_extrap_dur",
+              "q5_uncert_upper",
+              "q5_uncert_lower",
+              "q25_uncert_upper",
+              "q25_uncert_lower",
+              "q50_uncert_upper",
+              "q50_uncert_lower",
+              "q75_uncert_upper",
+              "q75_uncert_lower",
+              "q95_uncert_upper",
+              "q95_uncert_lower",
+              "q99_uncert_upper",
+              "q99_uncert_lower",
+              "quncert_meta",
+              "station_quality_pooling",
+              "station_quality_qmed",
+              "station_quality_hourlyflow_issues",
+              "station_quality_hourlyflow_comment"
+            ],
+            "status": "CATALOG_BYTES_VERIFIED"
+          },
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Boundaries/camels_gb_v2_catchment_boundaries.dbf",
+            "file": "camels_gb_v2_catchment_boundaries.dbf",
+            "bytes": 27705,
+            "sha256_observed": "b9063e73c1c815ff3b4c638f60b90aa64f108e9c7835df361ae4c66250c01df6",
+            "publisher_catalog_bytes": 27705,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"68f76432-6c39\"",
+            "last_modified": "Tue, 21 Oct 2025 10:45:06 GMT",
+            "content_length": "27705",
+            "final_host": "catalogue.ceh.ac.uk",
+            "status": "CATALOG_BYTES_VERIFIED"
+          },
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Boundaries/camels_gb_v2_catchment_boundaries.prj",
+            "file": "camels_gb_v2_catchment_boundaries.prj",
+            "bytes": 417,
+            "sha256_observed": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89",
+            "publisher_catalog_bytes": 417,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"68f76431-1a1\"",
+            "last_modified": "Tue, 21 Oct 2025 10:45:05 GMT",
+            "content_length": "417",
+            "final_host": "catalogue.ceh.ac.uk",
+            "status": "CATALOG_BYTES_VERIFIED"
+          },
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Boundaries/camels_gb_v2_catchment_boundaries.shp",
+            "file": "camels_gb_v2_catchment_boundaries.shp",
+            "bytes": 17592076,
+            "sha256_observed": "1141b9911ad317cee17cd71bf61f473ad2680d5d2aad754cc041c95768c4539c",
+            "publisher_catalog_bytes": 17592076,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"68f76432-10c6f0c\"",
+            "last_modified": "Tue, 21 Oct 2025 10:45:06 GMT",
+            "content_length": "17592076",
+            "final_host": "catalogue.ceh.ac.uk",
+            "status": "CATALOG_BYTES_VERIFIED"
+          },
+          {
+            "url": "https://catalogue.ceh.ac.uk/datastore/eidchub/9a46d428-958f-4ac1-86eb-94eee70c0955/Catchment_Boundaries/camels_gb_v2_catchment_boundaries.shx",
+            "file": "camels_gb_v2_catchment_boundaries.shx",
+            "bytes": 5468,
+            "sha256_observed": "7e7307436c376e6be5cc1ea2fc7a8a7379ce089f8e9f133f3c2d0f795b47ef97",
+            "publisher_catalog_bytes": 5468,
+            "http_status": 200,
+            "content_type": "application/octet-stream",
+            "etag": "\"68f76432-155c\"",
+            "last_modified": "Tue, 21 Oct 2025 10:45:06 GMT",
+            "content_length": "5468",
+            "final_host": "catalogue.ceh.ac.uk",
+            "status": "CATALOG_BYTES_VERIFIED"
+          }
+        ],
+        "source_scope": "source inventory only; observed digest is not publisher checksum"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 17902830678,
+      "name": "nfpd-source-individual",
+      "size_in_bytes": 36323234,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902830678",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902830678/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:45:51Z",
+      "expires_at": "2027-01-25T08:45:49Z",
+      "updated_at": "2026-12-26T08:45:51Z",
+      "digest": "sha256:ce30931ed045d85889f544002d5e5717ebce73fc3d14be356fa93a0cf0e6f074",
+      "workflow_run": {
+        "id": 51923657608,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2"
+      }
+    },
+    {
+      "id": 17902523018,
+      "name": "nfpd-source-types",
+      "size_in_bytes": 4911828,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902523018",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902523018/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:45:51Z",
+      "expires_at": "2027-01-25T08:45:50Z",
+      "updated_at": "2026-12-26T08:45:51Z",
+      "digest": "sha256:b14c499a37c062219596d0f14048b55867d15184aa0e231742601290febfec33",
+      "workflow_run": {
+        "id": 51923657608,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2"
+      }
+    },
+    {
+      "id": 17902142591,
+      "name": "nfpd-source-banded",
+      "size_in_bytes": 1167063,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902142591",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17902142591/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:45:41Z",
+      "expires_at": "2027-01-25T08:45:40Z",
+      "updated_at": "2026-12-26T08:45:41Z",
+      "digest": "sha256:f7d00c2c8be6cc8b8a084db8fe8d0d7f4004dbd323046650a3bf36e69562e84b",
+      "workflow_run": {
+        "id": 51923657608,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2"
+      }
+    },
+    {
+      "id": 17901969052,
+      "name": "nfpd-source-counts",
+      "size_in_bytes": 8607805,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901969052",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901969052/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:45:59Z",
+      "expires_at": "2027-01-25T08:45:57Z",
+      "updated_at": "2026-12-26T08:45:59Z",
+      "digest": "sha256:c2580c2e3468ce99d34f89cbfaf59a9690dbf9d4ff82b23f6b99b9c2b3933e44",
+      "workflow_run": {
+        "id": 51923657608,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2"
+      }
+    },
+    {
+      "id": 17901674058,
+      "name": "nfpd-source-camels",
+      "size_in_bytes": 17887394,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901674058",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901674058/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:46:04Z",
+      "expires_at": "2027-01-25T08:46:02Z",
+      "updated_at": "2026-12-26T08:46:04Z",
+      "digest": "sha256:bd1a0f42280ebf7cf6422db4959b98e72fc4a67c2835644c749a337791c2cf5d",
+      "workflow_run": {
+        "id": 51923657608,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "b6f0a68fdebf27e6142dc53677279075e42246b2"
+      }
+    }
+  ]
+}

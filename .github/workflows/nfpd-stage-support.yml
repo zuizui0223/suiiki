@@ -1,0 +1,57 @@
+name: England stage-measurement support audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/nfpd_stage_support.py, .github/workflows/nfpd-stage-support.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-types
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/types
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-individual
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/individual
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-banded
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/banded
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-camels
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/camels
+      - run: python -u scripts/nfpd_stage_support.py --root source --receipt evidence/nfpd_source_20261226.json --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfpd-stage-support
+          path: results/
+          retention-days: 90
+          if-no-files-found: warn
