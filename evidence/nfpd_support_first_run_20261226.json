@@ -1,0 +1,160 @@
+{
+  "run_id": 51923979219,
+  "job_id": 160537615627,
+  "head_sha": "79511b5310af355f724bfd6c81f4c5814731b3f4",
+  "job_conclusion": "success",
+  "artifacts": [
+    {
+      "id": 17901969575,
+      "name": "nfpd-stage-support",
+      "size_in_bytes": 1837,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901969575",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17901969575/zip",
+      "expired": false,
+      "created_at": "2026-12-26T08:49:16Z",
+      "expires_at": "2027-03-26T08:48:34Z",
+      "updated_at": "2026-12-26T08:49:16Z",
+      "digest": "sha256:78a7f518c0e0f03d5b584b9b64957b03a8edad9f395c18f6a88e0aada6040f95",
+      "workflow_run": {
+        "id": 51923979219,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "79511b5310af355f724bfd6c81f4c5814731b3f4"
+      }
+    }
+  ],
+  "result": {
+    "raw": {
+      "count_rows": 373946,
+      "count_surveys": 78038,
+      "type_first_pass_rows": 372531,
+      "unique_first_pass_keys": 372531,
+      "individual": {
+        "first_pass_rows": 6038836,
+        "orphan_rows": 0,
+        "bad_rows": 36,
+        "age_labels": {
+          "0": 7958,
+          "1": 3965,
+          "2": 19629,
+          "3": 7644,
+          "4": 3037,
+          "5": 1735,
+          "6": 1067,
+          "nan": 4942342,
+          "0+": 529945,
+          ">0+": 218264,
+          "1+": 149381,
+          "2+": 56627,
+          "3+": 31895,
+          "4+": 17394,
+          ">1+": 12982,
+          "5+": 9695,
+          "6+": 5938,
+          "7+": 3838,
+          "8+": 2605,
+          "9+": 1842,
+          ">2+": 1537,
+          "10+": 1468,
+          "11+": 1168,
+          ">0": 1056,
+          "12+": 1012
+        }
+      },
+      "banded": {
+        "first_pass_rows": 147932,
+        "orphan_rows": 0,
+        "bad_rows": 0,
+        "age_labels": {
+          "0": 8,
+          "1": 177,
+          "2": 97,
+          "3": 6,
+          "nan": 77329,
+          "0+": 34513,
+          "1+": 22144,
+          ">0+": 6120,
+          ">1+": 3858,
+          "2+": 1903,
+          ">2+": 1366,
+          "3+": 309,
+          "4+": 37,
+          ">3+": 24,
+          ">2": 21,
+          ">1": 13,
+          "5+": 4,
+          ">4+": 2,
+          "6+": 1
+        }
+      },
+      "method_counts": {
+        "PDC ELECTRIC FISHING": 201564,
+        "ELECTRIC FISHING": 63317,
+        "DC ELECTRIC FISHING": 37578,
+        "SEINE NETTING": 32183,
+        "FIXED TRAP FISHING": 15724,
+        "AC ELECTRIC FISHING": 10017,
+        "WRAP AROUND SEINE NETTING": 7941,
+        "FYKE NETTING": 1920,
+        "NETTING": 1537,
+        "TRAWL NETTING": 687,
+        "ROD AND LINE": 376,
+        "NOT RECORDED": 279,
+        "GILL NETTING": 269,
+        "TRAPPING": 268,
+        "HOOK AND LINE FISHING": 76,
+        "KICK NETTING": 54,
+        "POISON": 47,
+        "PORTABLE TRAP FISHING": 39,
+        "DROP NETTING": 15,
+        "DRAINING": 15,
+        "DIP NETTING": 14,
+        "HYDROACOUSTIC": 13,
+        "POLLUTION": 7,
+        "INTAKE SCREEN SAMPLING": 5,
+        "Beam Trawl Netting 1.5m": 1
+      },
+      "strategy_counts": {
+        "CATCH DEPLETION SAMPLE": 188650,
+        "SINGLE CATCH SAMPLE": 132598,
+        "CATCH PUE/T SAMPLE": 27892,
+        "SINGLE CATCH SAMPLE (FIXED TRAP)": 13542,
+        "SINGLE CATCH SAMPLE (PART WIDTH)": 8589,
+        "CATCH DEPLETION SAMPLE (PART WIDTH)": 1343,
+        "SINGLE CATCH SAMPLE (TIMED QUADRAT)": 434,
+        "ANGLING CATCH SAMPLE": 406,
+        "NOT RECORDED": 364,
+        "nan": 119,
+        "HYDROACOUSTIC": 9
+      },
+      "selective_counts": {
+        "No": 351655,
+        "Yes": 22291
+      },
+      "status_counts": {
+        "Completed": 373946
+      },
+      "country_counts": {
+        "England": 371994,
+        "Scotland": 1644,
+        "England / Wales": 175,
+        "England / Scotland": 118,
+        "Wales": 15
+      }
+    },
+    "unique_count_rows": 370677,
+    "exact_count_type_join": 370677,
+    "count_reconciled": 310430,
+    "size_complete": 0,
+    "eligible_non_salmonid_rows": 0,
+    "eligible_positive_rows": 0,
+    "eligible_explicit_zero_rows": 0,
+    "eligible_age_complete": 0,
+    "species_rows": 0,
+    "meeting_size_floor": 0,
+    "top_size_support": [],
+    "top_age_support": [],
+    "scope": "Support-only; exact positive measured and explicitly recorded zeros, proximity is not hydrological linkage. Source dates, method and strategy syntax preserved. No fit."
+  }
+}

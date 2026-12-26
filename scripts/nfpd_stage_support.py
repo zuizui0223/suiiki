@@ -84,7 +84,17 @@ def main(root,receipt,out):
     for kind in ["individual","banded"]:
         for key in ["n","valid_n","age_n","bad"]:q[kind+"_"+key]=q[kind+"_"+key].fillna(0)
     eq=num(q.RUN1).eq(num(q.FISH_COUNT))&goodint(num(q.FISH_COUNT))
-    ar=eq&num(q.BULK_MEASURED_TOTAL).eq(0)&num(q.LW_MEASURED_TOTAL).eq(q.individual_n)&num(q.BANDED_MEASURED_TOTAL).eq(q.banded_n)&num(q.FISH_COUNT).eq(q.individual_n+q.banded_n)
+    totalmatch=num(q.FISH_COUNT).eq(q.individual_n+q.banded_n)
+    strict=eq&num(q.BULK_MEASURED_TOTAL).eq(0)&num(q.LW_MEASURED_TOTAL).eq(q.individual_n)&num(q.BANDED_MEASURED_TOTAL).eq(q.banded_n)&totalmatch
+    # Blank measurement-type totals are not automatically zero: in a row
+    # where the independently stored first-pass and fish-count totals agree,
+    # only an absent type with zero corresponding measurement rows may be
+    # treated as implied zero, and no positive unmeasured bulk count allowed.
+    im=num(q.LW_MEASURED_TOTAL).eq(q.individual_n)|(q.LW_MEASURED_TOTAL.isna()&q.individual_n.eq(0))
+    bm=num(q.BANDED_MEASURED_TOTAL).eq(q.banded_n)|(q.BANDED_MEASURED_TOTAL.isna()&q.banded_n.eq(0))
+    bm0=num(q.BULK_MEASURED_TOTAL).eq(0)|q.BULK_MEASURED_TOTAL.isna()
+    ar=eq&totalmatch&im&bm&bm0
+    raw["arithmetic_diagnosis"]={"strict_all":int(strict.sum()),"count_equals_lengths":int((eq&totalmatch).sum()),"indiv_null":int(q.LW_MEASURED_TOTAL.isna().sum()),"band_null":int(q.BANDED_MEASURED_TOTAL.isna().sum()),"bulk_null":int(q.BULK_MEASURED_TOTAL.isna().sum()),"indiv_explicit_match":int(num(q.LW_MEASURED_TOTAL).eq(q.individual_n).sum()),"band_explicit_match":int(num(q.BANDED_MEASURED_TOTAL).eq(q.banded_n).sum()),"explicit_bulk_zero":int(num(q.BULK_MEASURED_TOTAL).eq(0).sum()),"indiv_implied_match":int(im.sum()),"band_implied_match":int(bm.sum()),"bulk_zero_or_blank":int(bm0.sum()),"arithmetic_with_implied_zero":int(ar.sum())}
     complete=ar&q.individual_n.eq(q.individual_valid_n)&q.banded_n.eq(q.banded_valid_n)&q.individual_bad.eq(0)&q.banded_bad.eq(0)
     dates=q.EVENT_DATE.astype("string");iso=dates.str.match(r"^\d{4}-\d{2}-\d{2}",na=False)
     date=pd.to_datetime(dates.where(~iso),format="mixed",dayfirst=True,errors="coerce").fillna(pd.to_datetime(dates.where(iso),format="mixed",yearfirst=True,errors="coerce"))
@@ -95,7 +105,12 @@ def main(root,receipt,out):
     for k in ["SURVEY_LENGTH","SURVEY_AREA","NO_OF_RUNS","SURVEY_RANKED_EASTING","SURVEY_RANKED_NORTHING"]:q[k]=num(q[k])
     protocol=norm(q.COUNTRY).eq("england")&norm(q.SURVEY_STATUS).eq("completed")&norm(q.IS_SPECIES_SELECTIVE).isin(["no","n","false","0"])&q.year.between(2001,2022)&q.year.eq(num(q.EVENT_DATE_YEAR))&q.SURVEY_LENGTH.gt(1)&q.SURVEY_AREA.gt(0)&q.NO_OF_RUNS.gt(0)&q.SURVEY_METHOD.notna()&q.SURVEY_STRATEGY.notna()
     # Exact category matching per triplet; do not claim comparability across different survey methods/strategies.
-    eligible=q[complete&non_salmon&protocol].copy()
+    # Restrict to documented whole-width electric-fishing strategies;
+    # other matched protocols stay as a coverage diagnostic only.
+    gear=norm(q.SURVEY_METHOD).isin(["pdc electric fishing","dc electric fishing","ac electric fishing","electric fishing"])
+    strategy=norm(q.SURVEY_STRATEGY).isin(["single catch sample","catch depletion sample"])
+    raw["protocol_diagnosis"]={"complete_non_salmon_all_protocols":int((complete&non_salmon&protocol).sum()),"complete_non_salmon_electric_full_strategy":int((complete&non_salmon&protocol&gear&strategy).sum()),"complete_non_salmon_explicit_arithmetic":int((complete&strict&non_salmon&protocol&gear&strategy).sum())}
+    eligible=q[complete&non_salmon&protocol&gear&strategy].copy()
     eligible["age_complete"]=eligible.individual_age_n.add(eligible.banded_age_n).eq(num(eligible.FISH_COUNT))
     # Exclude multiple survey visits per site-year before considering species availability in that year.
     v=c[["SITE_ID","SURVEY_ID","EVENT_DATE_YEAR"]].drop_duplicates()
