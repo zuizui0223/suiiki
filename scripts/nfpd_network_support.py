@@ -78,6 +78,10 @@ def main(out):
     cols=["same_link","qual_link","upstream","catchment","river_name_corroboration","match","link_id"]
     q=q.join(x[cols])
     q["match"]=q["match"].eq(True);q["river_name_corroboration"]=q.river_name_corroboration.eq(True)
+    # Nullable string comparison returns missing rather than ambiguous object NA.
+    # Combined with explicit match flags and fillna(False), unknown link IDs
+    # can never certify an association.
+    q["link_id"]=q.link_id.astype("string")
     q=q.sort_values(["LATIN_NAME","SITE_ID","year"])
     g=q.groupby(["LATIN_NAME","SITE_ID"],sort=False)
     tr=q.triple.eq(True)&q["match"]&g["match"].shift(1).eq(True)&g["match"].shift(2).eq(True)&q.gauge.eq(g.gauge.shift(1))&q.gauge.eq(g.gauge.shift(2))&q.link_id.eq(g.link_id.shift(1))&q.link_id.eq(g.link_id.shift(2))&q.year.eq(g.year.shift(1)+1)&q.year.eq(g.year.shift(2)+2)

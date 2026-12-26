@@ -1,0 +1,20 @@
+{
+  "run_id": 51925351204,
+  "job_id": 160541959535,
+  "head_sha": "3067d89fc5f1481d98c4a08d6efca593b335735a",
+  "conclusion": "failure",
+  "error": "TypeError: boolean value of NA is ambiguous",
+  "stage": "link_id equality with shifted previous year",
+  "boundary_schema": {
+    "columns": [
+      "ID",
+      "ID_STRING",
+      "ceast",
+      "cnorth",
+      "area",
+      "geometry"
+    ],
+    "crs": "EPSG:27700",
+    "rows": 671
+  }
+}
