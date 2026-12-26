@@ -1,0 +1,1244 @@
+{
+  "run_id": 51941026829,
+  "job_id": 160591388083,
+  "head_sha": "8abe5f081d1feb4f76ea4ac5c13f0eeeba61d8d8",
+  "conclusion": "success",
+  "artifact": {
+    "id": 17909686475,
+    "name": "nfpd-size-carryover",
+    "digest": "sha256:887936d268f595d8fe8118229fb80c6906707732e2058a58e7970394504bf63e"
+  },
+  "result": {
+    "scope": "Size classes, not ages; conditional first-pass catch per 100m; no flow fit",
+    "frame": 68550,
+    "calibration_fish": 363146,
+    "calibration_cells": 130,
+    "qualified_cells": 109,
+    "outcome_candidate_surveys": 26514,
+    "straddling_excluded": 4,
+    "outcome_surveys": 26510,
+    "species": [
+      {
+        "species": "Leuciscus cephalus",
+        "surveys": 3543,
+        "small_to_large": {
+          "triplets": 125,
+          "sites": 73,
+          "years": 19,
+          "site": {
+            "status": "PASS",
+            "n": 125,
+            "sites": 73,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": 0.004869786606394477
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": 0.009101418358120589
+              },
+              {
+                "split": 2,
+                "n": 16,
+                "gain": 0.028257099918203743
+              },
+              {
+                "split": 3,
+                "n": 18,
+                "gain": -0.0044434992657298444
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": 0.01592150967986039
+              }
+            ],
+            "wins": 4,
+            "base_mse": 0.37773067842037417,
+            "extended_mse": 0.36521370529184816,
+            "zero_mse": 0.41056510797830764,
+            "gain_pct": 3.313729554843292
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 15,
+            "sites": 11,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.028823121412037356
+              },
+              {
+                "split": 2017,
+                "n": 4,
+                "gain": -0.013865309826231936
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": 0.05432759909325269
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": 0.09147558243951526
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": -0.0028888770961583987
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": 0.00208167190585019
+              }
+            ],
+            "wins": 4,
+            "base_mse": 0.4518423306454744,
+            "extended_mse": 0.417566682222797,
+            "zero_mse": 0.38916930592800064,
+            "gain_pct": 7.585754166439718
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 125,
+          "sites": 73,
+          "years": 19,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 125,
+            "sites": 73,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": -0.008955011920665834
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": 0.002488468773260366
+              },
+              {
+                "split": 2,
+                "n": 16,
+                "gain": -0.008022910234428748
+              },
+              {
+                "split": 3,
+                "n": 18,
+                "gain": 0.0036712426177161195
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": -0.05083940120612063
+              }
+            ],
+            "wins": 2,
+            "base_mse": 0.6407147531525756,
+            "extended_mse": 0.659538885267952,
+            "zero_mse": 0.690773992198012,
+            "gain_pct": -2.937989491072912
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 15,
+            "sites": 11,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": -0.004578847795106089
+              },
+              {
+                "split": 2017,
+                "n": 4,
+                "gain": 0.00014016609697153903
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": 0.000044956520396353256
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": 0.03130423898390822
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": -0.055698953487918756
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": -0.04954237255231009
+              }
+            ],
+            "wins": 3,
+            "base_mse": 1.0729737518915319,
+            "extended_mse": 1.0715113236982843,
+            "zero_mse": 0.6363745157554797,
+            "gain_pct": 0.1362967351875577
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Rutilus rutilus",
+        "surveys": 3658,
+        "small_to_large": {
+          "triplets": 122,
+          "sites": 64,
+          "years": 19,
+          "site": {
+            "status": "PASS",
+            "n": 122,
+            "sites": 64,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 19,
+                "gain": -0.39379283938039866
+              },
+              {
+                "split": 1,
+                "n": 21,
+                "gain": 0.3039958505126539
+              },
+              {
+                "split": 2,
+                "n": 18,
+                "gain": 0.39257192146706776
+              },
+              {
+                "split": 3,
+                "n": 16,
+                "gain": -0.18725192767600274
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": 0.17873035127465076
+              }
+            ],
+            "wins": 3,
+            "base_mse": 1.4212264504583105,
+            "extended_mse": 1.3153879853939263,
+            "zero_mse": 1.515169474535549,
+            "gain_pct": 7.44698109370635
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 16,
+            "sites": 9,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.3906522438450821
+              },
+              {
+                "split": 2017,
+                "n": 4,
+                "gain": -0.002506819395081669
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.0080452438964296
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": 0.24435960638968535
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": 0.03324148514102866
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": -0.16667647647242528
+              }
+            ],
+            "wins": 3,
+            "base_mse": 1.234295857909059,
+            "extended_mse": 1.0192689805238027,
+            "zero_mse": 1.435953844196713,
+            "gain_pct": 17.421015877791213
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 122,
+          "sites": 64,
+          "years": 19,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 122,
+            "sites": 64,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 19,
+                "gain": 0.03440196399165263
+              },
+              {
+                "split": 1,
+                "n": 21,
+                "gain": 0.037915929434879536
+              },
+              {
+                "split": 2,
+                "n": 18,
+                "gain": -0.08731957472375074
+              },
+              {
+                "split": 3,
+                "n": 16,
+                "gain": -0.0815276301332235
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": 0.01966120114254566
+              }
+            ],
+            "wins": 3,
+            "base_mse": 1.2445681277579175,
+            "extended_mse": 1.249791790212019,
+            "zero_mse": 1.6420277519792017,
+            "gain_pct": -0.419716875082754
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 16,
+            "sites": 9,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.23791647948609818
+              },
+              {
+                "split": 2017,
+                "n": 4,
+                "gain": -0.1992972532947438
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.07245258703841123
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": -0.04496677675673938
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": -0.39570573400681636
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": -0.0252291734489295
+              }
+            ],
+            "wins": 1,
+            "base_mse": 0.8938833066479823,
+            "extended_mse": 0.8871155351991304,
+            "zero_mse": 0.4746132917472313,
+            "gain_pct": 0.7571202413691691
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "surveys": 3208,
+        "small_to_large": {
+          "triplets": 114,
+          "sites": 63,
+          "years": 17,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 114,
+            "sites": 63,
+            "years": 17,
+            "splits": [
+              {
+                "split": 0,
+                "n": 17,
+                "gain": -0.11486351608631418
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": -0.054403944946597615
+              },
+              {
+                "split": 2,
+                "n": 18,
+                "gain": -0.02010021725623612
+              },
+              {
+                "split": 3,
+                "n": 16,
+                "gain": 0.00045109802580461933
+              },
+              {
+                "split": 4,
+                "n": 41,
+                "gain": -0.006968926760381633
+              }
+            ],
+            "wins": 1,
+            "base_mse": 0.722643509141498,
+            "extended_mse": 0.7601245362502744,
+            "zero_mse": 0.7592358608277816,
+            "gain_pct": -5.186655195077305
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 13,
+            "sites": 9,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.0030999640229638636
+              },
+              {
+                "split": 2017,
+                "n": 5,
+                "gain": 0.015121982328266281
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": -0.004698536870825443
+              },
+              {
+                "split": 2019,
+                "n": 2,
+                "gain": -0.02283171801929229
+              }
+            ],
+            "wins": 2,
+            "base_mse": 0.7775786833618494,
+            "extended_mse": 0.7768986825507804,
+            "zero_mse": 0.8827371107333302,
+            "gain_pct": 0.08745106130341185
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 114,
+          "sites": 63,
+          "years": 17,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 114,
+            "sites": 63,
+            "years": 17,
+            "splits": [
+              {
+                "split": 0,
+                "n": 17,
+                "gain": -0.0840444521408874
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": -0.017269849686361027
+              },
+              {
+                "split": 2,
+                "n": 18,
+                "gain": -0.04870915541023413
+              },
+              {
+                "split": 3,
+                "n": 16,
+                "gain": -0.049346537120514955
+              },
+              {
+                "split": 4,
+                "n": 41,
+                "gain": 0.004405178206925209
+              }
+            ],
+            "wins": 1,
+            "base_mse": 0.9896970107029454,
+            "extended_mse": 1.02214055695243,
+            "zero_mse": 0.8895332114065118,
+            "gain_pct": -3.2781291545420643
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 13,
+            "sites": 9,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.008625320095519556
+              },
+              {
+                "split": 2017,
+                "n": 5,
+                "gain": -0.010006614115782964
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": -0.0365580612114577
+              },
+              {
+                "split": 2019,
+                "n": 2,
+                "gain": 0.09360101136569954
+              }
+            ],
+            "wins": 2,
+            "base_mse": 0.7504884593814337,
+            "extended_mse": 0.7329460309593525,
+            "zero_mse": 1.0316933716158012,
+            "gain_pct": 2.337468111973362
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Gobio gobio",
+        "surveys": 3060,
+        "small_to_large": {
+          "triplets": 102,
+          "sites": 61,
+          "years": 19,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 102,
+            "sites": 61,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": -0.04677350984079176
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": 0.03219994585849395
+              },
+              {
+                "split": 2,
+                "n": 14,
+                "gain": 0.02964611022213648
+              },
+              {
+                "split": 3,
+                "n": 9,
+                "gain": 0.019191530699004367
+              },
+              {
+                "split": 4,
+                "n": 36,
+                "gain": 0.0024076857803287943
+              }
+            ],
+            "wins": 4,
+            "base_mse": 0.7749945357104232,
+            "extended_mse": 0.769942948430537,
+            "zero_mse": 0.7367519446265253,
+            "gain_pct": 0.6518223093348041
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 14,
+            "sites": 9,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.122507156139819
+              },
+              {
+                "split": 2017,
+                "n": 2,
+                "gain": 0.002133340536407069
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": 0.0036132507927266397
+              },
+              {
+                "split": 2019,
+                "n": 4,
+                "gain": 0.05813139813414536
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": 0.02987666813646081
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": -0.06767026319013814
+              }
+            ],
+            "wins": 5,
+            "base_mse": 1.0776181960307432,
+            "extended_mse": 0.9986817982391059,
+            "zero_mse": 0.7227637015917926,
+            "gain_pct": 7.3250802633426755
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 102,
+          "sites": 61,
+          "years": 19,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 102,
+            "sites": 61,
+            "years": 19,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": 0.0018500571318376124
+              },
+              {
+                "split": 1,
+                "n": 22,
+                "gain": -0.03853732763393314
+              },
+              {
+                "split": 2,
+                "n": 14,
+                "gain": -0.01704826020275174
+              },
+              {
+                "split": 3,
+                "n": 9,
+                "gain": -0.02814248827377197
+              },
+              {
+                "split": 4,
+                "n": 36,
+                "gain": 0.013797627104978893
+              }
+            ],
+            "wins": 2,
+            "base_mse": 1.1918386199966922,
+            "extended_mse": 1.2015985849126054,
+            "zero_mse": 1.2662983481047216,
+            "gain_pct": -0.8188998705160655
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 14,
+            "sites": 9,
+            "years": 6,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 5,
+                "gain": 0.1571182910712421
+              },
+              {
+                "split": 2017,
+                "n": 2,
+                "gain": 0.005250792968534552
+              },
+              {
+                "split": 2018,
+                "n": 1,
+                "gain": 0.0000999884850706583
+              },
+              {
+                "split": 2019,
+                "n": 4,
+                "gain": -0.21145365947727668
+              },
+              {
+                "split": 2021,
+                "n": 1,
+                "gain": 0.28670826492715884
+              },
+              {
+                "split": 2022,
+                "n": 1,
+                "gain": -0.00028908014096875245
+              }
+            ],
+            "wins": 4,
+            "base_mse": 1.3245596453683195,
+            "extended_mse": 1.322384056381747,
+            "zero_mse": 1.597005639944237,
+            "gain_pct": 0.1642499825643906
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Perca fluviatilis",
+        "surveys": 3089,
+        "small_to_large": {
+          "triplets": 112,
+          "sites": 59,
+          "years": 16,
+          "site": {
+            "status": "PASS",
+            "n": 112,
+            "sites": 59,
+            "years": 16,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": 0.015802867244408714
+              },
+              {
+                "split": 1,
+                "n": 13,
+                "gain": 0.035639443539485005
+              },
+              {
+                "split": 2,
+                "n": 13,
+                "gain": 0.03932121501622865
+              },
+              {
+                "split": 3,
+                "n": 17,
+                "gain": 0.02191664540069438
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": -0.049410699707170824
+              }
+            ],
+            "wins": 4,
+            "base_mse": 0.5751346302722813,
+            "extended_mse": 0.5731852850591133,
+            "zero_mse": 0.6357047749341892,
+            "gain_pct": 0.33893720019000373
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 14,
+            "sites": 9,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 4,
+                "gain": 0.0770067569290449
+              },
+              {
+                "split": 2017,
+                "n": 5,
+                "gain": 0.022402878848974184
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.5031907491980134
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": -0.13033972382805542
+              }
+            ],
+            "wins": 2,
+            "base_mse": 0.8524074001772365,
+            "extended_mse": 0.8163443448329929,
+            "zero_mse": 0.6634203169743671,
+            "gain_pct": 4.230729969817859
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 112,
+          "sites": 59,
+          "years": 16,
+          "site": {
+            "status": "PASS",
+            "n": 112,
+            "sites": 59,
+            "years": 16,
+            "splits": [
+              {
+                "split": 0,
+                "n": 21,
+                "gain": 0.0549684653816952
+              },
+              {
+                "split": 1,
+                "n": 13,
+                "gain": 0.018546817012623784
+              },
+              {
+                "split": 2,
+                "n": 13,
+                "gain": 0.06320782782937895
+              },
+              {
+                "split": 3,
+                "n": 17,
+                "gain": 0.0676323299504431
+              },
+              {
+                "split": 4,
+                "n": 48,
+                "gain": 0.022231347435658022
+              }
+            ],
+            "wins": 5,
+            "base_mse": 0.7805078316621565,
+            "extended_mse": 0.7385886950193792,
+            "zero_mse": 0.7840063663477865,
+            "gain_pct": 5.37075157253798
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 14,
+            "sites": 9,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 4,
+                "gain": -0.10335733478269228
+              },
+              {
+                "split": 2017,
+                "n": 5,
+                "gain": -0.2947547685984999
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": 0.14711890766199187
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": -0.6001389816378948
+              }
+            ],
+            "wins": 1,
+            "base_mse": 1.485808022806994,
+            "extended_mse": 1.693448086480324,
+            "zero_mse": 1.4680262308861305,
+            "gain_pct": -13.974891808771872
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Esox lucius",
+        "surveys": 2907,
+        "small_to_large": {
+          "triplets": 94,
+          "sites": 47,
+          "years": 17,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 94,
+            "sites": 47,
+            "years": 17,
+            "splits": [
+              {
+                "split": 0,
+                "n": 14,
+                "gain": -0.0003391363865418162
+              },
+              {
+                "split": 1,
+                "n": 8,
+                "gain": -0.003135426501217675
+              },
+              {
+                "split": 2,
+                "n": 15,
+                "gain": -0.0005905884021302488
+              },
+              {
+                "split": 3,
+                "n": 14,
+                "gain": -0.0017994612668127963
+              },
+              {
+                "split": 4,
+                "n": 43,
+                "gain": -0.0009612849479424534
+              }
+            ],
+            "wins": 0,
+            "base_mse": 0.3210255035190468,
+            "extended_mse": 0.32214490845609006,
+            "zero_mse": 0.39514798367667603,
+            "gain_pct": -0.3486965754348148
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 11,
+            "sites": 6,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 3,
+                "gain": 0.003398810611632358
+              },
+              {
+                "split": 2017,
+                "n": 3,
+                "gain": 0.008106827254185767
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.01841246211682912
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": 0.003444938893757188
+              }
+            ],
+            "wins": 3,
+            "base_mse": 0.5221305989772674,
+            "extended_mse": 0.5187894038148748,
+            "zero_mse": 0.2480948084285588,
+            "gain_pct": 0.6399156013719987
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 94,
+          "sites": 47,
+          "years": 17,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 94,
+            "sites": 47,
+            "years": 17,
+            "splits": [
+              {
+                "split": 0,
+                "n": 14,
+                "gain": -0.05824388030691863
+              },
+              {
+                "split": 1,
+                "n": 8,
+                "gain": 0.008866725727316338
+              },
+              {
+                "split": 2,
+                "n": 15,
+                "gain": 0.002687824774188885
+              },
+              {
+                "split": 3,
+                "n": 14,
+                "gain": 0.0041641834619111084
+              },
+              {
+                "split": 4,
+                "n": 43,
+                "gain": 0.001816445206177908
+              }
+            ],
+            "wins": 4,
+            "base_mse": 0.43296519947853834,
+            "extended_mse": 0.4413645747732527,
+            "zero_mse": 0.4671352563491165,
+            "gain_pct": -1.9399654533044597
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 11,
+            "sites": 6,
+            "years": 4,
+            "splits": [
+              {
+                "split": 2016,
+                "n": 3,
+                "gain": 0.10630396523200064
+              },
+              {
+                "split": 2017,
+                "n": 3,
+                "gain": 0.005822993495381845
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.015628213261788204
+              },
+              {
+                "split": 2019,
+                "n": 3,
+                "gain": 0.011345923374275979
+              }
+            ],
+            "wins": 3,
+            "base_mse": 0.6501290329141677,
+            "extended_mse": 0.6172416359021516,
+            "zero_mse": 0.2696844631715779,
+            "gain_pct": 5.0585953475420276
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Cottus gobio",
+        "surveys": 2454,
+        "small_to_large": {
+          "triplets": 53,
+          "sites": 27,
+          "years": 15,
+          "site": {
+            "status": "PASS",
+            "n": 53,
+            "sites": 27,
+            "years": 15,
+            "splits": [
+              {
+                "split": 0,
+                "n": 14,
+                "gain": -0.003560856590270167
+              },
+              {
+                "split": 1,
+                "n": 6,
+                "gain": 0.16276695847448341
+              },
+              {
+                "split": 2,
+                "n": 10,
+                "gain": 0.3299580400640434
+              },
+              {
+                "split": 3,
+                "n": 8,
+                "gain": 0.5972884112364065
+              },
+              {
+                "split": 4,
+                "n": 15,
+                "gain": 0.3356065537142846
+              }
+            ],
+            "wins": 4,
+            "base_mse": 1.0997461954363708,
+            "extended_mse": 0.8113009946179133,
+            "zero_mse": 0.9400684459763783,
+            "gain_pct": 26.22834268628723
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 10,
+            "sites": 9,
+            "years": 3,
+            "splits": [
+              {
+                "split": 2017,
+                "n": 2,
+                "gain": -0.0936703256042658
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": 1.0834696668129356
+              },
+              {
+                "split": 2019,
+                "n": 6,
+                "gain": 0.46721970084629827
+              }
+            ],
+            "wins": 2,
+            "base_mse": 1.1050928998592109,
+            "extended_mse": 0.49195778797790346,
+            "zero_mse": 0.7995190523149317,
+            "gain_pct": 55.48267588719654
+          },
+          "both_pass": false
+        },
+        "large_to_small": {
+          "triplets": 53,
+          "sites": 27,
+          "years": 15,
+          "site": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 53,
+            "sites": 27,
+            "years": 15,
+            "splits": [
+              {
+                "split": 0,
+                "n": 14,
+                "gain": -0.06851517433580306
+              },
+              {
+                "split": 1,
+                "n": 6,
+                "gain": -1.3721257585899354
+              },
+              {
+                "split": 2,
+                "n": 10,
+                "gain": -0.09305811260436925
+              },
+              {
+                "split": 3,
+                "n": 8,
+                "gain": -0.003399556445128571
+              },
+              {
+                "split": 4,
+                "n": 15,
+                "gain": 0.015596725269292566
+              }
+            ],
+            "wins": 1,
+            "base_mse": 0.9478058917373451,
+            "extended_mse": 1.1287311830291142,
+            "zero_mse": 0.945468289144776,
+            "gain_pct": -19.0888548878009
+          },
+          "forward": {
+            "status": "FAIL_OR_INSUFFICIENT",
+            "n": 10,
+            "sites": 9,
+            "years": 3,
+            "splits": [
+              {
+                "split": 2017,
+                "n": 2,
+                "gain": -0.4567966363503433
+              },
+              {
+                "split": 2018,
+                "n": 2,
+                "gain": -0.1595986449836183
+              },
+              {
+                "split": 2019,
+                "n": 6,
+                "gain": -0.09853318436161862
+              }
+            ],
+            "wins": 0,
+            "base_mse": 1.1131704638094584,
+            "extended_mse": 1.3082688663633117,
+            "zero_mse": 0.8883982686809921,
+            "gain_pct": -17.52637254551235
+          },
+          "both_pass": false
+        }
+      },
+      {
+        "species": "Barbatula barbatula",
+        "surveys": 1986,
+        "small_to_large": {
+          "triplets": 33,
+          "sites": 22,
+          "years": 10,
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 33,
+          "sites": 22,
+          "years": 10,
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "surveys": 1338,
+        "small_to_large": {
+          "triplets": 22,
+          "sites": 11,
+          "years": 9,
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 22,
+          "sites": 11,
+          "years": 9,
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbus barbus",
+        "surveys": 625,
+        "small_to_large": {
+          "triplets": 20,
+          "sites": 13,
+          "years": 10,
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 20,
+          "sites": 13,
+          "years": 10,
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "species": "Alburnus alburnus",
+        "surveys": 642,
+        "small_to_large": {
+          "triplets": 27,
+          "sites": 17,
+          "years": 13,
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 27,
+          "sites": 17,
+          "years": 13,
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      }
+    ]
+  },
+  "interpretation": "Four of seven supported species pass held-site small-to-large gate; three also fail held-site reverse. No species passes both held-site and forward-year gates: every forward evaluation has fewer than 20 records. Preserve as partial directional signal, not confirmed carryover, age or flow mechanism."
+}
