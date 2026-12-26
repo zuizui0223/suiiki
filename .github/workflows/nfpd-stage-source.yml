@@ -1,0 +1,31 @@
+name: England NFPD size-stage and CAMELS source gate
+on:
+  push:
+    branches: [main]
+    paths: [scripts/nfpd_stage_source.py, .github/workflows/nfpd-stage-source.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [counts, types, individual, banded, camels]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile scripts/nfpd_stage_source.py
+      - run: python -u scripts/nfpd_stage_source.py --kind ${{ matrix.kind }} --out source
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfpd-source-${{ matrix.kind }}
+          path: source/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 30
