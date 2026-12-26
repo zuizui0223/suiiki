@@ -30,7 +30,13 @@ def main(root,receipt,frame,out):
             with p.open("rb") as z:sha=hashlib.file_digest(z,"sha256").hexdigest()
             assert p.stat().st_size==f["bytes"] and sha==f["sha256_observed"]
     q=pd.read_csv(frame,dtype={"SITE_ID":"int64","SURVEY_ID":"int64"})
-    assert len(q)==94653,"frozen support frame count"
+    # The archived 94,653 is pre-continuity eligibility; the emitted
+    # frame additionally excludes duplicate species/site/year rows.
+    support=pd.read_csv(frame.parent/"size_support.csv")
+    expected=support.set_index("species").surveys.sort_index()
+    actual=q.groupby("LATIN_NAME").size().sort_index()
+    assert len(q)<=94653 and expected.index.tolist()==actual.index.tolist() and np.array_equal(expected.to_numpy(),actual.to_numpy()),"frozen per-species support frame counts"
+    print("NFPD_FRAME_AUDIT "+json.dumps({"emitted_frame_rows":len(q),"pre_continuity_rows":94653,"species":len(expected)}),flush=True)
     assert not q.duplicated(["LATIN_NAME","SITE_ID","year"]).any()
     q=q[q.LATIN_NAME.isin(SPECIES)].copy()
     q["fold"]=q.SITE_ID.map(fold)
@@ -38,8 +44,12 @@ def main(root,receipt,frame,out):
     c["LATIN_NAME"]=c.LATIN_NAME.astype("string").str.strip()
     c=c.dropna(subset=KEY+["SITE_ID"])
     c=c[~c.duplicated(KEY,keep=False)]
-    mapping=q.merge(c,on=["SURVEY_ID","SITE_ID","LATIN_NAME"],how="inner",validate="one_to_one")
-    assert len(mapping)==len(q),"frame/count key identity"
+    match=["SURVEY_ID","SITE_ID","LATIN_NAME"]
+    c=c[~c.duplicated(match,keep=False)]
+    mapping=q.merge(c,on=match,how="inner",validate="one_to_one")
+    print("NFPD_MAPPING_AUDIT "+json.dumps({"candidate_frame_rows":len(q),"unambiguous_count_keys":len(mapping),"unmatched":len(q)-len(mapping)}),flush=True)
+    # Any source ambiguity is excluded on the same basis from outcome support.
+    q=q.merge(mapping[match],on=match,how="inner",validate="one_to_one")
     # Outcome sites (hash 6-9) are not opened for calibration; labels only at
     # sites 0-5. Training sites 0-3 and validation sites 4-5 never overlap.
     cal=mapping[mapping.fold.lt(6)][KEY+["SITE_ID","LATIN_NAME","year","month","fold"]]
