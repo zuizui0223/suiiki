@@ -1,0 +1,396 @@
+{
+  "run_id": 51925526198,
+  "job_id": 160542506075,
+  "head_sha": "a67a1ab223dfa36a34c04278f46515449d55cd29",
+  "job_conclusion": "success",
+  "artifact": {
+    "id": 17903745710,
+    "name": "nfpd-network-support",
+    "size_in_bytes": 1289340,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17903745710",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17903745710/zip",
+    "expired": false,
+    "created_at": "2026-12-26T09:03:49Z",
+    "expires_at": "2027-03-26T09:03:14Z",
+    "updated_at": "2026-12-26T09:03:49Z",
+    "digest": "sha256:c750e8c20663d90d8969a904eb6160f26acf79b41c2fb3832e10899392e1719a",
+    "workflow_run": {
+      "id": 51925526198,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "a67a1ab223dfa36a34c04278f46515449d55cd29"
+    }
+  },
+  "result": {
+    "frame_rows": 92242,
+    "within_2km_candidates": 16243,
+    "fish_single_link": 12851,
+    "gauge_single_link": 13371,
+    "same_link": 4330,
+    "inland_direction_known_nonfictitious": 4330,
+    "geometry_supported_visits": 1655,
+    "name_corroboration_among_matches": 1365,
+    "form_values": {
+      "inlandRiver": 156209,
+      "lake": 24265,
+      "tidalRiver": 11728,
+      "canal": 1520
+    },
+    "flow_direction_values": {
+      "in direction": 193667,
+      "None": 52,
+      "in opposite direction": 3
+    },
+    "fictitious_values": {
+      "0": 193722
+    },
+    "species": [
+      {
+        "species": "Anguilla anguilla",
+        "triple_rows": 200,
+        "network_triplets": 6,
+        "sites": 3,
+        "years": 4,
+        "gauges": 2
+      },
+      {
+        "species": "Esox lucius",
+        "triple_rows": 254,
+        "network_triplets": 4,
+        "sites": 3,
+        "years": 2,
+        "gauges": 3
+      },
+      {
+        "species": "Gasterosteus aculeatus",
+        "triple_rows": 26,
+        "network_triplets": 4,
+        "sites": 2,
+        "years": 2,
+        "gauges": 1
+      },
+      {
+        "species": "Leuciscus cephalus",
+        "triple_rows": 296,
+        "network_triplets": 4,
+        "sites": 3,
+        "years": 3,
+        "gauges": 3
+      },
+      {
+        "species": "Barbatula barbatula",
+        "triple_rows": 98,
+        "network_triplets": 3,
+        "sites": 2,
+        "years": 3,
+        "gauges": 2
+      },
+      {
+        "species": "Cottus gobio",
+        "triple_rows": 160,
+        "network_triplets": 3,
+        "sites": 2,
+        "years": 3,
+        "gauges": 2
+      },
+      {
+        "species": "Barbus barbus",
+        "triple_rows": 53,
+        "network_triplets": 2,
+        "sites": 1,
+        "years": 2,
+        "gauges": 1
+      },
+      {
+        "species": "Gobio gobio",
+        "triple_rows": 258,
+        "network_triplets": 2,
+        "sites": 1,
+        "years": 2,
+        "gauges": 1
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "triple_rows": 267,
+        "network_triplets": 2,
+        "sites": 1,
+        "years": 2,
+        "gauges": 1
+      },
+      {
+        "species": "Perca fluviatilis",
+        "triple_rows": 255,
+        "network_triplets": 2,
+        "sites": 2,
+        "years": 2,
+        "gauges": 2
+      },
+      {
+        "species": "Rutilus rutilus",
+        "triple_rows": 288,
+        "network_triplets": 2,
+        "sites": 1,
+        "years": 2,
+        "gauges": 1
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "triple_rows": 66,
+        "network_triplets": 1,
+        "sites": 1,
+        "years": 1,
+        "gauges": 1
+      },
+      {
+        "species": "Abramis bjoerkna",
+        "triple_rows": 1,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Abramis brama",
+        "triple_rows": 37,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Alburnus alburnus",
+        "triple_rows": 46,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Alosa fallax",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Carassius auratus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Carassius carassius",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Catostomus commersonii",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Chelon labrosus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Cobitis taenia",
+        "triple_rows": 1,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Cyprinus carpio",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Dicentrarchus labrax",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Gymnocephalus cernuus",
+        "triple_rows": 17,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Lampetra fluviatilis",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Lampetra planeri",
+        "triple_rows": 22,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Lepomis gibbosus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Leucaspius delineatus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Leuciscus idus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Liza aurata",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Liza ramada",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Osmerus eperlanus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Petromyzon marinus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Platichthys flesus",
+        "triple_rows": 5,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Pleuronectes platessa",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Pomatoschistus microps",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Pseudorasbora parva",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Pungitius pungitius",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Rhodeus sericeus",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Sander lucioperca",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Scardinius erythrophthalmus",
+        "triple_rows": 9,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Silurus glanis",
+        "triple_rows": 0,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      },
+      {
+        "species": "Tinca tinca",
+        "triple_rows": 27,
+        "network_triplets": 0,
+        "sites": 0,
+        "years": 0,
+        "gauges": 0
+      }
+    ],
+    "scope": "Modern simplified network and gauge polygon geometry candidate; no actual flow, WFD historical reach identity or discharge transfer established."
+  }
+}
