@@ -1,0 +1,61 @@
+name: NFPD age-proxy qualification and river network acquisition
+on:
+  push:
+    branches: [main]
+    paths: [scripts/nfpd_age_proxy.py, scripts/nfpd_network_source.py, .github/workflows/nfpd-age-network.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  age:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-individual
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/individual
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-stage-support
+          run-id: 51924180867
+          github-token: ${{ github.token }}
+          path: support
+      - run: python -u scripts/nfpd_age_proxy.py --root source --receipt evidence/nfpd_source_20261226.json --frame support/qualified_survey_frame.csv --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfpd-age-proxy
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
+  river:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u scripts/nfpd_network_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfpd-open-rivers
+          path: network/
+          compression-level: 0
+          retention-days: 30
