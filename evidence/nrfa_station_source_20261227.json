@@ -1,0 +1,50 @@
+{
+  "run_id": 52117432506,
+  "job_id": 161154207200,
+  "head_sha": "facbf56cf2068bf253fe97bcd31031a0edac97b5",
+  "conclusion": "success",
+  "artifact": {
+    "id": 17979526882,
+    "name": "nrfa-station-inventory",
+    "size_in_bytes": 221437,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17979526882",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17979526882/zip",
+    "expired": false,
+    "created_at": "2026-12-27T13:43:44Z",
+    "expires_at": "2027-01-26T13:43:43Z",
+    "updated_at": "2026-12-27T13:43:44Z",
+    "digest": "sha256:f175a35a91db58429d48d6be998fb104850c96d034d66af524cf5609403f0987",
+    "workflow_run": {
+      "id": 52117432506,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "facbf56cf2068bf253fe97bcd31031a0edac97b5"
+    }
+  },
+  "result": {
+    "url": "https://nrfaapps.ceh.ac.uk/nrfa/ws/station-info?station=%2A&format=json-object&fields=id%2Cname%2Cgrid-reference%2Clat-long%2Ccatchment-area%2Cdata-summary%2Criver%2Clocation",
+    "http_status": 200,
+    "bytes": 2218590,
+    "sha256": "616fa597bf2a7ba2fddc1a3af770c268877ad885b69ad6a9f84f7ba25534ec11",
+    "last_modified": null,
+    "content_type": "application/json",
+    "structure": {
+      "data": {
+        "length": 1604,
+        "first": {
+          "id": "int",
+          "name": "str",
+          "grid-reference": "dict",
+          "lat-long": "dict",
+          "catchment-area": "float",
+          "data-summary": "dict",
+          "river": "str",
+          "location": "str"
+        }
+      }
+    },
+    "acknowledgement": "Data from the UK National River Flow Archive",
+    "scope": "Raw official metadata only; no station qualification or outcome analysis."
+  }
+}
