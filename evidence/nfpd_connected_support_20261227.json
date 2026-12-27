@@ -1,0 +1,484 @@
+{
+  "run_id": 52117203845,
+  "job_id": 161153474224,
+  "head_sha": "b53ab469143e8bb73acda61de15a9c0f2d8b54af",
+  "conclusion": "success",
+  "artifact": {
+    "id": 17979616113,
+    "name": "nfpd-connected-support",
+    "size_in_bytes": 1462084,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17979616113",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/17979616113/zip",
+    "expired": false,
+    "created_at": "2026-12-27T13:42:09Z",
+    "expires_at": "2027-03-27T13:41:34Z",
+    "updated_at": "2026-12-27T13:42:09Z",
+    "digest": "sha256:9a0765389413e79fd1b5823d4d22d363f548c1e8e740d69fbff2d3fda7e1fa90",
+    "workflow_run": {
+      "id": 52117203845,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "b53ab469143e8bb73acda61de15a9c0f2d8b54af"
+    }
+  },
+  "result": {
+    "frame_rows": 92242,
+    "within_5km": 43163,
+    "fish_single_link": 33517,
+    "gauge_single_link": 36360,
+    "endpoint_geometry_direct": 193722,
+    "endpoint_geometry_reverse": 26,
+    "orientation_unambiguous": 193696,
+    "eligible_directed_inland_links": 156199,
+    "path_matches": 6542,
+    "multi_link_matches": 4649,
+    "junction_crossing_matches": 4590,
+    "policies": {
+      "same_link_2km": {
+        "visits": 1655,
+        "triplets": 35,
+        "sites": 6,
+        "gauges": 5,
+        "species": [
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 6,
+            "sites": 3,
+            "years": 4,
+            "gauges": 2
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 4,
+            "sites": 3,
+            "years": 2,
+            "gauges": 3
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 4,
+            "sites": 2,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 4,
+            "sites": 3,
+            "years": 3,
+            "gauges": 3
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 2,
+            "sites": 2,
+            "years": 2,
+            "gauges": 2
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "gauges": 1
+          }
+        ],
+        "meeting_floor": 0,
+        "frozen_size_outcome_upper_bound": 18,
+        "size_upper_bound_by_species": {
+          "Esox lucius": 3,
+          "Barbatula barbatula": 2,
+          "Barbus barbus": 2,
+          "Cottus gobio": 2,
+          "Gobio gobio": 2,
+          "Leuciscus cephalus": 2,
+          "Leuciscus leuciscus": 2,
+          "Rutilus rutilus": 2,
+          "Perca fluviatilis": 1
+        }
+      },
+      "junction_free_2km": {
+        "visits": 1695,
+        "triplets": 35,
+        "sites": 6,
+        "gauges": 5,
+        "species": [
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 6,
+            "sites": 3,
+            "years": 4,
+            "gauges": 2
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 4,
+            "sites": 3,
+            "years": 2,
+            "gauges": 3
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 4,
+            "sites": 2,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 4,
+            "sites": 3,
+            "years": 3,
+            "gauges": 3
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 2,
+            "sites": 2,
+            "years": 2,
+            "gauges": 2
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "gauges": 1
+          }
+        ],
+        "meeting_floor": 0,
+        "frozen_size_outcome_upper_bound": 18,
+        "size_upper_bound_by_species": {
+          "Esox lucius": 3,
+          "Barbatula barbatula": 2,
+          "Barbus barbus": 2,
+          "Cottus gobio": 2,
+          "Gobio gobio": 2,
+          "Leuciscus cephalus": 2,
+          "Leuciscus leuciscus": 2,
+          "Rutilus rutilus": 2,
+          "Perca fluviatilis": 1
+        }
+      },
+      "junction_free_5km": {
+        "visits": 1952,
+        "triplets": 37,
+        "sites": 7,
+        "gauges": 6,
+        "species": [
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 7,
+            "sites": 4,
+            "years": 4,
+            "gauges": 3
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 4,
+            "sites": 3,
+            "years": 2,
+            "gauges": 3
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 4,
+            "sites": 2,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 4,
+            "sites": 3,
+            "years": 3,
+            "gauges": 3
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 3,
+            "sites": 2,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 2,
+            "sites": 2,
+            "years": 2,
+            "gauges": 2
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "gauges": 1
+          }
+        ],
+        "meeting_floor": 0,
+        "frozen_size_outcome_upper_bound": 18,
+        "size_upper_bound_by_species": {
+          "Esox lucius": 3,
+          "Barbatula barbatula": 2,
+          "Barbus barbus": 2,
+          "Cottus gobio": 2,
+          "Gobio gobio": 2,
+          "Leuciscus cephalus": 2,
+          "Leuciscus leuciscus": 2,
+          "Rutilus rutilus": 2,
+          "Perca fluviatilis": 1
+        }
+      },
+      "connected_5km_diagnostic": {
+        "visits": 6542,
+        "triplets": 177,
+        "sites": 25,
+        "gauges": 23,
+        "species": [
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 27,
+            "sites": 13,
+            "years": 15,
+            "gauges": 12
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 23,
+            "sites": 10,
+            "years": 11,
+            "gauges": 10
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 22,
+            "sites": 10,
+            "years": 13,
+            "gauges": 9
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 21,
+            "sites": 11,
+            "years": 14,
+            "gauges": 10
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 19,
+            "sites": 10,
+            "years": 11,
+            "gauges": 8
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 17,
+            "sites": 8,
+            "years": 11,
+            "gauges": 8
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 16,
+            "sites": 10,
+            "years": 10,
+            "gauges": 10
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 8,
+            "sites": 5,
+            "years": 7,
+            "gauges": 5
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 6,
+            "sites": 5,
+            "years": 5,
+            "gauges": 5
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 5,
+            "sites": 3,
+            "years": 5,
+            "gauges": 3
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 5,
+            "sites": 3,
+            "years": 3,
+            "gauges": 2
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 4,
+            "sites": 2,
+            "years": 4,
+            "gauges": 2
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 2,
+            "sites": 1,
+            "years": 2,
+            "gauges": 1
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "gauges": 1
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "gauges": 1
+          }
+        ],
+        "meeting_floor": 0,
+        "frozen_size_outcome_upper_bound": 55,
+        "size_upper_bound_by_species": {
+          "Rutilus rutilus": 10,
+          "Gobio gobio": 8,
+          "Leuciscus cephalus": 8,
+          "Leuciscus leuciscus": 7,
+          "Esox lucius": 6,
+          "Perca fluviatilis": 5,
+          "Barbus barbus": 4,
+          "Cottus gobio": 3,
+          "Barbatula barbatula": 2,
+          "Alburnus alburnus": 2
+        }
+      }
+    },
+    "scope": "Current OS directed network, nearest frozen CAMELS gauge, unique 50m snaps. Junction-free not proof of equivalent local discharge; junction-crossing candidates explicitly diagnostic only. No historical channel or flow series verified."
+  },
+  "interpretation": "Same-link replicate exactly 1655 visits / 35 triplets; junction-free expansion adds only 2 triplets at 5 km; permitting junctions yields 177 but zero species meet prespecified support, and 55 frozen size outcome triplets at most. Do not treat gauge discharge as local discharge. Next seek denser gauge inventory or independently documented local-flow linkage rather than relax path gate."
+}
