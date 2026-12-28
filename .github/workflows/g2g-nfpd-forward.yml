@@ -1,0 +1,109 @@
+name: G2G NFPD gated temporal low-flow transfer
+on:
+  workflow_run:
+    workflows: ["G2G seasonal proxy audit and held-time model qualification"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Completed G2G daily validation run ID"
+        required: true
+        default: "52212828856"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gate:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    outputs:
+      pass: ${{ steps.gate.outputs.pass }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-mean-seasonal-validation
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: validation
+      - id: gate
+        run: |
+          python - <<'PY'
+          import json,os
+          v=json.load(open("validation/summary.json"))
+          passed=v["variant"]=="mean" and all(v["periods"][k]["gate"]=="PASS" for k in ["reference","held_time"])
+          print("G2G_FISH_GATE",passed)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:f.write("pass="+str(passed).lower()+"\n")
+          PY
+  fish:
+    needs: gate
+    if: needs.gate.outputs.pass == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-mean-seasonal-validation
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: validation
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-mean-2001-2021
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: model
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-grid-support
+          run-id: 52211017723
+          github-token: ${{ github.token }}
+          path: grid
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-types
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/types
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-individual
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/individual
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-banded
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/banded
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-stage-support
+          run-id: 51924180867
+          github-token: ${{ github.token }}
+          path: support
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-size-carryover
+          run-id: 51941026829
+          github-token: ${{ github.token }}
+          path: size
+      - run: python -u scripts/g2g_nfpd_forward.py --root source --receipt evidence/nfpd_source_20261226.json --frame support/qualified_survey_frame.csv --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g2g-nfpd-forward
+          path: results/
+          retention-days: 90
