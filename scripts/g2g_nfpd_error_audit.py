@@ -169,17 +169,7 @@ def main(root,receipt,frame,out):
     gate=json.loads(Path("validation/summary.json").read_text())
     if gate["variant"]!="mean" or any(gate["periods"][k]["gate"]!="PASS" for k in ["reference","held_time"]):
         result={"status":"BLOCKED_GAUGE_VALIDATION","gauge_gate":gate["periods"],"fish_outcome_opened":False}
-        frozen=json.loads(Path("evidence/g2g_nfpd_expanded_20261228.json").read_text())["result"]
-    assert result["matched_visits"]==frozen["matched_visits"]
-    for rr,old in zip(result["results"],frozen["results"],strict=True):
-        assert rr["area_min"]==old["area_min"]
-        for direction in ["small_to_large","large_to_small"]:
-            for panel in ["combined","new_only"]:
-                a=rr[direction][panel];b=old[direction][panel]
-                assert a["status"]==b["status"] and a["train_n"]==b["train_n"] and a["test_n"]==b["test_n"] and a["test_sites"]==b["test_sites"]
-                if "mse" in b:assert all(np.isclose(a["mse"][k],b["mse"][k],rtol=1e-10,atol=1e-12) for k in b["mse"])
-    result["frozen_replay_verified"]=True
-    (out/"summary.json").write_text(json.dumps(result,indent=2)+"\n");print("G2G_ERROR_AUDIT "+json.dumps(result),flush=True);return
+        (out/"summary.json").write_text(json.dumps(result,indent=2)+"\n");print("G2G_ERROR_AUDIT "+json.dumps(result),flush=True);return
     for job in json.loads(receipt.read_text())["jobs"]:
         kind=job["receipt"]["kind"]
         if kind not in ["counts","types","individual","banded"]:continue
@@ -236,7 +226,17 @@ def main(root,receipt,frame,out):
             else:row[label]={"status":"NO_TRAIN_SUPPORT"}
         results.append(row)
     result={"status":"COMPLETE","gauge_gate":gate["periods"],"fish_outcome_opened":True,"matched_visits":len(o),"results":results,"scope":"Expanded held-site panel folds 4-5, previously used age-label proxy validation but not size cutoff fitting or prior abundance endpoint. Original fold 6-9 training retained. Combined and new-only results; original 19-site failure retained, no age or causal inference."}
-    (out/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n");print("G2G_EXPANDED "+json.dumps(result,allow_nan=False),flush=True)
+    frozen=json.loads(Path("evidence/g2g_nfpd_expanded_20261228.json").read_text())["result"]
+    assert result["matched_visits"]==frozen["matched_visits"]
+    for rr,old in zip(result["results"],frozen["results"],strict=True):
+        assert rr["area_min"]==old["area_min"]
+        for direction in ["small_to_large","large_to_small"]:
+            for panel in ["combined","new_only"]:
+                a=rr[direction][panel];b=old[direction][panel]
+                assert a["status"]==b["status"] and a["train_n"]==b["train_n"] and a["test_n"]==b["test_n"] and a["test_sites"]==b["test_sites"]
+                if "mse" in b:assert all(np.isclose(a["mse"][k],b["mse"][k],rtol=1e-10,atol=1e-12) for k in b["mse"])
+    result["frozen_replay_verified"]=True
+    (out/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n");print("G2G_ERROR_AUDIT "+json.dumps(result,allow_nan=False),flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ["root","receipt","frame","out"]:p.add_argument("--"+k,type=Path,required=True)

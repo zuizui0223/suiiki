@@ -1,0 +1,6 @@
+{
+  "run_id": 52240845458,
+  "job_id": 161549854708,
+  "conclusion": "failure",
+  "error": "UnboundLocalError result before assignment caused by misplaced frozen-replay check in blocked branch; corrected placement after result construction, no model change."
+}
