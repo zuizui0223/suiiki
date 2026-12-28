@@ -1,0 +1,76 @@
+name: G2G 2001-2014 flow extraction and gauge audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/g2g_daily_model.py, scripts/g2g_daily_nrfa.py, scripts/g2g_daily_validate.py, .github/workflows/g2g-daily-validation.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 xarray==2025.1.2 netCDF4==1.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-grid-support
+          run-id: 52211017723
+          github-token: ${{ github.token }}
+          path: grid
+      - run: python -u scripts/g2g_daily_model.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g2g-daily-model-2001-2014
+          path: model/
+          retention-days: 90
+  measured:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-grid-support
+          run-id: 52211017723
+          github-token: ${{ github.token }}
+          path: grid
+      - run: python -u scripts/g2g_daily_nrfa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g2g-daily-nrfa-2001-2014
+          path: observed/
+          retention-days: 90
+  validate:
+    needs: [model,measured]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-daily-model-2001-2014
+          path: model
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-daily-nrfa-2001-2014
+          path: observed
+      - run: python -u scripts/g2g_daily_validate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g2g-daily-validation
+          path: validation/
+          retention-days: 90

@@ -1,0 +1,1931 @@
+{
+  "run_id": 52211017723,
+  "job_id": 161454708675,
+  "head_sha": "85d0351dc0a6ceb321dc0c8cd145c465d0bba04f",
+  "conclusion": "success",
+  "artifact": {
+    "id": 18016630898,
+    "name": "g2g-grid-support",
+    "size_in_bytes": 1267604,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016630898",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016630898/zip",
+    "expired": false,
+    "created_at": "2026-12-28T02:39:26Z",
+    "expires_at": "2027-03-28T02:38:53Z",
+    "updated_at": "2026-12-28T02:39:26Z",
+    "digest": "sha256:56a8e2e826ff39c40fe9d6fdeba765cd507d89acc2f4749b0c6f0623b5ba4d6b",
+    "workflow_run": {
+      "id": 52211017723,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "85d0351dc0a6ceb321dc0c8cd145c465d0bba04f"
+    }
+  },
+  "result": {
+    "frame_rows": 92242,
+    "grid_dims": [
+      980,
+      601
+    ],
+    "grid_coast_values": {
+      "nan": 360886,
+      "0.0": 216782,
+      "1.0": 11312
+    },
+    "fish_valid_grid": 92221,
+    "noncoastal_valid_grid": 91702,
+    "official_gauge_cells": 626,
+    "valid_gauge_grid": 626,
+    "gauge_candidates": 579,
+    "selected_gauge_ids": [
+      41011,
+      36010,
+      30005,
+      27002,
+      22006,
+      53006,
+      46005,
+      76019,
+      44001,
+      47007,
+      43010,
+      28024,
+      72005,
+      28019,
+      25001,
+      54001,
+      72014,
+      27041,
+      48004,
+      54032,
+      53022,
+      28093,
+      39049,
+      47009
+    ],
+    "policies": {
+      "noncoastal_area1_through2014": {
+        "visits": 71083,
+        "triplets": 1862,
+        "sites": 274,
+        "cells": 261,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 229,
+            "sites": 134,
+            "years": 12,
+            "cells": 134
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 224,
+            "sites": 137,
+            "years": 12,
+            "cells": 136
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 216,
+            "sites": 116,
+            "years": 12,
+            "cells": 115
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 201,
+            "sites": 121,
+            "years": 12,
+            "cells": 121
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 199,
+            "sites": 122,
+            "years": 12,
+            "cells": 122
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 198,
+            "sites": 116,
+            "years": 12,
+            "cells": 116
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 156,
+            "sites": 98,
+            "years": 12,
+            "cells": 97
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 122,
+            "sites": 68,
+            "years": 12,
+            "cells": 62
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 84,
+            "sites": 52,
+            "years": 9,
+            "cells": 49
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 56,
+            "sites": 32,
+            "years": 9,
+            "cells": 32
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 36,
+            "sites": 26,
+            "years": 11,
+            "cells": 26
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 32,
+            "sites": 20,
+            "years": 9,
+            "cells": 20
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 29,
+            "sites": 22,
+            "years": 10,
+            "cells": 22
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 26,
+            "sites": 12,
+            "years": 8,
+            "cells": 12
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 19,
+            "sites": 11,
+            "years": 9,
+            "cells": 10
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 14,
+            "sites": 9,
+            "years": 8,
+            "cells": 8
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 7,
+            "sites": 7,
+            "years": 5,
+            "cells": 7
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 5,
+            "sites": 5,
+            "years": 3,
+            "cells": 4
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 659,
+        "frozen_size_species": [
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 99,
+            "sites": 61,
+            "years": 12,
+            "cells": 61
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 98,
+            "sites": 55,
+            "years": 12,
+            "cells": 55
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 92,
+            "sites": 55,
+            "years": 12,
+            "cells": 55
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 90,
+            "sites": 50,
+            "years": 11,
+            "cells": 50
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 84,
+            "sites": 52,
+            "years": 12,
+            "cells": 52
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 81,
+            "sites": 44,
+            "years": 12,
+            "cells": 44
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 38,
+            "sites": 17,
+            "years": 11,
+            "cells": 16
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 29,
+            "sites": 18,
+            "years": 8,
+            "cells": 18
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 19,
+            "sites": 8,
+            "years": 7,
+            "cells": 8
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 15,
+            "sites": 11,
+            "years": 8,
+            "cells": 11
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 14,
+            "sites": 10,
+            "years": 9,
+            "cells": 10
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      },
+      "noncoastal_area10_through2014": {
+        "visits": 60730,
+        "triplets": 1591,
+        "sites": 236,
+        "cells": 224,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 201,
+            "sites": 117,
+            "years": 12,
+            "cells": 117
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 191,
+            "sites": 120,
+            "years": 12,
+            "cells": 119
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 184,
+            "sites": 98,
+            "years": 12,
+            "cells": 97
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 170,
+            "sites": 104,
+            "years": 12,
+            "cells": 104
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 169,
+            "sites": 103,
+            "years": 12,
+            "cells": 103
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 163,
+            "sites": 96,
+            "years": 12,
+            "cells": 96
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 129,
+            "sites": 81,
+            "years": 12,
+            "cells": 80
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 108,
+            "sites": 59,
+            "years": 12,
+            "cells": 53
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 70,
+            "sites": 44,
+            "years": 9,
+            "cells": 42
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 49,
+            "sites": 29,
+            "years": 9,
+            "cells": 29
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 29,
+            "sites": 21,
+            "years": 10,
+            "cells": 21
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 28,
+            "sites": 18,
+            "years": 9,
+            "cells": 18
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 25,
+            "sites": 19,
+            "years": 9,
+            "cells": 19
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 24,
+            "sites": 10,
+            "years": 8,
+            "cells": 10
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 18,
+            "sites": 10,
+            "years": 9,
+            "cells": 9
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 12,
+            "sites": 7,
+            "years": 7,
+            "cells": 6
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 7,
+            "sites": 7,
+            "years": 5,
+            "cells": 7
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 5,
+            "sites": 5,
+            "years": 3,
+            "cells": 4
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 563,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 86,
+            "sites": 48,
+            "years": 12,
+            "cells": 48
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 83,
+            "sites": 51,
+            "years": 12,
+            "cells": 51
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 80,
+            "sites": 44,
+            "years": 11,
+            "cells": 44
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 75,
+            "sites": 44,
+            "years": 12,
+            "cells": 44
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 73,
+            "sites": 40,
+            "years": 12,
+            "cells": 40
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 71,
+            "sites": 43,
+            "years": 12,
+            "cells": 43
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 33,
+            "sites": 14,
+            "years": 11,
+            "cells": 13
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 26,
+            "sites": 16,
+            "years": 8,
+            "cells": 16
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 16,
+            "sites": 7,
+            "years": 7,
+            "cells": 7
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 12,
+            "sites": 9,
+            "years": 7,
+            "cells": 9
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 8,
+            "sites": 6,
+            "years": 4,
+            "cells": 6
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      },
+      "noncoastal_area50_through2014": {
+        "visits": 49876,
+        "triplets": 1443,
+        "sites": 180,
+        "cells": 175,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 193,
+            "sites": 111,
+            "years": 12,
+            "cells": 111
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 180,
+            "sites": 95,
+            "years": 12,
+            "cells": 94
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 178,
+            "sites": 108,
+            "years": 12,
+            "cells": 108
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 163,
+            "sites": 98,
+            "years": 12,
+            "cells": 98
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 162,
+            "sites": 97,
+            "years": 12,
+            "cells": 97
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 157,
+            "sites": 92,
+            "years": 12,
+            "cells": 92
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 100,
+            "sites": 56,
+            "years": 12,
+            "cells": 56
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 65,
+            "sites": 35,
+            "years": 12,
+            "cells": 33
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 55,
+            "sites": 34,
+            "years": 9,
+            "cells": 34
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 46,
+            "sites": 26,
+            "years": 8,
+            "cells": 26
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 29,
+            "sites": 21,
+            "years": 10,
+            "cells": 21
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 26,
+            "sites": 17,
+            "years": 9,
+            "cells": 17
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 25,
+            "sites": 19,
+            "years": 9,
+            "cells": 19
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 24,
+            "sites": 10,
+            "years": 8,
+            "cells": 10
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 13,
+            "sites": 7,
+            "years": 8,
+            "cells": 7
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 12,
+            "sites": 7,
+            "years": 7,
+            "cells": 6
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 3,
+            "sites": 3,
+            "years": 3,
+            "cells": 3
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 3,
+            "sites": 3,
+            "years": 2,
+            "cells": 3
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 525,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 82,
+            "sites": 45,
+            "years": 12,
+            "cells": 45
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 77,
+            "sites": 42,
+            "years": 11,
+            "cells": 42
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 76,
+            "sites": 45,
+            "years": 12,
+            "cells": 45
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 71,
+            "sites": 38,
+            "years": 12,
+            "cells": 38
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 70,
+            "sites": 40,
+            "years": 12,
+            "cells": 40
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 67,
+            "sites": 40,
+            "years": 12,
+            "cells": 40
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 28,
+            "sites": 12,
+            "years": 9,
+            "cells": 11
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 18,
+            "sites": 11,
+            "years": 6,
+            "cells": 11
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 16,
+            "sites": 7,
+            "years": 7,
+            "cells": 7
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 12,
+            "sites": 9,
+            "years": 7,
+            "cells": 9
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 8,
+            "sites": 6,
+            "years": 4,
+            "cells": 6
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      },
+      "noncoastal_area100_through2014": {
+        "visits": 40747,
+        "triplets": 1330,
+        "sites": 153,
+        "cells": 150,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 181,
+            "sites": 103,
+            "years": 12,
+            "cells": 103
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 175,
+            "sites": 91,
+            "years": 12,
+            "cells": 90
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 164,
+            "sites": 97,
+            "years": 12,
+            "cells": 97
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 151,
+            "sites": 90,
+            "years": 12,
+            "cells": 90
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 149,
+            "sites": 88,
+            "years": 12,
+            "cells": 88
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 148,
+            "sites": 85,
+            "years": 12,
+            "cells": 85
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 82,
+            "sites": 43,
+            "years": 11,
+            "cells": 43
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 52,
+            "sites": 31,
+            "years": 9,
+            "cells": 31
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 47,
+            "sites": 25,
+            "years": 9,
+            "cells": 25
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 44,
+            "sites": 24,
+            "years": 8,
+            "cells": 24
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 28,
+            "sites": 20,
+            "years": 10,
+            "cells": 20
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 25,
+            "sites": 19,
+            "years": 9,
+            "cells": 19
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 24,
+            "sites": 10,
+            "years": 8,
+            "cells": 10
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 22,
+            "sites": 14,
+            "years": 8,
+            "cells": 14
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 13,
+            "sites": 7,
+            "years": 8,
+            "cells": 7
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 12,
+            "sites": 7,
+            "years": 7,
+            "cells": 6
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 3,
+            "sites": 3,
+            "years": 2,
+            "cells": 3
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 497,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 77,
+            "sites": 42,
+            "years": 12,
+            "cells": 42
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 75,
+            "sites": 44,
+            "years": 12,
+            "cells": 44
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 73,
+            "sites": 38,
+            "years": 11,
+            "cells": 38
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 69,
+            "sites": 36,
+            "years": 12,
+            "cells": 36
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 66,
+            "sites": 38,
+            "years": 12,
+            "cells": 38
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 62,
+            "sites": 37,
+            "years": 12,
+            "cells": 37
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 21,
+            "sites": 8,
+            "years": 8,
+            "cells": 8
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 18,
+            "sites": 11,
+            "years": 6,
+            "cells": 11
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 16,
+            "sites": 7,
+            "years": 7,
+            "cells": 7
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 12,
+            "sites": 9,
+            "years": 7,
+            "cells": 9
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 8,
+            "sites": 6,
+            "years": 4,
+            "cells": 6
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      },
+      "noncoastal_area1_through2021": {
+        "visits": 89391,
+        "triplets": 2282,
+        "sites": 321,
+        "cells": 308,
+        "species": [
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 279,
+            "sites": 158,
+            "years": 18,
+            "cells": 157
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 271,
+            "sites": 149,
+            "years": 18,
+            "cells": 150
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 254,
+            "sites": 139,
+            "years": 17,
+            "cells": 139
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 253,
+            "sites": 130,
+            "years": 17,
+            "cells": 129
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 244,
+            "sites": 136,
+            "years": 18,
+            "cells": 136
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 240,
+            "sites": 130,
+            "years": 18,
+            "cells": 130
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 195,
+            "sites": 117,
+            "years": 18,
+            "cells": 116
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 155,
+            "sites": 89,
+            "years": 17,
+            "cells": 83
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 98,
+            "sites": 65,
+            "years": 14,
+            "cells": 62
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 65,
+            "sites": 40,
+            "years": 13,
+            "cells": 40
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 46,
+            "sites": 29,
+            "years": 15,
+            "cells": 30
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 41,
+            "sites": 27,
+            "years": 15,
+            "cells": 28
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 35,
+            "sites": 22,
+            "years": 11,
+            "cells": 22
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 27,
+            "sites": 13,
+            "years": 9,
+            "cells": 13
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 26,
+            "sites": 16,
+            "years": 14,
+            "cells": 15
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 20,
+            "sites": 13,
+            "years": 10,
+            "cells": 13
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 17,
+            "sites": 10,
+            "years": 11,
+            "cells": 9
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 9,
+            "sites": 4,
+            "years": 7,
+            "cells": 4
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 5,
+            "sites": 5,
+            "years": 3,
+            "cells": 4
+          },
+          {
+            "species": "Abramis bjoerkna",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 784,
+        "frozen_size_species": [
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 117,
+            "sites": 69,
+            "years": 18,
+            "cells": 70
+          },
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 115,
+            "sites": 60,
+            "years": 18,
+            "cells": 61
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 108,
+            "sites": 60,
+            "years": 17,
+            "cells": 61
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 106,
+            "sites": 55,
+            "years": 16,
+            "cells": 56
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 99,
+            "sites": 59,
+            "years": 18,
+            "cells": 60
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 94,
+            "sites": 47,
+            "years": 17,
+            "cells": 47
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 50,
+            "sites": 26,
+            "years": 15,
+            "cells": 25
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 33,
+            "sites": 22,
+            "years": 10,
+            "cells": 22
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 25,
+            "sites": 15,
+            "years": 13,
+            "cells": 16
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 21,
+            "sites": 10,
+            "years": 9,
+            "cells": 10
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 16,
+            "sites": 11,
+            "years": 10,
+            "cells": 12
+          }
+        ],
+        "frozen_species_meeting_floor": 7
+      },
+      "noncoastal_area10_through2021": {
+        "visits": 76408,
+        "triplets": 1986,
+        "sites": 279,
+        "cells": 266,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 243,
+            "sites": 133,
+            "years": 18,
+            "cells": 133
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 241,
+            "sites": 139,
+            "years": 18,
+            "cells": 137
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 221,
+            "sites": 118,
+            "years": 17,
+            "cells": 117
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 220,
+            "sites": 111,
+            "years": 17,
+            "cells": 110
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 210,
+            "sites": 117,
+            "years": 18,
+            "cells": 116
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 205,
+            "sites": 111,
+            "years": 18,
+            "cells": 110
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 163,
+            "sites": 96,
+            "years": 18,
+            "cells": 95
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 139,
+            "sites": 78,
+            "years": 17,
+            "cells": 72
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 81,
+            "sites": 54,
+            "years": 14,
+            "cells": 52
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 58,
+            "sites": 37,
+            "years": 13,
+            "cells": 37
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 37,
+            "sites": 25,
+            "years": 14,
+            "cells": 25
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 36,
+            "sites": 23,
+            "years": 13,
+            "cells": 23
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 31,
+            "sites": 20,
+            "years": 11,
+            "cells": 20
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 25,
+            "sites": 15,
+            "years": 14,
+            "cells": 14
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 25,
+            "sites": 11,
+            "years": 9,
+            "cells": 11
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 20,
+            "sites": 13,
+            "years": 10,
+            "cells": 13
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 15,
+            "sites": 8,
+            "years": 10,
+            "cells": 7
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 9,
+            "sites": 4,
+            "years": 7,
+            "cells": 4
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 5,
+            "sites": 5,
+            "years": 3,
+            "cells": 4
+          },
+          {
+            "species": "Abramis bjoerkna",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 688,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 103,
+            "sites": 54,
+            "years": 18,
+            "cells": 54
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 101,
+            "sites": 60,
+            "years": 18,
+            "cells": 60
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 96,
+            "sites": 50,
+            "years": 16,
+            "cells": 50
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 91,
+            "sites": 50,
+            "years": 17,
+            "cells": 50
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 86,
+            "sites": 43,
+            "years": 17,
+            "cells": 43
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 86,
+            "sites": 51,
+            "years": 18,
+            "cells": 51
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 45,
+            "sites": 23,
+            "years": 15,
+            "cells": 22
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 30,
+            "sites": 20,
+            "years": 10,
+            "cells": 20
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 22,
+            "sites": 14,
+            "years": 12,
+            "cells": 14
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 18,
+            "sites": 9,
+            "years": 9,
+            "cells": 9
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 10,
+            "sites": 8,
+            "years": 5,
+            "cells": 8
+          }
+        ],
+        "frozen_species_meeting_floor": 7
+      },
+      "noncoastal_area50_through2021": {
+        "visits": 61803,
+        "triplets": 1788,
+        "sites": 205,
+        "cells": 199,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 233,
+            "sites": 125,
+            "years": 18,
+            "cells": 125
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 226,
+            "sites": 125,
+            "years": 18,
+            "cells": 124
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 215,
+            "sites": 107,
+            "years": 17,
+            "cells": 106
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 214,
+            "sites": 112,
+            "years": 17,
+            "cells": 111
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 201,
+            "sites": 109,
+            "years": 18,
+            "cells": 108
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 198,
+            "sites": 106,
+            "years": 18,
+            "cells": 105
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 128,
+            "sites": 67,
+            "years": 18,
+            "cells": 67
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 81,
+            "sites": 44,
+            "years": 17,
+            "cells": 42
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 60,
+            "sites": 38,
+            "years": 13,
+            "cells": 38
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 52,
+            "sites": 31,
+            "years": 12,
+            "cells": 31
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 37,
+            "sites": 25,
+            "years": 14,
+            "cells": 25
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 36,
+            "sites": 23,
+            "years": 13,
+            "cells": 23
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 29,
+            "sites": 19,
+            "years": 11,
+            "cells": 19
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 25,
+            "sites": 11,
+            "years": 9,
+            "cells": 11
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 18,
+            "sites": 11,
+            "years": 13,
+            "cells": 11
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 15,
+            "sites": 8,
+            "years": 10,
+            "cells": 7
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 7,
+            "sites": 5,
+            "years": 6,
+            "cells": 5
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 3,
+            "sites": 3,
+            "years": 2,
+            "cells": 3
+          },
+          {
+            "species": "Abramis bjoerkna",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 634,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 98,
+            "sites": 50,
+            "years": 17,
+            "cells": 50
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 92,
+            "sites": 52,
+            "years": 17,
+            "cells": 52
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 92,
+            "sites": 47,
+            "years": 16,
+            "cells": 47
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 86,
+            "sites": 46,
+            "years": 17,
+            "cells": 46
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 84,
+            "sites": 41,
+            "years": 17,
+            "cells": 41
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 80,
+            "sites": 46,
+            "years": 17,
+            "cells": 46
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 33,
+            "sites": 17,
+            "years": 13,
+            "cells": 16
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 22,
+            "sites": 14,
+            "years": 12,
+            "cells": 14
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 20,
+            "sites": 13,
+            "years": 7,
+            "cells": 13
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 17,
+            "sites": 8,
+            "years": 8,
+            "cells": 8
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 10,
+            "sites": 8,
+            "years": 5,
+            "cells": 8
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      },
+      "noncoastal_area100_through2021": {
+        "visits": 49875,
+        "triplets": 1643,
+        "sites": 173,
+        "cells": 169,
+        "species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 220,
+            "sites": 116,
+            "years": 18,
+            "cells": 116
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 211,
+            "sites": 114,
+            "years": 18,
+            "cells": 113
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 209,
+            "sites": 102,
+            "years": 17,
+            "cells": 101
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 202,
+            "sites": 104,
+            "years": 17,
+            "cells": 103
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 187,
+            "sites": 98,
+            "years": 18,
+            "cells": 97
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 186,
+            "sites": 100,
+            "years": 18,
+            "cells": 99
+          },
+          {
+            "species": "Anguilla anguilla",
+            "triplets": 104,
+            "sites": 51,
+            "years": 17,
+            "cells": 51
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 56,
+            "sites": 30,
+            "years": 13,
+            "cells": 30
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 54,
+            "sites": 33,
+            "years": 11,
+            "cells": 33
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 48,
+            "sites": 28,
+            "years": 11,
+            "cells": 28
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 37,
+            "sites": 25,
+            "years": 14,
+            "cells": 25
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 35,
+            "sites": 22,
+            "years": 13,
+            "cells": 22
+          },
+          {
+            "species": "Tinca tinca",
+            "triplets": 25,
+            "sites": 11,
+            "years": 9,
+            "cells": 11
+          },
+          {
+            "species": "Abramis brama",
+            "triplets": 23,
+            "sites": 15,
+            "years": 9,
+            "cells": 15
+          },
+          {
+            "species": "Gasterosteus aculeatus",
+            "triplets": 16,
+            "sites": 10,
+            "years": 11,
+            "cells": 10
+          },
+          {
+            "species": "Gymnocephalus cernuus",
+            "triplets": 15,
+            "sites": 8,
+            "years": 10,
+            "cells": 7
+          },
+          {
+            "species": "Scardinius erythrophthalmus",
+            "triplets": 8,
+            "sites": 3,
+            "years": 6,
+            "cells": 3
+          },
+          {
+            "species": "Platichthys flesus",
+            "triplets": 3,
+            "sites": 3,
+            "years": 2,
+            "cells": 3
+          },
+          {
+            "species": "Lampetra planeri",
+            "triplets": 2,
+            "sites": 2,
+            "years": 2,
+            "cells": 2
+          },
+          {
+            "species": "Abramis bjoerkna",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          },
+          {
+            "species": "Cobitis taenia",
+            "triplets": 1,
+            "sites": 1,
+            "years": 1,
+            "cells": 1
+          }
+        ],
+        "frozen_size_upper_bound": 603,
+        "frozen_size_species": [
+          {
+            "species": "Rutilus rutilus",
+            "triplets": 93,
+            "sites": 47,
+            "years": 17,
+            "cells": 47
+          },
+          {
+            "species": "Leuciscus cephalus",
+            "triplets": 91,
+            "sites": 51,
+            "years": 17,
+            "cells": 51
+          },
+          {
+            "species": "Perca fluviatilis",
+            "triplets": 88,
+            "sites": 43,
+            "years": 16,
+            "cells": 43
+          },
+          {
+            "species": "Esox lucius",
+            "triplets": 82,
+            "sites": 39,
+            "years": 17,
+            "cells": 39
+          },
+          {
+            "species": "Leuciscus leuciscus",
+            "triplets": 82,
+            "sites": 44,
+            "years": 17,
+            "cells": 44
+          },
+          {
+            "species": "Gobio gobio",
+            "triplets": 75,
+            "sites": 43,
+            "years": 17,
+            "cells": 43
+          },
+          {
+            "species": "Cottus gobio",
+            "triplets": 24,
+            "sites": 11,
+            "years": 11,
+            "cells": 11
+          },
+          {
+            "species": "Alburnus alburnus",
+            "triplets": 22,
+            "sites": 14,
+            "years": 12,
+            "cells": 14
+          },
+          {
+            "species": "Barbatula barbatula",
+            "triplets": 19,
+            "sites": 12,
+            "years": 7,
+            "cells": 12
+          },
+          {
+            "species": "Phoxinus phoxinus",
+            "triplets": 17,
+            "sites": 8,
+            "years": 8,
+            "cells": 8
+          },
+          {
+            "species": "Barbus barbus",
+            "triplets": 10,
+            "sites": 8,
+            "years": 5,
+            "cells": 8
+          }
+        ],
+        "frozen_species_meeting_floor": 6
+      }
+    },
+    "scope": "Containing grid cell only, not verified local reach or discharge. Area thresholds are sensitivity support diagnostics; actual model daily series and measured gauges not opened; age not inferred."
+  }
+}
