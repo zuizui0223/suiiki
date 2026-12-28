@@ -1,0 +1,12 @@
+{
+  "run_id": 52211337511,
+  "job_id": 161455733229,
+  "conclusion": "failure",
+  "source_bytes": 1015849831,
+  "source_sha256_observed": "b8693c36999dda1a6d2cf2c0ea94289ffb46367268fa7814193f1a3fb4b1a632",
+  "file": "G2G_DailyRiverFlow_Observed_Anthropogenic_19990101_20141231.nc",
+  "variable": "dmflow",
+  "units": "m3.s-1",
+  "error": "unit notation assertion; no flow extraction before failure",
+  "fix": "accept exact documented NetCDF spelling; verify exact source SHA; reuse original 24-gauge measurements"
+}
