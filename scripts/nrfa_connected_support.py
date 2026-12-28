@@ -46,8 +46,9 @@ def main(out):
     tr=Transformer.from_crs(4326,27700,always_xy=True)
     rec=[]
     for s in inventory:
-        gd=(s.get("data-summary") or {}).get("gdf")
-        if not isinstance(gd,dict):continue
+        gdlist=[v for v in (s.get("data-summary") or {}).get("data-types",[]) if v.get("data-type")=="gdf" and v.get("period")=="P1D" and v.get("units")=="m3/s"]
+        if len(gdlist)!=1:continue
+        gd=gdlist[0]
         grid=s.get("grid-reference") or {};ll=s.get("lat-long") or {}
         e=grid.get("easting");n=grid.get("northing")
         lon=ll.get("longitude");lat=ll.get("latitude")
@@ -65,7 +66,7 @@ def main(out):
         rec.append({"gauge_id":s["id"],"gauge_name":s["name"],"gauge_easting":e,"gauge_northing":n,"start":a,"end":b,"camels_polygon":s["id"] in poly.index})
     ng=pd.DataFrame(rec)
     assert len(ng)>0 and ng.gauge_id.is_unique,"no unambiguously parsed daily-flow grid stations"
-    print("NRFA_PARSE "+json.dumps({"coordinate_gdf_stations":len(ng),"dated":int((ng.start.notna()&ng.end.notna()).sum()),"gdf_sample":next((s["data-summary"]["gdf"] for s in inventory if isinstance((s.get("data-summary") or {}).get("gdf"),dict)),{})},default=str),flush=True)
+    print("NRFA_PARSE "+json.dumps({"coordinate_gdf_stations":len(ng),"dated":int((ng.start.notna()&ng.end.notna()).sum()),"gdf_sample":next((v for s in inventory for v in (s.get("data-summary") or {}).get("data-types",[]) if v.get("data-type")=="gdf"),{})},default=str),flush=True)
     # Freeze nearest NRFA eligible station before examining any fish outcomes.
     q=pd.read_csv("support/qualified_survey_frame.csv")
     assert len(q)==92242
