@@ -1,0 +1,63 @@
+name: NRFA expanded directed gauge support audit
+on:
+  push:
+    branches: [main]
+    paths: [scripts/nrfa_connected_support.py, .github/workflows/nrfa-connected-support.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 geopandas==1.0.1 shapely==2.0.7 pyogrio==0.10.0 scipy==1.15.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-camels
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/camels
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-stage-support
+          run-id: 51924180867
+          github-token: ${{ github.token }}
+          path: support
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-open-rivers
+          run-id: 51924951200
+          github-token: ${{ github.token }}
+          path: network
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-size-carryover
+          run-id: 51941026829
+          github-token: ${{ github.token }}
+          path: size
+      - uses: actions/download-artifact@v4
+        with:
+          name: nrfa-station-inventory
+          run-id: 52117432506
+          github-token: ${{ github.token }}
+          path: nrfa
+      - run: python -u scripts/nrfa_connected_support.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nrfa-connected-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
