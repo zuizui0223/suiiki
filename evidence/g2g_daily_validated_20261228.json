@@ -1,0 +1,323 @@
+{
+  "run_id": 52211724778,
+  "head_sha": "6e1467fe6de002875e11771777a40cd20b8d763a",
+  "artifacts": [
+    {
+      "id": 18016009175,
+      "name": "g2g-daily-validation",
+      "size_in_bytes": 1693,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016009175",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016009175/zip",
+      "expired": false,
+      "created_at": "2026-12-28T02:47:44Z",
+      "expires_at": "2027-03-28T02:44:47Z",
+      "updated_at": "2026-12-28T02:47:44Z",
+      "digest": "sha256:9ed7b7908b118ccaa6eb5d1229330e808327298709953651de82b08d2f9b8a1e",
+      "workflow_run": {
+        "id": 52211724778,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "6e1467fe6de002875e11771777a40cd20b8d763a"
+      }
+    },
+    {
+      "id": 18015768158,
+      "name": "g2g-daily-model-2001-2014",
+      "size_in_bytes": 31087719,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18015768158",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18015768158/zip",
+      "expired": false,
+      "created_at": "2026-12-28T02:47:17Z",
+      "expires_at": "2027-03-28T02:44:47Z",
+      "updated_at": "2026-12-28T02:47:17Z",
+      "digest": "sha256:2ed6870126f02c7b354ad8c2d0c8794ae72bd9625f9c655ddacc8e94e1a8746f",
+      "workflow_run": {
+        "id": 52211724778,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "6e1467fe6de002875e11771777a40cd20b8d763a"
+      }
+    }
+  ],
+  "model": {
+    "file": "G2G_DailyRiverFlow_Observed_Anthropogenic_19990101_20141231.nc",
+    "bytes": 1015849831,
+    "sha256_observed": "b8693c36999dda1a6d2cf2c0ea94289ffb46367268fa7814193f1a3fb4b1a632",
+    "model_variable": "dmflow",
+    "model_units": "m3.s-1",
+    "days": 5113,
+    "cells": 1992,
+    "cells_95pct": 1516,
+    "selected_gauges": 24,
+    "gauges_95pct": 24,
+    "scope": "G2G model output only, no local flow identity or biological fit."
+  },
+  "validation": {
+    "selected": 24,
+    "evaluated": 22,
+    "median_daily_spearman": 0.9136582726813398,
+    "median_low_flow_anomaly_spearman": 0.705553043784604,
+    "gate": "PASS",
+    "gauges": [
+      {
+        "gauge": 22006,
+        "area_km2": 276,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 0.9964795619010366,
+        "daily_spearman": 0.8847747583576274,
+        "months": 166,
+        "monthly_mean_spearman": 0.9272727272727272,
+        "low_flow_anomaly_spearman": 0.507366166407732,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 25001,
+        "area_km2": 846,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 1,
+        "daily_spearman": 0.8315639959682338,
+        "months": 168,
+        "monthly_mean_spearman": 0.9698321024898641,
+        "low_flow_anomaly_spearman": 0.6339854104560722,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 27002,
+        "area_km2": 755,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 0.5589673381576374,
+        "status": "INSUFFICIENT_DAILY_PAIR"
+      },
+      {
+        "gauge": 27041,
+        "area_km2": 1590,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 0.9908077449638177,
+        "daily_spearman": 0.8958098457034762,
+        "months": 165,
+        "monthly_mean_spearman": 0.933606710656373,
+        "low_flow_anomaly_spearman": 0.5610400274349044,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 28019,
+        "area_km2": 3079,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 1,
+        "daily_spearman": 0.844876972419447,
+        "months": 168,
+        "monthly_mean_spearman": 0.920804789916204,
+        "low_flow_anomaly_spearman": 0.40404538955635244,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 28024,
+        "area_km2": 412,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 0.9988265206336788,
+        "daily_spearman": 0.8823446981162624,
+        "months": 168,
+        "monthly_mean_spearman": 0.9320488355495267,
+        "low_flow_anomaly_spearman": 0.7248192461501666,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 28093,
+        "area_km2": 1106,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 0.7956190103657343,
+        "status": "INSUFFICIENT_DAILY_PAIR"
+      },
+      {
+        "gauge": 30005,
+        "area_km2": 128,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 0.9863094073929201,
+        "daily_spearman": 0.8351673509599854,
+        "months": 165,
+        "monthly_mean_spearman": 0.8873713617474276,
+        "low_flow_anomaly_spearman": 0.5258755306232475,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 36010,
+        "area_km2": 27,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.9994132603168394,
+        "daily_spearman": 0.8539850977988387,
+        "months": 168,
+        "monthly_mean_spearman": 0.9209489492166153,
+        "low_flow_anomaly_spearman": 0.8346244006039315,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 39049,
+        "area_km2": 31,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.9822022296107961,
+        "daily_spearman": 0.8743381057550262,
+        "months": 163,
+        "monthly_mean_spearman": 0.935496921431382,
+        "low_flow_anomaly_spearman": 0.4473602530521805,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 41011,
+        "area_km2": 155,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 1,
+        "daily_spearman": 0.9185247782390855,
+        "months": 168,
+        "monthly_mean_spearman": 0.9495750679536956,
+        "low_flow_anomaly_spearman": 0.5123581807566097,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 43010,
+        "area_km2": 94,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 0.9749657735184823,
+        "daily_spearman": 0.9112212684579097,
+        "months": 158,
+        "monthly_mean_spearman": 0.9164740396605112,
+        "low_flow_anomaly_spearman": 0.6779277233468708,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 44001,
+        "area_km2": 418,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 1,
+        "daily_spearman": 0.9468516244749725,
+        "months": 168,
+        "monthly_mean_spearman": 0.9593087704557075,
+        "low_flow_anomaly_spearman": 0.825205796918682,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 46005,
+        "area_km2": 23,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.99315470369646,
+        "daily_spearman": 0.9148768807968307,
+        "months": 167,
+        "monthly_mean_spearman": 0.9676352973914478,
+        "low_flow_anomaly_spearman": 0.6955163684791669,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 47007,
+        "area_km2": 57,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 0.9121846274203012,
+        "daily_spearman": 0.9236568615490579,
+        "months": 152,
+        "monthly_mean_spearman": 0.9726863906943047,
+        "low_flow_anomaly_spearman": 0.768024525798598,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 47009,
+        "area_km2": 37,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.9966751417954234,
+        "daily_spearman": 0.9195037362641817,
+        "months": 166,
+        "monthly_mean_spearman": 0.9774960484288816,
+        "low_flow_anomaly_spearman": 0.7170785232277055,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 48004,
+        "area_km2": 26,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.9974574613729709,
+        "daily_spearman": 0.8683982833171474,
+        "months": 167,
+        "monthly_mean_spearman": 0.9363295783647851,
+        "low_flow_anomaly_spearman": 0.47606267556638493,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 53006,
+        "area_km2": 153,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 0.9998044201056131,
+        "daily_spearman": 0.9361270840799201,
+        "months": 168,
+        "monthly_mean_spearman": 0.9715429664761771,
+        "low_flow_anomaly_spearman": 0.7745192413560259,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 53022,
+        "area_km2": 1619,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 0.9638177195384314,
+        "daily_spearman": 0.945436932434133,
+        "months": 152,
+        "monthly_mean_spearman": 0.9760659927965609,
+        "low_flow_anomaly_spearman": 0.6790404948027625,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 54001,
+        "area_km2": 4322,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 1,
+        "daily_spearman": 0.9124396645658489,
+        "months": 168,
+        "monthly_mean_spearman": 0.982817965084202,
+        "low_flow_anomaly_spearman": 0.7155897190900411,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 54032,
+        "area_km2": 6857,
+        "area_stratum": "[1000.0, inf)",
+        "paired_fraction": 0.9921768042245257,
+        "daily_spearman": 0.9237075051318095,
+        "months": 163,
+        "monthly_mean_spearman": 0.9840474171612883,
+        "low_flow_anomaly_spearman": 0.7961412959950304,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 72005,
+        "area_km2": 219,
+        "area_stratum": "[200.0, 1000.0)",
+        "paired_fraction": 0.9647956190103657,
+        "daily_spearman": 0.9542147597186126,
+        "months": 158,
+        "monthly_mean_spearman": 0.9748143708384611,
+        "low_flow_anomaly_spearman": 0.9032487047727633,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 72014,
+        "area_km2": 31,
+        "area_stratum": "[0.0, 50.0)",
+        "paired_fraction": 0.9651867787991395,
+        "daily_spearman": 0.9532751152570087,
+        "months": 156,
+        "monthly_mean_spearman": 0.9830854577926695,
+        "low_flow_anomaly_spearman": 0.8205205234588201,
+        "status": "EVALUATED"
+      },
+      {
+        "gauge": 76019,
+        "area_km2": 64,
+        "area_stratum": "[50.0, 200.0)",
+        "paired_fraction": 0.9927635439076863,
+        "daily_spearman": 0.9180596551825053,
+        "months": 166,
+        "monthly_mean_spearman": 0.957353201592434,
+        "low_flow_anomaly_spearman": 0.7620194736040262,
+        "status": "EVALUATED"
+      }
+    ],
+    "scope": "Independent from fish outcomes; not proof of source model calibration independence or local fish-reach discharge. No bias correction."
+  }
+}

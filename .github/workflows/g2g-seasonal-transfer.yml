@@ -1,0 +1,105 @@
+name: G2G seasonal proxy audit and held-time model qualification
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/g2g-seasonal-transfer.yml, scripts/g2g_seasonal_validate.py, scripts/g2g_mean_model.py, scripts/g2g_nrfa_long.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-seasonal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-daily-model-2001-2014
+          run-id: 52211724778
+          github-token: ${{ github.token }}
+          path: model
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-daily-nrfa-2001-2014
+          run-id: 52211337511
+          github-token: ${{ github.token }}
+          path: observed
+      - run: python -u scripts/g2g_seasonal_validate.py --variant actual
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g2g-actual-seasonal-validation
+          path: validation/
+          retention-days: 90
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-grid-support
+          run-id: 52211017723
+          github-token: ${{ github.token }}
+          path: grid
+      - run: python -u scripts/g2g_nrfa_long.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g2g-nrfa-2001-2021
+          path: observed/
+          retention-days: 90
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 xarray==2025.1.2 netCDF4==1.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-grid-support
+          run-id: 52211017723
+          github-token: ${{ github.token }}
+          path: grid
+      - run: python -u scripts/g2g_mean_model.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g2g-mean-2001-2021
+          path: model/
+          retention-days: 90
+  mean-seasonal:
+    needs: [model, observed]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-mean-2001-2021
+          path: model
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-nrfa-2001-2021
+          path: observed
+      - run: python -u scripts/g2g_seasonal_validate.py --variant mean
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g2g-mean-seasonal-validation
+          path: validation/
+          retention-days: 90
