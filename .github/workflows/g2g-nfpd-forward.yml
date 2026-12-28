@@ -1,5 +1,8 @@
 name: G2G NFPD gated temporal low-flow transfer
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/g2g-nfpd-forward.yml]
   workflow_run:
     workflows: ["G2G seasonal proxy audit and held-time model qualification"]
     types: [completed]
@@ -15,7 +18,7 @@ permissions:
   actions: read
 jobs:
   gate:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     outputs:
       pass: ${{ steps.gate.outputs.pass }}
@@ -23,7 +26,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: g2g-mean-seasonal-validation
-          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id || '52212828856' }}
           github-token: ${{ github.token }}
           path: validation
       - id: gate
@@ -49,13 +52,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: g2g-mean-seasonal-validation
-          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id || '52212828856' }}
           github-token: ${{ github.token }}
           path: validation
       - uses: actions/download-artifact@v4
         with:
           name: g2g-mean-2001-2021
-          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id || '52212828856' }}
           github-token: ${{ github.token }}
           path: model
       - uses: actions/download-artifact@v4

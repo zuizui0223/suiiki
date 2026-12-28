@@ -1,0 +1,7 @@
+{
+  "run_id": 52214061645,
+  "job_id": 161464502503,
+  "head_sha": "e9c66941d34448bc1aa1a915a58f117d7b2de5a3",
+  "conclusion": "failure",
+  "error": "KeyError: 'gate' at final result serialization; seasonal gate uses periods, no results emitted. No model/threshold modifications."
+}

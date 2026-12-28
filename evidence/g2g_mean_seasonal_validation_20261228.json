@@ -1,0 +1,690 @@
+{
+  "run_id": 52212828856,
+  "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94",
+  "model_job": 161460473564,
+  "validation_job": 161464206641,
+  "artifacts": [
+    {
+      "id": 18018295397,
+      "name": "g2g-mean-2001-2021",
+      "size_in_bytes": 53598588,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018295397",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018295397/zip",
+      "expired": false,
+      "created_at": "2026-12-28T03:03:34Z",
+      "expires_at": "2027-03-28T02:53:58Z",
+      "updated_at": "2026-12-28T03:03:34Z",
+      "digest": "sha256:d3d49cec01bb496916e64f4ebeeb4e8722d5be791544fd1170b882e9772fc707",
+      "workflow_run": {
+        "id": 52212828856,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94"
+      }
+    },
+    {
+      "id": 18017415971,
+      "name": "g2g-actual-seasonal-validation",
+      "size_in_bytes": 2063,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017415971",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017415971/zip",
+      "expired": false,
+      "created_at": "2026-12-28T02:54:24Z",
+      "expires_at": "2027-03-28T02:53:58Z",
+      "updated_at": "2026-12-28T02:54:24Z",
+      "digest": "sha256:a13c5a6a508a13f97dc5119f26e5351b8d6d5537de16a3d5c5c120455c1ac2c1",
+      "workflow_run": {
+        "id": 52212828856,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94"
+      }
+    },
+    {
+      "id": 18017176257,
+      "name": "g2g-nrfa-2001-2021",
+      "size_in_bytes": 1680117,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017176257",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017176257/zip",
+      "expired": false,
+      "created_at": "2026-12-28T02:54:40Z",
+      "expires_at": "2027-03-28T02:53:58Z",
+      "updated_at": "2026-12-28T02:54:40Z",
+      "digest": "sha256:c2f5fdde7329c08802256ed6597c8306adb4a85189bc20a7c34a5c767df2473a",
+      "workflow_run": {
+        "id": 52212828856,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94"
+      }
+    },
+    {
+      "id": 18016714330,
+      "name": "g2g-mean-seasonal-validation",
+      "size_in_bytes": 3256,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016714330",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18016714330/zip",
+      "expired": false,
+      "created_at": "2026-12-28T03:04:08Z",
+      "expires_at": "2027-03-28T02:53:58Z",
+      "updated_at": "2026-12-28T03:04:08Z",
+      "digest": "sha256:57a4dceb7e1f2b8de9722b38d9ee5c62fd1f980ce4613b8cbe70f038c303f3ac",
+      "workflow_run": {
+        "id": 52212828856,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94"
+      }
+    }
+  ],
+  "model": {
+    "file": "G2G_DailyRiverFlow_Mean_Anthropogenic_19610101_20211231.nc",
+    "bytes": 3783605570,
+    "sha256_observed": "c71b1524540665cb34156845ad6533768dac3f1564d7a93632181b9ef3b8d2d3",
+    "model_variable": "dmflow",
+    "model_units": "m3.s-1",
+    "days": 7670,
+    "cells": 2305,
+    "cells_95pct": 1739,
+    "selected_gauges": 24,
+    "gauges_95pct": 24,
+    "scope": "G2G model output only, no local flow identity or biological fit."
+  },
+  "validation": {
+    "variant": "mean",
+    "selected": 24,
+    "reference": "2001-2014",
+    "periods": {
+      "reference": {
+        "n": 19,
+        "daily_median": 0.9113635597957758,
+        "seasonal_low_anomaly_median": 0.5808161707404647,
+        "seasonal_low_fraction_median": 0.6999268787801456,
+        "rolling_11month_median": 0.8123582523461099,
+        "gate": "PASS"
+      },
+      "held_time": {
+        "n": 16,
+        "daily_median": 0.918861400303195,
+        "seasonal_low_anomaly_median": 0.5826360852429185,
+        "seasonal_low_fraction_median": 0.6815084935272964,
+        "rolling_11month_median": 0.7806451139675044,
+        "gate": "PASS"
+      }
+    },
+    "gauges": [
+      {
+        "gauge": 22006,
+        "area_km2": 276,
+        "ref_paired_fraction": 0.9964795619010366,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9964795619010366,
+            "months": 166,
+            "daily_spearman": 0.88503813546366,
+            "seasonal_low_fraction_spearman": 0.7372394904575088,
+            "seasonal_low_anomaly_spearman": 0.6314883392628347,
+            "rolling_11month_n": 154,
+            "rolling_11month_spearman": 0.8203853361323441,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 1,
+            "months": 72,
+            "daily_spearman": 0.8697780988246018,
+            "seasonal_low_fraction_spearman": 0.5821793592843524,
+            "seasonal_low_anomaly_spearman": 0.5462801129467911,
+            "rolling_11month_n": 62,
+            "rolling_11month_spearman": 0.6253641211349319,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 25001,
+        "area_km2": 846,
+        "ref_paired_fraction": 1,
+        "periods": {
+          "reference": {
+            "paired_fraction": 1,
+            "months": 168,
+            "daily_spearman": 0.830867432896424,
+            "seasonal_low_fraction_spearman": 0.5637217016050761,
+            "seasonal_low_anomaly_spearman": 0.5296033744613692,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.7139199023486447,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9730839416058394,
+            "months": 68,
+            "daily_spearman": 0.842725169640016,
+            "seasonal_low_fraction_spearman": 0.5917470986919098,
+            "seasonal_low_anomaly_spearman": 0.5053014948506356,
+            "rolling_11month_n": 50,
+            "rolling_11month_spearman": 0.7990131507218726,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 27002,
+        "area_km2": 755,
+        "ref_paired_fraction": 0.5589673381576374,
+        "periods": {},
+        "status": "INSUFFICIENT_REFERENCE"
+      },
+      {
+        "gauge": 27041,
+        "area_km2": 1590,
+        "ref_paired_fraction": 0.9908077449638177,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9908077449638177,
+            "months": 165,
+            "daily_spearman": 0.8958048023041865,
+            "seasonal_low_fraction_spearman": 0.7393527427502209,
+            "seasonal_low_anomaly_spearman": 0.6196384635196546,
+            "rolling_11month_n": 145,
+            "rolling_11month_spearman": 0.8523044525279659,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9215328467153284,
+            "months": 63,
+            "daily_spearman": 0.9169465316580635,
+            "seasonal_low_fraction_spearman": 0.869002745313744,
+            "seasonal_low_anomaly_spearman": 0.7851257391116785,
+            "rolling_11month_n": 17,
+            "rolling_11month_spearman": 0.8564461382632295,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 28019,
+        "area_km2": 3079,
+        "ref_paired_fraction": 1,
+        "periods": {
+          "reference": {
+            "paired_fraction": 1,
+            "months": 168,
+            "daily_spearman": 0.8466291062204174,
+            "seasonal_low_fraction_spearman": 0.4354633913235797,
+            "seasonal_low_anomaly_spearman": 0.5217361832083371,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.2616398676802985,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 1,
+            "months": 72,
+            "daily_spearman": 0.8824972132787704,
+            "seasonal_low_fraction_spearman": 0.6524209720940927,
+            "seasonal_low_anomaly_spearman": 0.7331478056082553,
+            "rolling_11month_n": 62,
+            "rolling_11month_spearman": 0.8815400601594565,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 28024,
+        "area_km2": 412,
+        "ref_paired_fraction": 0.9988265206336788,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9988265206336788,
+            "months": 168,
+            "daily_spearman": 0.8813369030904941,
+            "seasonal_low_fraction_spearman": 0.5283212575958374,
+            "seasonal_low_anomaly_spearman": 0.4218555612433043,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.513330753034974,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9187956204379562,
+            "months": 62,
+            "daily_spearman": 0.9333629674251894,
+            "seasonal_low_fraction_spearman": 0.45411511664603066,
+            "seasonal_low_anomaly_spearman": 0.3928071354937078,
+            "rolling_11month_n": 16,
+            "rolling_11month_spearman": 0.981334678628698,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 28093,
+        "area_km2": 1106,
+        "ref_paired_fraction": 0.7956190103657343,
+        "periods": {},
+        "status": "INSUFFICIENT_REFERENCE"
+      },
+      {
+        "gauge": 30005,
+        "area_km2": 128,
+        "ref_paired_fraction": 0.9863094073929201,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9863094073929201,
+            "months": 165,
+            "daily_spearman": 0.8421640778352275,
+            "seasonal_low_fraction_spearman": 0.5534496176953017,
+            "seasonal_low_anomaly_spearman": 0.40553410292404285,
+            "rolling_11month_n": 145,
+            "rolling_11month_spearman": 0.8222894452826338,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 1,
+            "months": 72,
+            "daily_spearman": 0.8549726024796528,
+            "seasonal_low_fraction_spearman": 0.723838474755839,
+            "seasonal_low_anomaly_spearman": 0.5926633602287678,
+            "rolling_11month_n": 62,
+            "rolling_11month_spearman": 0.8650242925823636,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 36010,
+        "area_km2": 27,
+        "ref_paired_fraction": 0.9994132603168394,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9994132603168394,
+            "months": 168,
+            "daily_spearman": 0.8539853495559221,
+            "seasonal_low_fraction_spearman": 0.7027806872209343,
+            "seasonal_low_anomaly_spearman": 0.5277332212437076,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.8123582523461099,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9927007299270073,
+            "months": 70,
+            "daily_spearman": 0.8513246924216765,
+            "seasonal_low_fraction_spearman": 0.549009767785754,
+            "seasonal_low_anomaly_spearman": 0.2956189805953044,
+            "rolling_11month_n": 50,
+            "rolling_11month_spearman": 0.6834485689587974,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 39049,
+        "area_km2": 31,
+        "ref_paired_fraction": 0.9822022296107961,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9822022296107961,
+            "months": 163,
+            "daily_spearman": 0.8741581448680623,
+            "seasonal_low_fraction_spearman": 0.6663160148888708,
+            "seasonal_low_anomaly_spearman": 0.5524444767147768,
+            "rolling_11month_n": 133,
+            "rolling_11month_spearman": 0.5172422159524589,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9927007299270073,
+            "months": 71,
+            "daily_spearman": 0.8874271382859041,
+            "seasonal_low_fraction_spearman": 0.48916923279965346,
+            "seasonal_low_anomaly_spearman": 0.36085232266606904,
+            "rolling_11month_n": 54,
+            "rolling_11month_spearman": 0.058353868306204114,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 41011,
+        "area_km2": 155,
+        "ref_paired_fraction": 1,
+        "periods": {
+          "reference": {
+            "paired_fraction": 1,
+            "months": 168,
+            "daily_spearman": 0.9187466891733792,
+            "seasonal_low_fraction_spearman": 0.6895783366778344,
+            "seasonal_low_anomaly_spearman": 0.5951727957663324,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.7696495534469799,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.8891423357664233,
+            "months": 63,
+            "daily_spearman": 0.935504672690769,
+            "seasonal_low_fraction_spearman": 0.18913097479255775,
+            "seasonal_low_anomaly_spearman": 0.2671470626378111,
+            "rolling_11month_n": 36,
+            "rolling_11month_spearman": -0.33591328434554585,
+            "status": "INSUFFICIENT"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 43010,
+        "area_km2": 94,
+        "ref_paired_fraction": 0.9749657735184823,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9749657735184823,
+            "months": 158,
+            "daily_spearman": 0.9113635597957758,
+            "seasonal_low_fraction_spearman": 0.6591872281841551,
+            "seasonal_low_anomaly_spearman": 0.5747522562341211,
+            "rolling_11month_n": 97,
+            "rolling_11month_spearman": 0.8399821886730768,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9972627737226277,
+            "months": 71,
+            "daily_spearman": 0.9594269897947736,
+            "seasonal_low_fraction_spearman": 0.46199374944791843,
+            "seasonal_low_anomaly_spearman": 0.5726088102570693,
+            "rolling_11month_n": 56,
+            "rolling_11month_spearman": -0.18497008876216212,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 44001,
+        "area_km2": 418,
+        "ref_paired_fraction": 1,
+        "periods": {
+          "reference": {
+            "paired_fraction": 1,
+            "months": 168,
+            "daily_spearman": 0.9475750752637477,
+            "seasonal_low_fraction_spearman": 0.807621575575373,
+            "seasonal_low_anomaly_spearman": 0.72473428968989,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.8456991595053961,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.7098540145985401,
+            "months": 35,
+            "daily_spearman": 0.925224102499412,
+            "seasonal_low_fraction_spearman": 0.28614972772361474,
+            "seasonal_low_anomaly_spearman": 0.20920748663586358,
+            "rolling_11month_n": 0,
+            "rolling_11month_spearman": null,
+            "status": "INSUFFICIENT"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 46005,
+        "area_km2": 23,
+        "ref_paired_fraction": 0.99315470369646,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.99315470369646,
+            "months": 167,
+            "daily_spearman": 0.9148771559787093,
+            "seasonal_low_fraction_spearman": 0.742101969536935,
+            "seasonal_low_anomaly_spearman": 0.662641546939325,
+            "rolling_11month_n": 147,
+            "rolling_11month_spearman": 0.8569443238585946,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9922445255474452,
+            "months": 72,
+            "daily_spearman": 0.9207762689483265,
+            "seasonal_low_fraction_spearman": 0.7105960149605002,
+            "seasonal_low_anomaly_spearman": 0.5575462652242833,
+            "rolling_11month_n": 62,
+            "rolling_11month_spearman": 0.5445952508952091,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 47007,
+        "area_km2": 57,
+        "ref_paired_fraction": 0.9121846274203012,
+        "periods": {},
+        "status": "INSUFFICIENT_REFERENCE"
+      },
+      {
+        "gauge": 47009,
+        "area_km2": 37,
+        "ref_paired_fraction": 0.9966751417954234,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9966751417954234,
+            "months": 166,
+            "daily_spearman": 0.9195029436196623,
+            "seasonal_low_fraction_spearman": 0.6999268787801456,
+            "seasonal_low_anomaly_spearman": 0.6778900663924735,
+            "rolling_11month_n": 136,
+            "rolling_11month_spearman": 0.5566875856307756,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9922445255474452,
+            "months": 70,
+            "daily_spearman": 0.9375373875018118,
+            "seasonal_low_fraction_spearman": 0.8383245347244503,
+            "seasonal_low_anomaly_spearman": 0.6948185842168004,
+            "rolling_11month_n": 43,
+            "rolling_11month_spearman": 0.9261219553390215,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 48004,
+        "area_km2": 26,
+        "ref_paired_fraction": 0.9974574613729709,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9974574613729709,
+            "months": 167,
+            "daily_spearman": 0.8683983067923111,
+            "seasonal_low_fraction_spearman": 0.5633553344564586,
+            "seasonal_low_anomaly_spearman": 0.4792024695854413,
+            "rolling_11month_n": 147,
+            "rolling_11month_spearman": 0.5922146177801207,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9990875912408759,
+            "months": 72,
+            "daily_spearman": 0.8906988975377892,
+            "seasonal_low_fraction_spearman": 0.6100940477272433,
+            "seasonal_low_anomaly_spearman": 0.42012421864221733,
+            "rolling_11month_n": 62,
+            "rolling_11month_spearman": 0.6386926213264303,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 53006,
+        "area_km2": 153,
+        "ref_paired_fraction": 0.9998044201056131,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9998044201056131,
+            "months": 168,
+            "daily_spearman": 0.9361665813709849,
+            "seasonal_low_fraction_spearman": 0.856933118538423,
+            "seasonal_low_anomaly_spearman": 0.7324386401382073,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.8364000787369338,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9963503649635036,
+            "months": 71,
+            "daily_spearman": 0.9488967474512789,
+            "seasonal_low_fraction_spearman": 0.7593593952042256,
+            "seasonal_low_anomaly_spearman": 0.7419037434155125,
+            "rolling_11month_n": 51,
+            "rolling_11month_spearman": 0.7856381959242853,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 53022,
+        "area_km2": 1619,
+        "ref_paired_fraction": 0.9638177195384314,
+        "periods": {},
+        "status": "INSUFFICIENT_REFERENCE"
+      },
+      {
+        "gauge": 54001,
+        "area_km2": 4322,
+        "ref_paired_fraction": 1,
+        "periods": {
+          "reference": {
+            "paired_fraction": 1,
+            "months": 168,
+            "daily_spearman": 0.912054448004409,
+            "seasonal_low_fraction_spearman": 0.6641051878453826,
+            "seasonal_low_anomaly_spearman": 0.5636330434001577,
+            "rolling_11month_n": 158,
+            "rolling_11month_spearman": 0.7891184232245707,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9753649635036497,
+            "months": 69,
+            "daily_spearman": 0.9322237949041623,
+            "seasonal_low_fraction_spearman": 0.8571603556754498,
+            "seasonal_low_anomaly_spearman": 0.7392182941837298,
+            "rolling_11month_n": 48,
+            "rolling_11month_spearman": 0.7756520320107235,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 54032,
+        "area_km2": 6857,
+        "ref_paired_fraction": 0.9921768042245257,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9921768042245257,
+            "months": 163,
+            "daily_spearman": 0.9233544469449604,
+            "seasonal_low_fraction_spearman": 0.799229377277726,
+            "seasonal_low_anomaly_spearman": 0.795045994742922,
+            "rolling_11month_n": 119,
+            "rolling_11month_spearman": 0.946338247472189,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9434306569343066,
+            "months": 62,
+            "daily_spearman": 0.9350700135198382,
+            "seasonal_low_fraction_spearman": 0.8206237548961353,
+            "seasonal_low_anomaly_spearman": 0.8812025136004524,
+            "rolling_11month_n": 24,
+            "rolling_11month_spearman": 0.6146776120326138,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 72005,
+        "area_km2": 219,
+        "ref_paired_fraction": 0.9647956190103657,
+        "periods": {},
+        "status": "INSUFFICIENT_REFERENCE"
+      },
+      {
+        "gauge": 72014,
+        "area_km2": 31,
+        "ref_paired_fraction": 0.9651867787991395,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9651867787991395,
+            "months": 156,
+            "daily_spearman": 0.9532812258881782,
+            "seasonal_low_fraction_spearman": 0.851801651164873,
+            "seasonal_low_anomaly_spearman": 0.8894978802071735,
+            "rolling_11month_n": 94,
+            "rolling_11month_spearman": 0.9298488125020551,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.9078467153284672,
+            "months": 64,
+            "daily_spearman": 0.9683711906972594,
+            "seasonal_low_fraction_spearman": 0.8561397368135837,
+            "seasonal_low_anomaly_spearman": 0.7514423474563867,
+            "rolling_11month_n": 44,
+            "rolling_11month_spearman": 0.9159717401495342,
+            "status": "EVALUATED"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      },
+      {
+        "gauge": 76019,
+        "area_km2": 64,
+        "ref_paired_fraction": 0.9927635439076863,
+        "periods": {
+          "reference": {
+            "paired_fraction": 0.9927635439076863,
+            "months": 166,
+            "daily_spearman": 0.9180714469884099,
+            "seasonal_low_fraction_spearman": 0.7111722896338671,
+            "seasonal_low_anomaly_spearman": 0.5808161707404647,
+            "rolling_11month_n": 146,
+            "rolling_11month_spearman": 0.7622977884500185,
+            "status": "EVALUATED"
+          },
+          "held_time": {
+            "paired_fraction": 0.8658759124087592,
+            "months": 59,
+            "daily_spearman": 0.9147657069094557,
+            "seasonal_low_fraction_spearman": 0.7501900381022157,
+            "seasonal_low_anomaly_spearman": 0.6833531464303536,
+            "rolling_11month_n": 24,
+            "rolling_11month_spearman": 0.917706042240202,
+            "status": "INSUFFICIENT"
+          }
+        },
+        "status": "REFERENCE_AVAILABLE"
+      }
+    ],
+    "scope": "Season-specific thresholds fixed before held-time evaluation; model calibration independence and local fish discharge not established; no fish outcomes opened."
+  }
+}

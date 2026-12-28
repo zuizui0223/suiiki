@@ -151,7 +151,7 @@ def main(root,receipt,frame,out):
                 else:info["status"]="INSUFFICIENT_REFERENCE_SUPPORT"
                 row[label]=info
             results.append(row)
-    result={"status":"COMPLETE","gauge_gate":gate["gate"],"fish_outcome_opened":True,"matched_visits":len(o),"results":results,"scope":"Mean-anthropogenic model; frozen 2001-14 hydro thresholds and <=2014 fit, >=2016 evaluation; known prior fish-size analyses, not genuinely untouched outcome history; association only; no age or local discharge identity."}
+    result={"status":"COMPLETE","gauge_gate":gate["periods"],"fish_outcome_opened":True,"matched_visits":len(o),"results":results,"scope":"Mean-anthropogenic model; frozen 2001-14 hydro thresholds and <=2014 fit, >=2016 evaluation; known prior fish-size analyses, not genuinely untouched outcome history; association only; no age or local discharge identity."}
     (out/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n");print("G2G_FISH "+json.dumps(result,allow_nan=False),flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser()
