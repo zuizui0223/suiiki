@@ -1,0 +1,3706 @@
+{
+  "run_id": 52217601157,
+  "job_id": 161475812764,
+  "head_sha": "29d590e0ed96930004eebabcfef9b4d6ed4aa6ae",
+  "artifact": {
+    "id": 18018956756,
+    "name": "g2g-nfpd-forward",
+    "size_in_bytes": 8953,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018956756",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018956756/zip",
+    "expired": false,
+    "created_at": "2026-12-28T03:33:39Z",
+    "expires_at": "2027-03-28T03:32:28Z",
+    "updated_at": "2026-12-28T03:33:39Z",
+    "digest": "sha256:09427f37b6df0e221bc6360897c59d592187b31b29cf3c4918190d1acaa0c0b3",
+    "workflow_run": {
+      "id": 52217601157,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "29d590e0ed96930004eebabcfef9b4d6ed4aa6ae"
+    }
+  },
+  "result": {
+    "status": "COMPLETE",
+    "gauge_gate": {
+      "reference": {
+        "n": 19,
+        "daily_median": 0.9113635597957758,
+        "seasonal_low_anomaly_median": 0.5808161707404647,
+        "seasonal_low_fraction_median": 0.6999268787801456,
+        "rolling_11month_median": 0.8123582523461099,
+        "gate": "PASS"
+      },
+      "held_time": {
+        "n": 16,
+        "daily_median": 0.918861400303195,
+        "seasonal_low_anomaly_median": 0.5826360852429185,
+        "seasonal_low_fraction_median": 0.6815084935272964,
+        "rolling_11month_median": 0.7806451139675044,
+        "gate": "PASS"
+      }
+    },
+    "fish_outcome_opened": true,
+    "matched_visits": 25809,
+    "results": [
+      {
+        "species": "Leuciscus cephalus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 100,
+          "sites": 59,
+          "years": 18,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 50,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 11,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.03493020994898676,
+          "cluster_bootstrap_95pct": [
+            -0.2707057023266579,
+            0.2687133345275259
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": -0.03848267591941168
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.0026904905178621874
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.01312502170269536
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": 0.000858041956306399
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": 0.0034476935556245203
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.46793220534571556,
+              "hydro": 0.424847582848422,
+              "main": 0.4364677923663126,
+              "interaction": 0.44715065325117365
+            },
+            "interaction_gain_pct": -2.4475714065736343,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 100,
+          "sites": 59,
+          "years": 18,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 50,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 11,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.0020710028082901993,
+          "cluster_bootstrap_95pct": [
+            -0.2375483262072011,
+            0.3117575442810997
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": -0.0044258082865622494
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.006770532519087213
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.0011917776005948566
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": -0.010591728938810219
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.1765622836094627
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.7802523807915052,
+              "hydro": 0.7704331986107555,
+              "main": 0.8128572261581865,
+              "interaction": 0.8695684929719882
+            },
+            "interaction_gain_pct": -6.9767807911158775,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Rutilus rutilus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 103,
+          "sites": 54,
+          "years": 18,
+          "forward": {
+            "train_n": 86,
+            "train_sites": 48,
+            "train_years": 12,
+            "test_n": 15,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.1548061258906182,
+          "cluster_bootstrap_95pct": [
+            -0.5803377401613359,
+            0.28886147970800985
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 86,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": 0.00018174034371032377
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": 0.013916951645931541
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": 0.004284488767243078
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.019549455096296242
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": 0.01817332111373915
+              }
+            ],
+            "wins": 4,
+            "mse": {
+              "zero": 1.6679573733351558,
+              "hydro": 1.8075540808905295,
+              "main": 1.5118863667048146,
+              "interaction": 1.504796173218648
+            },
+            "interaction_gain_pct": 0.46896338523244596,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 103,
+          "sites": 54,
+          "years": 18,
+          "forward": {
+            "train_n": 86,
+            "train_sites": 48,
+            "train_years": 12,
+            "test_n": 15,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.1519217947564863,
+          "cluster_bootstrap_95pct": [
+            -0.625458083461921,
+            0.35436574772220264
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 86,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.10332965914494197
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": 0.007826202398671878
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": -0.04995369178245257
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.028108253449710463
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": -0.32864315305546254
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.9233918898833968,
+              "hydro": 1.78182189077197,
+              "main": 1.79833786074363,
+              "interaction": 1.919415042028426
+            },
+            "interaction_gain_pct": -6.732727143648609,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 91,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.2660541073114945,
+          "cluster_bootstrap_95pct": [
+            -0.4829865855397474,
+            -0.0139970528954319
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 14,
+                "gain": 0.14557836734376206
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.11229645417371059
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": 0.09584009418072614
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.06930948660115613
+              },
+              {
+                "fold": 4,
+                "n": 24,
+                "gain": 0.07058992022293697
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.7207083058793782,
+              "hydro": 0.6697876569861286,
+              "main": 0.6909058556609332,
+              "interaction": 0.6478318937657935
+            },
+            "interaction_gain_pct": 6.2344184149278,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 91,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.1499695595006263,
+          "cluster_bootstrap_95pct": [
+            -0.27776556292477317,
+            0.48442142393391774
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 14,
+                "gain": -0.0617706472467916
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.11040878999972481
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.05352982503635695
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.03746583173898255
+              },
+              {
+                "fold": 4,
+                "n": 24,
+                "gain": 0.013692305766070945
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.8697707495770676,
+              "hydro": 1.4631346420422242,
+              "main": 1.5655475247571695,
+              "interaction": 1.6010903942822317
+            },
+            "interaction_gain_pct": -2.270315590104821,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Gobio gobio",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 83,
+          "sites": 50,
+          "years": 18,
+          "forward": {
+            "train_n": 68,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.005456492048594987,
+          "cluster_bootstrap_95pct": [
+            -0.4173086131266485,
+            0.3114055179272957
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 68,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": 0.0030217531103040596
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.0685411587399003
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": 0.0021234238659537663
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": -0.0010713077939989435
+              },
+              {
+                "fold": 4,
+                "n": 21,
+                "gain": -0.1030984363590477
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.5855999759326546,
+              "hydro": 0.6294644238773559,
+              "main": 0.7187926434791349,
+              "interaction": 0.7585790221344418
+            },
+            "interaction_gain_pct": -5.535167758914583,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 83,
+          "sites": 50,
+          "years": 18,
+          "forward": {
+            "train_n": 68,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.041626530770062675,
+          "cluster_bootstrap_95pct": [
+            -0.551536062577396,
+            0.43828973425878087
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 68,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": 0.010921493957478656
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.00009374130651407242
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.03754052209053571
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": 0.0006881516075557537
+              },
+              {
+                "fold": 4,
+                "n": 21,
+                "gain": -0.02432853989795647
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.2926453245083942,
+              "hydro": 1.437013950723212,
+              "main": 1.4396621814553674,
+              "interaction": 1.4508534625192453
+            },
+            "interaction_gain_pct": -0.777354660561036,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Perca fluviatilis",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 95,
+          "sites": 49,
+          "years": 16,
+          "forward": {
+            "train_n": 80,
+            "train_sites": 44,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.0828346643947512,
+          "cluster_bootstrap_95pct": [
+            -0.3552776770253694,
+            0.22037356788718152
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 80,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 17,
+                "gain": -0.010981599469596759
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.008201304190199155
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.04261483714888353
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": 0.0036853412303012867
+              },
+              {
+                "fold": 4,
+                "n": 30,
+                "gain": -0.06667594444556219
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.644467270496753,
+              "hydro": 0.49216631319272997,
+              "main": 0.5128547185260985,
+              "interaction": 0.5393225217049068
+            },
+            "interaction_gain_pct": -5.160877383535545,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 95,
+          "sites": 49,
+          "years": 16,
+          "forward": {
+            "train_n": 80,
+            "train_sites": 44,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.13204684008644252,
+          "cluster_bootstrap_95pct": [
+            -0.3304404294968327,
+            0.15519759991733043
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 80,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 17,
+                "gain": -0.012905154316954381
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": -0.001205021631822567
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.0316655516119857
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": 0.009875745247327705
+              },
+              {
+                "fold": 4,
+                "n": 30,
+                "gain": -0.009567620887215855
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.7103961159634711,
+              "hydro": 0.6161091780721087,
+              "main": 0.5151657902568042,
+              "interaction": 0.5239056367682708
+            },
+            "interaction_gain_pct": -1.6965114292837535,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Esox lucius",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 85,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 72,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.2494587502270505,
+          "cluster_bootstrap_95pct": [
+            -0.02828089241536477,
+            0.3894090838123451
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 72,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.09486380148908602
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": 0.04379565530628632
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.01842385653634593
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.03377568784275306
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": 0.04406285622904149
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.4372019629879405,
+              "hydro": 0.36307662422191006,
+              "main": 0.3671163023068776,
+              "interaction": 0.3394421012397225
+            },
+            "interaction_gain_pct": 7.538265365296093,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 85,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 72,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.00837739232699987,
+          "cluster_bootstrap_95pct": [
+            -0.31054276330187675,
+            0.23111298751329307
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 72,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": -0.0006789659528783076
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": -0.000004953437908294944
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.025784454699143478
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.003846205073435527
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.01370277440141765
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.5514418852471176,
+              "hydro": 0.6813312673516327,
+              "main": 0.7048879547488419,
+              "interaction": 0.7155746657299284
+            },
+            "interaction_gain_pct": -1.5160864799987017,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Cottus gobio",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 45,
+          "sites": 23,
+          "years": 15,
+          "forward": {
+            "train_n": 33,
+            "train_sites": 14,
+            "train_years": 11,
+            "test_n": 10,
+            "test_sites": 9,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 45,
+          "sites": 23,
+          "years": 15,
+          "forward": {
+            "train_n": 33,
+            "train_sites": 14,
+            "train_years": 11,
+            "test_n": 10,
+            "test_sites": 9,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbatula barbatula",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 29,
+          "sites": 19,
+          "years": 10,
+          "forward": {
+            "train_n": 25,
+            "train_sites": 15,
+            "train_years": 8,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 29,
+          "sites": 19,
+          "years": 10,
+          "forward": {
+            "train_n": 25,
+            "train_sites": 15,
+            "train_years": 8,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 18,
+          "sites": 9,
+          "years": 9,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 18,
+          "sites": 9,
+          "years": 9,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbus barbus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Alburnus alburnus",
+        "area_min": 1,
+        "small_to_large": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Leuciscus cephalus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 100,
+          "sites": 59,
+          "years": 18,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 50,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 11,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.03493020994898676,
+          "cluster_bootstrap_95pct": [
+            -0.2707057023266579,
+            0.2687133345275259
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": -0.03848267591941168
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.0026904905178621874
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.01312502170269536
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": 0.000858041956306399
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": 0.0034476935556245203
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.46793220534571556,
+              "hydro": 0.424847582848422,
+              "main": 0.4364677923663126,
+              "interaction": 0.44715065325117365
+            },
+            "interaction_gain_pct": -2.4475714065736343,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 100,
+          "sites": 59,
+          "years": 18,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 50,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 11,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.0020710028082901993,
+          "cluster_bootstrap_95pct": [
+            -0.2375483262072011,
+            0.3117575442810997
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": -0.0044258082865622494
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.006770532519087213
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.0011917776005948566
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": -0.010591728938810219
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.1765622836094627
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.7802523807915052,
+              "hydro": 0.7704331986107555,
+              "main": 0.8128572261581865,
+              "interaction": 0.8695684929719882
+            },
+            "interaction_gain_pct": -6.9767807911158775,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Rutilus rutilus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 103,
+          "sites": 54,
+          "years": 18,
+          "forward": {
+            "train_n": 86,
+            "train_sites": 48,
+            "train_years": 12,
+            "test_n": 15,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.1548061258906182,
+          "cluster_bootstrap_95pct": [
+            -0.5803377401613359,
+            0.28886147970800985
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 86,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": 0.00018174034371032377
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": 0.013916951645931541
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": 0.004284488767243078
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.019549455096296242
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": 0.01817332111373915
+              }
+            ],
+            "wins": 4,
+            "mse": {
+              "zero": 1.6679573733351558,
+              "hydro": 1.8075540808905295,
+              "main": 1.5118863667048146,
+              "interaction": 1.504796173218648
+            },
+            "interaction_gain_pct": 0.46896338523244596,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 103,
+          "sites": 54,
+          "years": 18,
+          "forward": {
+            "train_n": 86,
+            "train_sites": 48,
+            "train_years": 12,
+            "test_n": 15,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.1519217947564863,
+          "cluster_bootstrap_95pct": [
+            -0.625458083461921,
+            0.35436574772220264
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 86,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.10332965914494197
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": 0.007826202398671878
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": -0.04995369178245257
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.028108253449710463
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": -0.32864315305546254
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.9233918898833968,
+              "hydro": 1.78182189077197,
+              "main": 1.79833786074363,
+              "interaction": 1.919415042028426
+            },
+            "interaction_gain_pct": -6.732727143648609,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 91,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.2660541073114945,
+          "cluster_bootstrap_95pct": [
+            -0.4829865855397474,
+            -0.0139970528954319
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 14,
+                "gain": 0.14557836734376206
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.11229645417371059
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": 0.09584009418072614
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.06930948660115613
+              },
+              {
+                "fold": 4,
+                "n": 24,
+                "gain": 0.07058992022293697
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.7207083058793782,
+              "hydro": 0.6697876569861286,
+              "main": 0.6909058556609332,
+              "interaction": 0.6478318937657935
+            },
+            "interaction_gain_pct": 6.2344184149278,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 91,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.1499695595006263,
+          "cluster_bootstrap_95pct": [
+            -0.27776556292477317,
+            0.48442142393391774
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 14,
+                "gain": -0.0617706472467916
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.11040878999972481
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.05352982503635695
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.03746583173898255
+              },
+              {
+                "fold": 4,
+                "n": 24,
+                "gain": 0.013692305766070945
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.8697707495770676,
+              "hydro": 1.4631346420422242,
+              "main": 1.5655475247571695,
+              "interaction": 1.6010903942822317
+            },
+            "interaction_gain_pct": -2.270315590104821,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Gobio gobio",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 83,
+          "sites": 50,
+          "years": 18,
+          "forward": {
+            "train_n": 68,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.005456492048594987,
+          "cluster_bootstrap_95pct": [
+            -0.4173086131266485,
+            0.3114055179272957
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 68,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": 0.0030217531103040596
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.0685411587399003
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": 0.0021234238659537663
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": -0.0010713077939989435
+              },
+              {
+                "fold": 4,
+                "n": 21,
+                "gain": -0.1030984363590477
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.5855999759326546,
+              "hydro": 0.6294644238773559,
+              "main": 0.7187926434791349,
+              "interaction": 0.7585790221344418
+            },
+            "interaction_gain_pct": -5.535167758914583,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 83,
+          "sites": 50,
+          "years": 18,
+          "forward": {
+            "train_n": 68,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 5,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.041626530770062675,
+          "cluster_bootstrap_95pct": [
+            -0.551536062577396,
+            0.43828973425878087
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 68,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 18,
+                "gain": 0.010921493957478656
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.00009374130651407242
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.03754052209053571
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": 0.0006881516075557537
+              },
+              {
+                "fold": 4,
+                "n": 21,
+                "gain": -0.02432853989795647
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.2926453245083942,
+              "hydro": 1.437013950723212,
+              "main": 1.4396621814553674,
+              "interaction": 1.4508534625192453
+            },
+            "interaction_gain_pct": -0.777354660561036,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Perca fluviatilis",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 95,
+          "sites": 49,
+          "years": 16,
+          "forward": {
+            "train_n": 80,
+            "train_sites": 44,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.0828346643947512,
+          "cluster_bootstrap_95pct": [
+            -0.3552776770253694,
+            0.22037356788718152
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 80,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 17,
+                "gain": -0.010981599469596759
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.008201304190199155
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.04261483714888353
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": 0.0036853412303012867
+              },
+              {
+                "fold": 4,
+                "n": 30,
+                "gain": -0.06667594444556219
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.644467270496753,
+              "hydro": 0.49216631319272997,
+              "main": 0.5128547185260985,
+              "interaction": 0.5393225217049068
+            },
+            "interaction_gain_pct": -5.160877383535545,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 95,
+          "sites": 49,
+          "years": 16,
+          "forward": {
+            "train_n": 80,
+            "train_sites": 44,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.13204684008644252,
+          "cluster_bootstrap_95pct": [
+            -0.3304404294968327,
+            0.15519759991733043
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 80,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 17,
+                "gain": -0.012905154316954381
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": -0.001205021631822567
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.0316655516119857
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": 0.009875745247327705
+              },
+              {
+                "fold": 4,
+                "n": 30,
+                "gain": -0.009567620887215855
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.7103961159634711,
+              "hydro": 0.6161091780721087,
+              "main": 0.5151657902568042,
+              "interaction": 0.5239056367682708
+            },
+            "interaction_gain_pct": -1.6965114292837535,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Esox lucius",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 85,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 72,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.2494587502270505,
+          "cluster_bootstrap_95pct": [
+            -0.02828089241536477,
+            0.3894090838123451
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 72,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.09486380148908602
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": 0.04379565530628632
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.01842385653634593
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.03377568784275306
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": 0.04406285622904149
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.4372019629879405,
+              "hydro": 0.36307662422191006,
+              "main": 0.3671163023068776,
+              "interaction": 0.3394421012397225
+            },
+            "interaction_gain_pct": 7.538265365296093,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 85,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 72,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.00837739232699987,
+          "cluster_bootstrap_95pct": [
+            -0.31054276330187675,
+            0.23111298751329307
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 72,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": -0.0006789659528783076
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": -0.000004953437908294944
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.025784454699143478
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.003846205073435527
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.01370277440141765
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.5514418852471176,
+              "hydro": 0.6813312673516327,
+              "main": 0.7048879547488419,
+              "interaction": 0.7155746657299284
+            },
+            "interaction_gain_pct": -1.5160864799987017,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Cottus gobio",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 45,
+          "sites": 23,
+          "years": 15,
+          "forward": {
+            "train_n": 33,
+            "train_sites": 14,
+            "train_years": 11,
+            "test_n": 10,
+            "test_sites": 9,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 45,
+          "sites": 23,
+          "years": 15,
+          "forward": {
+            "train_n": 33,
+            "train_sites": 14,
+            "train_years": 11,
+            "test_n": 10,
+            "test_sites": 9,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbatula barbatula",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 29,
+          "sites": 19,
+          "years": 10,
+          "forward": {
+            "train_n": 25,
+            "train_sites": 15,
+            "train_years": 8,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 29,
+          "sites": 19,
+          "years": 10,
+          "forward": {
+            "train_n": 25,
+            "train_sites": 15,
+            "train_years": 8,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 18,
+          "sites": 9,
+          "years": 9,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 18,
+          "sites": 9,
+          "years": 9,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbus barbus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Alburnus alburnus",
+        "area_min": 10,
+        "small_to_large": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Leuciscus cephalus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 92,
+          "sites": 52,
+          "years": 17,
+          "forward": {
+            "train_n": 76,
+            "train_sites": 45,
+            "train_years": 12,
+            "test_n": 12,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.02861883954496384,
+          "cluster_bootstrap_95pct": [
+            -0.29374671957252446,
+            0.28008006759939097
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 76,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.037835835409697705
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.004794785450479178
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.005794487703835338
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": -0.0015239408245100172
+              },
+              {
+                "fold": 4,
+                "n": 27,
+                "gain": -0.00017315203823120573
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.4921685316960514,
+              "hydro": 0.468151726536787,
+              "main": 0.4747965617975327,
+              "interaction": 0.4853180608758039
+            },
+            "interaction_gain_pct": -2.2160015309373504,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 92,
+          "sites": 52,
+          "years": 17,
+          "forward": {
+            "train_n": 76,
+            "train_sites": 45,
+            "train_years": 12,
+            "test_n": 12,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.041614800344178485,
+          "cluster_bootstrap_95pct": [
+            -0.2518137256614341,
+            0.3656392445836589
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 76,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.0014243797916076995
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": 0.002558159409729255
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.00400718793320165
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": 0.0029888126769521683
+              },
+              {
+                "fold": 4,
+                "n": 27,
+                "gain": -0.11214277759903102
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.805192076424734,
+              "hydro": 0.8073448161051161,
+              "main": 0.8612946601817606,
+              "interaction": 0.8937211915481296
+            },
+            "interaction_gain_pct": -3.764859213167071,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Rutilus rutilus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 98,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 45,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.21812182795222057,
+          "cluster_bootstrap_95pct": [
+            -0.774441360073684,
+            0.2657300264476639
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 13,
+                "gain": 0.005431295415773807
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": -0.017921281574514003
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": 0.021441741223470867
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.11067604181131552
+              },
+              {
+                "fold": 4,
+                "n": 26,
+                "gain": 0.01937847483682309
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 1.7056531092226708,
+              "hydro": 1.8114536529539047,
+              "main": 1.5490967483921838,
+              "interaction": 1.554478605085493
+            },
+            "interaction_gain_pct": -0.3474190168493374,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 98,
+          "sites": 50,
+          "years": 17,
+          "forward": {
+            "train_n": 82,
+            "train_sites": 45,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.12882870710104474,
+          "cluster_bootstrap_95pct": [
+            -0.5805606407749435,
+            0.3812555935643063
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 82,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 13,
+                "gain": -0.12284544088303817
+              },
+              {
+                "fold": 1,
+                "n": 15,
+                "gain": 0.009464829677511832
+              },
+              {
+                "fold": 2,
+                "n": 16,
+                "gain": -0.09324032564867624
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.014971404081703055
+              },
+              {
+                "fold": 4,
+                "n": 26,
+                "gain": -0.36407444525109245
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.831344389517799,
+              "hydro": 1.870011524801458,
+              "main": 1.9110097686965373,
+              "interaction": 2.04688876446055
+            },
+            "interaction_gain_pct": -7.110324499109866,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 86,
+          "sites": 46,
+          "years": 17,
+          "forward": {
+            "train_n": 70,
+            "train_sites": 40,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.23922608334467324,
+          "cluster_bootstrap_95pct": [
+            -0.4922300417351205,
+            0.029728559632335467
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 70,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.1278663167808014
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.11185734382675128
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": 0.07604833124376764
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.04735121920718666
+              },
+              {
+                "fold": 4,
+                "n": 23,
+                "gain": 0.04509715837499373
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.7597604118528729,
+              "hydro": 0.6898105618897266,
+              "main": 0.7074897684342424,
+              "interaction": 0.6833692707641733
+            },
+            "interaction_gain_pct": 3.4093069251659336,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 86,
+          "sites": 46,
+          "years": 17,
+          "forward": {
+            "train_n": 70,
+            "train_sites": 40,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.1042229133380541,
+          "cluster_bootstrap_95pct": [
+            -0.2743883650612264,
+            0.41143297817959584
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 70,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": -0.13209114154085444
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.057857490173545134
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": -0.10708694112809769
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.0039044044068425876
+              },
+              {
+                "fold": 4,
+                "n": 23,
+                "gain": 0.000025157337148806747
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.8453557807651713,
+              "hydro": 1.1818551569759088,
+              "main": 1.248509377814242,
+              "interaction": 1.3057198222042499
+            },
+            "interaction_gain_pct": -4.582299933554834,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Gobio gobio",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 77,
+          "sites": 45,
+          "years": 17,
+          "forward": {
+            "train_n": 64,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 7,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.04132028610747685,
+          "cluster_bootstrap_95pct": [
+            -0.4542505046952497,
+            0.29599664761910793
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 64,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 16,
+                "gain": -0.0031617675368392772
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.06816783083200306
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.000010545443448140013
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": -0.0004051772956969457
+              },
+              {
+                "fold": 4,
+                "n": 19,
+                "gain": -0.05319777892066058
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.53849969721581,
+              "hydro": 0.5726370627497553,
+              "main": 0.6273433907983833,
+              "interaction": 0.6540735280581114
+            },
+            "interaction_gain_pct": -4.260846236972404,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 77,
+          "sites": 45,
+          "years": 17,
+          "forward": {
+            "train_n": 64,
+            "train_sites": 39,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 7,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.10930321592278688,
+          "cluster_bootstrap_95pct": [
+            -0.5494551178198273,
+            0.34779927946854206
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 64,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 16,
+                "gain": 0.05538608961187941
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": 0.01012623322259465
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.020723257771826042
+              },
+              {
+                "fold": 3,
+                "n": 7,
+                "gain": 0.005669014122106436
+              },
+              {
+                "fold": 4,
+                "n": 19,
+                "gain": -0.035250239792816274
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 1.367965381063374,
+              "hydro": 1.409072987537642,
+              "main": 1.4218207405560321,
+              "interaction": 1.4185096604262215
+            },
+            "interaction_gain_pct": 0.23287606062883937,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Perca fluviatilis",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 92,
+          "sites": 47,
+          "years": 16,
+          "forward": {
+            "train_n": 77,
+            "train_sites": 42,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.11944535805350082,
+          "cluster_bootstrap_95pct": [
+            -0.37760687963171224,
+            0.17523558896743066
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 77,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.009941171379594271
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.015779644282538252
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.07652132632727371
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": 0.010735122241532058
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.04961539332469561
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.6552232489930261,
+              "hydro": 0.47841602889076623,
+              "main": 0.5044796573223359,
+              "interaction": 0.5276550275134892
+            },
+            "interaction_gain_pct": -4.593915702005313,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 92,
+          "sites": 47,
+          "years": 16,
+          "forward": {
+            "train_n": 77,
+            "train_sites": 42,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.09398167500994489,
+          "cluster_bootstrap_95pct": [
+            -0.25413191733128626,
+            0.20366166158599874
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 77,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.024427055941978915
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.014372822546394659
+              },
+              {
+                "fold": 2,
+                "n": 11,
+                "gain": -0.016864191022570307
+              },
+              {
+                "fold": 3,
+                "n": 15,
+                "gain": -0.002136294093669555
+              },
+              {
+                "fold": 4,
+                "n": 29,
+                "gain": -0.014421982225020724
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.7056556641626746,
+              "hydro": 0.5923220321465212,
+              "main": 0.4698993401363372,
+              "interaction": 0.48059869512982417
+            },
+            "interaction_gain_pct": -2.276946162636162,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Esox lucius",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 84,
+          "sites": 41,
+          "years": 17,
+          "forward": {
+            "train_n": 71,
+            "train_sites": 38,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.2481599986922772,
+          "cluster_bootstrap_95pct": [
+            -0.04961740434273032,
+            0.39106683188247265
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 71,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.09757917346217126
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": 0.04760988831645663
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.021498052910283033
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.023903206063192517
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": 0.035802894789729034
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.39813327633833884,
+              "hydro": 0.37138643991332765,
+              "main": 0.3763232868670156,
+              "interaction": 0.3496445783302032
+            },
+            "interaction_gain_pct": 7.0893057825146215,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 84,
+          "sites": 41,
+          "years": 17,
+          "forward": {
+            "train_n": 71,
+            "train_sites": 38,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.06772162270990517,
+          "cluster_bootstrap_95pct": [
+            -0.26877025493581597,
+            0.3030355076826709
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 71,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.005095948530984495
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": -0.02330786445205757
+              },
+              {
+                "fold": 2,
+                "n": 13,
+                "gain": -0.00037320079245439786
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.013615456188140251
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": -0.02957284503993962
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.5659535138062521,
+              "hydro": 0.6967834734570276,
+              "main": 0.7377800728357634,
+              "interaction": 0.7504728082369262
+            },
+            "interaction_gain_pct": -1.720395530930574,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Cottus gobio",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 33,
+          "sites": 17,
+          "years": 13,
+          "forward": {
+            "train_n": 28,
+            "train_sites": 12,
+            "train_years": 9,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 33,
+          "sites": 17,
+          "years": 13,
+          "forward": {
+            "train_n": 28,
+            "train_sites": 12,
+            "train_years": 9,
+            "test_n": 4,
+            "test_sites": 4,
+            "test_years": 3,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbatula barbatula",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 20,
+          "sites": 13,
+          "years": 7,
+          "forward": {
+            "train_n": 18,
+            "train_sites": 11,
+            "train_years": 6,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 20,
+          "sites": 13,
+          "years": 7,
+          "forward": {
+            "train_n": 18,
+            "train_sites": 11,
+            "train_years": 6,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 17,
+          "sites": 8,
+          "years": 8,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 0,
+            "test_sites": 0,
+            "test_years": 0,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 17,
+          "sites": 8,
+          "years": 8,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 0,
+            "test_sites": 0,
+            "test_years": 0,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbus barbus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Alburnus alburnus",
+        "area_min": 50,
+        "small_to_large": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Leuciscus cephalus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 91,
+          "sites": 51,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 12,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.02439820094749527,
+          "cluster_bootstrap_95pct": [
+            -0.2897048670078226,
+            0.27157897519422475
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.05687991542402859
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": -0.0056602218158896545
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.0056836213083934495
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": -0.005358242268937108
+              },
+              {
+                "fold": 4,
+                "n": 26,
+                "gain": -0.00018500040865437883
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.4924347934637298,
+              "hydro": 0.48354675935367736,
+              "main": 0.4938396723285615,
+              "interaction": 0.5096100350162778
+            },
+            "interaction_gain_pct": -3.193417534349874,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 91,
+          "sites": 51,
+          "years": 17,
+          "forward": {
+            "train_n": 75,
+            "train_sites": 44,
+            "train_years": 12,
+            "test_n": 12,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.12516798598127965,
+          "cluster_bootstrap_95pct": [
+            -0.13754373347949486,
+            0.3676482657514599
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 75,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.09698009770717508
+              },
+              {
+                "fold": 1,
+                "n": 11,
+                "gain": 0.024621980106095176
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": 0.05672503263957923
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": 0.02446020256621617
+              },
+              {
+                "fold": 4,
+                "n": 26,
+                "gain": -0.05232708649877982
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.823491896343478,
+              "hydro": 0.7708672653712578,
+              "main": 0.8614565185951369,
+              "interaction": 0.8803722401912257
+            },
+            "interaction_gain_pct": -2.195783674251661,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Rutilus rutilus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 93,
+          "sites": 47,
+          "years": 17,
+          "forward": {
+            "train_n": 77,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.29683036171784055,
+          "cluster_bootstrap_95pct": [
+            -0.8229196602383029,
+            0.2250192908829883
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 77,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 13,
+                "gain": 0.022333491551911777
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": -0.03335385466552909
+              },
+              {
+                "fold": 2,
+                "n": 15,
+                "gain": 0.0712888667375009
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.2020822854030675
+              },
+              {
+                "fold": 4,
+                "n": 25,
+                "gain": 0.029490189500007702
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 1.6892218563687595,
+              "hydro": 1.7192808998329796,
+              "main": 1.4930667122447143,
+              "interaction": 1.4970175765650051
+            },
+            "interaction_gain_pct": -0.26461405159525775,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 93,
+          "sites": 47,
+          "years": 17,
+          "forward": {
+            "train_n": 77,
+            "train_sites": 42,
+            "train_years": 12,
+            "test_n": 14,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.11366455815866151,
+          "cluster_bootstrap_95pct": [
+            -0.5511601516626743,
+            0.3759885855348134
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 77,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 13,
+                "gain": -0.12517605307559276
+              },
+              {
+                "fold": 1,
+                "n": 12,
+                "gain": 0.0029033612426365707
+              },
+              {
+                "fold": 2,
+                "n": 15,
+                "gain": -0.10622777616123535
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": 0.018162548727621353
+              },
+              {
+                "fold": 4,
+                "n": 25,
+                "gain": -0.45388978920161405
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 1.8698477895227972,
+              "hydro": 1.7740079587082729,
+              "main": 1.7864814439195105,
+              "interaction": 1.949179136692172
+            },
+            "interaction_gain_pct": -9.107158281795847,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Leuciscus leuciscus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 82,
+          "sites": 44,
+          "years": 17,
+          "forward": {
+            "train_n": 66,
+            "train_sites": 38,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.21430732059731,
+          "cluster_bootstrap_95pct": [
+            -0.4557755169185771,
+            0.06197077113738888
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 66,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.11264563481000422
+              },
+              {
+                "fold": 1,
+                "n": 9,
+                "gain": -0.15204829464370384
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": 0.07106694008010811
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.05430732529806634
+              },
+              {
+                "fold": 4,
+                "n": 22,
+                "gain": 0.02502080085695113
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.7082895573214436,
+              "hydro": 0.714307836153132,
+              "main": 0.7812136845835883,
+              "interaction": 0.7723192693343518
+            },
+            "interaction_gain_pct": 1.1385380754021845,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 82,
+          "sites": 44,
+          "years": 17,
+          "forward": {
+            "train_n": 66,
+            "train_sites": 38,
+            "train_years": 12,
+            "test_n": 13,
+            "test_sites": 9,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.14031778035519402,
+          "cluster_bootstrap_95pct": [
+            -0.21707681833049733,
+            0.4708076978071128
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 66,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": -0.11783711227836913
+              },
+              {
+                "fold": 1,
+                "n": 9,
+                "gain": -0.05596007502382827
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": 0.037251546330500096
+              },
+              {
+                "fold": 3,
+                "n": 12,
+                "gain": -0.016974911837720486
+              },
+              {
+                "fold": 4,
+                "n": 22,
+                "gain": -0.010554123902025037
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.5994163349883627,
+              "hydro": 0.7720568639189593,
+              "main": 0.829688422543699,
+              "interaction": 0.8632312257329392
+            },
+            "interaction_gain_pct": -4.042819241276496,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Gobio gobio",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 72,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 59,
+            "train_sites": 36,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 7,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.02792288804497229,
+          "cluster_bootstrap_95pct": [
+            -0.41799406023481056,
+            0.3640632766537598
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 59,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 16,
+                "gain": -0.006475950759925131
+              },
+              {
+                "fold": 1,
+                "n": 8,
+                "gain": -0.07495344540821991
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.004490151079983851
+              },
+              {
+                "fold": 3,
+                "n": 6,
+                "gain": -0.006287096463865494
+              },
+              {
+                "fold": 4,
+                "n": 19,
+                "gain": -0.05181571273000163
+              }
+            ],
+            "wins": 0,
+            "mse": {
+              "zero": 0.5406008158614488,
+              "hydro": 0.6155387640549929,
+              "main": 0.6834657998127339,
+              "interaction": 0.7135471790988471
+            },
+            "interaction_gain_pct": -4.401299859386576,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 72,
+          "sites": 42,
+          "years": 17,
+          "forward": {
+            "train_n": 59,
+            "train_sites": 36,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 7,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.12528911675274973,
+          "cluster_bootstrap_95pct": [
+            -0.5206553334766202,
+            0.4077729217989481
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 59,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 16,
+                "gain": 0.05317173965003463
+              },
+              {
+                "fold": 1,
+                "n": 8,
+                "gain": 0.01359800557281965
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.05408906367879873
+              },
+              {
+                "fold": 3,
+                "n": 6,
+                "gain": 0.01131655880521143
+              },
+              {
+                "fold": 4,
+                "n": 19,
+                "gain": -0.017724118484498508
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 1.3912657992381492,
+              "hydro": 1.4049875994696432,
+              "main": 1.3953554347198174,
+              "interaction": 1.3928168103932528
+            },
+            "interaction_gain_pct": 0.18193388318111792,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Perca fluviatilis",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 88,
+          "sites": 43,
+          "years": 16,
+          "forward": {
+            "train_n": 73,
+            "train_sites": 38,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.11734564502731509,
+          "cluster_bootstrap_95pct": [
+            -0.39530992523858743,
+            0.23766300196453174
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 73,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.03325607140775699
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.016363809978242688
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.05035494897633258
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": 0.015212153369165926
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": -0.09206109053772693
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.6433850802581226,
+              "hydro": 0.43346523054618086,
+              "main": 0.47088483613137405,
+              "interaction": 0.5079256696784732
+            },
+            "interaction_gain_pct": -7.866219233435867,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 88,
+          "sites": 43,
+          "years": 16,
+          "forward": {
+            "train_n": 73,
+            "train_sites": 38,
+            "train_years": 11,
+            "test_n": 13,
+            "test_sites": 8,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": -0.09764371119562379,
+          "cluster_bootstrap_95pct": [
+            -0.29847365615769744,
+            0.2726069021330734
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 73,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 15,
+                "gain": -0.06238914109799654
+              },
+              {
+                "fold": 1,
+                "n": 7,
+                "gain": 0.014559202117284398
+              },
+              {
+                "fold": 2,
+                "n": 10,
+                "gain": -0.032204325355907115
+              },
+              {
+                "fold": 3,
+                "n": 13,
+                "gain": -0.02443024108888303
+              },
+              {
+                "fold": 4,
+                "n": 28,
+                "gain": -0.02384835723615142
+              }
+            ],
+            "wins": 1,
+            "mse": {
+              "zero": 0.7183751919470643,
+              "hydro": 0.6872849682204858,
+              "main": 0.5239058706275639,
+              "interaction": 0.5530235338166891
+            },
+            "interaction_gain_pct": -5.557804335012784,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Esox lucius",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 82,
+          "sites": 39,
+          "years": 17,
+          "forward": {
+            "train_n": 69,
+            "train_sites": 36,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.24348538749913268,
+          "cluster_bootstrap_95pct": [
+            -0.07951180637321426,
+            0.4022217118409729
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 69,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.07508257577801969
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": 0.026142218386048965
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": -0.03637598878577075
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.011196332850168966
+              },
+              {
+                "fold": 4,
+                "n": 27,
+                "gain": 0.036214947663623986
+              }
+            ],
+            "wins": 3,
+            "mse": {
+              "zero": 0.3867254316678971,
+              "hydro": 0.3893179244080701,
+              "main": 0.3955875601148735,
+              "interaction": 0.3749085202751348
+            },
+            "interaction_gain_pct": 5.227424197498465,
+            "status": "PASS"
+          },
+          "status": "EVALUATED_REFERENCE"
+        },
+        "large_to_small": {
+          "triplets": 82,
+          "sites": 39,
+          "years": 17,
+          "forward": {
+            "train_n": 69,
+            "train_sites": 36,
+            "train_years": 12,
+            "test_n": 11,
+            "test_sites": 6,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coef_standardized_interaction": 0.10821040601552037,
+          "cluster_bootstrap_95pct": [
+            -0.29070599954346005,
+            0.34151059929617195
+          ],
+          "bootstrap_n": 500,
+          "site_cv": {
+            "n": 69,
+            "splits": [
+              {
+                "fold": 0,
+                "n": 11,
+                "gain": 0.01773930379802713
+              },
+              {
+                "fold": 1,
+                "n": 5,
+                "gain": -0.031019020506205863
+              },
+              {
+                "fold": 2,
+                "n": 12,
+                "gain": 0.025428261617505443
+              },
+              {
+                "fold": 3,
+                "n": 14,
+                "gain": -0.02531264711759179
+              },
+              {
+                "fold": 4,
+                "n": 27,
+                "gain": -0.04937216270171629
+              }
+            ],
+            "wins": 2,
+            "mse": {
+              "zero": 0.5840494586310939,
+              "hydro": 0.7161484098039137,
+              "main": 0.766659700864376,
+              "interaction": 0.7803660097353171
+            },
+            "interaction_gain_pct": -1.7877956615546475,
+            "status": "FAIL_OR_INSUFFICIENT"
+          },
+          "status": "EVALUATED_REFERENCE"
+        }
+      },
+      {
+        "species": "Cottus gobio",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 24,
+          "sites": 11,
+          "years": 11,
+          "forward": {
+            "train_n": 21,
+            "train_sites": 8,
+            "train_years": 8,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 24,
+          "sites": 11,
+          "years": 11,
+          "forward": {
+            "train_n": 21,
+            "train_sites": 8,
+            "train_years": 8,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 2,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbatula barbatula",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 19,
+          "sites": 12,
+          "years": 7,
+          "forward": {
+            "train_n": 18,
+            "train_sites": 11,
+            "train_years": 6,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 19,
+          "sites": 12,
+          "years": 7,
+          "forward": {
+            "train_n": 18,
+            "train_sites": 11,
+            "train_years": 6,
+            "test_n": 1,
+            "test_sites": 1,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 17,
+          "sites": 8,
+          "years": 8,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 0,
+            "test_sites": 0,
+            "test_years": 0,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 17,
+          "sites": 8,
+          "years": 8,
+          "forward": {
+            "train_n": 16,
+            "train_sites": 7,
+            "train_years": 7,
+            "test_n": 0,
+            "test_sites": 0,
+            "test_years": 0,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Barbus barbus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 10,
+          "sites": 8,
+          "years": 5,
+          "forward": {
+            "train_n": 8,
+            "train_sites": 6,
+            "train_years": 4,
+            "test_n": 2,
+            "test_sites": 2,
+            "test_years": 1,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      },
+      {
+        "species": "Alburnus alburnus",
+        "area_min": 100,
+        "small_to_large": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        },
+        "large_to_small": {
+          "triplets": 22,
+          "sites": 14,
+          "years": 12,
+          "forward": {
+            "train_n": 12,
+            "train_sites": 9,
+            "train_years": 7,
+            "test_n": 9,
+            "test_sites": 5,
+            "test_years": 4,
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "status": "INSUFFICIENT_REFERENCE_SUPPORT"
+        }
+      }
+    ],
+    "scope": "Mean-anthropogenic model; frozen 2001-14 hydro thresholds and <=2014 fit, >=2016 evaluation; known prior fish-size analyses, not genuinely untouched outcome history; association only; no age or local discharge identity."
+  }
+}
