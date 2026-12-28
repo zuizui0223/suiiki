@@ -59,7 +59,19 @@ with zipfile.ZipFile(source/"GSIM_metadata.zip") as z:
     assert c["gsim.no"].is_unique
     meta=c.set_index("gsim.no")
 with zipfile.ZipFile(source/"GSIM_indices.zip") as z:
-    h=pd.read_csv(z.open("GSIM_indices/HOMOGENEITY/monthly_homogeneity.csv"))
+    # Read the publisher CSV with explicit row-width validation; quarantine, never shift columns.
+    with z.open("GSIM_indices/HOMOGENEITY/monthly_homogeneity.csv") as fh:
+        reader=csv.reader(io.TextIOWrapper(fh,encoding="utf-8-sig"))
+        header=next(reader); valid=[];bad=[]
+        assert "gsim.no" in header and len(set(header))==len(header)
+        for row in reader:
+            if len(row)!=len(header):
+                bad.append({"line":reader.line_num,"width":len(row),"expected":len(header),"row":row})
+            else:valid.append(row)
+        (o/"homogeneity_malformed_rows.json").write_text(json.dumps(bad,indent=2))
+        print("GSIM_HOMOGENEITY_AUDIT",json.dumps({"valid":len(valid),"malformed":len(bad),"header":header,"first_bad":bad[:2]}),flush=True)
+        h=pd.DataFrame(valid,columns=header)
+        h=h.replace({"NA":np.nan,"":np.nan})
     assert h["gsim.no"].is_unique
     h=h.set_index("gsim.no")
     paths=[p for p in z.namelist() if p.endswith(".mon")]

@@ -1,0 +1,108 @@
+{
+  "source_dois": [
+    "10.6084/m9.figshare.24316816.v1",
+    "10.6084/m9.figshare.c.3739145",
+    "10.1594/PANGAEA.887477",
+    "10.1594/PANGAEA.887470"
+  ],
+  "records": [
+    {
+      "label": "figshare:24316816",
+      "url": "https://ndownloader.figshare.com/files/45731274",
+      "file": "figshare/24316816/data_myers.csv",
+      "http_status": 200,
+      "content_type": "text/csv",
+      "last_modified": "Sun, 15 Nov 2026 19:40:20 GMT",
+      "bytes": 5425824,
+      "sha256_observed": "6cfb4fa3b53bbc8ce4978dceef4660256282c9d414ea7a9a2daf2413cf5c0a50",
+      "md5_observed": "da5bdfa11f700055c26b6250f83300b6",
+      "publisher_md5": "da5bdfa11f700055c26b6250f83300b6",
+      "status": "ACQUIRED"
+    },
+    {
+      "label": "figshare:5245072",
+      "url": "https://ndownloader.figshare.com/files/8964583",
+      "file": "figshare/5245072/data to Figshare.zip",
+      "http_status": 200,
+      "content_type": "binary/octet-stream",
+      "last_modified": "Fri, 30 Apr 2021 16:28:14 GMT",
+      "bytes": 31226902,
+      "sha256_observed": "27a98c143876a446136c7dbeb9d091981ad5b9ad14de16bcf350746c3e47ffba",
+      "md5_observed": "d8ac4d0662178e340dedd11957068d43",
+      "publisher_md5": "d8ac4d0662178e340dedd11957068d43",
+      "zip_members": 13,
+      "zip_uncompressed": 51977698,
+      "zip_first_members": [
+        {
+          "name": "Basin042017_3119.cpg",
+          "size": 5,
+          "crc": 243350608
+        },
+        {
+          "name": "Basin042017_3119.dbf",
+          "size": 923546,
+          "crc": 1918079266
+        },
+        {
+          "name": "Basin042017_3119.idm",
+          "size": 235,
+          "crc": 1859841573
+        },
+        {
+          "name": "Basin042017_3119.ind",
+          "size": 300032,
+          "crc": 1765056642
+        },
+        {
+          "name": "Basin042017_3119.prj",
+          "size": 145,
+          "crc": 2940436309
+        },
+        {
+          "name": "Basin042017_3119.sbn",
+          "size": 30692,
+          "crc": 4246813291
+        },
+        {
+          "name": "Basin042017_3119.sbx",
+          "size": 1796,
+          "crc": 72408982
+        },
+        {
+          "name": "Basin042017_3119.shp",
+          "size": 41052000,
+          "crc": 1258498435
+        },
+        {
+          "name": "Basin042017_3119.shp.xml",
+          "size": 8749,
+          "crc": 1314730309
+        },
+        {
+          "name": "Basin042017_3119.shx",
+          "size": 25052,
+          "crc": 3134090021
+        },
+        {
+          "name": "Drainage_Basins_Table.csv",
+          "size": 283396,
+          "crc": 4022120912
+        },
+        {
+          "name": "Occurrence_Table.csv",
+          "size": 8394100,
+          "crc": 1762046661
+        },
+        {
+          "name": "References_Table.csv",
+          "size": 957950,
+          "crc": 1809846856
+        }
+      ],
+      "status": "ACQUIRED"
+    }
+  ],
+  "scope": "Figshare-only retry using documented download_url; source acquisition and archive inventory only; no biological association or basin-flow equivalence established. GSIM CC-BY-SA-3.0, consult provider metadata for other licenses.",
+  "run": 52241891998,
+  "artifact": 18028401645
+}
