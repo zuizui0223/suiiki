@@ -1,0 +1,31 @@
+name: Global native fish exact-ID trait coverage
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-native-panel.yml, scripts/global_fish_native_panel.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: global_sources
+      - run: python -u scripts/global_fish_native_panel.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-native-panel
+          path: fish_panel/
+          retention-days: 90
