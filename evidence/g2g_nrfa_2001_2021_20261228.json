@@ -1,0 +1,327 @@
+{
+  "run_id": 52212828856,
+  "job_id": 161460473867,
+  "artifact": {
+    "id": 18017176257,
+    "name": "g2g-nrfa-2001-2021",
+    "size_in_bytes": 1680117,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017176257",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18017176257/zip",
+    "expired": false,
+    "created_at": "2026-12-28T02:54:40Z",
+    "expires_at": "2027-03-28T02:53:58Z",
+    "updated_at": "2026-12-28T02:54:40Z",
+    "digest": "sha256:c2f5fdde7329c08802256ed6597c8306adb4a85189bc20a7c34a5c767df2473a",
+    "workflow_run": {
+      "id": 52212828856,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "04041ec04da7497f6249a945ded3bd6173695d94"
+    }
+  },
+  "result": {
+    "selected": 24,
+    "success": 24,
+    "receipts": [
+      {
+        "gauge": 22006,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 144077,
+        "sha256_observed": "99490ffffe857df66d76bf0c25d2affd4c7c68ca26cc83c25b19857211c6492c",
+        "rows": 7670,
+        "flags": {
+          "": 7652,
+          "E": 18
+        }
+      },
+      {
+        "gauge": 25001,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 140139,
+        "sha256_observed": "85ded61d00ef0794aaa9f1c460f827776f0ba34e4b1d3163fbdee7a289db4583",
+        "rows": 7670,
+        "flags": {
+          "": 7611,
+          "S": 32,
+          "E": 27
+        }
+      },
+      {
+        "gauge": 27002,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 78341,
+        "sha256_observed": "1e0dcbda9c66704457196fc6cb37786d8f0182be09c05f07aef9cd6c03c428fa",
+        "rows": 3942,
+        "flags": {
+          "": 2858,
+          "E": 1084
+        }
+      },
+      {
+        "gauge": 27041,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 140720,
+        "sha256_observed": "7c545f2daaeb18986d27ef8a1e12bab7e5dd8bf403d5d3ae910575467049d4fc",
+        "rows": 7670,
+        "flags": {
+          "": 7435,
+          "E": 235
+        }
+      },
+      {
+        "gauge": 28019,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 138710,
+        "sha256_observed": "ac1f67f8a7f005eda7b47470dffd9fad8ac135b61400f1b420311d0474512c8d",
+        "rows": 7670,
+        "flags": {
+          "": 7670
+        }
+      },
+      {
+        "gauge": 28024,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 146298,
+        "sha256_observed": "016146f498e2e09c50caa5b6794f1ff77e67924487c8e85eb0801bd87770d33b",
+        "rows": 7670,
+        "flags": {
+          "": 7486,
+          "E": 184
+        }
+      },
+      {
+        "gauge": 28093,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 156076,
+        "sha256_observed": "625f8ba939c4a2bb406b994f5fad80f14d725ce605319de2137768503fa3b35c",
+        "rows": 7670,
+        "flags": {
+          "": 6219,
+          "S": 1099,
+          "E": 352
+        }
+      },
+      {
+        "gauge": 30005,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 145544,
+        "sha256_observed": "2da9558e05b6655fb17c5f9b9dbe111a39c3875862e88aba8affb43edc6f4ad1",
+        "rows": 7670,
+        "flags": {
+          "": 7600,
+          "E": 70
+        }
+      },
+      {
+        "gauge": 36010,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 147194,
+        "sha256_observed": "00d7f062c3be9dff994bb629dd634d52a3982fc7c136ab4c63520bf009790647",
+        "rows": 7670,
+        "flags": {
+          "": 7651,
+          "S": 15,
+          "E": 4
+        }
+      },
+      {
+        "gauge": 39049,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 148253,
+        "sha256_observed": "7d4758801167a0b98fb411daf20bf844001a61b6109b9882399b3f253c9c5d62",
+        "rows": 7670,
+        "flags": {
+          "": 7484,
+          "E": 175,
+          "S": 11
+        }
+      },
+      {
+        "gauge": 41011,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 143383,
+        "sha256_observed": "4103a79ae30afa4e79e875342a6a1484452c6bd6c1ff642650ac4a305b4b5427",
+        "rows": 7670,
+        "flags": {
+          "": 7427,
+          "S": 184,
+          "E": 59
+        }
+      },
+      {
+        "gauge": 43010,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 146670,
+        "sha256_observed": "8384c2838bd0969d6c662af813883f5a4971dba00001b47686287862b0730a6d",
+        "rows": 7660,
+        "flags": {
+          "": 7530,
+          "E": 130
+        }
+      },
+      {
+        "gauge": 44001,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 149151,
+        "sha256_observed": "fb1a8ecdc533e9fe9df8ff2b9398a122b306f45d8ef6553ee638b057fb96e103",
+        "rows": 7670,
+        "flags": {
+          "": 7027,
+          "E": 549,
+          "S": 94
+        }
+      },
+      {
+        "gauge": 46005,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 145159,
+        "sha256_observed": "0e98e6500b794fe4ba913890497e43efefbebf29581e455818079cb1b80704dd",
+        "rows": 7670,
+        "flags": {
+          "": 7615,
+          "E": 55
+        }
+      },
+      {
+        "gauge": 47007,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 136072,
+        "sha256_observed": "b1f897cfb2cb7b7ce8692e3dda1f22694b19996ca3f2fb5307bd28eda82de578",
+        "rows": 7236,
+        "flags": {
+          "": 7178,
+          "E": 58
+        }
+      },
+      {
+        "gauge": 47009,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 145416,
+        "sha256_observed": "16c17ceb4aba972c3c98947a23b241db038a79bf805f73a3aed07a6d90289f61",
+        "rows": 7670,
+        "flags": {
+          "": 7636,
+          "E": 34
+        }
+      },
+      {
+        "gauge": 48004,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 145555,
+        "sha256_observed": "b96f4c985d8a0e25da0054a3cd020a1c4d0c48b7bd93bc68386e05cb32cf14e3",
+        "rows": 7670,
+        "flags": {
+          "": 7655,
+          "E": 15
+        }
+      },
+      {
+        "gauge": 53006,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 144852,
+        "sha256_observed": "69d211fc96f1528df6426c2be58e74d922f7e62b47ab8b152dde517a54212407",
+        "rows": 7670,
+        "flags": {
+          "": 7657,
+          "E": 13
+        }
+      },
+      {
+        "gauge": 53022,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 146196,
+        "sha256_observed": "b7868ea9db932f21d454ac98f66a2c5ee38cf247ed0a947ce1bf9c67b5fb0b2e",
+        "rows": 7572,
+        "flags": {
+          "": 7390,
+          "E": 180,
+          "S": 2
+        }
+      },
+      {
+        "gauge": 54001,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 139370,
+        "sha256_observed": "f2de654b79b773b629bfa56fb0146b6ddc807191dca67811a55d9f2e67297fbf",
+        "rows": 7670,
+        "flags": {
+          "": 7616,
+          "E": 54
+        }
+      },
+      {
+        "gauge": 54032,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 140705,
+        "sha256_observed": "e04d1ce76cfbcc782aef3597fc721cbec09cb1d57af87025d3c47e6fee136dc3",
+        "rows": 7667,
+        "flags": {
+          "": 7506,
+          "S": 84,
+          "E": 77
+        }
+      },
+      {
+        "gauge": 72005,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 144698,
+        "sha256_observed": "eb2bdbf9f480be364029b1d228b11505fd9a4b5f4ee56a74de8278c14c22c66f",
+        "rows": 7670,
+        "flags": {
+          "": 7036,
+          "E": 562,
+          "S": 72
+        }
+      },
+      {
+        "gauge": 72014,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 148271,
+        "sha256_observed": "6758417a893c255db8d9482a242e5808ce83c89d153f234d646d42a9db13e06d",
+        "rows": 7634,
+        "flags": {
+          "": 7140,
+          "E": 492,
+          "S": 2
+        }
+      },
+      {
+        "gauge": 76019,
+        "status": "OK",
+        "http_status": 200,
+        "bytes": 147782,
+        "sha256_observed": "9ba5ddc5cfc59e3e49c943a2232222eb113805519dca378dcdd98e854a2b1738",
+        "rows": 7670,
+        "flags": {
+          "": 7331,
+          "E": 339
+        }
+      }
+    ],
+    "acknowledgement": "Data from the UK National River Flow Archive"
+  }
+}
