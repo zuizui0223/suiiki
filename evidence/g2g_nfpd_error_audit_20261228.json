@@ -1,0 +1,3460 @@
+{
+  "run_id": 52241360320,
+  "job_id": 161551500982,
+  "artifacts": [
+    {
+      "id": 18028231577,
+      "name": "g2g-nfpd-error-audit",
+      "size_in_bytes": 16661,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18028231577",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18028231577/zip",
+      "expired": false,
+      "created_at": "2026-12-28T06:42:18Z",
+      "expires_at": "2027-03-28T06:40:42Z",
+      "updated_at": "2026-12-28T06:42:18Z",
+      "digest": "sha256:9859ca72856af774a4e9bd0c2fe7de768fa56288c6508269894b04b41c74a280",
+      "workflow_run": {
+        "id": 52241360320,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "d7e4216be6e4f030883718627ee4198de314a002"
+      }
+    }
+  ],
+  "result": {
+    "status": "COMPLETE",
+    "gauge_gate": {
+      "reference": {
+        "n": 19,
+        "daily_median": 0.9113635597957758,
+        "seasonal_low_anomaly_median": 0.5808161707404647,
+        "seasonal_low_fraction_median": 0.6999268787801456,
+        "rolling_11month_median": 0.8123582523461099,
+        "gate": "PASS"
+      },
+      "held_time": {
+        "n": 16,
+        "daily_median": 0.918861400303195,
+        "seasonal_low_anomaly_median": 0.5826360852429185,
+        "seasonal_low_fraction_median": 0.6815084935272964,
+        "rolling_11month_median": 0.7806451139675044,
+        "gate": "PASS"
+      }
+    },
+    "fish_outcome_opened": true,
+    "matched_visits": 39141,
+    "results": [
+      {
+        "area_min": 1,
+        "small_to_large": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 140,
+            "train_sites": 70,
+            "test_sites": 29,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 19
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 23
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 24
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 15
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 21
+              }
+            },
+            "status": "FAIL",
+            "mse": {
+              "zero": 0.6414620623506747,
+              "hydro": 0.6400693114268422,
+              "main": 0.5671957160597206,
+              "common": 0.5812617659943731,
+              "heterogeneous": 0.6230501475805198
+            },
+            "heterogeneous_gain_pct": -9.84747062421716,
+            "common_gain_pct": -2.4799288034769607,
+            "year_wins": 1,
+            "species_wins": 1,
+            "by_year": [
+              {
+                "year": 2016,
+                "n": 42,
+                "gain": -0.025483623367934805
+              },
+              {
+                "year": 2017,
+                "n": 38,
+                "gain": -0.01697771219536226
+              },
+              {
+                "year": 2018,
+                "n": 22,
+                "gain": 0.018910414740108683
+              },
+              {
+                "year": 2019,
+                "n": 34,
+                "gain": -0.16030629544194652
+              },
+              {
+                "year": 2021,
+                "n": 4,
+                "gain": -0.021217870224903124
+              }
+            ],
+            "by_species": [
+              {
+                "species": "Cottus gobio",
+                "n": 21,
+                "gain": -0.10402309778513197,
+                "mse": {
+                  "zero": 0.6758817345571229,
+                  "hydro": 0.712707240146415,
+                  "main": 0.34128036358844327,
+                  "common": 0.3526919604249464,
+                  "heterogeneous": 0.44530346137357524
+                }
+              },
+              {
+                "species": "Esox lucius",
+                "n": 15,
+                "gain": -0.06532092168144488,
+                "mse": {
+                  "zero": 0.24665910171791483,
+                  "hydro": 0.4418333060681151,
+                  "main": 0.42154148419799853,
+                  "common": 0.4119636777322441,
+                  "heterogeneous": 0.4868624058794434
+                }
+              },
+              {
+                "species": "Gobio gobio",
+                "n": 24,
+                "gain": 0.0015620147177322075,
+                "mse": {
+                  "zero": 0.6301595843675974,
+                  "hydro": 0.764792533069639,
+                  "main": 0.6904149837311423,
+                  "common": 0.7434769694131923,
+                  "heterogeneous": 0.6888529690134101
+                }
+              },
+              {
+                "species": "Leuciscus cephalus",
+                "n": 19,
+                "gain": -0.030871449068535894,
+                "mse": {
+                  "zero": 0.3773141830766837,
+                  "hydro": 0.5176867757168155,
+                  "main": 0.45858229432610875,
+                  "common": 0.4697289747719423,
+                  "heterogeneous": 0.48945374339464465
+                }
+              },
+              {
+                "species": "Leuciscus leuciscus",
+                "n": 21,
+                "gain": -0.1100892449790919,
+                "mse": {
+                  "zero": 0.6999415313274815,
+                  "hydro": 0.613518134860313,
+                  "main": 0.6304694372753217,
+                  "common": 0.6070512121720204,
+                  "heterogeneous": 0.7405586822544136
+                }
+              },
+              {
+                "species": "Perca fluviatilis",
+                "n": 17,
+                "gain": -0.04415075606000729,
+                "mse": {
+                  "zero": 0.5907750738178811,
+                  "hydro": 0.62338595696108,
+                  "main": 0.5850320089256988,
+                  "common": 0.603694674703587,
+                  "heterogeneous": 0.6291827649857061
+                }
+              },
+              {
+                "species": "Rutilus rutilus",
+                "n": 23,
+                "gain": -0.03808756578911476,
+                "mse": {
+                  "zero": 1.269503227590042,
+                  "hydro": 0.8065612331655179,
+                  "main": 0.8430494403733313,
+                  "common": 0.8802248927426786,
+                  "heterogeneous": 0.8811370061624461
+                }
+              }
+            ],
+            "audit": {
+              "site_cluster_bootstrap": {
+                "carryover_vs_hydro": {
+                  "point_pct": 11.385266261972749,
+                  "percentile_95": [
+                    0.4333009341230939,
+                    22.71433299366355
+                  ],
+                  "positive_fraction": 0.97725
+                },
+                "carryover_vs_zero": {
+                  "point_pct": 11.577667745275654,
+                  "percentile_95": [
+                    -24.231406387938137,
+                    32.70657693544376
+                  ],
+                  "positive_fraction": 0.7895
+                },
+                "common_vs_main": {
+                  "point_pct": -2.4799288034769607,
+                  "percentile_95": [
+                    -4.53232321925484,
+                    0.8670645554557644
+                  ],
+                  "positive_fraction": 0.06175
+                },
+                "heterogeneous_vs_main": {
+                  "point_pct": -9.84747062421716,
+                  "percentile_95": [
+                    -17.286083106831036,
+                    -5.273360266816534
+                  ],
+                  "positive_fraction": 0
+                }
+              },
+              "replicates": 4000,
+              "requested": 4000,
+              "sites": 29,
+              "leave_one_site": [
+                {
+                  "omitted": "269",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.762493057569978,
+                    "carryover_vs_zero": 7.417571962951708,
+                    "common_vs_main": -2.3326084506140266,
+                    "heterogeneous_vs_main": -10.70748859745827
+                  }
+                },
+                {
+                  "omitted": "428",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.736831419383199,
+                    "carryover_vs_zero": 8.88600384487318,
+                    "common_vs_main": -1.433385409626542,
+                    "heterogeneous_vs_main": -11.47880382557207
+                  }
+                },
+                {
+                  "omitted": "644",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.638199071613554,
+                    "carryover_vs_zero": 12.607138169041876,
+                    "common_vs_main": -2.4328907256287557,
+                    "heterogeneous_vs_main": -9.818793183668472
+                  }
+                },
+                {
+                  "omitted": "711",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.784846255038849,
+                    "carryover_vs_zero": 9.631445982018006,
+                    "common_vs_main": -2.6421997768126815,
+                    "heterogeneous_vs_main": -8.416574650468679
+                  }
+                },
+                {
+                  "omitted": "1928",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.622064994118231,
+                    "carryover_vs_zero": 16.264394480743306,
+                    "common_vs_main": -2.1026311933978414,
+                    "heterogeneous_vs_main": -9.148805820053706
+                  }
+                },
+                {
+                  "omitted": "2567",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.67503562366493,
+                    "carryover_vs_zero": 11.206079301497496,
+                    "common_vs_main": -2.5262835153078145,
+                    "heterogeneous_vs_main": -10.756140566767325
+                  }
+                },
+                {
+                  "omitted": "3816",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.442555179413748,
+                    "carryover_vs_zero": 11.43219241042125,
+                    "common_vs_main": -2.4565614390840373,
+                    "heterogeneous_vs_main": -9.765403051739963
+                  }
+                },
+                {
+                  "omitted": "3833",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.052628190804404,
+                    "carryover_vs_zero": 7.513467885994773,
+                    "common_vs_main": -2.4866939654164977,
+                    "heterogeneous_vs_main": -9.974705277960428
+                  }
+                },
+                {
+                  "omitted": "3850",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.76822131891716,
+                    "carryover_vs_zero": 10.395326786472136,
+                    "common_vs_main": -2.2475267979325864,
+                    "heterogeneous_vs_main": -9.127879781318548
+                  }
+                },
+                {
+                  "omitted": "4286",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.162653222284192,
+                    "carryover_vs_zero": 10.882663241772317,
+                    "common_vs_main": -2.502057029183269,
+                    "heterogeneous_vs_main": -9.754011972389343
+                  }
+                },
+                {
+                  "omitted": "4845",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.12977872785207,
+                    "carryover_vs_zero": 11.03027469684127,
+                    "common_vs_main": -2.5210202082989186,
+                    "heterogeneous_vs_main": -10.57849828901347
+                  }
+                },
+                {
+                  "omitted": "6312",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.172337656610853,
+                    "carryover_vs_zero": 10.22791534177988,
+                    "common_vs_main": -3.1250500364786493,
+                    "heterogeneous_vs_main": -9.595146972541023
+                  }
+                },
+                {
+                  "omitted": "6523",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.255297197519234,
+                    "carryover_vs_zero": 12.930186775722309,
+                    "common_vs_main": -2.513241682852918,
+                    "heterogeneous_vs_main": -10.210257373263154
+                  }
+                },
+                {
+                  "omitted": "7065",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.199181377032406,
+                    "carryover_vs_zero": 12.351677759820934,
+                    "common_vs_main": -2.3770046279304013,
+                    "heterogeneous_vs_main": -9.234637234261434
+                  }
+                },
+                {
+                  "omitted": "7071",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.956263515409393,
+                    "carryover_vs_zero": 11.009838232106183,
+                    "common_vs_main": -2.4599561894308675,
+                    "heterogeneous_vs_main": -9.671909115159671
+                  }
+                },
+                {
+                  "omitted": "7081",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.522530788963913,
+                    "carryover_vs_zero": 10.615917977956634,
+                    "common_vs_main": -2.6025568914102903,
+                    "heterogeneous_vs_main": -9.635840185119404
+                  }
+                },
+                {
+                  "omitted": "7344",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.075514050655444,
+                    "carryover_vs_zero": 12.297457229406694,
+                    "common_vs_main": -2.494282007760651,
+                    "heterogeneous_vs_main": -10.056177365414198
+                  }
+                },
+                {
+                  "omitted": "7548",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.587287879890695,
+                    "carryover_vs_zero": 11.66556271710164,
+                    "common_vs_main": -2.6715128551833,
+                    "heterogeneous_vs_main": -9.670122530041736
+                  }
+                },
+                {
+                  "omitted": "8247",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.630039818298032,
+                    "carryover_vs_zero": 12.032320892814674,
+                    "common_vs_main": -2.4998680572787535,
+                    "heterogeneous_vs_main": -10.020592460218936
+                  }
+                },
+                {
+                  "omitted": "8255",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.179532108348312,
+                    "carryover_vs_zero": 11.98065677845893,
+                    "common_vs_main": -2.4075202243775573,
+                    "heterogeneous_vs_main": -9.47647010065662
+                  }
+                },
+                {
+                  "omitted": "8261",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.082652317817056,
+                    "carryover_vs_zero": 11.901218858967333,
+                    "common_vs_main": -2.667217771681485,
+                    "heterogeneous_vs_main": -10.157213327906668
+                  }
+                },
+                {
+                  "omitted": "10583",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.548466518604847,
+                    "carryover_vs_zero": 18.915654213485933,
+                    "common_vs_main": -2.29120083354859,
+                    "heterogeneous_vs_main": -10.282947549200628
+                  }
+                },
+                {
+                  "omitted": "13277",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.897588196399845,
+                    "carryover_vs_zero": 11.956416511143242,
+                    "common_vs_main": -2.4815569221950273,
+                    "heterogeneous_vs_main": -9.957109555332643
+                  }
+                },
+                {
+                  "omitted": "21987",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.962641015457598,
+                    "carryover_vs_zero": 11.564661810968524,
+                    "common_vs_main": -2.490144144333861,
+                    "heterogeneous_vs_main": -10.046049433588177
+                  }
+                },
+                {
+                  "omitted": "22821",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 8.590228447007487,
+                    "carryover_vs_zero": 10.257239992056832,
+                    "common_vs_main": -2.380814660050534,
+                    "heterogeneous_vs_main": -9.163708610387733
+                  }
+                },
+                {
+                  "omitted": "31888",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.912856240804592,
+                    "carryover_vs_zero": 11.61119081649058,
+                    "common_vs_main": -2.4898358617749805,
+                    "heterogeneous_vs_main": -9.982001996869538
+                  }
+                },
+                {
+                  "omitted": "32250",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.396857791895687,
+                    "carryover_vs_zero": 11.478629301714738,
+                    "common_vs_main": -2.404993613427009,
+                    "heterogeneous_vs_main": -9.912337341954203
+                  }
+                },
+                {
+                  "omitted": "36527",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.325902535211673,
+                    "carryover_vs_zero": 7.165347792116139,
+                    "common_vs_main": -2.8024398916840276,
+                    "heterogeneous_vs_main": -9.68986664583744
+                  }
+                },
+                {
+                  "omitted": "66605",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.206309302932283,
+                    "carryover_vs_zero": 16.73516139320733,
+                    "common_vs_main": -2.8248989517663414,
+                    "heterogeneous_vs_main": -9.690382103277194
+                  }
+                }
+              ],
+              "leave_one_year": [
+                {
+                  "omitted": "2016",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 7.243155235577159,
+                    "carryover_vs_zero": 15.452255957477657,
+                    "common_vs_main": -1.9997451713807068,
+                    "heterogeneous_vs_main": -10.004813928214329
+                  }
+                },
+                {
+                  "omitted": "2017",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.789867609768624,
+                    "carryover_vs_zero": 12.09069840663447,
+                    "common_vs_main": -2.1912841828667817,
+                    "heterogeneous_vs_main": -10.831525389730468
+                  }
+                },
+                {
+                  "omitted": "2018",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.424602520645344,
+                    "carryover_vs_zero": 13.896202494861164,
+                    "common_vs_main": -3.1313653575948175,
+                    "heterogeneous_vs_main": -10.774504991078748
+                  }
+                },
+                {
+                  "omitted": "2019",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 6.798064574484675,
+                    "carryover_vs_zero": 6.917281692295929,
+                    "common_vs_main": -1.065700566326644,
+                    "heterogeneous_vs_main": -4.434666176286983
+                  }
+                },
+                {
+                  "omitted": "2021",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.880363697725114,
+                    "carryover_vs_zero": 9.370675456990806,
+                    "common_vs_main": -3.1440398757110355,
+                    "heterogeneous_vs_main": -9.49859632523089
+                  }
+                }
+              ],
+              "leave_one_species": [
+                {
+                  "omitted": "Cottus gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 3.680904056084422,
+                    "carryover_vs_zero": 4.856998488258113,
+                    "common_vs_main": -2.39869391857368,
+                    "heterogeneous_vs_main": -7.90715993893969
+                  }
+                },
+                {
+                  "omitted": "Esox lucius",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.128387417168685,
+                    "carryover_vs_zero": 16.3717326008035,
+                    "common_vs_main": -3.044389300559125,
+                    "heterogeneous_vs_main": -9.176552103730074
+                  }
+                },
+                {
+                  "omitted": "Gobio gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.726955365717572,
+                    "carryover_vs_zero": 15.028719536009927,
+                    "common_vs_main": -1.3841764128909917,
+                    "heterogeneous_vs_main": -11.96793955801514
+                  }
+                },
+                {
+                  "omitted": "Leuciscus cephalus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.381116074263275,
+                    "carryover_vs_zero": 14.615710936587679,
+                    "common_vs_main": -2.4863595440835606,
+                    "heterogeneous_vs_main": -10.25430921470154
+                  }
+                },
+                {
+                  "omitted": "Leuciscus leuciscus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.629970564372107,
+                    "carryover_vs_zero": 11.882784292877735,
+                    "common_vs_main": -3.6492276312943606,
+                    "heterogeneous_vs_main": -8.410183756877231
+                  }
+                },
+                {
+                  "omitted": "Perca fluviatilis",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.230984795985112,
+                    "carryover_vs_zero": 13.184426643103775,
+                    "common_vs_main": -2.3572146616484435,
+                    "heterogeneous_vs_main": -10.245070484181884
+                  }
+                },
+                {
+                  "omitted": "Rutilus rutilus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 14.877917526039909,
+                    "carryover_vs_zero": 2.900292845390706,
+                    "common_vs_main": -1.9597254506322548,
+                    "heterogeneous_vs_main": -11.284211091469576
+                  }
+                }
+              ],
+              "by_year": [
+                {
+                  "year": 2016,
+                  "n": 42,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.604201191520172,
+                    "carryover_vs_zero": 24.102109501654777,
+                    "common_vs_main": -2.952297092080758,
+                    "heterogeneous_vs_main": -5.667525605979384
+                  }
+                },
+                {
+                  "year": 2017,
+                  "n": 38,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -10.940702937588354,
+                    "carryover_vs_zero": 6.886205286728275,
+                    "common_vs_main": -2.628235995650674,
+                    "heterogeneous_vs_main": -3.974633124773508
+                  }
+                },
+                {
+                  "year": 2018,
+                  "n": 22,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -8.80996041910873,
+                    "carryover_vs_zero": -26.440934304482354,
+                    "common_vs_main": 2.853323574581923,
+                    "heterogeneous_vs_main": 1.7493594221504205
+                  }
+                },
+                {
+                  "year": 2019,
+                  "n": 34,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.525240613245579,
+                    "carryover_vs_zero": 18.957271629804563,
+                    "common_vs_main": -4.314450014672722,
+                    "heterogeneous_vs_main": -16.17319901806722
+                  }
+                },
+                {
+                  "year": 2021,
+                  "n": 4,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 49.36250204956513,
+                    "carryover_vs_zero": 58.19646811701544,
+                    "common_vs_main": 50.59680887766198,
+                    "heterogeneous_vs_main": -12.742877541347841
+                  }
+                }
+              ],
+              "by_species": [
+                {
+                  "species": "Cottus gobio",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 52.11492961425053,
+                    "carryover_vs_zero": 49.50590522880899,
+                    "common_vs_main": -3.3437601614444423,
+                    "heterogeneous_vs_main": -30.4802470002568
+                  }
+                },
+                {
+                  "species": "Esox lucius",
+                  "n": 15,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.592641974117795,
+                    "carryover_vs_zero": -70.90043759264286,
+                    "common_vs_main": 2.2720910811367956,
+                    "heterogeneous_vs_main": -15.49572797223524
+                  }
+                },
+                {
+                  "species": "Gobio gobio",
+                  "n": 24,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.72519292780859,
+                    "carryover_vs_zero": -9.561926987751,
+                    "common_vs_main": -7.685520582895267,
+                    "heterogeneous_vs_main": 0.2262428763192159
+                  }
+                },
+                {
+                  "species": "Leuciscus cephalus",
+                  "n": 19,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.417035196401859,
+                    "carryover_vs_zero": -21.538578429984035,
+                    "common_vs_main": -2.430682689617081,
+                    "heterogeneous_vs_main": -6.731932185454692
+                  }
+                },
+                {
+                  "species": "Leuciscus leuciscus",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.762966806004541,
+                    "carryover_vs_zero": 9.925413901415702,
+                    "common_vs_main": 3.7144108371861773,
+                    "heterogeneous_vs_main": -17.461472114312283
+                  }
+                },
+                {
+                  "species": "Perca fluviatilis",
+                  "n": 17,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 6.152520377961568,
+                    "carryover_vs_zero": 0.9721237653220083,
+                    "common_vs_main": -3.190024732519947,
+                    "heterogeneous_vs_main": -7.546724860590426
+                  }
+                },
+                {
+                  "species": "Rutilus rutilus",
+                  "n": 23,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.523922760905319,
+                    "carryover_vs_zero": 33.59217825907132,
+                    "common_vs_main": -4.409640833506123,
+                    "heterogeneous_vs_main": -4.517832995921123
+                  }
+                }
+              ],
+              "scope": "Post-result conditional diagnostic, held predictions fixed; no training uncertainty, no multiple-test correction, no claim of causality."
+            }
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 51,
+            "train_sites": 70,
+            "test_sites": 10,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 8
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 4
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 11
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "large_to_small": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 140,
+            "train_sites": 70,
+            "test_sites": 29,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 19
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 23
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 24
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 15
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 21
+              }
+            },
+            "status": "FAIL",
+            "mse": {
+              "zero": 0.8378780785753985,
+              "hydro": 0.7205523454689468,
+              "main": 0.7389618832505268,
+              "common": 0.7342887513710991,
+              "heterogeneous": 0.7438861857427348
+            },
+            "heterogeneous_gain_pct": -0.6663811224669747,
+            "common_gain_pct": 0.6323914650200435,
+            "year_wins": 4,
+            "species_wins": 5,
+            "by_year": [
+              {
+                "year": 2016,
+                "n": 42,
+                "gain": -0.07882725639787069
+              },
+              {
+                "year": 2017,
+                "n": 38,
+                "gain": 0.06276147436267066
+              },
+              {
+                "year": 2018,
+                "n": 22,
+                "gain": 0.016942307724186922
+              },
+              {
+                "year": 2019,
+                "n": 34,
+                "gain": 0.013970209419154722
+              },
+              {
+                "year": 2021,
+                "n": 4,
+                "gain": 0.04953527570817162
+              }
+            ],
+            "by_species": [
+              {
+                "species": "Cottus gobio",
+                "n": 21,
+                "gain": -0.20610280242010515,
+                "mse": {
+                  "zero": 0.6840783383470275,
+                  "hydro": 0.7299767494106669,
+                  "main": 0.730924958590893,
+                  "common": 0.7196867085008887,
+                  "heterogeneous": 0.9370277610109982
+                }
+              },
+              {
+                "species": "Esox lucius",
+                "n": 15,
+                "gain": 0.015179684003454486,
+                "mse": {
+                  "zero": 0.5952209600543236,
+                  "hydro": 0.35627343040654347,
+                  "main": 0.3595968391751036,
+                  "common": 0.35092483873350605,
+                  "heterogeneous": 0.3444171551716491
+                }
+              },
+              {
+                "species": "Gobio gobio",
+                "n": 24,
+                "gain": 0.009851140259453883,
+                "mse": {
+                  "zero": 1.2059894248151175,
+                  "hydro": 0.749580185082661,
+                  "main": 0.7678812738555602,
+                  "common": 0.7617548075866531,
+                  "heterogeneous": 0.7580301335961063
+                }
+              },
+              {
+                "species": "Leuciscus cephalus",
+                "n": 19,
+                "gain": -0.0026538740635796976,
+                "mse": {
+                  "zero": 0.5371509255532219,
+                  "hydro": 0.512043505183954,
+                  "main": 0.4572891156830056,
+                  "common": 0.48264519296281794,
+                  "heterogeneous": 0.4599429897465853
+                }
+              },
+              {
+                "species": "Leuciscus leuciscus",
+                "n": 21,
+                "gain": 0.05150694263270683,
+                "mse": {
+                  "zero": 0.8988787880189691,
+                  "hydro": 0.8581915591622535,
+                  "main": 0.8920049555128299,
+                  "common": 0.8863635289200955,
+                  "heterogeneous": 0.840498012880123
+                }
+              },
+              {
+                "species": "Perca fluviatilis",
+                "n": 17,
+                "gain": 0.04584379030174324,
+                "mse": {
+                  "zero": 1.1740680398316983,
+                  "hydro": 1.103143408296883,
+                  "main": 1.1910848435036534,
+                  "common": 1.176911651908169,
+                  "heterogeneous": 1.1452410532019102
+                }
+              },
+              {
+                "species": "Rutilus rutilus",
+                "n": 23,
+                "gain": 0.05190500184086966,
+                "mse": {
+                  "zero": 0.7697600734074324,
+                  "hydro": 0.7346575807396657,
+                  "main": 0.7739511964326419,
+                  "common": 0.7617345309855639,
+                  "heterogeneous": 0.7220461945917722
+                }
+              }
+            ],
+            "audit": {
+              "site_cluster_bootstrap": {
+                "carryover_vs_hydro": {
+                  "point_pct": -2.5549202493538203,
+                  "percentile_95": [
+                    -7.337269024030906,
+                    2.064250865014363
+                  ],
+                  "positive_fraction": 0.13475
+                },
+                "carryover_vs_zero": {
+                  "point_pct": 11.805559526399579,
+                  "percentile_95": [
+                    -13.540883402323631,
+                    27.57413549200094
+                  ],
+                  "positive_fraction": 0.861
+                },
+                "common_vs_main": {
+                  "point_pct": 0.6323914650200435,
+                  "percentile_95": [
+                    -1.0273132119104704,
+                    1.70533038281918
+                  ],
+                  "positive_fraction": 0.8225
+                },
+                "heterogeneous_vs_main": {
+                  "point_pct": -0.6663811224669747,
+                  "percentile_95": [
+                    -11.187727906062337,
+                    6.939213614415026
+                  ],
+                  "positive_fraction": 0.45575
+                }
+              },
+              "replicates": 4000,
+              "requested": 4000,
+              "sites": 29,
+              "leave_one_site": [
+                {
+                  "omitted": "269",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.612763770907022,
+                    "carryover_vs_zero": 12.90089435567362,
+                    "common_vs_main": 0.6135996382093167,
+                    "heterogeneous_vs_main": -1.4955111225693596
+                  }
+                },
+                {
+                  "omitted": "428",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0648968039397975,
+                    "carryover_vs_zero": 12.539528828448631,
+                    "common_vs_main": 0.472841957341108,
+                    "heterogeneous_vs_main": -1.4032959958585334
+                  }
+                },
+                {
+                  "omitted": "644",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.686386697516352,
+                    "carryover_vs_zero": 10.605722652828975,
+                    "common_vs_main": 0.6058914491596679,
+                    "heterogeneous_vs_main": -0.5274205549248068
+                  }
+                },
+                {
+                  "omitted": "711",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0003709792247415,
+                    "carryover_vs_zero": 9.35496746462513,
+                    "common_vs_main": 0.6468807512404195,
+                    "heterogeneous_vs_main": 2.7430798354071584
+                  }
+                },
+                {
+                  "omitted": "1928",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.110529146628861,
+                    "carryover_vs_zero": 12.875961438935303,
+                    "common_vs_main": 0.6458587482928935,
+                    "heterogeneous_vs_main": -0.8716573711243125
+                  }
+                },
+                {
+                  "omitted": "2567",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.226323145593545,
+                    "carryover_vs_zero": 13.17512098477075,
+                    "common_vs_main": 0.7147884788759828,
+                    "heterogeneous_vs_main": -0.39323375347757317
+                  }
+                },
+                {
+                  "omitted": "3816",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.494732995294613,
+                    "carryover_vs_zero": 10.886725540733933,
+                    "common_vs_main": 0.6218537271682756,
+                    "heterogeneous_vs_main": -0.7636790961647044
+                  }
+                },
+                {
+                  "omitted": "3833",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.464415656251062,
+                    "carryover_vs_zero": 11.976376029225722,
+                    "common_vs_main": 0.5704209381238834,
+                    "heterogeneous_vs_main": -0.8102705040944791
+                  }
+                },
+                {
+                  "omitted": "3850",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.610707437319193,
+                    "carryover_vs_zero": 10.352122838179334,
+                    "common_vs_main": 0.6622151297754675,
+                    "heterogeneous_vs_main": -0.6650079949857002
+                  }
+                },
+                {
+                  "omitted": "4286",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.337687762866558,
+                    "carryover_vs_zero": 12.400313800549778,
+                    "common_vs_main": 0.6671446328917807,
+                    "heterogeneous_vs_main": -0.9567375861148086
+                  }
+                },
+                {
+                  "omitted": "4845",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4033536006569545,
+                    "carryover_vs_zero": 11.874965994338439,
+                    "common_vs_main": 0.5981654516012735,
+                    "heterogeneous_vs_main": -1.3153098022020693
+                  }
+                },
+                {
+                  "omitted": "6312",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.668339682604093,
+                    "carryover_vs_zero": 11.755272691943741,
+                    "common_vs_main": 0.6248985908364091,
+                    "heterogeneous_vs_main": -0.6837796402072716
+                  }
+                },
+                {
+                  "omitted": "6523",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.886054939808047,
+                    "carryover_vs_zero": 10.2351403294896,
+                    "common_vs_main": 0.6079650761619426,
+                    "heterogeneous_vs_main": -0.4377386854758969
+                  }
+                },
+                {
+                  "omitted": "7065",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.9442708962367004,
+                    "carryover_vs_zero": 12.213129450759496,
+                    "common_vs_main": 0.6786463135315612,
+                    "heterogeneous_vs_main": -0.3068594086823806
+                  }
+                },
+                {
+                  "omitted": "7071",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.1528184912602564,
+                    "carryover_vs_zero": 11.981215757615571,
+                    "common_vs_main": 0.6188262312843862,
+                    "heterogeneous_vs_main": -1.1445650114974004
+                  }
+                },
+                {
+                  "omitted": "7081",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.110054680290685,
+                    "carryover_vs_zero": 6.421439364120241,
+                    "common_vs_main": 0.6896568550211923,
+                    "heterogeneous_vs_main": -0.01617859590736792
+                  }
+                },
+                {
+                  "omitted": "7344",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.344050111122997,
+                    "carryover_vs_zero": 14.742676378456432,
+                    "common_vs_main": 0.6239733888877885,
+                    "heterogeneous_vs_main": -2.012877053098139
+                  }
+                },
+                {
+                  "omitted": "7548",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.6238236316834307,
+                    "carryover_vs_zero": 11.934620704786457,
+                    "common_vs_main": 0.6053066061209145,
+                    "heterogeneous_vs_main": -0.4819972160997388
+                  }
+                },
+                {
+                  "omitted": "8247",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.566623763962994,
+                    "carryover_vs_zero": 12.897539477474007,
+                    "common_vs_main": 0.6645393755283502,
+                    "heterogeneous_vs_main": -0.9999253500396099
+                  }
+                },
+                {
+                  "omitted": "8255",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.525078063573072,
+                    "carryover_vs_zero": 12.609912296027847,
+                    "common_vs_main": 0.6218286683658758,
+                    "heterogeneous_vs_main": -1.6362429568149928
+                  }
+                },
+                {
+                  "omitted": "8261",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.572638567052876,
+                    "carryover_vs_zero": 12.331518669325092,
+                    "common_vs_main": 0.613462994565972,
+                    "heterogeneous_vs_main": -1.5470281734659252
+                  }
+                },
+                {
+                  "omitted": "10583",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.9339521587953046,
+                    "carryover_vs_zero": 17.674345802689217,
+                    "common_vs_main": 0.48979599152704223,
+                    "heterogeneous_vs_main": 0.09840898649939867
+                  }
+                },
+                {
+                  "omitted": "13277",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4984965654608393,
+                    "carryover_vs_zero": 11.578203301880041,
+                    "common_vs_main": 0.6231958131379112,
+                    "heterogeneous_vs_main": -1.3607539016007975
+                  }
+                },
+                {
+                  "omitted": "21987",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.5310978645378457,
+                    "carryover_vs_zero": 10.824953684800176,
+                    "common_vs_main": 0.6416326663306271,
+                    "heterogeneous_vs_main": -0.9326798358137101
+                  }
+                },
+                {
+                  "omitted": "22821",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.5818351574207865,
+                    "carryover_vs_zero": 9.646588333472705,
+                    "common_vs_main": 0.6421739549763439,
+                    "heterogeneous_vs_main": -1.1134130971835132
+                  }
+                },
+                {
+                  "omitted": "31888",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.40422215584859,
+                    "carryover_vs_zero": 11.032988055638837,
+                    "common_vs_main": 0.6696377245184681,
+                    "heterogeneous_vs_main": 0.0007105742100610435
+                  }
+                },
+                {
+                  "omitted": "32250",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.59184149983418,
+                    "carryover_vs_zero": 11.34105223327282,
+                    "common_vs_main": 0.597838770155279,
+                    "heterogeneous_vs_main": -0.47914489559883755
+                  }
+                },
+                {
+                  "omitted": "36527",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.73841090157807,
+                    "carryover_vs_zero": 9.958638145582732,
+                    "common_vs_main": 0.2855163342378897,
+                    "heterogeneous_vs_main": -1.0385503855585565
+                  }
+                },
+                {
+                  "omitted": "66605",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.4621669368613883,
+                    "carryover_vs_zero": 13.147338657615283,
+                    "common_vs_main": 1.1892306215167125,
+                    "heterogeneous_vs_main": 1.079872840518481
+                  }
+                }
+              ],
+              "leave_one_year": [
+                {
+                  "omitted": "2016",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.1610832410397185,
+                    "carryover_vs_zero": 9.658531913182244,
+                    "common_vs_main": 1.2635177714307666,
+                    "heterogeneous_vs_main": 2.3620350801546786
+                  }
+                },
+                {
+                  "omitted": "2017",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.902458698205024,
+                    "carryover_vs_zero": 9.623482536930316,
+                    "common_vs_main": 0.20031411522817288,
+                    "heterogeneous_vs_main": -2.28991179915754
+                  }
+                },
+                {
+                  "omitted": "2018",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.8067424850791722,
+                    "carryover_vs_zero": 13.347796335625084,
+                    "common_vs_main": 0.5957798337002385,
+                    "heterogeneous_vs_main": 0.010377626984581223
+                  }
+                },
+                {
+                  "omitted": "2019",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.2938245080906583,
+                    "carryover_vs_zero": 10.828103916640364,
+                    "common_vs_main": 0.9686804109164782,
+                    "heterogeneous_vs_main": 1.3274707698390675
+                  }
+                },
+                {
+                  "omitted": "2021",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4188695158238183,
+                    "carryover_vs_zero": 12.387478422145525,
+                    "common_vs_main": 0.655488931940762,
+                    "heterogeneous_vs_main": -1.0001674081616674
+                  }
+                }
+              ],
+              "leave_one_species": [
+                {
+                  "omitted": "Cottus gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.9652718337667805,
+                    "carryover_vs_zero": 14.268485905113126,
+                    "common_vs_main": 0.48344439881885526,
+                    "heterogeneous_vs_main": 3.864027358069888
+                  }
+                },
+                {
+                  "omitted": "Esox lucius",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.6782051263239737,
+                    "carryover_vs_zero": 8.66785002171505,
+                    "common_vs_main": 0.4994648187448325,
+                    "heterogeneous_vs_main": -1.0315477872375522
+                  }
+                },
+                {
+                  "omitted": "Gobio gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.574716022498813,
+                    "carryover_vs_zero": 5.4581807284067025,
+                    "common_vs_main": 0.6035493913741141,
+                    "heterogeneous_vs_main": -1.0061917771940987
+                  }
+                },
+                {
+                  "omitted": "Leuciscus cephalus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.051816619781734,
+                    "carryover_vs_zero": 11.496847981445057,
+                    "common_vs_main": 1.231442884484879,
+                    "heterogeneous_vs_main": -0.6747242238341666
+                  }
+                },
+                {
+                  "omitted": "Leuciscus leuciscus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.2709209702078903,
+                    "carryover_vs_zero": 13.803918105508405,
+                    "common_vs_main": 0.6323806400741372,
+                    "heterogeneous_vs_main": -2.008468080992376
+                  }
+                },
+                {
+                  "omitted": "Perca fluviatilis",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.038523366412325,
+                    "carryover_vs_zero": 15.122965207342132,
+                    "common_vs_main": 0.4656044427067907,
+                    "heterogeneous_vs_main": -2.017101986518677
+                  }
+                },
+                {
+                  "omitted": "Rutilus rutilus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0786448778647992,
+                    "carryover_vs_zero": 13.671278783181762,
+                    "common_vs_main": 0.4659302909907903,
+                    "heterogeneous_vs_main": -1.9636144631611119
+                  }
+                }
+              ],
+              "by_year": [
+                {
+                  "year": 2016,
+                  "n": 42,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.359431279908654,
+                    "carryover_vs_zero": 26.671918982865005,
+                    "common_vs_main": -0.5446468230134283,
+                    "heterogeneous_vs_main": -12.594923502677524
+                  }
+                },
+                {
+                  "year": 2017,
+                  "n": 38,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.3184616454834606,
+                    "carryover_vs_zero": 14.329499523798162,
+                    "common_vs_main": 2.2885724599841617,
+                    "heterogeneous_vs_main": 8.597663295461444
+                  }
+                },
+                {
+                  "year": 2018,
+                  "n": 22,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.598520860005428,
+                    "carryover_vs_zero": -52.064269330158574,
+                    "common_vs_main": 1.477717832266523,
+                    "heterogeneous_vs_main": 3.805548535401826
+                  }
+                },
+                {
+                  "year": 2019,
+                  "n": 34,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -7.404812911324843,
+                    "carryover_vs_zero": -0.12077491867952261,
+                    "common_vs_main": 0.6872263477788354,
+                    "heterogeneous_vs_main": 1.6027297482676395
+                  }
+                },
+                {
+                  "year": 2021,
+                  "n": 4,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.130994973191848,
+                    "carryover_vs_zero": 12.649938414065677,
+                    "common_vs_main": -2.544261930259295,
+                    "heterogeneous_vs_main": 9.584293763786967
+                  }
+                }
+              ],
+              "by_species": [
+                {
+                  "species": "Cottus gobio",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -0.129895805721425,
+                    "carryover_vs_zero": -6.848136772911628,
+                    "common_vs_main": 1.5375381505195684,
+                    "heterogeneous_vs_main": -28.197532454964815
+                  }
+                },
+                {
+                  "species": "Esox lucius",
+                  "n": 15,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -0.9328253203635839,
+                    "carryover_vs_zero": 39.58599187396147,
+                    "common_vs_main": 2.411589729623509,
+                    "heterogeneous_vs_main": 4.221306293535809
+                  }
+                },
+                {
+                  "species": "Gobio gobio",
+                  "n": 24,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4415118138269687,
+                    "carryover_vs_zero": 36.32769425210515,
+                    "common_vs_main": 0.7978403012936841,
+                    "heterogeneous_vs_main": 1.2828988796654617
+                  }
+                },
+                {
+                  "species": "Leuciscus cephalus",
+                  "n": 19,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.69330807765595,
+                    "carryover_vs_zero": 14.867666808535251,
+                    "common_vs_main": -5.544867876844295,
+                    "heterogeneous_vs_main": -0.580349274138281
+                  }
+                },
+                {
+                  "species": "Leuciscus leuciscus",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.9400756147711657,
+                    "carryover_vs_zero": 0.764711838543708,
+                    "common_vs_main": 0.6324434138923585,
+                    "heterogeneous_vs_main": 5.774288843843312
+                  }
+                },
+                {
+                  "species": "Perca fluviatilis",
+                  "n": 17,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -7.971895090461634,
+                    "carryover_vs_zero": -1.4493882036337835,
+                    "common_vs_main": 1.1899397152761115,
+                    "heterogeneous_vs_main": 3.8489105584528116
+                  }
+                },
+                {
+                  "species": "Rutilus rutilus",
+                  "n": 23,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -5.348561931861462,
+                    "carryover_vs_zero": -0.5444713450331484,
+                    "common_vs_main": 1.578480077734623,
+                    "heterogeneous_vs_main": 6.706495458643181
+                  }
+                }
+              ],
+              "scope": "Post-result conditional diagnostic, held predictions fixed; no training uncertainty, no multiple-test correction, no claim of causality."
+            }
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 51,
+            "train_sites": 70,
+            "test_sites": 10,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 8
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 4
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 11
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        }
+      },
+      {
+        "area_min": 10,
+        "small_to_large": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 140,
+            "train_sites": 70,
+            "test_sites": 29,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 19
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 23
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 24
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 15
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 21
+              }
+            },
+            "status": "FAIL",
+            "mse": {
+              "zero": 0.6414620623506747,
+              "hydro": 0.6400693114268422,
+              "main": 0.5671957160597206,
+              "common": 0.5812617659943731,
+              "heterogeneous": 0.6230501475805198
+            },
+            "heterogeneous_gain_pct": -9.84747062421716,
+            "common_gain_pct": -2.4799288034769607,
+            "year_wins": 1,
+            "species_wins": 1,
+            "by_year": [
+              {
+                "year": 2016,
+                "n": 42,
+                "gain": -0.025483623367934805
+              },
+              {
+                "year": 2017,
+                "n": 38,
+                "gain": -0.01697771219536226
+              },
+              {
+                "year": 2018,
+                "n": 22,
+                "gain": 0.018910414740108683
+              },
+              {
+                "year": 2019,
+                "n": 34,
+                "gain": -0.16030629544194652
+              },
+              {
+                "year": 2021,
+                "n": 4,
+                "gain": -0.021217870224903124
+              }
+            ],
+            "by_species": [
+              {
+                "species": "Cottus gobio",
+                "n": 21,
+                "gain": -0.10402309778513197,
+                "mse": {
+                  "zero": 0.6758817345571229,
+                  "hydro": 0.712707240146415,
+                  "main": 0.34128036358844327,
+                  "common": 0.3526919604249464,
+                  "heterogeneous": 0.44530346137357524
+                }
+              },
+              {
+                "species": "Esox lucius",
+                "n": 15,
+                "gain": -0.06532092168144488,
+                "mse": {
+                  "zero": 0.24665910171791483,
+                  "hydro": 0.4418333060681151,
+                  "main": 0.42154148419799853,
+                  "common": 0.4119636777322441,
+                  "heterogeneous": 0.4868624058794434
+                }
+              },
+              {
+                "species": "Gobio gobio",
+                "n": 24,
+                "gain": 0.0015620147177322075,
+                "mse": {
+                  "zero": 0.6301595843675974,
+                  "hydro": 0.764792533069639,
+                  "main": 0.6904149837311423,
+                  "common": 0.7434769694131923,
+                  "heterogeneous": 0.6888529690134101
+                }
+              },
+              {
+                "species": "Leuciscus cephalus",
+                "n": 19,
+                "gain": -0.030871449068535894,
+                "mse": {
+                  "zero": 0.3773141830766837,
+                  "hydro": 0.5176867757168155,
+                  "main": 0.45858229432610875,
+                  "common": 0.4697289747719423,
+                  "heterogeneous": 0.48945374339464465
+                }
+              },
+              {
+                "species": "Leuciscus leuciscus",
+                "n": 21,
+                "gain": -0.1100892449790919,
+                "mse": {
+                  "zero": 0.6999415313274815,
+                  "hydro": 0.613518134860313,
+                  "main": 0.6304694372753217,
+                  "common": 0.6070512121720204,
+                  "heterogeneous": 0.7405586822544136
+                }
+              },
+              {
+                "species": "Perca fluviatilis",
+                "n": 17,
+                "gain": -0.04415075606000729,
+                "mse": {
+                  "zero": 0.5907750738178811,
+                  "hydro": 0.62338595696108,
+                  "main": 0.5850320089256988,
+                  "common": 0.603694674703587,
+                  "heterogeneous": 0.6291827649857061
+                }
+              },
+              {
+                "species": "Rutilus rutilus",
+                "n": 23,
+                "gain": -0.03808756578911476,
+                "mse": {
+                  "zero": 1.269503227590042,
+                  "hydro": 0.8065612331655179,
+                  "main": 0.8430494403733313,
+                  "common": 0.8802248927426786,
+                  "heterogeneous": 0.8811370061624461
+                }
+              }
+            ],
+            "audit": {
+              "site_cluster_bootstrap": {
+                "carryover_vs_hydro": {
+                  "point_pct": 11.385266261972749,
+                  "percentile_95": [
+                    0.4333009341230939,
+                    22.71433299366355
+                  ],
+                  "positive_fraction": 0.97725
+                },
+                "carryover_vs_zero": {
+                  "point_pct": 11.577667745275654,
+                  "percentile_95": [
+                    -24.231406387938137,
+                    32.70657693544376
+                  ],
+                  "positive_fraction": 0.7895
+                },
+                "common_vs_main": {
+                  "point_pct": -2.4799288034769607,
+                  "percentile_95": [
+                    -4.53232321925484,
+                    0.8670645554557644
+                  ],
+                  "positive_fraction": 0.06175
+                },
+                "heterogeneous_vs_main": {
+                  "point_pct": -9.84747062421716,
+                  "percentile_95": [
+                    -17.286083106831036,
+                    -5.273360266816534
+                  ],
+                  "positive_fraction": 0
+                }
+              },
+              "replicates": 4000,
+              "requested": 4000,
+              "sites": 29,
+              "leave_one_site": [
+                {
+                  "omitted": "269",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.762493057569978,
+                    "carryover_vs_zero": 7.417571962951708,
+                    "common_vs_main": -2.3326084506140266,
+                    "heterogeneous_vs_main": -10.70748859745827
+                  }
+                },
+                {
+                  "omitted": "428",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.736831419383199,
+                    "carryover_vs_zero": 8.88600384487318,
+                    "common_vs_main": -1.433385409626542,
+                    "heterogeneous_vs_main": -11.47880382557207
+                  }
+                },
+                {
+                  "omitted": "644",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.638199071613554,
+                    "carryover_vs_zero": 12.607138169041876,
+                    "common_vs_main": -2.4328907256287557,
+                    "heterogeneous_vs_main": -9.818793183668472
+                  }
+                },
+                {
+                  "omitted": "711",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.784846255038849,
+                    "carryover_vs_zero": 9.631445982018006,
+                    "common_vs_main": -2.6421997768126815,
+                    "heterogeneous_vs_main": -8.416574650468679
+                  }
+                },
+                {
+                  "omitted": "1928",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.622064994118231,
+                    "carryover_vs_zero": 16.264394480743306,
+                    "common_vs_main": -2.1026311933978414,
+                    "heterogeneous_vs_main": -9.148805820053706
+                  }
+                },
+                {
+                  "omitted": "2567",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.67503562366493,
+                    "carryover_vs_zero": 11.206079301497496,
+                    "common_vs_main": -2.5262835153078145,
+                    "heterogeneous_vs_main": -10.756140566767325
+                  }
+                },
+                {
+                  "omitted": "3816",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.442555179413748,
+                    "carryover_vs_zero": 11.43219241042125,
+                    "common_vs_main": -2.4565614390840373,
+                    "heterogeneous_vs_main": -9.765403051739963
+                  }
+                },
+                {
+                  "omitted": "3833",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.052628190804404,
+                    "carryover_vs_zero": 7.513467885994773,
+                    "common_vs_main": -2.4866939654164977,
+                    "heterogeneous_vs_main": -9.974705277960428
+                  }
+                },
+                {
+                  "omitted": "3850",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.76822131891716,
+                    "carryover_vs_zero": 10.395326786472136,
+                    "common_vs_main": -2.2475267979325864,
+                    "heterogeneous_vs_main": -9.127879781318548
+                  }
+                },
+                {
+                  "omitted": "4286",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.162653222284192,
+                    "carryover_vs_zero": 10.882663241772317,
+                    "common_vs_main": -2.502057029183269,
+                    "heterogeneous_vs_main": -9.754011972389343
+                  }
+                },
+                {
+                  "omitted": "4845",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.12977872785207,
+                    "carryover_vs_zero": 11.03027469684127,
+                    "common_vs_main": -2.5210202082989186,
+                    "heterogeneous_vs_main": -10.57849828901347
+                  }
+                },
+                {
+                  "omitted": "6312",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.172337656610853,
+                    "carryover_vs_zero": 10.22791534177988,
+                    "common_vs_main": -3.1250500364786493,
+                    "heterogeneous_vs_main": -9.595146972541023
+                  }
+                },
+                {
+                  "omitted": "6523",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.255297197519234,
+                    "carryover_vs_zero": 12.930186775722309,
+                    "common_vs_main": -2.513241682852918,
+                    "heterogeneous_vs_main": -10.210257373263154
+                  }
+                },
+                {
+                  "omitted": "7065",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.199181377032406,
+                    "carryover_vs_zero": 12.351677759820934,
+                    "common_vs_main": -2.3770046279304013,
+                    "heterogeneous_vs_main": -9.234637234261434
+                  }
+                },
+                {
+                  "omitted": "7071",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.956263515409393,
+                    "carryover_vs_zero": 11.009838232106183,
+                    "common_vs_main": -2.4599561894308675,
+                    "heterogeneous_vs_main": -9.671909115159671
+                  }
+                },
+                {
+                  "omitted": "7081",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.522530788963913,
+                    "carryover_vs_zero": 10.615917977956634,
+                    "common_vs_main": -2.6025568914102903,
+                    "heterogeneous_vs_main": -9.635840185119404
+                  }
+                },
+                {
+                  "omitted": "7344",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.075514050655444,
+                    "carryover_vs_zero": 12.297457229406694,
+                    "common_vs_main": -2.494282007760651,
+                    "heterogeneous_vs_main": -10.056177365414198
+                  }
+                },
+                {
+                  "omitted": "7548",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.587287879890695,
+                    "carryover_vs_zero": 11.66556271710164,
+                    "common_vs_main": -2.6715128551833,
+                    "heterogeneous_vs_main": -9.670122530041736
+                  }
+                },
+                {
+                  "omitted": "8247",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.630039818298032,
+                    "carryover_vs_zero": 12.032320892814674,
+                    "common_vs_main": -2.4998680572787535,
+                    "heterogeneous_vs_main": -10.020592460218936
+                  }
+                },
+                {
+                  "omitted": "8255",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.179532108348312,
+                    "carryover_vs_zero": 11.98065677845893,
+                    "common_vs_main": -2.4075202243775573,
+                    "heterogeneous_vs_main": -9.47647010065662
+                  }
+                },
+                {
+                  "omitted": "8261",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.082652317817056,
+                    "carryover_vs_zero": 11.901218858967333,
+                    "common_vs_main": -2.667217771681485,
+                    "heterogeneous_vs_main": -10.157213327906668
+                  }
+                },
+                {
+                  "omitted": "10583",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.548466518604847,
+                    "carryover_vs_zero": 18.915654213485933,
+                    "common_vs_main": -2.29120083354859,
+                    "heterogeneous_vs_main": -10.282947549200628
+                  }
+                },
+                {
+                  "omitted": "13277",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.897588196399845,
+                    "carryover_vs_zero": 11.956416511143242,
+                    "common_vs_main": -2.4815569221950273,
+                    "heterogeneous_vs_main": -9.957109555332643
+                  }
+                },
+                {
+                  "omitted": "21987",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.962641015457598,
+                    "carryover_vs_zero": 11.564661810968524,
+                    "common_vs_main": -2.490144144333861,
+                    "heterogeneous_vs_main": -10.046049433588177
+                  }
+                },
+                {
+                  "omitted": "22821",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 8.590228447007487,
+                    "carryover_vs_zero": 10.257239992056832,
+                    "common_vs_main": -2.380814660050534,
+                    "heterogeneous_vs_main": -9.163708610387733
+                  }
+                },
+                {
+                  "omitted": "31888",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.912856240804592,
+                    "carryover_vs_zero": 11.61119081649058,
+                    "common_vs_main": -2.4898358617749805,
+                    "heterogeneous_vs_main": -9.982001996869538
+                  }
+                },
+                {
+                  "omitted": "32250",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.396857791895687,
+                    "carryover_vs_zero": 11.478629301714738,
+                    "common_vs_main": -2.404993613427009,
+                    "heterogeneous_vs_main": -9.912337341954203
+                  }
+                },
+                {
+                  "omitted": "36527",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.325902535211673,
+                    "carryover_vs_zero": 7.165347792116139,
+                    "common_vs_main": -2.8024398916840276,
+                    "heterogeneous_vs_main": -9.68986664583744
+                  }
+                },
+                {
+                  "omitted": "66605",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.206309302932283,
+                    "carryover_vs_zero": 16.73516139320733,
+                    "common_vs_main": -2.8248989517663414,
+                    "heterogeneous_vs_main": -9.690382103277194
+                  }
+                }
+              ],
+              "leave_one_year": [
+                {
+                  "omitted": "2016",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 7.243155235577159,
+                    "carryover_vs_zero": 15.452255957477657,
+                    "common_vs_main": -1.9997451713807068,
+                    "heterogeneous_vs_main": -10.004813928214329
+                  }
+                },
+                {
+                  "omitted": "2017",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.789867609768624,
+                    "carryover_vs_zero": 12.09069840663447,
+                    "common_vs_main": -2.1912841828667817,
+                    "heterogeneous_vs_main": -10.831525389730468
+                  }
+                },
+                {
+                  "omitted": "2018",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.424602520645344,
+                    "carryover_vs_zero": 13.896202494861164,
+                    "common_vs_main": -3.1313653575948175,
+                    "heterogeneous_vs_main": -10.774504991078748
+                  }
+                },
+                {
+                  "omitted": "2019",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 6.798064574484675,
+                    "carryover_vs_zero": 6.917281692295929,
+                    "common_vs_main": -1.065700566326644,
+                    "heterogeneous_vs_main": -4.434666176286983
+                  }
+                },
+                {
+                  "omitted": "2021",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.880363697725114,
+                    "carryover_vs_zero": 9.370675456990806,
+                    "common_vs_main": -3.1440398757110355,
+                    "heterogeneous_vs_main": -9.49859632523089
+                  }
+                }
+              ],
+              "leave_one_species": [
+                {
+                  "omitted": "Cottus gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 3.680904056084422,
+                    "carryover_vs_zero": 4.856998488258113,
+                    "common_vs_main": -2.39869391857368,
+                    "heterogeneous_vs_main": -7.90715993893969
+                  }
+                },
+                {
+                  "omitted": "Esox lucius",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.128387417168685,
+                    "carryover_vs_zero": 16.3717326008035,
+                    "common_vs_main": -3.044389300559125,
+                    "heterogeneous_vs_main": -9.176552103730074
+                  }
+                },
+                {
+                  "omitted": "Gobio gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.726955365717572,
+                    "carryover_vs_zero": 15.028719536009927,
+                    "common_vs_main": -1.3841764128909917,
+                    "heterogeneous_vs_main": -11.96793955801514
+                  }
+                },
+                {
+                  "omitted": "Leuciscus cephalus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.381116074263275,
+                    "carryover_vs_zero": 14.615710936587679,
+                    "common_vs_main": -2.4863595440835606,
+                    "heterogeneous_vs_main": -10.25430921470154
+                  }
+                },
+                {
+                  "omitted": "Leuciscus leuciscus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.629970564372107,
+                    "carryover_vs_zero": 11.882784292877735,
+                    "common_vs_main": -3.6492276312943606,
+                    "heterogeneous_vs_main": -8.410183756877231
+                  }
+                },
+                {
+                  "omitted": "Perca fluviatilis",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 12.230984795985112,
+                    "carryover_vs_zero": 13.184426643103775,
+                    "common_vs_main": -2.3572146616484435,
+                    "heterogeneous_vs_main": -10.245070484181884
+                  }
+                },
+                {
+                  "omitted": "Rutilus rutilus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": 14.877917526039909,
+                    "carryover_vs_zero": 2.900292845390706,
+                    "common_vs_main": -1.9597254506322548,
+                    "heterogeneous_vs_main": -11.284211091469576
+                  }
+                }
+              ],
+              "by_year": [
+                {
+                  "year": 2016,
+                  "n": 42,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 13.604201191520172,
+                    "carryover_vs_zero": 24.102109501654777,
+                    "common_vs_main": -2.952297092080758,
+                    "heterogeneous_vs_main": -5.667525605979384
+                  }
+                },
+                {
+                  "year": 2017,
+                  "n": 38,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -10.940702937588354,
+                    "carryover_vs_zero": 6.886205286728275,
+                    "common_vs_main": -2.628235995650674,
+                    "heterogeneous_vs_main": -3.974633124773508
+                  }
+                },
+                {
+                  "year": 2018,
+                  "n": 22,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -8.80996041910873,
+                    "carryover_vs_zero": -26.440934304482354,
+                    "common_vs_main": 2.853323574581923,
+                    "heterogeneous_vs_main": 1.7493594221504205
+                  }
+                },
+                {
+                  "year": 2019,
+                  "n": 34,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.525240613245579,
+                    "carryover_vs_zero": 18.957271629804563,
+                    "common_vs_main": -4.314450014672722,
+                    "heterogeneous_vs_main": -16.17319901806722
+                  }
+                },
+                {
+                  "year": 2021,
+                  "n": 4,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 49.36250204956513,
+                    "carryover_vs_zero": 58.19646811701544,
+                    "common_vs_main": 50.59680887766198,
+                    "heterogeneous_vs_main": -12.742877541347841
+                  }
+                }
+              ],
+              "by_species": [
+                {
+                  "species": "Cottus gobio",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 52.11492961425053,
+                    "carryover_vs_zero": 49.50590522880899,
+                    "common_vs_main": -3.3437601614444423,
+                    "heterogeneous_vs_main": -30.4802470002568
+                  }
+                },
+                {
+                  "species": "Esox lucius",
+                  "n": 15,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.592641974117795,
+                    "carryover_vs_zero": -70.90043759264286,
+                    "common_vs_main": 2.2720910811367956,
+                    "heterogeneous_vs_main": -15.49572797223524
+                  }
+                },
+                {
+                  "species": "Gobio gobio",
+                  "n": 24,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 9.72519292780859,
+                    "carryover_vs_zero": -9.561926987751,
+                    "common_vs_main": -7.685520582895267,
+                    "heterogeneous_vs_main": 0.2262428763192159
+                  }
+                },
+                {
+                  "species": "Leuciscus cephalus",
+                  "n": 19,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 11.417035196401859,
+                    "carryover_vs_zero": -21.538578429984035,
+                    "common_vs_main": -2.430682689617081,
+                    "heterogeneous_vs_main": -6.731932185454692
+                  }
+                },
+                {
+                  "species": "Leuciscus leuciscus",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.762966806004541,
+                    "carryover_vs_zero": 9.925413901415702,
+                    "common_vs_main": 3.7144108371861773,
+                    "heterogeneous_vs_main": -17.461472114312283
+                  }
+                },
+                {
+                  "species": "Perca fluviatilis",
+                  "n": 17,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 6.152520377961568,
+                    "carryover_vs_zero": 0.9721237653220083,
+                    "common_vs_main": -3.190024732519947,
+                    "heterogeneous_vs_main": -7.546724860590426
+                  }
+                },
+                {
+                  "species": "Rutilus rutilus",
+                  "n": 23,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.523922760905319,
+                    "carryover_vs_zero": 33.59217825907132,
+                    "common_vs_main": -4.409640833506123,
+                    "heterogeneous_vs_main": -4.517832995921123
+                  }
+                }
+              ],
+              "scope": "Post-result conditional diagnostic, held predictions fixed; no training uncertainty, no multiple-test correction, no claim of causality."
+            }
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 51,
+            "train_sites": 70,
+            "test_sites": 10,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 8
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 4
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 11
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "large_to_small": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 140,
+            "train_sites": 70,
+            "test_sites": 29,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 19
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 23
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 24
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 15
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 21
+              }
+            },
+            "status": "FAIL",
+            "mse": {
+              "zero": 0.8378780785753985,
+              "hydro": 0.7205523454689468,
+              "main": 0.7389618832505268,
+              "common": 0.7342887513710991,
+              "heterogeneous": 0.7438861857427348
+            },
+            "heterogeneous_gain_pct": -0.6663811224669747,
+            "common_gain_pct": 0.6323914650200435,
+            "year_wins": 4,
+            "species_wins": 5,
+            "by_year": [
+              {
+                "year": 2016,
+                "n": 42,
+                "gain": -0.07882725639787069
+              },
+              {
+                "year": 2017,
+                "n": 38,
+                "gain": 0.06276147436267066
+              },
+              {
+                "year": 2018,
+                "n": 22,
+                "gain": 0.016942307724186922
+              },
+              {
+                "year": 2019,
+                "n": 34,
+                "gain": 0.013970209419154722
+              },
+              {
+                "year": 2021,
+                "n": 4,
+                "gain": 0.04953527570817162
+              }
+            ],
+            "by_species": [
+              {
+                "species": "Cottus gobio",
+                "n": 21,
+                "gain": -0.20610280242010515,
+                "mse": {
+                  "zero": 0.6840783383470275,
+                  "hydro": 0.7299767494106669,
+                  "main": 0.730924958590893,
+                  "common": 0.7196867085008887,
+                  "heterogeneous": 0.9370277610109982
+                }
+              },
+              {
+                "species": "Esox lucius",
+                "n": 15,
+                "gain": 0.015179684003454486,
+                "mse": {
+                  "zero": 0.5952209600543236,
+                  "hydro": 0.35627343040654347,
+                  "main": 0.3595968391751036,
+                  "common": 0.35092483873350605,
+                  "heterogeneous": 0.3444171551716491
+                }
+              },
+              {
+                "species": "Gobio gobio",
+                "n": 24,
+                "gain": 0.009851140259453883,
+                "mse": {
+                  "zero": 1.2059894248151175,
+                  "hydro": 0.749580185082661,
+                  "main": 0.7678812738555602,
+                  "common": 0.7617548075866531,
+                  "heterogeneous": 0.7580301335961063
+                }
+              },
+              {
+                "species": "Leuciscus cephalus",
+                "n": 19,
+                "gain": -0.0026538740635796976,
+                "mse": {
+                  "zero": 0.5371509255532219,
+                  "hydro": 0.512043505183954,
+                  "main": 0.4572891156830056,
+                  "common": 0.48264519296281794,
+                  "heterogeneous": 0.4599429897465853
+                }
+              },
+              {
+                "species": "Leuciscus leuciscus",
+                "n": 21,
+                "gain": 0.05150694263270683,
+                "mse": {
+                  "zero": 0.8988787880189691,
+                  "hydro": 0.8581915591622535,
+                  "main": 0.8920049555128299,
+                  "common": 0.8863635289200955,
+                  "heterogeneous": 0.840498012880123
+                }
+              },
+              {
+                "species": "Perca fluviatilis",
+                "n": 17,
+                "gain": 0.04584379030174324,
+                "mse": {
+                  "zero": 1.1740680398316983,
+                  "hydro": 1.103143408296883,
+                  "main": 1.1910848435036534,
+                  "common": 1.176911651908169,
+                  "heterogeneous": 1.1452410532019102
+                }
+              },
+              {
+                "species": "Rutilus rutilus",
+                "n": 23,
+                "gain": 0.05190500184086966,
+                "mse": {
+                  "zero": 0.7697600734074324,
+                  "hydro": 0.7346575807396657,
+                  "main": 0.7739511964326419,
+                  "common": 0.7617345309855639,
+                  "heterogeneous": 0.7220461945917722
+                }
+              }
+            ],
+            "audit": {
+              "site_cluster_bootstrap": {
+                "carryover_vs_hydro": {
+                  "point_pct": -2.5549202493538203,
+                  "percentile_95": [
+                    -7.337269024030906,
+                    2.064250865014363
+                  ],
+                  "positive_fraction": 0.13475
+                },
+                "carryover_vs_zero": {
+                  "point_pct": 11.805559526399579,
+                  "percentile_95": [
+                    -13.540883402323631,
+                    27.57413549200094
+                  ],
+                  "positive_fraction": 0.861
+                },
+                "common_vs_main": {
+                  "point_pct": 0.6323914650200435,
+                  "percentile_95": [
+                    -1.0273132119104704,
+                    1.70533038281918
+                  ],
+                  "positive_fraction": 0.8225
+                },
+                "heterogeneous_vs_main": {
+                  "point_pct": -0.6663811224669747,
+                  "percentile_95": [
+                    -11.187727906062337,
+                    6.939213614415026
+                  ],
+                  "positive_fraction": 0.45575
+                }
+              },
+              "replicates": 4000,
+              "requested": 4000,
+              "sites": 29,
+              "leave_one_site": [
+                {
+                  "omitted": "269",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.612763770907022,
+                    "carryover_vs_zero": 12.90089435567362,
+                    "common_vs_main": 0.6135996382093167,
+                    "heterogeneous_vs_main": -1.4955111225693596
+                  }
+                },
+                {
+                  "omitted": "428",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0648968039397975,
+                    "carryover_vs_zero": 12.539528828448631,
+                    "common_vs_main": 0.472841957341108,
+                    "heterogeneous_vs_main": -1.4032959958585334
+                  }
+                },
+                {
+                  "omitted": "644",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.686386697516352,
+                    "carryover_vs_zero": 10.605722652828975,
+                    "common_vs_main": 0.6058914491596679,
+                    "heterogeneous_vs_main": -0.5274205549248068
+                  }
+                },
+                {
+                  "omitted": "711",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0003709792247415,
+                    "carryover_vs_zero": 9.35496746462513,
+                    "common_vs_main": 0.6468807512404195,
+                    "heterogeneous_vs_main": 2.7430798354071584
+                  }
+                },
+                {
+                  "omitted": "1928",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.110529146628861,
+                    "carryover_vs_zero": 12.875961438935303,
+                    "common_vs_main": 0.6458587482928935,
+                    "heterogeneous_vs_main": -0.8716573711243125
+                  }
+                },
+                {
+                  "omitted": "2567",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.226323145593545,
+                    "carryover_vs_zero": 13.17512098477075,
+                    "common_vs_main": 0.7147884788759828,
+                    "heterogeneous_vs_main": -0.39323375347757317
+                  }
+                },
+                {
+                  "omitted": "3816",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.494732995294613,
+                    "carryover_vs_zero": 10.886725540733933,
+                    "common_vs_main": 0.6218537271682756,
+                    "heterogeneous_vs_main": -0.7636790961647044
+                  }
+                },
+                {
+                  "omitted": "3833",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.464415656251062,
+                    "carryover_vs_zero": 11.976376029225722,
+                    "common_vs_main": 0.5704209381238834,
+                    "heterogeneous_vs_main": -0.8102705040944791
+                  }
+                },
+                {
+                  "omitted": "3850",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.610707437319193,
+                    "carryover_vs_zero": 10.352122838179334,
+                    "common_vs_main": 0.6622151297754675,
+                    "heterogeneous_vs_main": -0.6650079949857002
+                  }
+                },
+                {
+                  "omitted": "4286",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.337687762866558,
+                    "carryover_vs_zero": 12.400313800549778,
+                    "common_vs_main": 0.6671446328917807,
+                    "heterogeneous_vs_main": -0.9567375861148086
+                  }
+                },
+                {
+                  "omitted": "4845",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4033536006569545,
+                    "carryover_vs_zero": 11.874965994338439,
+                    "common_vs_main": 0.5981654516012735,
+                    "heterogeneous_vs_main": -1.3153098022020693
+                  }
+                },
+                {
+                  "omitted": "6312",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.668339682604093,
+                    "carryover_vs_zero": 11.755272691943741,
+                    "common_vs_main": 0.6248985908364091,
+                    "heterogeneous_vs_main": -0.6837796402072716
+                  }
+                },
+                {
+                  "omitted": "6523",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.886054939808047,
+                    "carryover_vs_zero": 10.2351403294896,
+                    "common_vs_main": 0.6079650761619426,
+                    "heterogeneous_vs_main": -0.4377386854758969
+                  }
+                },
+                {
+                  "omitted": "7065",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.9442708962367004,
+                    "carryover_vs_zero": 12.213129450759496,
+                    "common_vs_main": 0.6786463135315612,
+                    "heterogeneous_vs_main": -0.3068594086823806
+                  }
+                },
+                {
+                  "omitted": "7071",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.1528184912602564,
+                    "carryover_vs_zero": 11.981215757615571,
+                    "common_vs_main": 0.6188262312843862,
+                    "heterogeneous_vs_main": -1.1445650114974004
+                  }
+                },
+                {
+                  "omitted": "7081",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.110054680290685,
+                    "carryover_vs_zero": 6.421439364120241,
+                    "common_vs_main": 0.6896568550211923,
+                    "heterogeneous_vs_main": -0.01617859590736792
+                  }
+                },
+                {
+                  "omitted": "7344",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.344050111122997,
+                    "carryover_vs_zero": 14.742676378456432,
+                    "common_vs_main": 0.6239733888877885,
+                    "heterogeneous_vs_main": -2.012877053098139
+                  }
+                },
+                {
+                  "omitted": "7548",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.6238236316834307,
+                    "carryover_vs_zero": 11.934620704786457,
+                    "common_vs_main": 0.6053066061209145,
+                    "heterogeneous_vs_main": -0.4819972160997388
+                  }
+                },
+                {
+                  "omitted": "8247",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.566623763962994,
+                    "carryover_vs_zero": 12.897539477474007,
+                    "common_vs_main": 0.6645393755283502,
+                    "heterogeneous_vs_main": -0.9999253500396099
+                  }
+                },
+                {
+                  "omitted": "8255",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.525078063573072,
+                    "carryover_vs_zero": 12.609912296027847,
+                    "common_vs_main": 0.6218286683658758,
+                    "heterogeneous_vs_main": -1.6362429568149928
+                  }
+                },
+                {
+                  "omitted": "8261",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.572638567052876,
+                    "carryover_vs_zero": 12.331518669325092,
+                    "common_vs_main": 0.613462994565972,
+                    "heterogeneous_vs_main": -1.5470281734659252
+                  }
+                },
+                {
+                  "omitted": "10583",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.9339521587953046,
+                    "carryover_vs_zero": 17.674345802689217,
+                    "common_vs_main": 0.48979599152704223,
+                    "heterogeneous_vs_main": 0.09840898649939867
+                  }
+                },
+                {
+                  "omitted": "13277",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4984965654608393,
+                    "carryover_vs_zero": 11.578203301880041,
+                    "common_vs_main": 0.6231958131379112,
+                    "heterogeneous_vs_main": -1.3607539016007975
+                  }
+                },
+                {
+                  "omitted": "21987",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.5310978645378457,
+                    "carryover_vs_zero": 10.824953684800176,
+                    "common_vs_main": 0.6416326663306271,
+                    "heterogeneous_vs_main": -0.9326798358137101
+                  }
+                },
+                {
+                  "omitted": "22821",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.5818351574207865,
+                    "carryover_vs_zero": 9.646588333472705,
+                    "common_vs_main": 0.6421739549763439,
+                    "heterogeneous_vs_main": -1.1134130971835132
+                  }
+                },
+                {
+                  "omitted": "31888",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.40422215584859,
+                    "carryover_vs_zero": 11.032988055638837,
+                    "common_vs_main": 0.6696377245184681,
+                    "heterogeneous_vs_main": 0.0007105742100610435
+                  }
+                },
+                {
+                  "omitted": "32250",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.59184149983418,
+                    "carryover_vs_zero": 11.34105223327282,
+                    "common_vs_main": 0.597838770155279,
+                    "heterogeneous_vs_main": -0.47914489559883755
+                  }
+                },
+                {
+                  "omitted": "36527",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.73841090157807,
+                    "carryover_vs_zero": 9.958638145582732,
+                    "common_vs_main": 0.2855163342378897,
+                    "heterogeneous_vs_main": -1.0385503855585565
+                  }
+                },
+                {
+                  "omitted": "66605",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.4621669368613883,
+                    "carryover_vs_zero": 13.147338657615283,
+                    "common_vs_main": 1.1892306215167125,
+                    "heterogeneous_vs_main": 1.079872840518481
+                  }
+                }
+              ],
+              "leave_one_year": [
+                {
+                  "omitted": "2016",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.1610832410397185,
+                    "carryover_vs_zero": 9.658531913182244,
+                    "common_vs_main": 1.2635177714307666,
+                    "heterogeneous_vs_main": 2.3620350801546786
+                  }
+                },
+                {
+                  "omitted": "2017",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.902458698205024,
+                    "carryover_vs_zero": 9.623482536930316,
+                    "common_vs_main": 0.20031411522817288,
+                    "heterogeneous_vs_main": -2.28991179915754
+                  }
+                },
+                {
+                  "omitted": "2018",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.8067424850791722,
+                    "carryover_vs_zero": 13.347796335625084,
+                    "common_vs_main": 0.5957798337002385,
+                    "heterogeneous_vs_main": 0.010377626984581223
+                  }
+                },
+                {
+                  "omitted": "2019",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.2938245080906583,
+                    "carryover_vs_zero": 10.828103916640364,
+                    "common_vs_main": 0.9686804109164782,
+                    "heterogeneous_vs_main": 1.3274707698390675
+                  }
+                },
+                {
+                  "omitted": "2021",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4188695158238183,
+                    "carryover_vs_zero": 12.387478422145525,
+                    "common_vs_main": 0.655488931940762,
+                    "heterogeneous_vs_main": -1.0001674081616674
+                  }
+                }
+              ],
+              "leave_one_species": [
+                {
+                  "omitted": "Cottus gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.9652718337667805,
+                    "carryover_vs_zero": 14.268485905113126,
+                    "common_vs_main": 0.48344439881885526,
+                    "heterogeneous_vs_main": 3.864027358069888
+                  }
+                },
+                {
+                  "omitted": "Esox lucius",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.6782051263239737,
+                    "carryover_vs_zero": 8.66785002171505,
+                    "common_vs_main": 0.4994648187448325,
+                    "heterogeneous_vs_main": -1.0315477872375522
+                  }
+                },
+                {
+                  "omitted": "Gobio gobio",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.574716022498813,
+                    "carryover_vs_zero": 5.4581807284067025,
+                    "common_vs_main": 0.6035493913741141,
+                    "heterogeneous_vs_main": -1.0061917771940987
+                  }
+                },
+                {
+                  "omitted": "Leuciscus cephalus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.051816619781734,
+                    "carryover_vs_zero": 11.496847981445057,
+                    "common_vs_main": 1.231442884484879,
+                    "heterogeneous_vs_main": -0.6747242238341666
+                  }
+                },
+                {
+                  "omitted": "Leuciscus leuciscus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.2709209702078903,
+                    "carryover_vs_zero": 13.803918105508405,
+                    "common_vs_main": 0.6323806400741372,
+                    "heterogeneous_vs_main": -2.008468080992376
+                  }
+                },
+                {
+                  "omitted": "Perca fluviatilis",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -1.038523366412325,
+                    "carryover_vs_zero": 15.122965207342132,
+                    "common_vs_main": 0.4656044427067907,
+                    "heterogeneous_vs_main": -2.017101986518677
+                  }
+                },
+                {
+                  "omitted": "Rutilus rutilus",
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.0786448778647992,
+                    "carryover_vs_zero": 13.671278783181762,
+                    "common_vs_main": 0.4659302909907903,
+                    "heterogeneous_vs_main": -1.9636144631611119
+                  }
+                }
+              ],
+              "by_year": [
+                {
+                  "year": 2016,
+                  "n": 42,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -4.359431279908654,
+                    "carryover_vs_zero": 26.671918982865005,
+                    "common_vs_main": -0.5446468230134283,
+                    "heterogeneous_vs_main": -12.594923502677524
+                  }
+                },
+                {
+                  "year": 2017,
+                  "n": 38,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.3184616454834606,
+                    "carryover_vs_zero": 14.329499523798162,
+                    "common_vs_main": 2.2885724599841617,
+                    "heterogeneous_vs_main": 8.597663295461444
+                  }
+                },
+                {
+                  "year": 2018,
+                  "n": 22,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.598520860005428,
+                    "carryover_vs_zero": -52.064269330158574,
+                    "common_vs_main": 1.477717832266523,
+                    "heterogeneous_vs_main": 3.805548535401826
+                  }
+                },
+                {
+                  "year": 2019,
+                  "n": 34,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -7.404812911324843,
+                    "carryover_vs_zero": -0.12077491867952261,
+                    "common_vs_main": 0.6872263477788354,
+                    "heterogeneous_vs_main": 1.6027297482676395
+                  }
+                },
+                {
+                  "year": 2021,
+                  "n": 4,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 4.130994973191848,
+                    "carryover_vs_zero": 12.649938414065677,
+                    "common_vs_main": -2.544261930259295,
+                    "heterogeneous_vs_main": 9.584293763786967
+                  }
+                }
+              ],
+              "by_species": [
+                {
+                  "species": "Cottus gobio",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -0.129895805721425,
+                    "carryover_vs_zero": -6.848136772911628,
+                    "common_vs_main": 1.5375381505195684,
+                    "heterogeneous_vs_main": -28.197532454964815
+                  }
+                },
+                {
+                  "species": "Esox lucius",
+                  "n": 15,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -0.9328253203635839,
+                    "carryover_vs_zero": 39.58599187396147,
+                    "common_vs_main": 2.411589729623509,
+                    "heterogeneous_vs_main": 4.221306293535809
+                  }
+                },
+                {
+                  "species": "Gobio gobio",
+                  "n": 24,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -2.4415118138269687,
+                    "carryover_vs_zero": 36.32769425210515,
+                    "common_vs_main": 0.7978403012936841,
+                    "heterogeneous_vs_main": 1.2828988796654617
+                  }
+                },
+                {
+                  "species": "Leuciscus cephalus",
+                  "n": 19,
+                  "gains_pct": {
+                    "carryover_vs_hydro": 10.69330807765595,
+                    "carryover_vs_zero": 14.867666808535251,
+                    "common_vs_main": -5.544867876844295,
+                    "heterogeneous_vs_main": -0.580349274138281
+                  }
+                },
+                {
+                  "species": "Leuciscus leuciscus",
+                  "n": 21,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -3.9400756147711657,
+                    "carryover_vs_zero": 0.764711838543708,
+                    "common_vs_main": 0.6324434138923585,
+                    "heterogeneous_vs_main": 5.774288843843312
+                  }
+                },
+                {
+                  "species": "Perca fluviatilis",
+                  "n": 17,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -7.971895090461634,
+                    "carryover_vs_zero": -1.4493882036337835,
+                    "common_vs_main": 1.1899397152761115,
+                    "heterogeneous_vs_main": 3.8489105584528116
+                  }
+                },
+                {
+                  "species": "Rutilus rutilus",
+                  "n": 23,
+                  "gains_pct": {
+                    "carryover_vs_hydro": -5.348561931861462,
+                    "carryover_vs_zero": -0.5444713450331484,
+                    "common_vs_main": 1.578480077734623,
+                    "heterogeneous_vs_main": 6.706495458643181
+                  }
+                }
+              ],
+              "scope": "Post-result conditional diagnostic, held predictions fixed; no training uncertainty, no multiple-test correction, no claim of causality."
+            }
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius",
+              "Cottus gobio"
+            ],
+            "train_n": 496,
+            "test_n": 51,
+            "train_sites": 70,
+            "test_sites": 10,
+            "test_years": 5,
+            "test_species": 7,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 82,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 86,
+                "test": 8
+              },
+              "Leuciscus leuciscus": {
+                "train": 75,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 68,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 80,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 72,
+                "test": 4
+              },
+              "Cottus gobio": {
+                "train": 33,
+                "test": 11
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        }
+      },
+      {
+        "area_min": 50,
+        "small_to_large": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 440,
+            "test_n": 113,
+            "train_sites": 60,
+            "test_sites": 16,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 76,
+                "test": 17
+              },
+              "Rutilus rutilus": {
+                "train": 82,
+                "test": 21
+              },
+              "Leuciscus leuciscus": {
+                "train": 70,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 64,
+                "test": 22
+              },
+              "Perca fluviatilis": {
+                "train": 77,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 71,
+                "test": 15
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 440,
+            "test_n": 39,
+            "train_sites": 60,
+            "test_sites": 6,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 76,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 82,
+                "test": 7
+              },
+              "Leuciscus leuciscus": {
+                "train": 70,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 64,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 77,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 71,
+                "test": 4
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "large_to_small": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 440,
+            "test_n": 113,
+            "train_sites": 60,
+            "test_sites": 16,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 76,
+                "test": 17
+              },
+              "Rutilus rutilus": {
+                "train": 82,
+                "test": 21
+              },
+              "Leuciscus leuciscus": {
+                "train": 70,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 64,
+                "test": 22
+              },
+              "Perca fluviatilis": {
+                "train": 77,
+                "test": 17
+              },
+              "Esox lucius": {
+                "train": 71,
+                "test": 15
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 440,
+            "test_n": 39,
+            "train_sites": 60,
+            "test_sites": 6,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 76,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 82,
+                "test": 7
+              },
+              "Leuciscus leuciscus": {
+                "train": 70,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 64,
+                "test": 11
+              },
+              "Perca fluviatilis": {
+                "train": 77,
+                "test": 4
+              },
+              "Esox lucius": {
+                "train": 71,
+                "test": 4
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        }
+      },
+      {
+        "area_min": 100,
+        "small_to_large": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 419,
+            "test_n": 111,
+            "train_sites": 55,
+            "test_sites": 15,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 75,
+                "test": 17
+              },
+              "Rutilus rutilus": {
+                "train": 77,
+                "test": 21
+              },
+              "Leuciscus leuciscus": {
+                "train": 66,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 59,
+                "test": 21
+              },
+              "Perca fluviatilis": {
+                "train": 73,
+                "test": 16
+              },
+              "Esox lucius": {
+                "train": 69,
+                "test": 15
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 419,
+            "test_n": 37,
+            "train_sites": 55,
+            "test_sites": 5,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 75,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 77,
+                "test": 7
+              },
+              "Leuciscus leuciscus": {
+                "train": 66,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 59,
+                "test": 10
+              },
+              "Perca fluviatilis": {
+                "train": 73,
+                "test": 3
+              },
+              "Esox lucius": {
+                "train": 69,
+                "test": 4
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "large_to_small": {
+          "combined": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 419,
+            "test_n": 111,
+            "train_sites": 55,
+            "test_sites": 15,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 75,
+                "test": 17
+              },
+              "Rutilus rutilus": {
+                "train": 77,
+                "test": 21
+              },
+              "Leuciscus leuciscus": {
+                "train": 66,
+                "test": 21
+              },
+              "Gobio gobio": {
+                "train": 59,
+                "test": 21
+              },
+              "Perca fluviatilis": {
+                "train": 73,
+                "test": 16
+              },
+              "Esox lucius": {
+                "train": 69,
+                "test": 15
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "new_only": {
+            "eligible_species": [
+              "Leuciscus cephalus",
+              "Rutilus rutilus",
+              "Leuciscus leuciscus",
+              "Gobio gobio",
+              "Perca fluviatilis",
+              "Esox lucius"
+            ],
+            "train_n": 419,
+            "test_n": 37,
+            "train_sites": 55,
+            "test_sites": 5,
+            "test_years": 4,
+            "test_species": 6,
+            "support": {
+              "Leuciscus cephalus": {
+                "train": 75,
+                "test": 5
+              },
+              "Rutilus rutilus": {
+                "train": 77,
+                "test": 7
+              },
+              "Leuciscus leuciscus": {
+                "train": 66,
+                "test": 8
+              },
+              "Gobio gobio": {
+                "train": 59,
+                "test": 10
+              },
+              "Perca fluviatilis": {
+                "train": 73,
+                "test": 3
+              },
+              "Esox lucius": {
+                "train": 69,
+                "test": 4
+              }
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        }
+      }
+    ],
+    "scope": "Expanded held-site panel folds 4-5, previously used age-label proxy validation but not size cutoff fitting or prior abundance endpoint. Original fold 6-9 training retained. Combined and new-only results; original 19-site failure retained, no age or causal inference.",
+    "frozen_replay_verified": true
+  }
+}

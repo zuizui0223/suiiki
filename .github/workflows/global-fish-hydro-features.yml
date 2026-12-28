@@ -1,0 +1,48 @@
+name: Global fish source retry and observed hydrology feature extraction
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-hydro-features.yml, scripts/global_fish_figshare_retry.py, scripts/global_gsim_features.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  figshare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3
+      - run: python -u scripts/global_fish_figshare_retry.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-figshare
+          path: global_sources/
+          retention-days: 90
+  hydro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-macro-sources
+          run-id: 52241360330
+          github-token: ${{ github.token }}
+          path: global_sources
+      - run: python -u scripts/global_gsim_features.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-gsim-features
+          path: hydro/
+          retention-days: 90

@@ -1,0 +1,334 @@
+{
+  "run_id": 52241360330,
+  "job_id": 161551346416,
+  "artifact": {
+    "id": 18028521093,
+    "digest": "sha256:4c2ae8edf8fefc344d0230c43c75777135631707bf44747137cc76d582297fdf"
+  },
+  "result": {
+    "source_dois": [
+      "10.6084/m9.figshare.24316816.v1",
+      "10.6084/m9.figshare.c.3739145",
+      "10.1594/PANGAEA.887477",
+      "10.1594/PANGAEA.887470"
+    ],
+    "records": [
+      {
+        "label": "trait_metadata",
+        "status": "FAILED",
+        "error": "KeyError('downloadUrl')"
+      },
+      {
+        "label": "basin_metadata",
+        "status": "FAILED",
+        "error": "KeyError('downloadUrl')"
+      },
+      {
+        "label": "GSIM_metadata",
+        "url": "https://store.pangaea.de/Publications/DoH-etal_2018/GSIM_metadata.zip",
+        "file": "GSIM_metadata.zip",
+        "http_status": 200,
+        "final_url": "https://store.pangaea.de/Publications/DoH-etal_2018/GSIM_metadata.zip",
+        "content_type": "application/zip",
+        "last_modified": "Wed, 21 Mar 2018 13:17:34 GMT",
+        "bytes": 83976133,
+        "sha256_observed": "4cc63ea0af01586cd8be8adf2992402eaf474cb1d44763b68d11895c5bb723d6",
+        "md5_observed": "385a36630865b45c8c9f54f0cf1a4a09",
+        "publisher_md5": null,
+        "zip_members": 123747,
+        "zip_uncompressed": 117774607,
+        "zip_first_members": [
+          {
+            "name": "GSIM_metadata/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catalog/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catalog/GSIM_catchment_characteristics.csv",
+            "size": 14567572,
+            "crc": 2654655882
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catalog/GSIM_metadata.csv",
+            "size": 5666622,
+            "crc": 1078932956
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catalog/GSIM_suspect_coordinates_stations.csv",
+            "size": 3972,
+            "crc": 444140394
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000001.dbf",
+            "size": 359,
+            "crc": 1122304246
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000001.prj",
+            "size": 145,
+            "crc": 2940436309
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000001.shp",
+            "size": 11052,
+            "crc": 2427862067
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000001.shx",
+            "size": 108,
+            "crc": 2174530122
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000002.dbf",
+            "size": 359,
+            "crc": 1143106588
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000002.prj",
+            "size": 145,
+            "crc": 2940436309
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000002.shp",
+            "size": 8636,
+            "crc": 2323763722
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000002.shx",
+            "size": 108,
+            "crc": 2494744645
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000003.dbf",
+            "size": 359,
+            "crc": 1180743610
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000003.prj",
+            "size": 145,
+            "crc": 2940436309
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000003.shp",
+            "size": 8188,
+            "crc": 2742431914
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000003.shx",
+            "size": 108,
+            "crc": 750875336
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000004.dbf",
+            "size": 359,
+            "crc": 1236055496
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000004.prj",
+            "size": 145,
+            "crc": 2940436309
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000004.shp",
+            "size": 5420,
+            "crc": 2229399160
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000004.shx",
+            "size": 108,
+            "crc": 2162281387
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000005.dbf",
+            "size": 359,
+            "crc": 1273917038
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000005.prj",
+            "size": 145,
+            "crc": 2940436309
+          },
+          {
+            "name": "GSIM_metadata/GSIM_catchments/af_0000005.shp",
+            "size": 3196,
+            "crc": 3402820537
+          }
+        ],
+        "suffix_counts": {
+          ".csv": 3,
+          ".dbf": 30935,
+          ".prj": 30935,
+          ".shp": 30935,
+          ".shx": 30935,
+          ".txt": 1
+        },
+        "first_text_member": "GSIM_metadata/GSIM_catalog/GSIM_catchment_characteristics.csv",
+        "first_text_header": "\"gsim.no\",\"long.org\",\"lat.org\",\"long.new\",\"lat.new\",\"dist.km\",\"area.meta\",\"area.est\",\"quality\",\"altitude.meta\",\"altitude.dem\",\"climate.type\",\"no.dams\",\"sto.volume\",\"dr.mean\",\"dr.min\",\"dr.q1\",\"dr.q2\",\"dr.q3\",\"dr.max\",\"ele.mean\",\"ele.min\",\"ele.q1\",\"ele.q2\",\"ele.q3\",\"ele.max\",\"ir.mean\",\"ir.min\",\"ir.q1\",\"ir.q2\",\"ir.q3\",\"ir.max\",\"landcover.type\",\"lithology.type\",\"nl.mean\",\"nl.min\",\"nl.q1\",\"nl.q2\",\"nl.q3\",\"nl.max\",\"pop.count\",\"pd.mean\",\"pd.min\",\"pd.q1\",\"pd.q2\",\"pd.q3\",\"pd.max\",\"slp.mean\",\"slp.min\",\"slp.q1\",\"slp.q2\",\"slp.q3\",\"slp.max\",\"sb.mean\",\"sb.min\",\"sb.q1\",\"sb.q2\",\"sb.q3\",\"sb.max\",\"scl.mean\",\"scl.min\",\"scl.q1\",\"scl.q2\",\"scl.q3\",\"scl.max\",\"snd.mean\",\"snd.min\",\"snd.q1\",\"snd.q2\",\"snd.q3\",\"snd.max\",\"slt.mean\",\"slt.min\",\"slt.q1\",\"slt.q2\",\"slt.q3\",\"slt.max\",\"soil.type\",\"tp.mean\",\"tp.min\",\"tp.q1\",\"tp.q2\",\"tp.q3\",\"tp.max\"\r\n\"AF_0000001\",68.3,36.9833,68.2979,36.9854,0.2987,37100,36956.9777,\"High\",320,331,\"Arid\",0,0,0.319085,0,0,0,0.59085691,2.92047,890.0958188,0,0,0,1660,5568,0.025344105,0,0,0,0.000222261,1.001134583,\"No dominant class\",\"No dominant class\",NA,NA,NA,NA,NA,NA,2322123,23.7625,0,0,0,26.63009453,561.148,3.45408,0,0,0,5.050066948,38.3459,507.4674318,0,0,0,1274,1587,8.16975205,0,0,0,21,30,15.72380289,0,0,0,38,63,14.47762193,0,0,0,36,49,\"No dominant class\",1.53592,-1,0,0,2.558417082,19.7089\r\n\"AF_0000002\",68.8333,36.7,68.8271,36.7021,0.5997,24820,23392.2953,\"Medium\",401,379,\"Arid\",0,0,0.297613,0,0,0,0.516424954,2.92047,861.7177074,0,0,0,1716,4942,0.016629338,0,0,0,0,0.925988764,\"",
+        "status": "ACQUIRED"
+      },
+      {
+        "label": "GSIM_indices",
+        "url": "https://store.pangaea.de/Publications/GudmundssonL-etal_2018/GSIM_indices.zip",
+        "file": "GSIM_indices.zip",
+        "http_status": 200,
+        "final_url": "https://store.pangaea.de/Publications/GudmundssonL-etal_2018/GSIM_indices.zip",
+        "content_type": "application/zip",
+        "last_modified": "Tue, 20 Mar 2018 11:55:11 GMT",
+        "bytes": 930679373,
+        "sha256_observed": "227e48e25cac415146b0d53c6ad8fea799c769f20390c8dcd082b46791f3c06b",
+        "md5_observed": "52718349f23e7fdefddeae0acebadaea",
+        "publisher_md5": null,
+        "zip_members": 92887,
+        "zip_uncompressed": 2843844896,
+        "zip_first_members": [
+          {
+            "name": "GSIM_indices/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_indices/HOMOGENEITY/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_indices/HOMOGENEITY/monthly_homogeneity.csv",
+            "size": 9158645,
+            "crc": 1367014211
+          },
+          {
+            "name": "GSIM_indices/HOMOGENEITY/seasonal_homogeneity.csv",
+            "size": 15039566,
+            "crc": 2515711055
+          },
+          {
+            "name": "GSIM_indices/HOMOGENEITY/yearly_homogeneity.csv",
+            "size": 19714716,
+            "crc": 2637267197
+          },
+          {
+            "name": "GSIM_indices/README.txt",
+            "size": 5261,
+            "crc": 2881778595
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/",
+            "size": 0,
+            "crc": 0
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000001.mon",
+            "size": 20191,
+            "crc": 932372875
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000002.mon",
+            "size": 20982,
+            "crc": 1165487482
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000003.mon",
+            "size": 16043,
+            "crc": 3144832682
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000004.mon",
+            "size": 16854,
+            "crc": 2769610645
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000005.mon",
+            "size": 14469,
+            "crc": 2316592069
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000006.mon",
+            "size": 16354,
+            "crc": 2749259888
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000007.mon",
+            "size": 20469,
+            "crc": 3440129211
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000008.mon",
+            "size": 23960,
+            "crc": 2733005966
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000009.mon",
+            "size": 22018,
+            "crc": 2060644388
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000010.mon",
+            "size": 13807,
+            "crc": 180970984
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000011.mon",
+            "size": 14287,
+            "crc": 2825677318
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000012.mon",
+            "size": 13436,
+            "crc": 2944269773
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000013.mon",
+            "size": 18577,
+            "crc": 1637518888
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000014.mon",
+            "size": 14767,
+            "crc": 3307998363
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000015.mon",
+            "size": 25509,
+            "crc": 3388055651
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000016.mon",
+            "size": 14671,
+            "crc": 2020543025
+          },
+          {
+            "name": "GSIM_indices/TIMESERIES/monthly/AF_0000017.mon",
+            "size": 18225,
+            "crc": 2162948379
+          }
+        ],
+        "suffix_counts": {
+          ".csv": 3,
+          ".txt": 1,
+          ".mon": 30959,
+          ".seas": 30959,
+          ".year": 30959
+        },
+        "first_text_member": "GSIM_indices/HOMOGENEITY/monthly_homogeneity.csv",
+        "first_text_header": "\"gsim.no\",\"river\",\"station\",\"country\",\"latitude\",\"longitude\",\"altitude\",\"area\",\"first.time.step\",\"last.time.step\",\"total.time.steps\",\"number.good.time.steps\",\"frac.good.time.steps\",\"MEAN.SNHtest\",\"MEAN.BHRtest\",\"MEAN.PETtest\",\"MEAN.VONtest\",\"SD.SNHtest\",\"SD.BHRtest\",\"SD.PETtest\",\"SD.VONtest\",\"CV.SNHtest\",\"CV.BHRtest\",\"CV.PETtest\",\"CV.VONtest\",\"IQR.SNHtest\",\"IQR.BHRtest\",\"IQR.PETtest\",\"IQR.VONtest\",\"MIN.SNHtest\",\"MIN.BHRtest\",\"MIN.PETtest\",\"MIN.VONtest\",\"MAX.SNHtest\",\"MAX.BHRtest\",\"MAX.PETtest\",\"MAX.VONtest\",\"MIN7.SNHtest\",\"MIN7.BHRtest\",\"MIN7.PETtest\",\"MIN7.VONtest\",\"MAX7.SNHtest\",\"MAX7.BHRtest\",\"MAX7.PETtest\",\"MAX7.VONtest\"\n\"AF_0000001\",\"KUNDUZ\",\"KULUKH TEPA\",\"AF\",36.9833,68.3,320,37100,\"1965-10-31\",\"1978-09-30\",156,150,0.961538461538462,\"NS\",\"NS\",\"p5\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\"\n\"AF_0000002\",\"KUNDUZ\",\"CHAR DARA\",\"AF\",36.7,68.8333,401,24820,\"1964-08-31\",\"1978-09-30\",170,144,0.847058823529412,\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\"\n\"AF_0000003\",\"KUNDUZ\",\"BAGHLAN\",\"AF\",36.1,68.6667,562,19740,\"1968-04-30\",\"1978-09-30\",126,105,0.833333333333333,\"p1\",\"NS\",\"NS\",\"NS\",\"p5\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"NS\",\"p1\",\"NS\",\"NS\",\"p5\"\n\"AF_0000004\",\"KUNDUZ\",\"PUL-I-KONDA SANG\",\"AF\"",
+        "status": "ACQUIRED"
+      }
+    ],
+    "scope": "Source acquisition and archive inventory only; no biological association or basin-flow equivalence established. GSIM CC-BY-SA-3.0, consult provider metadata for other licenses."
+  }
+}
