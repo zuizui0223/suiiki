@@ -1,0 +1,428 @@
+{
+  "run_id": 52217943089,
+  "job_id": 161476922472,
+  "head_sha": "1e239ac00cbe52cde7b8840c9afd5410a664c74d",
+  "artifacts": [
+    {
+      "id": 18018198671,
+      "name": "g2g-nfpd-pooled",
+      "size_in_bytes": 1070,
+      "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018198671",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18018198671/zip",
+      "expired": false,
+      "created_at": "2026-12-28T03:36:18Z",
+      "expires_at": "2027-03-28T03:35:15Z",
+      "updated_at": "2026-12-28T03:36:18Z",
+      "digest": "sha256:fc2ebd8df875f116fdea5767da26a0735c2002a9db246367f7422036204de446",
+      "workflow_run": {
+        "id": 52217943089,
+        "repository_id": 1480256110,
+        "head_repository_id": 1480256110,
+        "head_branch": "main",
+        "head_sha": "1e239ac00cbe52cde7b8840c9afd5410a664c74d"
+      }
+    }
+  ],
+  "result": {
+    "status": "COMPLETE",
+    "gauge_gate": {
+      "reference": {
+        "n": 19,
+        "daily_median": 0.9113635597957758,
+        "seasonal_low_anomaly_median": 0.5808161707404647,
+        "seasonal_low_fraction_median": 0.6999268787801456,
+        "rolling_11month_median": 0.8123582523461099,
+        "gate": "PASS"
+      },
+      "held_time": {
+        "n": 16,
+        "daily_median": 0.918861400303195,
+        "seasonal_low_anomaly_median": 0.5826360852429185,
+        "seasonal_low_fraction_median": 0.6815084935272964,
+        "rolling_11month_median": 0.7806451139675044,
+        "gate": "PASS"
+      }
+    },
+    "fish_outcome_opened": true,
+    "matched_visits": 25809,
+    "results": [
+      {
+        "area_min": 1,
+        "small_to_large": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius",
+            "Cottus gobio"
+          ],
+          "train_n": 496,
+          "test_n": 89,
+          "train_sites": 70,
+          "test_sites": 19,
+          "test_years": 5,
+          "test_species": 7,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 82,
+              "test": 14
+            },
+            "Rutilus rutilus": {
+              "train": 86,
+              "test": 15
+            },
+            "Leuciscus leuciscus": {
+              "train": 75,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 68,
+              "test": 13
+            },
+            "Perca fluviatilis": {
+              "train": 80,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 72,
+              "test": 11
+            },
+            "Cottus gobio": {
+              "train": 33,
+              "test": 10
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius",
+            "Cottus gobio"
+          ],
+          "train_n": 496,
+          "test_n": 89,
+          "train_sites": 70,
+          "test_sites": 19,
+          "test_years": 5,
+          "test_species": 7,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 82,
+              "test": 14
+            },
+            "Rutilus rutilus": {
+              "train": 86,
+              "test": 15
+            },
+            "Leuciscus leuciscus": {
+              "train": 75,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 68,
+              "test": 13
+            },
+            "Perca fluviatilis": {
+              "train": 80,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 72,
+              "test": 11
+            },
+            "Cottus gobio": {
+              "train": 33,
+              "test": 10
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "area_min": 10,
+        "small_to_large": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius",
+            "Cottus gobio"
+          ],
+          "train_n": 496,
+          "test_n": 89,
+          "train_sites": 70,
+          "test_sites": 19,
+          "test_years": 5,
+          "test_species": 7,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 82,
+              "test": 14
+            },
+            "Rutilus rutilus": {
+              "train": 86,
+              "test": 15
+            },
+            "Leuciscus leuciscus": {
+              "train": 75,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 68,
+              "test": 13
+            },
+            "Perca fluviatilis": {
+              "train": 80,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 72,
+              "test": 11
+            },
+            "Cottus gobio": {
+              "train": 33,
+              "test": 10
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius",
+            "Cottus gobio"
+          ],
+          "train_n": 496,
+          "test_n": 89,
+          "train_sites": 70,
+          "test_sites": 19,
+          "test_years": 5,
+          "test_species": 7,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 82,
+              "test": 14
+            },
+            "Rutilus rutilus": {
+              "train": 86,
+              "test": 15
+            },
+            "Leuciscus leuciscus": {
+              "train": 75,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 68,
+              "test": 13
+            },
+            "Perca fluviatilis": {
+              "train": 80,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 72,
+              "test": 11
+            },
+            "Cottus gobio": {
+              "train": 33,
+              "test": 10
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "area_min": 50,
+        "small_to_large": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius"
+          ],
+          "train_n": 440,
+          "test_n": 74,
+          "train_sites": 60,
+          "test_sites": 10,
+          "test_years": 4,
+          "test_species": 6,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 76,
+              "test": 12
+            },
+            "Rutilus rutilus": {
+              "train": 82,
+              "test": 14
+            },
+            "Leuciscus leuciscus": {
+              "train": 70,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 64,
+              "test": 11
+            },
+            "Perca fluviatilis": {
+              "train": 77,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 71,
+              "test": 11
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius"
+          ],
+          "train_n": 440,
+          "test_n": 74,
+          "train_sites": 60,
+          "test_sites": 10,
+          "test_years": 4,
+          "test_species": 6,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 76,
+              "test": 12
+            },
+            "Rutilus rutilus": {
+              "train": 82,
+              "test": 14
+            },
+            "Leuciscus leuciscus": {
+              "train": 70,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 64,
+              "test": 11
+            },
+            "Perca fluviatilis": {
+              "train": 77,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 71,
+              "test": 11
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      {
+        "area_min": 100,
+        "small_to_large": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius"
+          ],
+          "train_n": 419,
+          "test_n": 74,
+          "train_sites": 55,
+          "test_sites": 10,
+          "test_years": 4,
+          "test_species": 6,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 75,
+              "test": 12
+            },
+            "Rutilus rutilus": {
+              "train": 77,
+              "test": 14
+            },
+            "Leuciscus leuciscus": {
+              "train": 66,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 59,
+              "test": 11
+            },
+            "Perca fluviatilis": {
+              "train": 73,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 69,
+              "test": 11
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "large_to_small": {
+          "eligible_species": [
+            "Leuciscus cephalus",
+            "Rutilus rutilus",
+            "Leuciscus leuciscus",
+            "Gobio gobio",
+            "Perca fluviatilis",
+            "Esox lucius"
+          ],
+          "train_n": 419,
+          "test_n": 74,
+          "train_sites": 55,
+          "test_sites": 10,
+          "test_years": 4,
+          "test_species": 6,
+          "support": {
+            "Leuciscus cephalus": {
+              "train": 75,
+              "test": 12
+            },
+            "Rutilus rutilus": {
+              "train": 77,
+              "test": 14
+            },
+            "Leuciscus leuciscus": {
+              "train": 66,
+              "test": 13
+            },
+            "Gobio gobio": {
+              "train": 59,
+              "test": 11
+            },
+            "Perca fluviatilis": {
+              "train": 73,
+              "test": 13
+            },
+            "Esox lucius": {
+              "train": 69,
+              "test": 11
+            }
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      }
+    ],
+    "scope": "New pooled species question, not replacement of failed single-species support; fixed training and held time, no species-specific confirmation; no age, causality or local discharge identity."
+  }
+}
