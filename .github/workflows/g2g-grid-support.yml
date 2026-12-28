@@ -1,0 +1,57 @@
+name: G2G grid support and gauge qualification
+on:
+  push:
+    branches: [main]
+    paths: [scripts/g2g_grid_support.py, .github/workflows/g2g-grid-support.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  grid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 xarray==2025.1.2 netCDF4==1.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: g2g-source-preflight
+          run-id: 52208487377
+          github-token: ${{ github.token }}
+          path: g2g
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-source-counts
+          run-id: 51923657608
+          github-token: ${{ github.token }}
+          path: source/counts
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-stage-support
+          run-id: 51924180867
+          github-token: ${{ github.token }}
+          path: support
+      - uses: actions/download-artifact@v4
+        with:
+          name: nfpd-size-carryover
+          run-id: 51941026829
+          github-token: ${{ github.token }}
+          path: size
+      - uses: actions/download-artifact@v4
+        with:
+          name: nrfa-station-inventory
+          run-id: 52117432506
+          github-token: ${{ github.token }}
+          path: nrfa
+      - run: python -u scripts/g2g_grid_support.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g2g-grid-support
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,456 @@
+{
+  "run_id": 52208487377,
+  "job_id": 161446492037,
+  "head_sha": "8fdc359d779152452df35c270f8bac72d49e112d",
+  "conclusion": "success",
+  "artifact": {
+    "id": 18014967192,
+    "name": "g2g-source-preflight",
+    "size_in_bytes": 22382825,
+    "url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18014967192",
+    "archive_download_url": "https://api.github.com/repos/zuizui0223/suiiki/actions/artifacts/18014967192/zip",
+    "expired": false,
+    "created_at": "2026-12-28T02:20:27Z",
+    "expires_at": "2027-01-27T02:20:24Z",
+    "updated_at": "2026-12-28T02:20:27Z",
+    "digest": "sha256:b1437d44487810913a42e0749ef5fec33ef529e748e35972bd7ebaaea3635983",
+    "workflow_run": {
+      "id": 52208487377,
+      "repository_id": 1480256110,
+      "head_repository_id": 1480256110,
+      "head_branch": "main",
+      "head_sha": "8fdc359d779152452df35c270f8bac72d49e112d"
+    }
+  },
+  "result": {
+    "doi": "10.5285/d0588746-9632-4c75-94f2-67e20ba34cad",
+    "license": "Open Government Licence",
+    "citation": "Rameshwaran, Bell, Davies & Rhodes-Smith (2026), NERC EDS EIDC",
+    "files": [
+      {
+        "file": "G2G_626_NRFA_Station_ID_Grid.csv",
+        "bytes": 13219,
+        "sha256_observed": "5526e08ac6140bbe1224d84d3add26344db816ae92ddb092fbcc96a99f8c2acb",
+        "content_type": "application/octet-stream",
+        "last_modified": "Fri, 16 Jan 2026 10:23:58 GMT",
+        "schema": {
+          "rows": 626,
+          "columns": [
+            "NRFA_Gauging_Station_ID",
+            "Easting_of_cell_centre_m_EPSG27700_OSGB36",
+            "Northing_of_cell_centre_m_EPSG27700_OSGB36"
+          ],
+          "sample": [
+            {
+              "NRFA_Gauging_Station_ID": 22001,
+              "Easting_of_cell_centre_m_EPSG27700_OSGB36": 422500,
+              "Northing_of_cell_centre_m_EPSG27700_OSGB36": 603500
+            },
+            {
+              "NRFA_Gauging_Station_ID": 22006,
+              "Easting_of_cell_centre_m_EPSG27700_OSGB36": 424500,
+              "Northing_of_cell_centre_m_EPSG27700_OSGB36": 579500
+            }
+          ]
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "file": "G2G_Catchment_Area_Grid_1km.nc",
+        "bytes": 9713303,
+        "sha256_observed": "c69b13974b8a53464e413cd7d56b62712714d06a9c901c49b381badbdc91e038",
+        "content_type": "application/octet-stream",
+        "last_modified": "Fri, 16 Jan 2026 10:23:59 GMT",
+        "schema": {
+          "dims": {
+            "y": 980,
+            "x": 601,
+            "bnds": 2
+          },
+          "variables": {
+            "lat": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north"
+              }
+            },
+            "lon": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east"
+              }
+            },
+            "x": {
+              "dims": [
+                "x"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "X",
+                "long_name": "easting of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_x_coordinate",
+                "bounds": "x_bnds"
+              }
+            },
+            "y": {
+              "dims": [
+                "y"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "Y",
+                "long_name": "northing of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_y_coordinate",
+                "bounds": "y_bnds"
+              }
+            },
+            "x_bnds": {
+              "dims": [
+                "x",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "y_bnds": {
+              "dims": [
+                "y",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "crsOSGB": {
+              "dims": [],
+              "dtype": "int32",
+              "attrs": {
+                "grid_mapping_name": "transverse_mercator",
+                "longitude_of_central_meridian": "-2.0",
+                "false_easting": "400000.0",
+                "false_northing": "-100000.0",
+                "latitude_of_projection_origin": "49.0",
+                "scale_factor_at_projection_origin": "0.9996012717",
+                "longitude_of_prime_meridian": "0.0",
+                "unit": "m",
+                "projected_crs_name": "OSGB 1936 / British National Grid",
+                "geographic_crs_name": "OSGB 1936",
+                "prime_meridian_name": "Greenwich",
+                "horizontal_datum_name": "OSGB_1936",
+                "reference_ellipsoid_name": "Airy 1830",
+                "semi_major_axis": "6377563.396",
+                "inverse_flattening": "299.3249646",
+                "long_name": "British National Grid",
+                "EPSG_code": "EPSG:27700",
+                "towgs84": "[ 375. -111.  431.    0.    0.    0.    0.]"
+              }
+            },
+            "catchment_area": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float32",
+              "attrs": {
+                "units": "km2",
+                "long_name": "catchment_area",
+                "actual_range": "(-9999.0,12334.0)",
+                "comment": "catchment_area",
+                "grid_mapping": "crsOSGB"
+              }
+            }
+          }
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "file": "G2G_Coastal_Cell_Grid_1km.nc",
+        "bytes": 9516234,
+        "sha256_observed": "9c05ca27a47be888ae514f50635d57fe5bcc5e76f7a715e24f6fae8dd29ccdcc",
+        "content_type": "application/octet-stream",
+        "last_modified": "Fri, 16 Jan 2026 10:23:59 GMT",
+        "schema": {
+          "dims": {
+            "y": 980,
+            "x": 601,
+            "bnds": 2
+          },
+          "variables": {
+            "lat": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north"
+              }
+            },
+            "lon": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east"
+              }
+            },
+            "x": {
+              "dims": [
+                "x"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "X",
+                "long_name": "easting of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_x_coordinate",
+                "bounds": "x_bnds"
+              }
+            },
+            "y": {
+              "dims": [
+                "y"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "Y",
+                "long_name": "northing of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_y_coordinate",
+                "bounds": "y_bnds"
+              }
+            },
+            "x_bnds": {
+              "dims": [
+                "x",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "y_bnds": {
+              "dims": [
+                "y",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "crsOSGB": {
+              "dims": [],
+              "dtype": "int32",
+              "attrs": {
+                "grid_mapping_name": "transverse_mercator",
+                "longitude_of_central_meridian": "-2.0",
+                "false_easting": "400000.0",
+                "false_northing": "-100000.0",
+                "latitude_of_projection_origin": "49.0",
+                "scale_factor_at_projection_origin": "0.9996012717",
+                "longitude_of_prime_meridian": "0.0",
+                "unit": "m",
+                "projected_crs_name": "OSGB 1936 / British National Grid",
+                "geographic_crs_name": "OSGB 1936",
+                "prime_meridian_name": "Greenwich",
+                "horizontal_datum_name": "OSGB_1936",
+                "reference_ellipsoid_name": "Airy 1830",
+                "semi_major_axis": "6377563.396",
+                "inverse_flattening": "299.3249646",
+                "long_name": "British National Grid",
+                "EPSG_code": "EPSG:27700",
+                "towgs84": "[ 375. -111.  431.    0.    0.    0.    0.]"
+              }
+            },
+            "coastal_outflow_locations": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float32",
+              "attrs": {
+                "units": "",
+                "long_name": "coastal_outflow_locations",
+                "actual_range": "(-9999.0,1.0)",
+                "comment": "coastal_outflow_locations",
+                "grid_mapping": "crsOSGB"
+              }
+            }
+          }
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "file": "G2G_Drainage_Direction_Grid_1km.nc",
+        "bytes": 9630535,
+        "sha256_observed": "46e1d8640d4531d2d86148e4c3dc049610a461dca9ed821bf74917bf8ba4d6e5",
+        "content_type": "application/octet-stream",
+        "last_modified": "Fri, 16 Jan 2026 10:23:59 GMT",
+        "schema": {
+          "dims": {
+            "y": 980,
+            "x": 601,
+            "bnds": 2
+          },
+          "variables": {
+            "lat": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north"
+              }
+            },
+            "lon": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float64",
+              "attrs": {
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east"
+              }
+            },
+            "x": {
+              "dims": [
+                "x"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "X",
+                "long_name": "easting of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_x_coordinate",
+                "bounds": "x_bnds"
+              }
+            },
+            "y": {
+              "dims": [
+                "y"
+              ],
+              "dtype": "int32",
+              "attrs": {
+                "units": "m",
+                "axis": "Y",
+                "long_name": "northing of British National Grid (BNG) coordinate system",
+                "standard_name": "projection_y_coordinate",
+                "bounds": "y_bnds"
+              }
+            },
+            "x_bnds": {
+              "dims": [
+                "x",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "y_bnds": {
+              "dims": [
+                "y",
+                "bnds"
+              ],
+              "dtype": "int32",
+              "attrs": {}
+            },
+            "crsOSGB": {
+              "dims": [],
+              "dtype": "int32",
+              "attrs": {
+                "grid_mapping_name": "transverse_mercator",
+                "longitude_of_central_meridian": "-2.0",
+                "false_easting": "400000.0",
+                "false_northing": "-100000.0",
+                "latitude_of_projection_origin": "49.0",
+                "scale_factor_at_projection_origin": "0.9996012717",
+                "longitude_of_prime_meridian": "0.0",
+                "unit": "m",
+                "projected_crs_name": "OSGB 1936 / British National Grid",
+                "geographic_crs_name": "OSGB 1936",
+                "prime_meridian_name": "Greenwich",
+                "horizontal_datum_name": "OSGB_1936",
+                "reference_ellipsoid_name": "Airy 1830",
+                "semi_major_axis": "6377563.396",
+                "inverse_flattening": "299.3249646",
+                "long_name": "British National Grid",
+                "EPSG_code": "EPSG:27700",
+                "towgs84": "[ 375. -111.  431.    0.    0.    0.    0.]"
+              }
+            },
+            "outflow drainage_directions": {
+              "dims": [
+                "y",
+                "x"
+              ],
+              "dtype": "float32",
+              "attrs": {
+                "units": "D8",
+                "long_name": "outflow drainage_directions",
+                "actual_range": "(-9999.0,128.0)",
+                "comment": "outflow drainage_directions",
+                "grid_mapping": "crsOSGB"
+              }
+            }
+          }
+        },
+        "status": "VERIFIED"
+      }
+    ],
+    "large_probes": [
+      {
+        "file": "G2G_DailyRiverFlow_Mean_Anthropogenic_19610101_20211231.nc",
+        "http_status": 200,
+        "bytes": "3783605570",
+        "accept_ranges": "bytes",
+        "last_modified": "Fri, 16 Jan 2026 10:26:57 GMT",
+        "range_status": 206,
+        "content_range": "bytes 0-4095/3783605570",
+        "prefix_hdf_or_cdf": true
+      },
+      {
+        "file": "G2G_DailyRiverFlow_NATURAL_19610101_20211231.nc",
+        "http_status": 200,
+        "bytes": "6122833956",
+        "accept_ranges": "bytes",
+        "last_modified": "Fri, 16 Jan 2026 10:28:26 GMT",
+        "range_status": 206,
+        "content_range": "bytes 0-4095/6122833956",
+        "prefix_hdf_or_cdf": true
+      },
+      {
+        "file": "G2G_DailyRiverFlow_Observed_Anthropogenic_19990101_20141231.nc",
+        "http_status": 200,
+        "bytes": "1015849831",
+        "accept_ranges": "bytes",
+        "last_modified": "Fri, 16 Jan 2026 10:24:25 GMT",
+        "range_status": 206,
+        "content_range": "bytes 0-4095/1015849831",
+        "prefix_hdf_or_cdf": true
+      }
+    ],
+    "index_status": 200
+  }
+}
