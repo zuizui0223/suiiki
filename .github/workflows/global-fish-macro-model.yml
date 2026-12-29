@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pandas==2.2.3 numpy==2.2.6 statsmodels==0.14.4
+      - run: pip install pandas==2.2.3 numpy==2.2.6 scipy==1.15.3 statsmodels==0.14.4
       - uses: actions/download-artifact@v4
         with:
           name: global-fish-hydro-spatial
