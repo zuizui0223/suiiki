@@ -1,0 +1,182 @@
+name: Historical RiverATLAS fish turnover and dynamic boids
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-network-historical.yml, 'scripts/global_fish_network_historical_*.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-frame
+          path: historical_frame
+          run-id: 52515347546
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-river-networks
+          path: station_network
+          run-id: 52516651152
+          github-token: ${{ github.token }}
+      - run: python -u scripts/global_fish_network_historical_prepare.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-frame
+          path: network_frame/
+          retention-days: 90
+          if-no-files-found: error
+  preflight:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+      - run: python -u scripts/global_fish_network_historical_acquire.py --preflight
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-preflight
+          path: net_obs/
+          retention-days: 90
+          if-no-files-found: error
+  acquire:
+    needs: preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+      - run: python -u scripts/global_fish_network_historical_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-water-${{ matrix.shard }}
+          path: net_obs/
+          retention-days: 90
+          if-no-files-found: error
+  assemble:
+    needs: acquire
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: network-historical-water-*
+          path: net_shards
+      - run: python -u scripts/global_fish_network_historical_assemble.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-states
+          path: network_states/
+          retention-days: 90
+          if-no-files-found: error
+  simulate:
+    needs: assemble
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 hdbscan==0.8.40
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: 7d9ab71908c8277173ca9a9456b4fea6948fc5fd
+          path: boids_bridge
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-river-networks
+          path: station_network
+          run-id: 52516651152
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-states
+          path: network_states
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u boids_bridge/validation_aquatic_bridge/aquatic_historical_station.py --shard ${{ matrix.shard }} --out sim_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-sim-${{ matrix.shard }}
+          path: sim_output/
+          retention-days: 90
+          if-no-files-found: error
+  macro:
+    needs: simulate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: network-historical-sim-*
+          path: net_sim_shards
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/global_fish_network_historical_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-results
+          path: network_results/
+          retention-days: 90
+          if-no-files-found: error
