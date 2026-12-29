@@ -1,0 +1,172 @@
+name: Observed monthly water states on RiverATLAS boids networks
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-river-monthly.yml, 'scripts/global_fish_river_month*.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - run: python -u scripts/global_fish_river_month_acquire.py --preflight
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-monthly-preflight
+          path: monthly_shard/
+          retention-days: 90
+  points:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-agent-landscape-prep
+          path: river_agent
+          run-id: 52495082062
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          path: river_shards
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          path: gsw_all
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+      - run: python -u scripts/global_fish_river_month_points.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-monthly-points
+          path: monthly_points/
+          retention-days: 90
+  monthly:
+    needs: [preflight, points]
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-points
+          path: monthly_points
+      - run: python -u scripts/global_fish_river_month_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-monthly-shard-${{ matrix.shard }}
+          path: monthly_shard/
+          retention-days: 90
+  assemble:
+    needs: monthly
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-points
+          path: monthly_points
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-agent-landscape-prep
+          path: river_agent
+          run-id: 52495082062
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: river-monthly-shard-*
+          path: month_shards
+      - run: python -u scripts/global_fish_river_month_reduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-monthly-states
+          path: monthly_river/
+          retention-days: 90
+  simulate:
+    needs: assemble
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: 6942ddee4aad208cd05555cb9e14fb0c0e732985
+          path: boids_bridge
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-states
+          path: monthly_river
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u boids_bridge/validation_aquatic_bridge/aquatic_monthly.py --landscapes monthly_river/landscapes --shard ${{ matrix.shard }} --out sim_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-monthly-simulation-${{ matrix.shard }}
+          path: sim_output/
+          retention-days: 90
+  macro:
+    needs: simulate
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-states
+          path: monthly_river
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: river-monthly-simulation-*
+          path: monthly_sim_shards
+      - run: python -u scripts/global_fish_river_month_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-river-monthly-macro
+          path: monthly_results/
+          retention-days: 90
