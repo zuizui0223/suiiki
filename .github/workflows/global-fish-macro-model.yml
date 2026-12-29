@@ -17,7 +17,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run watch 52453760695 --repo "${GITHUB_REPOSITORY}" --exit-status --interval 15
+          gh run watch 52454051045 --repo "${GITHUB_REPOSITORY}" --exit-status --interval 15
           gh run watch 52453879845 --repo "${GITHUB_REPOSITORY}" --exit-status --interval 15
       - uses: actions/setup-python@v5
         with:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: global-fish-hydro-spatial
-          run-id: 52453760695
+          run-id: 52454051045
           github-token: ${{ github.token }}
           path: macro_spatial
       - uses: actions/download-artifact@v4
