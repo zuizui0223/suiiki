@@ -1,0 +1,55 @@
+name: Global fish HDBSCAN and boids aquatic graph bridge
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-hdbscan-boids.yml, scripts/global_fish_water_hdbscan.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cluster_and_bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: a9721d70190507df6331a7cd2c6e7338fcb24868
+          path: boids_bridge
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-refuge
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_refuge
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-transitions
+          run-id: 52469421200
+          github-token: ${{ github.token }}
+          path: water_transitions
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: water-refuge-part-*
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_shards
+      - run: OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u scripts/global_fish_water_hdbscan.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-fish-water-hdbscan
+          path: water_hdbscan/
+          retention-days: 90
+      - run: OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u boids_bridge/validation_aquatic_bridge/aquatic_graph.py --landscapes water_hdbscan/landscapes --out aquatic_bridge/summary.json --seeds 12
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-boids-aquatic-bridge
+          path: aquatic_bridge/
+          retention-days: 90
