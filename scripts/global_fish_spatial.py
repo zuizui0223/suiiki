@@ -39,7 +39,7 @@ with zipfile.ZipFile(gfile) as z:
         try:
             if pref+".shp" not in names: r["match_status"]="MISSING_POLYGON";rows.append(r);continue
             crs=CRS.from_wkt(z.read(pref+".prj").decode())
-            assert crs.equals(CRS("EPSG:4326")),str(crs)
+            assert crs.equals(CRS("EPSG:4326"),ignore_axis_order=True),str(crs)
             reader=shapefile.Reader(shp=io.BytesIO(z.read(pref+".shp")),shx=io.BytesIO(z.read(pref+".shx")))
             gg=unary_union([shape(x.__geo_interface__) for x in reader.shapes()])
             if gg.is_empty or not gg.is_valid or gg.bounds[2]-gg.bounds[0]>=180:
@@ -67,7 +67,9 @@ with zipfile.ZipFile(gfile) as z:
         except Exception as e:r.update(match_status="ERROR",error=repr(e))
         rows.append(r)
 a=pd.DataFrame(rows);a.to_csv(out/"station_basin_audit.csv",index=False)
+print("SPATIAL_STAGE_DIAGNOSTICS "+json.dumps({"status":a.match_status.value_counts().astype(int).to_dict(),"sample":a.head(3).to_dict("records"),"errors":a.loc[a.match_status.eq("ERROR")].head(5).to_dict("records")},default=str),flush=True)
 q=a[a.match_status.eq("MATCHED")].copy()
+assert len(q)>0,"No spatial matches; see stage diagnostics"
 cols=["low_persistence_excess","specific_flow","seasonal_cv","anomaly_cv","annual_cv","low_month_fraction","zero_month_fraction"]
 br=[]
 for basin,grp in q.groupby("basin"):
