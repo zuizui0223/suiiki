@@ -1,0 +1,161 @@
+{
+  "run": 52460205085,
+  "gsw": {
+    "source": "https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/",
+    "product": "GSW v1.5 corrected water occurrence 1984–2024; 30 m Landsat, EC JRC/Google",
+    "source_page": "https://global-surface-water.appspot.com/download",
+    "citation": "Pekel et al. 2016 doi:10.1038/nature20584",
+    "scope": "Qualification only, not fish inference; occurrence is observation frequency, not duration or measured wetted area. Period does not exactly match GSIM 1981–2010.",
+    "listing": [
+      {
+        "page": 0,
+        "marker": "",
+        "status": 200,
+        "bytes": 336397,
+        "count": 4925,
+        "head": [
+          "MonthlyHistory/2024/2024_03/",
+          "MonthlyHistory/2024/2024_03/monthlyhistory_0E_0N_v1_5_2024_03.tif"
+        ],
+        "tail": [
+          "MonthlyHistory/2024/2024_12/monthlyhistory_50E_80N_v1_5_2024_12.tif",
+          "MonthlyHistory/2024/2024_12/monthlyhistory_50W_0N_v1_5_2024_12.tif"
+        ]
+      }
+    ],
+    "tiles": [],
+    "official_downloader": {
+      "sha256": "88625b970a62d8c2682c9a2b06971f18fbf20f453b3319d6b1685fdbd21e3627",
+      "bytes": 6713,
+      "members": [
+        "Download_Instructions.html",
+        "downloadWaterData_Python3_v1_5.py",
+        "downloadWaterData_Python3_v1_4.py"
+      ],
+      "relevant_lines": [
+        "                     url = (\"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/\"",
+        "           url = \"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/\" + DATASET_NAME + \"/\" + filename"
+      ]
+    },
+    "listed_tiles": 0,
+    "error": "RuntimeError('No v1.5 occurrence keys in source prefix listing')"
+  },
+  "glad": {
+    "prefixes": [
+      {
+        "prefix": "water/",
+        "status": 200,
+        "directories": [
+          "water/00N_000E/",
+          "water/00N_010E/",
+          "water/00N_020E/",
+          "water/00N_030E/",
+          "water/00N_040E/",
+          "water/00N_040W/",
+          "water/00N_050W/",
+          "water/00N_060W/",
+          "water/00N_070W/",
+          "water/00N_080W/",
+          "water/00N_090E/",
+          "water/00N_090W/",
+          "water/00N_100E/",
+          "water/00N_100W/",
+          "water/00N_110E/",
+          "water/00N_120E/",
+          "water/00N_130E/",
+          "water/00N_140E/",
+          "water/00N_150E/",
+          "water/00N_160E/",
+          "water/10N_000E/",
+          "water/10N_010E/",
+          "water/10N_010W/",
+          "water/10N_020E/",
+          "water/10N_020W/"
+        ],
+        "objects": 0
+      },
+      {
+        "prefix": "water/individualMonthMaps/",
+        "status": 200,
+        "directories": [
+          "water/individualMonthMaps/00N_000E/",
+          "water/individualMonthMaps/00N_010E/",
+          "water/individualMonthMaps/00N_020E/",
+          "water/individualMonthMaps/00N_030E/",
+          "water/individualMonthMaps/00N_040E/",
+          "water/individualMonthMaps/00N_040W/",
+          "water/individualMonthMaps/00N_050W/",
+          "water/individualMonthMaps/00N_060W/",
+          "water/individualMonthMaps/00N_070W/",
+          "water/individualMonthMaps/00N_080W/",
+          "water/individualMonthMaps/00N_090E/",
+          "water/individualMonthMaps/00N_090W/",
+          "water/individualMonthMaps/00N_100E/",
+          "water/individualMonthMaps/00N_100W/",
+          "water/individualMonthMaps/00N_110E/",
+          "water/individualMonthMaps/00N_120E/",
+          "water/individualMonthMaps/00N_130E/",
+          "water/individualMonthMaps/00N_140E/",
+          "water/individualMonthMaps/00N_150E/",
+          "water/individualMonthMaps/00N_160E/",
+          "water/individualMonthMaps/10N_000E/",
+          "water/individualMonthMaps/10N_010E/",
+          "water/individualMonthMaps/10N_010W/",
+          "water/individualMonthMaps/10N_020E/",
+          "water/individualMonthMaps/10N_020W/"
+        ],
+        "objects": 0
+      },
+      {
+        "prefix": "water/individualMonthMaps/00N_000E/",
+        "status": 200,
+        "directories": [],
+        "objects": 264
+      }
+    ],
+    "candidate_files": [
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_01_percent.tif",
+        "size": "14664620",
+        "generation": "1611264480366496"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_02_percent.tif",
+        "size": "14664620",
+        "generation": "1611264490923371"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_03_percent.tif",
+        "size": "14664620",
+        "generation": "1611264498348768"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_04_percent.tif",
+        "size": "14664620",
+        "generation": "1611264492698075"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_05_percent.tif",
+        "size": "14664620",
+        "generation": "1611264496591359"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_06_percent.tif",
+        "size": "14664620",
+        "generation": "1611264495569019"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_07_percent.tif",
+        "size": "14664620",
+        "generation": "1611264502706133"
+      },
+      {
+        "name": "water/individualMonthMaps/00N_000E/2000_08_percent.tif",
+        "size": "16498740",
+        "generation": "1611264496790822"
+      }
+    ],
+    "candidate_count": 264,
+    "error": null
+  }
+}

@@ -30,15 +30,15 @@ try:
     # which says nothing about the dataset itself. Enumerate actual object keys with marker.
     marker=""
     for page in range(20):
-        params={"limit":10000}
+        params={"limit":10000,"prefix":"download2024/Aggregated/VER1-5/"}
         if marker:params["marker"]=marker
         r=session.get(URL,params=params,timeout=90)
         lines=[v.strip() for v in r.text.splitlines() if v.strip()] if r.ok else []
         report["listing"].append({"page":page,"marker":marker,"status":r.status_code,"bytes":len(r.content),"count":len(lines),"head":lines[:2],"tail":lines[-2:]})
         save()
         if not r.ok or not lines:break
+        with (O/"aggregated_catalog.txt").open("a") as fh:fh.write("\n".join(lines)+"\n")
         keys.extend(k for k in lines if pat.search(k))
-        if len(lines)<10000:break
         if lines[-1]==marker or (marker and lines[-1]<=marker):raise RuntimeError("Nonadvancing source pagination")
         marker=lines[-1]
     (O/"occurrence_keys.txt").write_text("\n".join(sorted(set(keys)))+"\n")

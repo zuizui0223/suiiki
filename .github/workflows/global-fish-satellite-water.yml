@@ -2,7 +2,7 @@ name: Global fish satellite water occurrence qualification
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/global-fish-satellite-water.yml, scripts/global_fish_satellite_water.py, scripts/global_fish_glad_catalog.py]
+    paths: [.github/workflows/global-fish-satellite-water.yml, scripts/global_fish_satellite_water.py, scripts/global_fish_glad_catalog.py, scripts/global_fish_glad_monthly.py]
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,7 @@ permissions:
 jobs:
   acquisition:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,7 +30,7 @@ jobs:
           github-token: ${{ github.token }}
           path: macro_spatial
       - run: python -u scripts/global_fish_satellite_water.py
-      - run: python -u scripts/global_fish_glad_catalog.py
+      - run: python -u scripts/global_fish_glad_monthly.py
         if: always()
       - uses: actions/upload-artifact@v4
         if: always()
@@ -38,5 +38,5 @@ jobs:
           name: global-fish-satellite-water-preflight
           path: |
             surface_water/
-            glad_qualification/
+            glad_monthly/
           retention-days: 90
