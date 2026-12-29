@@ -1,0 +1,25 @@
+name: Neotropical fish independent ecological trait source
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/neotropical-fish-ecotraits.yml, scripts/neotropical_fish_ecotraits.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3 openpyxl==3.1.5 xlrd==2.0.1
+      - run: python -u scripts/neotropical_fish_ecotraits.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neotropical-fish-ecotraits-source
+          path: neotropic_source/
+          retention-days: 90
