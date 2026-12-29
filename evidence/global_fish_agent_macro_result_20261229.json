@@ -1,0 +1,391 @@
+{
+  "scope": "Full 2,951-basin aggregate ever-water adjacency census; local fixed-window synthetic agents in every eligible basin, not actual fish movement. Observed vs permuted stable cell labels match cell count, not high-water area or hydrological paths. Three seeds, two hypothetical schedule persistence values, neutral vs memory/social combined. Results aggregate each basin before macro inference. HDBSCAN on first-half agent profiles, no macro cluster requirement. Outcome regressions exploratory, not biological validation.",
+  "basins": 2951,
+  "eligible_windows": 1815,
+  "simulated_basins": 1815,
+  "runs": 43560,
+  "by_region": {
+    "Afrotropic": {
+      "basins": 193,
+      "layout_delta_stranded": {
+        "mean": -0.00800425182306659,
+        "positive": 78,
+        "n": 193
+      },
+      "layout_delta_movement": {
+        "mean": 0.019871275906735753,
+        "positive": 177,
+        "n": 193
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.07341826714243473,
+        "positive": 52,
+        "n": 193
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.022848301669545195,
+        "positive": 114,
+        "n": 193
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.007735594876368531,
+        "positive": 95,
+        "n": 193
+      }
+    },
+    "Australasia": {
+      "basins": 371,
+      "layout_delta_stranded": {
+        "mean": -0.007748546221423582,
+        "positive": 129,
+        "n": 371
+      },
+      "layout_delta_movement": {
+        "mean": 0.02273018680742737,
+        "positive": 347,
+        "n": 371
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.09377789811500971,
+        "positive": 74,
+        "n": 371
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.019410751722072475,
+        "positive": 200,
+        "n": 371
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.02381662755198614,
+        "positive": 174,
+        "n": 371
+      }
+    },
+    "Indo-Malay": {
+      "basins": 209,
+      "layout_delta_stranded": {
+        "mean": -0.006129552099946838,
+        "positive": 80,
+        "n": 209
+      },
+      "layout_delta_movement": {
+        "mean": 0.01579861111111111,
+        "positive": 183,
+        "n": 209
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.05237891442678882,
+        "positive": 67,
+        "n": 209
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.004169989367357792,
+        "positive": 112,
+        "n": 209
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.01991493782177828,
+        "positive": 93,
+        "n": 209
+      }
+    },
+    "Nearctic": {
+      "basins": 238,
+      "layout_delta_stranded": {
+        "mean": -0.004861232687519453,
+        "positive": 100,
+        "n": 238
+      },
+      "layout_delta_movement": {
+        "mean": 0.01793130446623094,
+        "positive": 199,
+        "n": 238
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.052828045741946245,
+        "positive": 71,
+        "n": 238
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.01597514005602241,
+        "positive": 132,
+        "n": 238
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.0034630819287771813,
+        "positive": 119,
+        "n": 238
+      }
+    },
+    "Neotropic": {
+      "basins": 240,
+      "layout_delta_stranded": {
+        "mean": -0.006794222608024691,
+        "positive": 94,
+        "n": 240
+      },
+      "layout_delta_movement": {
+        "mean": 0.018834997106481486,
+        "positive": 210,
+        "n": 240
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.06641821755679032,
+        "positive": 64,
+        "n": 240
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.021527777777777774,
+        "positive": 138,
+        "n": 240
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.004816813434838722,
+        "positive": 121,
+        "n": 240
+      }
+    },
+    "Palearctic": {
+      "basins": 564,
+      "layout_delta_stranded": {
+        "mean": -0.00784235864854216,
+        "positive": 217,
+        "n": 564
+      },
+      "layout_delta_movement": {
+        "mean": 0.022300511393485687,
+        "positive": 515,
+        "n": 564
+      },
+      "layout_delta_individual_gain": {
+        "mean": -0.07629040877187279,
+        "positive": 138,
+        "n": 564
+      },
+      "layout_delta_clustered_fraction": {
+        "mean": 0.01818607171000788,
+        "positive": 304,
+        "n": 564
+      },
+      "layout_delta_heldout_gain_nats": {
+        "mean": -0.008855708675325305,
+        "positive": 278,
+        "n": 564
+      }
+    }
+  },
+  "models": {
+    "observed_richness_graph": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 143,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": -0.028131534110835296,
+          "ci95": [
+            -0.0752083053113477,
+            0.018945237089677106
+          ],
+          "p": 0.2392432257874892,
+          "delta_r2": 0.00029579120386202806
+        }
+      },
+      "r2": 0.6887934431991218
+    },
+    "layout_delta_stranded": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 128,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": -0.08775156655207897,
+          "ci95": [
+            -0.17134723050459488,
+            -0.004155902599563055
+          ],
+          "p": 0.03981454615972528,
+          "delta_r2": 0.003525794134342286,
+          "holm_p": 0.11944363847917584
+        }
+      },
+      "r2": 0.1112396334698027
+    },
+    "layout_delta_individual_gain": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 128,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": -0.07434350996924396,
+          "ci95": [
+            -0.158009011585041,
+            0.009321991646553049
+          ],
+          "p": 0.08104857096804863,
+          "delta_r2": 0.0025306571842766967,
+          "holm_p": 0.16209714193609726
+        }
+      },
+      "r2": 0.1815227223706416
+    },
+    "layout_delta_movement": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 128,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": 0.13509209531353675,
+          "ci95": [
+            0.04934400270051985,
+            0.22084018792655363
+          ],
+          "p": 0.002281748348514388,
+          "delta_r2": 0.008356166210806482,
+          "holm_p": 0.009126993394057552
+        }
+      },
+      "r2": 0.24061695617732493
+    },
+    "layout_delta_clustered_fraction": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 128,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": 0.014627195977866145,
+          "ci95": [
+            -0.07135428124285283,
+            0.10060867319858512
+          ],
+          "p": 0.7367494957356908,
+          "delta_r2": 0.00009796464177025399,
+          "holm_p": 0.7367494957356908
+        }
+      },
+      "r2": 0.10523106294198847
+    },
+    "richness_simulated_joint": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 130,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": -0.03276555315502162,
+          "ci95": [
+            -0.07975988573414672,
+            0.014228779424103478
+          ],
+          "p": 0.16993664171506986,
+          "delta_r2": 0.0004881804919321109
+        },
+        "layout_delta_stranded": {
+          "beta": -0.02242090041180244,
+          "ci95": [
+            -0.05631163609934527,
+            0.011469835275740393
+          ],
+          "p": 0.19266110386144986,
+          "delta_r2": 0.0004466337206510129
+        },
+        "layout_delta_individual_gain": {
+          "beta": 0.030408161634141593,
+          "ci95": [
+            -0.02014744601897472,
+            0.0809637692872579
+          ],
+          "p": 0.2359437467273597,
+          "delta_r2": 0.0007565675110385861
+        }
+      },
+      "r2": 0.7110713297197164
+    },
+    "richness_graph_matched": {
+      "n": 1251,
+      "blocks": 116,
+      "regions": {
+        "Palearctic": 369,
+        "Australasia": 290,
+        "Indo-Malay": 172,
+        "Neotropic": 162,
+        "Afrotropic": 138,
+        "Nearctic": 120
+      },
+      "fixed_groups": 116,
+      "status": "FIT",
+      "parameters": 128,
+      "terms": {
+        "refuge_free_dynamic_fraction": {
+          "beta": -0.03305873348796895,
+          "ci95": [
+            -0.08014358331822585,
+            0.01402611634228796
+          ],
+          "p": 0.16698825833989767,
+          "delta_r2": 0.0005004026684779506
+        }
+      },
+      "r2": 0.7098885668720533
+    }
+  },
+  "source_run": 52490928949
+}
