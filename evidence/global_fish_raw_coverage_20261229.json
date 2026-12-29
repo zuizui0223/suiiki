@@ -1,0 +1,301 @@
+{
+  "run": 52454964748,
+  "result": {
+    "version": "cboettig/fishbase/fb/v26.06/",
+    "pairs": 93687,
+    "name_agree_pairs": 81914,
+    "scope": "Candidate reference-backed source coverage only; no new trait values merged; maturity 50% differs from minimum; popchar quality and fecundity type require review.",
+    "field_categories": {
+      "popchar_tmax_quality": {
+        "0": 19684,
+        "-1": 623
+      },
+      "fecundity_type": {
+        "<NA>": 3551,
+        "batch fecundity": 152,
+        "annual fecundity": 134,
+        "total fecundity": 75,
+        "potential annual fecundity": 26,
+        "not specified": 8,
+        "others": 2
+      },
+      "popgrowth_data": {
+        "<NA>": 3833,
+        "annuli on many otoliths": 3444,
+        "length-frequencies": 2441,
+        "scale annual rings": 1308,
+        "other annual rings": 848,
+        "Lmax tmax": 739,
+        "direct observation": 203,
+        "tagging/recapture": 178,
+        "Lmax Lm tm": 171,
+        "others": 87,
+        "daily otolith rings": 75,
+        "annuli on few otoliths": 46,
+        "several data types": 43,
+        "annuli on otoliths": 29,
+        "scales": 9,
+        "scale": 7,
+        "otoliths": 4,
+        "various data types": 1
+      },
+      "maturity_sex": {
+        "female": 3380,
+        "male": 2842,
+        "unsexed": 2682,
+        "mixed": 455,
+        "Male": 82,
+        "Female": 74,
+        "Unsexed": 31,
+        "Mixed": 4
+      }
+    },
+    "sources": {
+      "maturity_min": {
+        "source_rows_ref_positive": 1527,
+        "native_exact_ids_raw": 359,
+        "new_exact_ids_not_in_old": 88,
+        "thresholds": {
+          "0.2": {
+            "old": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "raw": {
+              "Palearctic": 78,
+              "Nearctic": 15
+            },
+            "either": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            }
+          },
+          "0.5": {
+            "old": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "raw": {
+              "Palearctic": 54,
+              "Nearctic": 9
+            },
+            "either": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            }
+          },
+          "0.8": {
+            "old": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "raw": {
+              "Palearctic": 33,
+              "Nearctic": 3
+            },
+            "either": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            }
+          }
+        }
+      },
+      "maturity_50pct": {
+        "source_rows_ref_positive": 3367,
+        "native_exact_ids_raw": 585,
+        "new_exact_ids_not_in_old": 216,
+        "thresholds": {
+          "0.2": {
+            "old": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "raw": {
+              "Palearctic": 79,
+              "Nearctic": 21
+            },
+            "either": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            }
+          },
+          "0.5": {
+            "old": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "raw": {
+              "Palearctic": 55,
+              "Nearctic": 13
+            },
+            "either": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            }
+          },
+          "0.8": {
+            "old": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "raw": {
+              "Palearctic": 34,
+              "Nearctic": 6
+            },
+            "either": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            }
+          }
+        }
+      },
+      "longevity_wild": {
+        "source_rows_ref_positive": 1495,
+        "native_exact_ids_raw": 732,
+        "new_exact_ids_not_in_old": 167,
+        "thresholds": {
+          "0.2": {
+            "old": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            },
+            "raw": {
+              "Palearctic": 79,
+              "Nearctic": 52
+            },
+            "either": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            }
+          },
+          "0.5": {
+            "old": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "raw": {
+              "Palearctic": 55,
+              "Nearctic": 34
+            },
+            "either": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            }
+          },
+          "0.8": {
+            "old": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "raw": {
+              "Palearctic": 34,
+              "Nearctic": 14
+            },
+            "either": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            }
+          }
+        }
+      },
+      "popchar_max_age": {
+        "source_rows_ref_positive": 3470,
+        "native_exact_ids_raw": 692,
+        "new_exact_ids_not_in_old": 329,
+        "thresholds": {
+          "0.2": {
+            "old": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            },
+            "raw": {
+              "Palearctic": 79,
+              "Nearctic": 19
+            },
+            "either": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            }
+          },
+          "0.5": {
+            "old": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "raw": {
+              "Palearctic": 55,
+              "Nearctic": 12
+            },
+            "either": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            }
+          },
+          "0.8": {
+            "old": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "raw": {
+              "Palearctic": 34,
+              "Nearctic": 4
+            },
+            "either": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            }
+          }
+        }
+      },
+      "fecundity_max": {
+        "source_rows_ref_positive": 2503,
+        "native_exact_ids_raw": 923,
+        "new_exact_ids_not_in_old": 210,
+        "thresholds": {
+          "0.2": {
+            "old": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            },
+            "raw": {
+              "Palearctic": 73,
+              "Nearctic": 34
+            },
+            "either": {
+              "Palearctic": 80,
+              "Nearctic": 61
+            }
+          },
+          "0.5": {
+            "old": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "raw": {
+              "Palearctic": 51,
+              "Nearctic": 19
+            },
+            "either": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            }
+          },
+          "0.8": {
+            "old": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "raw": {
+              "Palearctic": 31,
+              "Nearctic": 7
+            },
+            "either": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            }
+          }
+        }
+      }
+    }
+  }
+}

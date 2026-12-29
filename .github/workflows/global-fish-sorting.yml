@@ -1,0 +1,38 @@
+name: Global fish measured-species conditional trait sorting
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-sorting.yml, scripts/global_fish_sorting.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sorting:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-macro-models
+          run-id: 52454510955
+          github-token: ${{ github.token }}
+          path: macro_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - run: python -u scripts/global_fish_sorting.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-conditional-sorting
+          path: macro_sorting/
+          retention-days: 90
