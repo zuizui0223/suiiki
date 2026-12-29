@@ -1,0 +1,1265 @@
+{
+  "source_run": 52457301083,
+  "source_job": 162277500045,
+  "interpretation": "No global unadjusted trait test met prespecified conditional support. Size-adjusted marsh and river migration were estimable but not significant; adjustment adds continuous size-derived variation to otherwise constant binary groups, so support differs and adjusted results are not paired tests of binary contrasts. Marsh coded zeros are not verified absence. Regional nominal signals are exploratory only.",
+  "result": {
+    "scope": "Exploratory reference-backed habitat and reproductive traits; spatially and taxonomically conditioned. Lake-vs-stream excludes dual use; marsh 0 is database coded absence, not verified unsuitable; parental care and within-river migration require explicit source. Body-size adjustment is within-family species-level linear residualization in the size-known subset, not causal mediation.",
+    "source_support": {
+      "LakeVsStream": {
+        "native_exact_ids": 1770,
+        "positive_ids": 479,
+        "negative_ids": 1291
+      },
+      "MarshUse": {
+        "native_exact_ids": 2331,
+        "positive_ids": 35,
+        "negative_ids": 2296
+      },
+      "ParentalCare": {
+        "native_exact_ids": 1031,
+        "positive_ids": 425,
+        "negative_ids": 606
+      },
+      "RiverMigration": {
+        "native_exact_ids": 895,
+        "positive_ids": 656,
+        "negative_ids": 239
+      }
+    },
+    "cuts": {
+      "0.5_20_all": {
+        "LakeVsStream": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 156,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 12,
+              "exchange_family_species": 7,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 7,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 146,
+              "exchange_family_species": 16,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 16,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 56,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 277,
+              "exchange_family_species": 26,
+              "exchange_families": 2,
+              "blocks": 2,
+              "exchange_species_block_rows": 36,
+              "family_block_groups": 3,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 42,
+              "exchange_family_species": 6,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "MarshUse": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 224,
+              "exchange_family_species": 8,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 8,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 15,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 185,
+              "exchange_family_species": 82,
+              "exchange_families": 3,
+              "blocks": 1,
+              "exchange_species_block_rows": 82,
+              "family_block_groups": 3,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 198,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 303,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 89,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "ParentalCare": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 74,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 2,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 18,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 131,
+              "exchange_family_species": 30,
+              "exchange_families": 2,
+              "blocks": 3,
+              "exchange_species_block_rows": 33,
+              "family_block_groups": 3,
+              "status": "FIT",
+              "observed": 0.08055959346027504,
+              "null_mean": 0.06271041483159794,
+              "delta": 0.017849178628677104,
+              "null_sd": 0.022698049886077116,
+              "z_null": 0.7863749845587269,
+              "p_two_sided": 0.43914680050188204,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.08129102766207248,
+              "max_abs_lag1": 0.22683524605275696
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 163,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 64,
+              "exchange_family_species": 12,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 12,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 1
+          }
+        },
+        "RiverMigration": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 71,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 6,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 67,
+              "exchange_family_species": 6,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 154,
+              "exchange_family_species": 69,
+              "exchange_families": 5,
+              "blocks": 2,
+              "exchange_species_block_rows": 79,
+              "family_block_groups": 7,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 116,
+              "exchange_family_species": 5,
+              "exchange_families": 1,
+              "blocks": 2,
+              "exchange_species_block_rows": 7,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 45,
+              "exchange_family_species": 2,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 2,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        }
+      },
+      "0.2_20_all": {
+        "LakeVsStream": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 18,
+              "all_measured_species": 196,
+              "exchange_family_species": 106,
+              "exchange_families": 8,
+              "blocks": 2,
+              "exchange_species_block_rows": 115,
+              "family_block_groups": 10,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 14,
+              "all_measured_species": 12,
+              "exchange_family_species": 7,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 7,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 15,
+              "all_measured_species": 148,
+              "exchange_family_species": 17,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 17,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 62,
+              "all_measured_species": 68,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 41,
+              "all_measured_species": 286,
+              "exchange_family_species": 34,
+              "exchange_families": 2,
+              "blocks": 2,
+              "exchange_species_block_rows": 51,
+              "family_block_groups": 4,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 84,
+              "all_measured_species": 50,
+              "exchange_family_species": 9,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 9,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "MarshUse": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 18,
+              "all_measured_species": 280,
+              "exchange_family_species": 16,
+              "exchange_families": 3,
+              "blocks": 2,
+              "exchange_species_block_rows": 18,
+              "family_block_groups": 4,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 14,
+              "all_measured_species": 15,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 15,
+              "all_measured_species": 188,
+              "exchange_family_species": 87,
+              "exchange_families": 3,
+              "blocks": 2,
+              "exchange_species_block_rows": 108,
+              "family_block_groups": 5,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 62,
+              "all_measured_species": 217,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 41,
+              "all_measured_species": 313,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 84,
+              "all_measured_species": 100,
+              "exchange_family_species": 2,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 2,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "ParentalCare": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 18,
+              "all_measured_species": 91,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 14,
+              "all_measured_species": 2,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 15,
+              "all_measured_species": 18,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 62,
+              "all_measured_species": 144,
+              "exchange_family_species": 44,
+              "exchange_families": 3,
+              "blocks": 5,
+              "exchange_species_block_rows": 65,
+              "family_block_groups": 6,
+              "status": "FIT",
+              "observed": -0.0004568631139471443,
+              "null_mean": 0.039323211389254854,
+              "delta": -0.039780074503202,
+              "null_sd": 0.05196264344749813,
+              "z_null": -0.7655514012368304,
+              "p_two_sided": 0.45420326223337515,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.23317911837874106,
+              "max_abs_lag1": 0.15331028230202956
+            },
+            "Neotropic": {
+              "basins": 41,
+              "all_measured_species": 176,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 84,
+              "all_measured_species": 68,
+              "exchange_family_species": 15,
+              "exchange_families": 2,
+              "blocks": 2,
+              "exchange_species_block_rows": 15,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 1
+          }
+        },
+        "RiverMigration": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 18,
+              "all_measured_species": 81,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 14,
+              "all_measured_species": 6,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 15,
+              "all_measured_species": 67,
+              "exchange_family_species": 6,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 62,
+              "all_measured_species": 176,
+              "exchange_family_species": 98,
+              "exchange_families": 7,
+              "blocks": 4,
+              "exchange_species_block_rows": 113,
+              "family_block_groups": 10,
+              "status": "FIT",
+              "observed": 0.006850083313451376,
+              "null_mean": 0.07316050005327036,
+              "delta": -0.066310416739819,
+              "null_sd": 0.03478408126498838,
+              "z_null": -1.9063437735974698,
+              "p_two_sided": 0.06273525721455459,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.16250976712106568,
+              "max_abs_lag1": 0.2364276414752996
+            },
+            "Neotropic": {
+              "basins": 41,
+              "all_measured_species": 117,
+              "exchange_family_species": 7,
+              "exchange_families": 1,
+              "blocks": 2,
+              "exchange_species_block_rows": 11,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 84,
+              "all_measured_species": 59,
+              "exchange_family_species": 4,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 4,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 1
+          }
+        }
+      },
+      "0.5_20_matched": {
+        "LakeVsStream": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 155,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 11,
+              "exchange_family_species": 6,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 142,
+              "exchange_family_species": 16,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 16,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 56,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 272,
+              "exchange_family_species": 26,
+              "exchange_families": 2,
+              "blocks": 2,
+              "exchange_species_block_rows": 36,
+              "family_block_groups": 3,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 42,
+              "exchange_family_species": 6,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "MarshUse": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 223,
+              "exchange_family_species": 8,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 8,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 14,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 181,
+              "exchange_family_species": 78,
+              "exchange_families": 3,
+              "blocks": 1,
+              "exchange_species_block_rows": 78,
+              "family_block_groups": 3,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 198,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 298,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 89,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        },
+        "ParentalCare": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 74,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 2,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 18,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 131,
+              "exchange_family_species": 30,
+              "exchange_families": 2,
+              "blocks": 3,
+              "exchange_species_block_rows": 33,
+              "family_block_groups": 3,
+              "status": "FIT",
+              "observed": 0.08055959346027504,
+              "null_mean": 0.06077544696331734,
+              "delta": 0.0197841464969577,
+              "null_sd": 0.022023462781096164,
+              "z_null": 0.8983213354595363,
+              "p_two_sided": 0.39021329987452946,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.18875021201429054,
+              "max_abs_lag1": 0.29958262122588375
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 162,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 64,
+              "exchange_family_species": 12,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 12,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 1
+          }
+        },
+        "RiverMigration": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 71,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 4,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 66,
+              "exchange_family_species": 6,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 154,
+              "exchange_family_species": 69,
+              "exchange_families": 5,
+              "blocks": 2,
+              "exchange_species_block_rows": 79,
+              "family_block_groups": 7,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 112,
+              "exchange_family_species": 5,
+              "exchange_families": 1,
+              "blocks": 2,
+              "exchange_species_block_rows": 7,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 45,
+              "exchange_family_species": 2,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 2,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 0
+          }
+        }
+      },
+      "0.5_20_adjusted": {
+        "LakeVsStream": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 155,
+              "exchange_family_species": 3,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 3,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 11,
+              "exchange_family_species": 6,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 6,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 142,
+              "exchange_family_species": 106,
+              "exchange_families": 10,
+              "blocks": 1,
+              "exchange_species_block_rows": 106,
+              "family_block_groups": 10,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 56,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 272,
+              "exchange_family_species": 77,
+              "exchange_families": 12,
+              "blocks": 4,
+              "exchange_species_block_rows": 95,
+              "family_block_groups": 18,
+              "status": "FIT",
+              "observed": -0.044866557259221965,
+              "null_mean": -0.026369888069024013,
+              "delta": -0.01849666919019795,
+              "null_sd": 0.018214600375671994,
+              "z_null": -1.0154858634671282,
+              "p_two_sided": 0.3086574654956085,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.23692691374798291,
+              "max_abs_lag1": 0.40523730277827025
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 42,
+              "exchange_family_species": 15,
+              "exchange_families": 4,
+              "blocks": 3,
+              "exchange_species_block_rows": 18,
+              "family_block_groups": 6,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 1
+          }
+        },
+        "MarshUse": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 223,
+              "exchange_family_species": 13,
+              "exchange_families": 2,
+              "blocks": 1,
+              "exchange_species_block_rows": 13,
+              "family_block_groups": 2,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 14,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 181,
+              "exchange_family_species": 134,
+              "exchange_families": 13,
+              "blocks": 1,
+              "exchange_species_block_rows": 134,
+              "family_block_groups": 13,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 198,
+              "exchange_family_species": 112,
+              "exchange_families": 13,
+              "blocks": 3,
+              "exchange_species_block_rows": 130,
+              "family_block_groups": 18,
+              "status": "FIT",
+              "observed": 0.05600088174762052,
+              "null_mean": -0.0005785028422944779,
+              "delta": 0.056579384589915,
+              "null_sd": 0.02760362599089228,
+              "z_null": 2.049708419052742,
+              "p_two_sided": 0.030112923462986198,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.13928512743155833,
+              "max_abs_lag1": 0.18132681799602776
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 298,
+              "exchange_family_species": 83,
+              "exchange_families": 13,
+              "blocks": 4,
+              "exchange_species_block_rows": 101,
+              "family_block_groups": 19,
+              "status": "FIT",
+              "observed": 0.05920333123428414,
+              "null_mean": -0.01018385361988891,
+              "delta": 0.06938718485417306,
+              "null_sd": 0.029064902194954213,
+              "z_null": 2.387318711370684,
+              "p_two_sided": 0.010037641154328732,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.09490063402287553,
+              "max_abs_lag1": 0.26013331279989604
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 89,
+              "exchange_family_species": 43,
+              "exchange_families": 7,
+              "blocks": 5,
+              "exchange_species_block_rows": 86,
+              "family_block_groups": 19,
+              "status": "FIT",
+              "observed": -0.0787352752712985,
+              "null_mean": -0.02452356041299194,
+              "delta": -0.054211714858306566,
+              "null_sd": 0.04476482932421186,
+              "z_null": -1.211033654695187,
+              "p_two_sided": 0.23337515683814303,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.28670550782978627,
+              "max_abs_lag1": 0.21874448103443317
+            }
+          },
+          "equal_region_global": {
+            "status": "FIT",
+            "observed": 0.012156312570202055,
+            "null_mean": -0.011761972291725108,
+            "delta": 0.023918284861927163,
+            "null_sd": 0.020586982931526495,
+            "z_null": 1.1618159368704377,
+            "p_two_sided": 0.24968632371392724,
+            "null_draws": 796,
+            "chain_mean_span_sd": 0.18619424270143664,
+            "max_abs_lag1": 0.22447312074009357,
+            "regions": 3,
+            "holm_p": 0.998745294855709
+          }
+        },
+        "ParentalCare": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 74,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 2,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 18,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 131,
+              "exchange_family_species": 68,
+              "exchange_families": 11,
+              "blocks": 3,
+              "exchange_species_block_rows": 72,
+              "family_block_groups": 13,
+              "status": "FIT",
+              "observed": 0.04755151541532094,
+              "null_mean": 0.03758380694284372,
+              "delta": 0.009967708472477223,
+              "null_sd": 0.014357005170331841,
+              "z_null": 0.6942749099982969,
+              "p_two_sided": 0.5081555834378921,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.17045904224181233,
+              "max_abs_lag1": 0.21977410218246093
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 162,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 64,
+              "exchange_family_species": 32,
+              "exchange_families": 5,
+              "blocks": 5,
+              "exchange_species_block_rows": 76,
+              "family_block_groups": 14,
+              "status": "FIT",
+              "observed": 0.04491934241192781,
+              "null_mean": 0.025935354474944803,
+              "delta": 0.01898398793698301,
+              "null_sd": 0.03730885928710746,
+              "z_null": 0.5088332449645053,
+              "p_two_sided": 0.6976160602258469,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.33196962356545257,
+              "max_abs_lag1": 0.4797771587521478
+            }
+          },
+          "equal_region_global": {
+            "status": "INSUFFICIENT_REGIONS",
+            "regions": 2
+          }
+        },
+        "RiverMigration": {
+          "regional": {
+            "Afrotropic": {
+              "basins": 6,
+              "all_measured_species": 71,
+              "exchange_family_species": 5,
+              "exchange_families": 1,
+              "blocks": 1,
+              "exchange_species_block_rows": 5,
+              "family_block_groups": 1,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Australasia": {
+              "basins": 9,
+              "all_measured_species": 4,
+              "exchange_family_species": 0,
+              "exchange_families": 0,
+              "blocks": 0,
+              "exchange_species_block_rows": 0,
+              "family_block_groups": 0,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Indo-Malay": {
+              "basins": 11,
+              "all_measured_species": 66,
+              "exchange_family_species": 34,
+              "exchange_families": 3,
+              "blocks": 1,
+              "exchange_species_block_rows": 34,
+              "family_block_groups": 3,
+              "status": "INSUFFICIENT_CONDITIONAL_SUPPORT"
+            },
+            "Nearctic": {
+              "basins": 40,
+              "all_measured_species": 154,
+              "exchange_family_species": 101,
+              "exchange_families": 8,
+              "blocks": 3,
+              "exchange_species_block_rows": 113,
+              "family_block_groups": 11,
+              "status": "FIT",
+              "observed": 0.024123638143702872,
+              "null_mean": 0.04633463384287008,
+              "delta": -0.022210995699167208,
+              "null_sd": 0.031665110985443154,
+              "z_null": -0.7014343233907463,
+              "p_two_sided": 0.4767879548306148,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.20377791968275713,
+              "max_abs_lag1": 0.25131372046356004
+            },
+            "Neotropic": {
+              "basins": 32,
+              "all_measured_species": 112,
+              "exchange_family_species": 37,
+              "exchange_families": 6,
+              "blocks": 3,
+              "exchange_species_block_rows": 43,
+              "family_block_groups": 8,
+              "status": "FIT",
+              "observed": 0.007568927878017311,
+              "null_mean": -0.022112190005102207,
+              "delta": 0.02968111788311952,
+              "null_sd": 0.02724054973346673,
+              "z_null": 1.0895932047455854,
+              "p_two_sided": 0.2948557089084065,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.2794331127787687,
+              "max_abs_lag1": 0.3821270030373379
+            },
+            "Palearctic": {
+              "basins": 58,
+              "all_measured_species": 45,
+              "exchange_family_species": 26,
+              "exchange_families": 4,
+              "blocks": 5,
+              "exchange_species_block_rows": 51,
+              "family_block_groups": 8,
+              "status": "FIT",
+              "observed": 0.04800736650139907,
+              "null_mean": -0.024004523616484145,
+              "delta": 0.07201189011788321,
+              "null_sd": 0.15800449778706652,
+              "z_null": 0.455758482362505,
+              "p_two_sided": 0.7038895859473023,
+              "null_draws": 796,
+              "chain_mean_span_sd": 0.2879066345511315,
+              "max_abs_lag1": 0.09693315374557022
+            }
+          },
+          "equal_region_global": {
+            "status": "FIT",
+            "observed": 0.026566644174373086,
+            "null_mean": 0.00007264007376124238,
+            "delta": 0.026494004100611843,
+            "null_sd": 0.054618927181284326,
+            "z_null": 0.4850700200074647,
+            "p_two_sided": 0.7854454203262233,
+            "null_draws": 796,
+            "chain_mean_span_sd": 0.29896184523830127,
+            "max_abs_lag1": 0.09924092107227103,
+            "regions": 3,
+            "holm_p": 1
+          }
+        }
+      }
+    }
+  }
+}
