@@ -1,0 +1,44 @@
+name: Global fish hydrologic persistence macro association
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-macro-model.yml, scripts/global_fish_macro_model.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Await prerequisite runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run watch 52453760695 --repo "${GITHUB_REPOSITORY}" --exit-status --interval 15
+          gh run watch 52453879845 --repo "${GITHUB_REPOSITORY}" --exit-status --interval 15
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-hydro-spatial
+          run-id: 52453760695
+          github-token: ${{ github.token }}
+          path: macro_spatial
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-basin-climate
+          run-id: 52453879845
+          github-token: ${{ github.token }}
+          path: macro_climate
+      - run: python -u scripts/global_fish_macro_model.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-macro-models
+          path: macro_results/
+          retention-days: 90
