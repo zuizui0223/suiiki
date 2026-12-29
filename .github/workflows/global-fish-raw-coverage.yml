@@ -1,0 +1,43 @@
+name: Global fish source-level life history coverage audit
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-raw-coverage.yml, scripts/global_fish_raw_coverage.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-raw-life-history
+          run-id: 52454753393
+          github-token: ${{ github.token }}
+          path: fishbase_extension
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-hydro-spatial
+          run-id: 52454051045
+          github-token: ${{ github.token }}
+          path: macro_spatial
+      - run: python -u scripts/global_fish_raw_coverage.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-raw-coverage
+          path: fishbase_coverage/
+          retention-days: 90
