@@ -1,0 +1,137 @@
+{
+  "scope": "Unsupervised water-regime HDBSCAN; 4 prespecified environment inputs robust-scaled, noise retained. No fish outcome in clustering or landscape selection; clusters descriptive, not causal. No river-network data (official endpoint 403). Repeated 80% subsamples test label stability via ARI. Richness contrast exploratory conditional on area/climate/water extent/block-region.",
+  "features": [
+    "occurrence_instability",
+    "recurrence_instability",
+    "ephemeral",
+    "mean_log_distance"
+  ],
+  "n": 2796,
+  "counts": {
+    "-1": 2796
+  },
+  "profiles": [
+    {
+      "cluster": -1,
+      "occurrence_instability": 0.42942902380261205,
+      "recurrence_instability": 0.11521319084482881,
+      "ephemeral": 0.1083247468493049,
+      "mean_log_distance": 0.7846355405965247,
+      "log_water_fraction": -4.1664550321259455,
+      "dynamic_share": 0.7158260535306713
+    }
+  ],
+  "stability": [
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    },
+    {
+      "ari_all": 1,
+      "ari_nonnoise": null,
+      "both_nonnoise": 0
+    }
+  ],
+  "richness": {
+    "n": 1891,
+    "blocks": 129,
+    "status": "INSUFFICIENT",
+    "cluster_counts": {
+      "-1": 1891
+    }
+  },
+  "selected_landscapes": [],
+  "selection_attempts": 0,
+  "source_run": 52489268146
+}
