@@ -1,0 +1,38 @@
+name: Global fish water persistence and range composition
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-water-range.yml, scripts/global_fish_water_range.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-models
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: macro_water_all_models
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - run: OPENBLAS_NUM_THREADS=2 python -u scripts/global_fish_water_range.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-water-range
+          path: water_range_results/
+          retention-days: 90
