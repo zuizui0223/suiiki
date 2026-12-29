@@ -1,0 +1,32 @@
+name: Global fish basin long-term climate covariates
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-climate.yml, scripts/global_fish_climate.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  climate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3 numpy==2.2.6 geopandas==1.0.1 rasterio==1.4.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - run: python -u scripts/global_fish_climate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-basin-climate
+          path: macro_climate/
+          retention-days: 90
