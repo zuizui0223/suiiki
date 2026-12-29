@@ -1,0 +1,132 @@
+name: Global fish all basin satellite water expansion
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-gsw-all.yml, scripts/global_fish_gsw_all_manifest.py, scripts/global_fish_gsw_all_census.py, scripts/global_fish_gsw_all_reduce.py, scripts/global_fish_gsw_all_models.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-satellite-water-preflight
+          run-id: 52460934825
+          github-token: ${{ github.token }}
+          path: preflight
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-census
+          run-id: 52461339055
+          github-token: ${{ github.token }}
+          path: gsw_global
+      - run: python -u scripts/global_fish_gsw_all_manifest.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsw-all-manifest
+          path: gsw_all_manifest/
+          retention-days: 90
+  census:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 rasterio==1.4.3 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: gsw-all-manifest
+          path: gsw_all_manifest
+      - run: python -u scripts/global_fish_gsw_all_census.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gsw-all-part-${{ matrix.shard }}
+          path: |
+            gsw_parts/parts.csv
+            gsw_parts/tiles.json
+          retention-days: 90
+  reduce:
+    if: always() && needs.prepare.result == 'success'
+    needs: [prepare, census]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: gsw-all-manifest
+          path: gsw_all_manifest
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-census
+          run-id: 52461339055
+          github-token: ${{ github.token }}
+          path: gsw_global
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: gsw-all-part-*
+          path: shards
+      - run: python -u scripts/global_fish_gsw_all_reduce.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          path: gsw_all/
+          retention-days: 90
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-basin-climate
+          run-id: 52453879845
+          github-token: ${{ github.token }}
+          path: macro_climate
+      - run: python -u scripts/global_fish_gsw_all_models.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-gsw-all-models
+          path: macro_water_all_models/
+          retention-days: 90

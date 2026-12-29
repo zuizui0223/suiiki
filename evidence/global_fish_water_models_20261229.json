@@ -1,0 +1,635 @@
+{
+  "run": 52465034502,
+  "job": 162302843959,
+  "result": {
+    "scope": "330 complete GSW basins; satellite surface occurrence 1984–2024 not directly a monthly area or necessarily freshwater-only; fish native richness and size primary, life histories exploratory; standardized OLS, 10-degree block clustered SE, region fixed effects, area and climate controls; primary two outcomes × two terms Holm; separately corrected secondary endpoints and sensitivity models. Joint flow analyses use >=50% gauge coverage and identical complete cases for satellite-only comparator. Flow 1981–2010, not temporally matched to GSW.",
+    "qualified_basins": 330,
+    "region_counts": {
+      "Palearctic": 117,
+      "Nearctic": 93,
+      "Neotropic": 51,
+      "Afrotropic": 37,
+      "Indo-Malay": 16,
+      "Australasia": 16
+    },
+    "failed_parts": [
+      {
+        "basin": "Lena",
+        "region": "Palearctic",
+        "lon": 120,
+        "lat": 70,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_120E_70N_v1_5_2024.tif",
+        "basin_area_km2": 2462946.724604041,
+        "status": "ERROR",
+        "pixel_center_area_km2": "",
+        "masked_area_km2": "",
+        "code255_area_km2": "",
+        "detected_water_km2": "",
+        "low_occurrence_km2": "",
+        "high_occurrence_km2": "",
+        "occurrence_weighted_km2": "",
+        "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+      }
+    ],
+    "physical_correlations": {
+      "0": {
+        "n": 330,
+        "spearman": {
+          "log_water_fraction": {
+            "log_water_fraction": 1,
+            "low_occurrence_fraction": -0.5655260212,
+            "occurrence_instability": -0.4847763023,
+            "low_persistence_excess": -0.026417779,
+            "low_deficit": 0.0550099842,
+            "zero_month_fraction": -0.1709844331,
+            "seasonal_cv": -0.0511251042
+          },
+          "low_occurrence_fraction": {
+            "log_water_fraction": -0.5655260212,
+            "low_occurrence_fraction": 1,
+            "occurrence_instability": 0.9290979381,
+            "low_persistence_excess": 0.1235838406,
+            "low_deficit": -0.0649047323,
+            "zero_month_fraction": 0.1911117407,
+            "seasonal_cv": 0.1612004117
+          },
+          "occurrence_instability": {
+            "log_water_fraction": -0.4847763023,
+            "low_occurrence_fraction": 0.9290979381,
+            "occurrence_instability": 1,
+            "low_persistence_excess": 0.2504649155,
+            "low_deficit": -0.1877803267,
+            "zero_month_fraction": 0.2215713945,
+            "seasonal_cv": 0.1524012659
+          },
+          "low_persistence_excess": {
+            "log_water_fraction": -0.026417779,
+            "low_occurrence_fraction": 0.1235838406,
+            "occurrence_instability": 0.2504649155,
+            "low_persistence_excess": 1,
+            "low_deficit": -0.2681187334,
+            "zero_month_fraction": 0.1676384559,
+            "seasonal_cv": 0.0507767067
+          },
+          "low_deficit": {
+            "log_water_fraction": 0.0550099842,
+            "low_occurrence_fraction": -0.0649047323,
+            "occurrence_instability": -0.1877803267,
+            "low_persistence_excess": -0.2681187334,
+            "low_deficit": 1,
+            "zero_month_fraction": -0.3003858735,
+            "seasonal_cv": -0.0117383261
+          },
+          "zero_month_fraction": {
+            "log_water_fraction": -0.1709844331,
+            "low_occurrence_fraction": 0.1911117407,
+            "occurrence_instability": 0.2215713945,
+            "low_persistence_excess": 0.1676384559,
+            "low_deficit": -0.3003858735,
+            "zero_month_fraction": 1,
+            "seasonal_cv": 0.4005497094
+          },
+          "seasonal_cv": {
+            "log_water_fraction": -0.0511251042,
+            "low_occurrence_fraction": 0.1612004117,
+            "occurrence_instability": 0.1524012659,
+            "low_persistence_excess": 0.0507767067,
+            "low_deficit": -0.0117383261,
+            "zero_month_fraction": 0.4005497094,
+            "seasonal_cv": 1
+          }
+        }
+      },
+      "0.5": {
+        "n": 156,
+        "spearman": {
+          "log_water_fraction": {
+            "log_water_fraction": 1,
+            "low_occurrence_fraction": -0.5799939941,
+            "occurrence_instability": -0.491586983,
+            "low_persistence_excess": 0.1349977953,
+            "low_deficit": -0.0866842629,
+            "zero_month_fraction": -0.1195952101,
+            "seasonal_cv": -0.113821498
+          },
+          "low_occurrence_fraction": {
+            "log_water_fraction": -0.5799939941,
+            "low_occurrence_fraction": 1,
+            "occurrence_instability": 0.9204501272,
+            "low_persistence_excess": -0.0009815435,
+            "low_deficit": -0.0853661235,
+            "zero_month_fraction": 0.1022774808,
+            "seasonal_cv": 0.2732752762
+          },
+          "occurrence_instability": {
+            "log_water_fraction": -0.491586983,
+            "low_occurrence_fraction": 0.9204501272,
+            "occurrence_instability": 1,
+            "low_persistence_excess": 0.1485212836,
+            "low_deficit": -0.1990548593,
+            "zero_month_fraction": 0.1466995009,
+            "seasonal_cv": 0.2532724313
+          },
+          "low_persistence_excess": {
+            "log_water_fraction": 0.1349977953,
+            "low_occurrence_fraction": -0.0009815435,
+            "occurrence_instability": 0.1485212836,
+            "low_persistence_excess": 1,
+            "low_deficit": -0.3892333692,
+            "zero_month_fraction": 0.1510467036,
+            "seasonal_cv": -0.077153113
+          },
+          "low_deficit": {
+            "log_water_fraction": -0.0866842629,
+            "low_occurrence_fraction": -0.0853661235,
+            "occurrence_instability": -0.1990548593,
+            "low_persistence_excess": -0.3892333692,
+            "low_deficit": 1,
+            "zero_month_fraction": -0.2899433696,
+            "seasonal_cv": -0.0067866795
+          },
+          "zero_month_fraction": {
+            "log_water_fraction": -0.1195952101,
+            "low_occurrence_fraction": 0.1022774808,
+            "occurrence_instability": 0.1466995009,
+            "low_persistence_excess": 0.1510467036,
+            "low_deficit": -0.2899433696,
+            "zero_month_fraction": 1,
+            "seasonal_cv": 0.3136579754
+          },
+          "seasonal_cv": {
+            "log_water_fraction": -0.113821498,
+            "low_occurrence_fraction": 0.2732752762,
+            "occurrence_instability": 0.2532724313,
+            "low_persistence_excess": -0.077153113,
+            "low_deficit": -0.0067866795,
+            "zero_month_fraction": 0.3136579754,
+            "seasonal_cv": 1
+          }
+        }
+      }
+    },
+    "models": {
+      "satellite_primary": {
+        "native_species": {
+          "n": 329,
+          "blocks": 71,
+          "regions": {
+            "Palearctic": 117,
+            "Nearctic": 93,
+            "Neotropic": 51,
+            "Afrotropic": 36,
+            "Indo-Malay": 16,
+            "Australasia": 16
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": 0.04442865190660805,
+              "ci95": [
+                -0.10217252607808722,
+                0.19102982989130332
+              ],
+              "p": 0.5475119517098073,
+              "delta_r2": 0.0008867261443474828,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": -0.00550733648611248,
+              "ci95": [
+                -0.14700679214678258,
+                0.1359921191745576
+              ],
+              "p": 0.9383470231379444,
+              "delta_r2": 0.000013380773100202248,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.5896958000317221,
+          "condition_number": 19.268268925292006
+        },
+        "MBL": {
+          "n": 313,
+          "blocks": 68,
+          "regions": {
+            "Palearctic": 112,
+            "Nearctic": 91,
+            "Neotropic": 51,
+            "Afrotropic": 28,
+            "Australasia": 16,
+            "Indo-Malay": 15
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": -0.017169523081126032,
+              "ci95": [
+                -0.15348223550854376,
+                0.11914318934629169
+              ],
+              "p": 0.802265901936772,
+              "delta_r2": 0.00012714065724828139,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": -0.03395509718895853,
+              "ci95": [
+                -0.13285996134787226,
+                0.06494976696995518
+              ],
+              "p": 0.49554960281563765,
+              "delta_r2": 0.0004872220506202396,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.7123930847312414,
+          "condition_number": 20.232256537718794
+        },
+        "AgeMatMin": {
+          "n": 200,
+          "blocks": 37,
+          "regions": {
+            "Palearctic": 112,
+            "Nearctic": 88
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "Longevity": {
+          "n": 200,
+          "blocks": 36,
+          "regions": {
+            "Palearctic": 111,
+            "Nearctic": 89
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "MaxFec": {
+          "n": 200,
+          "blocks": 36,
+          "regions": {
+            "Palearctic": 110,
+            "Nearctic": 90
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      "continuous_occurrence_sensitivity": {
+        "native_species": {
+          "n": 329,
+          "blocks": 71,
+          "regions": {
+            "Palearctic": 117,
+            "Nearctic": 93,
+            "Neotropic": 51,
+            "Afrotropic": 36,
+            "Indo-Malay": 16,
+            "Australasia": 16
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": 0.016831906413911635,
+              "ci95": [
+                -0.1276591671041922,
+                0.16132297993201547
+              ],
+              "p": 0.8169565910379237,
+              "delta_r2": 0.00015231655143066458,
+              "holm_p": 1
+            },
+            "occurrence_instability": {
+              "beta": -0.07823245352150256,
+              "ci95": [
+                -0.2441407802108173,
+                0.08767587316781221
+              ],
+              "p": 0.3502171419161515,
+              "delta_r2": 0.0025825299649276934,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.5922649492235496,
+          "condition_number": 19.61299040311808
+        },
+        "MBL": {
+          "n": 313,
+          "blocks": 68,
+          "regions": {
+            "Palearctic": 112,
+            "Nearctic": 91,
+            "Neotropic": 51,
+            "Afrotropic": 28,
+            "Australasia": 16,
+            "Indo-Malay": 15
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": -0.00487621953008041,
+              "ci95": [
+                -0.13942278950073866,
+                0.12967035044057784
+              ],
+              "p": 0.9425475819237573,
+              "delta_r2": 0.000012133455495555445,
+              "holm_p": 1
+            },
+            "occurrence_instability": {
+              "beta": -0.017977554539881993,
+              "ci95": [
+                -0.16016656034184185,
+                0.12421145126207785
+              ],
+              "p": 0.8015325209444502,
+              "delta_r2": 0.00012294432039627878,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.7120288070010174,
+          "condition_number": 20.563298315930325
+        },
+        "AgeMatMin": {
+          "n": 200,
+          "blocks": 37,
+          "regions": {
+            "Palearctic": 112,
+            "Nearctic": 88
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "Longevity": {
+          "n": 200,
+          "blocks": 36,
+          "regions": {
+            "Palearctic": 111,
+            "Nearctic": 89
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "MaxFec": {
+          "n": 200,
+          "blocks": 36,
+          "regions": {
+            "Palearctic": 110,
+            "Nearctic": 90
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      "matched_satellite_only": {
+        "native_species": {
+          "n": 156,
+          "blocks": 49,
+          "regions": {
+            "Palearctic": 58,
+            "Nearctic": 40,
+            "Neotropic": 32,
+            "Indo-Malay": 11,
+            "Australasia": 9,
+            "Afrotropic": 6
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": -0.03163136445606315,
+              "ci95": [
+                -0.19469014073682886,
+                0.13142741182470255
+              ],
+              "p": 0.6982338986842018,
+              "delta_r2": 0.0003571116272693686,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": 0.056333864815680784,
+              "ci95": [
+                -0.10837580580507528,
+                0.22104353543643684
+              ],
+              "p": 0.494966795398466,
+              "delta_r2": 0.0010764558880005382,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.7455575212498355,
+          "condition_number": 27.662216070430375
+        },
+        "MBL": {
+          "n": 150,
+          "blocks": 47,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38,
+            "Neotropic": 32,
+            "Indo-Malay": 10,
+            "Australasia": 9,
+            "Afrotropic": 5
+          },
+          "status": "FIT",
+          "parameters": 14,
+          "terms": {
+            "log_water_fraction": {
+              "beta": -0.06355010220570884,
+              "ci95": [
+                -0.1965852566206211,
+                0.06948505220920342
+              ],
+              "p": 0.34130401059565685,
+              "delta_r2": 0.001411461826757443,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": -0.05231267653204365,
+              "ci95": [
+                -0.18317515314720773,
+                0.07854980008312042
+              ],
+              "p": 0.4251546509266618,
+              "delta_r2": 0.0009434080986663318,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.8049057759063521,
+          "condition_number": 30.029693725940835
+        },
+        "AgeMatMin": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "Longevity": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "MaxFec": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      },
+      "joint_flow_satellite": {
+        "native_species": {
+          "n": 156,
+          "blocks": 49,
+          "regions": {
+            "Palearctic": 58,
+            "Nearctic": 40,
+            "Neotropic": 32,
+            "Indo-Malay": 11,
+            "Australasia": 9,
+            "Afrotropic": 6
+          },
+          "status": "FIT",
+          "parameters": 22,
+          "terms": {
+            "log_water_fraction": {
+              "beta": 0.03557210670782904,
+              "ci95": [
+                -0.08940028687921046,
+                0.16054450029486855
+              ],
+              "p": 0.5697852880268024,
+              "delta_r2": 0.0003977357885259769,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": 0.09033725493948155,
+              "ci95": [
+                -0.07361841035807534,
+                0.2542929202370384
+              ],
+              "p": 0.2734552118650231,
+              "delta_r2": 0.002588037515571018,
+              "holm_p": 1
+            },
+            "low_persistence_excess": {
+              "beta": -0.02124485894164702,
+              "ci95": [
+                -0.1352373341274579,
+                0.09274761624416386
+              ],
+              "p": 0.7095167076892754,
+              "delta_r2": 0.0001808788765933489,
+              "holm_p": 1
+            },
+            "low_deficit": {
+              "beta": 0.05213653739875359,
+              "ci95": [
+                -0.06279595205142383,
+                0.167069026848931
+              ],
+              "p": 0.36628526202099876,
+              "delta_r2": 0.001139950099025011,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.7718521576276132,
+          "condition_number": 35.84473387115263
+        },
+        "MBL": {
+          "n": 150,
+          "blocks": 47,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38,
+            "Neotropic": 32,
+            "Indo-Malay": 10,
+            "Australasia": 9,
+            "Afrotropic": 5
+          },
+          "status": "FIT",
+          "parameters": 22,
+          "terms": {
+            "log_water_fraction": {
+              "beta": -0.07589885576521146,
+              "ci95": [
+                -0.1957490428233537,
+                0.04395133129293077
+              ],
+              "p": 0.20880684257717833,
+              "delta_r2": 0.0017425858144850537,
+              "holm_p": 1
+            },
+            "low_occurrence_fraction": {
+              "beta": -0.08373347493158878,
+              "ci95": [
+                -0.2073303060840695,
+                0.03986335622089193
+              ],
+              "p": 0.17930431564763333,
+              "delta_r2": 0.0022612239806045764,
+              "holm_p": 1
+            },
+            "low_persistence_excess": {
+              "beta": -0.0767295380144806,
+              "ci95": [
+                -0.16495864963997786,
+                0.011499573611016653
+              ],
+              "p": 0.08669258394900287,
+              "delta_r2": 0.002320384925417085,
+              "holm_p": 0.6935406715920229
+            },
+            "low_deficit": {
+              "beta": -0.028386341809310392,
+              "ci95": [
+                -0.19984221650907624,
+                0.14306953289045543
+              ],
+              "p": 0.7404551256488175,
+              "delta_r2": 0.0003514937129541762,
+              "holm_p": 1
+            }
+          },
+          "r2": 0.8130366984360742,
+          "condition_number": 37.158878933852364
+        },
+        "AgeMatMin": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "Longevity": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        },
+        "MaxFec": {
+          "n": 94,
+          "blocks": 24,
+          "regions": {
+            "Palearctic": 56,
+            "Nearctic": 38
+          },
+          "status": "INSUFFICIENT_SUPPORT"
+        }
+      }
+    }
+  }
+}
