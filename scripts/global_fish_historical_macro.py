@@ -3,9 +3,9 @@ import json
 from pathlib import Path
 import numpy as np,pandas as pd,statsmodels.api as sm
 o=Path("historical_results");o.mkdir(exist_ok=True)
-p=pd.read_csv("historical_frame/survey_pairs.csv");req=pd.read_csv("historical_frame/requests.csv")
+p=pd.read_csv("historical_frame/survey_pairs.csv",dtype={"series":str});req=pd.read_csv("historical_frame/requests.csv",dtype={"series":str})
 files=list(Path("historical_shards").glob("**/observations.csv"));assert len(files)==24
-v=pd.concat([pd.read_csv(f) for f in files],ignore_index=True);assert not v.duplicated(["series","month"]).any()
+v=pd.concat([pd.read_csv(f,dtype={"series":str}) for f in files],ignore_index=True);assert not v.duplicated(["series","month"]).any()
 ledger=[r for f in Path("historical_shards").glob("**/ledger.json") for r in json.loads(f.read_text())]
 l=pd.DataFrame(ledger);assert not l.duplicated(["tile","month"]).any() and set(map(tuple,l[["tile","month"]].to_numpy()))==set(map(tuple,req[["tile","month"]].drop_duplicates().to_numpy()))
 l.to_csv(o/"file_ledger.csv",index=False)
@@ -21,7 +21,7 @@ for z in p.itertuples(index=False):
             r[f"{label}_{radius}"]=float(y.mean()) if y.notna().sum()==3 else np.nan
             r[f"{label}_coverage_{radius}"]=float(h[f"coverage_{radius}"].mean())
     rows.append(r)
-a=pd.DataFrame(rows);a["gain_rate"]=a.gains/a.n0;a["loss_rate"]=a.losses/a.n0;a["group"]=a.series+"_"+a.quarter.astype(str);a.to_csv(o/"paired_surveys.csv",index=False)
+a=pd.DataFrame(rows);a["gain_rate"]=a.gains/a.n0;a["loss_rate"]=a.losses/a.n0;a["group"]=a.series.astype(str)+"_"+a.quarter.astype(str);a.to_csv(o/"paired_surveys.csv",index=False)
 res=[]
 for radius in [5,15]:
     d=a.dropna(subset=[f"before0_{radius}",f"before1_{radius}"]).copy()
