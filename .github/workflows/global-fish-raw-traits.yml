@@ -1,0 +1,32 @@
+name: Global fish raw life history source extension
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-raw-traits.yml, scripts/global_fish_raw_traits.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - run: python -u scripts/global_fish_raw_traits.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-raw-life-history
+          path: fishbase_extension/
+          retention-days: 90
