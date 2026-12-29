@@ -1,0 +1,28 @@
+{
+  "run": 52459271811,
+  "job": 162283951998,
+  "result": {
+    "source": "https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/",
+    "product": "GSW v1.5 corrected water occurrence 1984–2024; 30 m Landsat, EC JRC/Google",
+    "source_page": "https://global-surface-water.appspot.com/download",
+    "citation": "Pekel et al. 2016 doi:10.1038/nature20584",
+    "scope": "Qualification only, not fish inference; occurrence is observation frequency, not duration or measured wetted area. Period does not exactly match GSIM 1981–2010.",
+    "listing": [
+      {
+        "prefix": "Occurrence",
+        "status": 204,
+        "bytes": 0,
+        "head": ""
+      },
+      {
+        "prefix": "occurrence",
+        "status": 204,
+        "bytes": 0,
+        "head": ""
+      }
+    ],
+    "tiles": [],
+    "listed_tiles": 0,
+    "error": "RuntimeError('No v1.5 occurrence keys in source prefix listing')"
+  }
+}

@@ -25,14 +25,41 @@ try:
     b=b.merge(d,on="basin",validate="one_to_one");assert len(b)==331
     # The source listing is authoritative: discover actual file names, no fabricated tile URLs.
     keys=[]
-    for prefix in ["Occurrence","occurrence"]:
-        r=session.get(URL,params={"prefix":prefix,"limit":1000},timeout=60)
-        report["listing"].append({"prefix":prefix,"status":r.status_code,"bytes":len(r.content),"head":r.text[:300]})
+    pat=re.compile(r"(?i)occurrence_\d+[EW]_\d+[NS]_v1_5(?:_2024)?\.tif$")
+    # Root listing is documented by JRC. The earlier guessed prefixes returned HTTP 204,
+    # which says nothing about the dataset itself. Enumerate actual object keys with marker.
+    marker=""
+    for page in range(20):
+        params={"limit":10000}
+        if marker:params["marker"]=marker
+        r=session.get(URL,params=params,timeout=90)
+        lines=[v.strip() for v in r.text.splitlines() if v.strip()] if r.ok else []
+        report["listing"].append({"page":page,"marker":marker,"status":r.status_code,"bytes":len(r.content),"count":len(lines),"head":lines[:2],"tail":lines[-2:]})
         save()
-        if r.status_code in (401,403):break
-        if r.ok:
-            keys += [k.strip() for k in r.text.splitlines() if re.search(r"(?i)occurrence_\d+[EW]_\d+[NS]_v1_5(?:_2024)?\.tif$",k.strip())]
-            if keys:break
+        if not r.ok or not lines:break
+        keys.extend(k for k in lines if pat.search(k))
+        if len(lines)<10000:break
+        if lines[-1]==marker or (marker and lines[-1]<=marker):raise RuntimeError("Nonadvancing source pagination")
+        marker=lines[-1]
+    (O/"occurrence_keys.txt").write_text("\n".join(sorted(set(keys)))+"\n")
+    # Inspect the publisher's official downloader for endpoint documentation only,
+    # never run externally downloaded code. Record if the occurrence objects are elsewhere.
+    if not keys:
+        url="https://storage.googleapis.com/water-world/downloads_ancillary/Download_WaterData_Python3.zip"
+        try:
+            import io
+            r=session.get(url,timeout=60);r.raise_for_status()
+            assert len(r.content)<10_000_000
+            report["official_downloader"]={"sha256":hashlib.sha256(r.content).hexdigest(),"bytes":len(r.content)}
+            with zipfile.ZipFile(io.BytesIO(r.content)) as z:
+                report["official_downloader"]["members"]=z.namelist()
+                for name in z.namelist():
+                    if name.endswith((".py",".txt",".md")) and z.getinfo(name).file_size<500000:
+                        txt=z.read(name).decode("utf-8",errors="replace")
+                        (O/("official_"+Path(name).name)).write_text(txt)
+                        report["official_downloader"].setdefault("relevant_lines",[]).extend([line[:500] for line in txt.splitlines() if re.search(r"occurrence|https://|cloudferro",line,re.I)][:30])
+        except Exception as e:report["official_downloader_error"]=repr(e)
+        save()
     tiles={}
     for k in sorted(set(keys)):
         m=re.search(r"(?i)occurrence_(\d+)([EW])_(\d+)([NS])_v1_5(?:_2024)?\.tif$",k)
