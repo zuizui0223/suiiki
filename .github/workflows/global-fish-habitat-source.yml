@@ -1,0 +1,38 @@
+name: Global habitat trait source extension and public bundle fallback
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-habitat-source.yml, scripts/global_fish_habitat_source.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-raw-life-history
+          run-id: 52454753393
+          github-token: ${{ github.token }}
+          path: fishbase_extension
+      - run: python -u scripts/global_fish_habitat_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-habitat-sources
+          path: habitat_sources/
+          retention-days: 90
