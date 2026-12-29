@@ -1,0 +1,82 @@
+name: Historical observed water dynamics and same-station fish turnover
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-historical-water.yml, 'scripts/global_fish_historical_*.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-points
+          run-id: 52496434634
+          github-token: ${{ github.token }}
+          path: monthly_points
+      - run: python -u scripts/global_fish_historical_frame.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-fish-frame
+          path: historical_frame/
+          retention-days: 90
+  acquire:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-frame
+          path: historical_frame
+      - run: python -u scripts/global_fish_historical_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-water-shard-${{ matrix.shard }}
+          path: historical_obs/
+          retention-days: 90
+  macro:
+    needs: acquire
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-frame
+          path: historical_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: historical-water-shard-*
+          path: historical_shards
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/global_fish_historical_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-historical-water
+          path: historical_results/
+          retention-days: 90
