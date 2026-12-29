@@ -1,0 +1,67 @@
+name: Observed monthly river transition accessibility and fish composition
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-month-transition.yml, scripts/global_fish_month_transition.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: e7d7b0a2c6876c4c808cc2fd0711c1803e018746
+          path: boids_bridge
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 statsmodels==0.14.4 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-agent-landscape-prep
+          run-id: 52495082062
+          github-token: ${{ github.token }}
+          path: river_agent
+      - uses: actions/download-artifact@v4
+        with:
+          name: river-monthly-states
+          run-id: 52496434634
+          github-token: ${{ github.token }}
+          path: monthly_original
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-raw-life-history
+          run-id: 52454753393
+          github-token: ${{ github.token }}
+          path: fishbase_extension
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-habitat-sources
+          run-id: 52457027689
+          github-token: ${{ github.token }}
+          path: habitat_sources
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/global_fish_month_transition.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-month-transition
+          path: fish_transition/
+          retention-days: 90
