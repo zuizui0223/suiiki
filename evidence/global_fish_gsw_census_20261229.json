@@ -1,0 +1,585 @@
+{
+  "run": 52461339055,
+  "result": {
+    "scope": "GSW v1.5 1984–2024 occurrence frequency, not time-specific wetted area; complete basin tile support, 3% area closure tolerance, 95% valid area; no fish outcomes analyzed.",
+    "shard_files": 12,
+    "expected_basins": 331,
+    "expected_tiles": 126,
+    "expected_parts": 592,
+    "part_status": {
+      "OK": 591,
+      "ERROR": 1
+    },
+    "basin_status": {
+      "QUALIFIED": 330,
+      "INCOMPLETE_TILE_SUPPORT": 1
+    },
+    "qualified_regions": {
+      "Palearctic": 117,
+      "Nearctic": 93,
+      "Neotropic": 51,
+      "Afrotropic": 37,
+      "Indo-Malay": 16,
+      "Australasia": 16
+    },
+    "qualified": 330
+  },
+  "glad_run": 52461339037,
+  "glad_summary": {
+    "source": "https://glad.umd.edu/dataset/global-surface-water-dynamics/",
+    "scope": "Four fixed months, 2000-01/07 and 2010-01/07; observation-weighted wet fraction, not instantaneous wetted area; no fish outcomes opened.",
+    "selected": [
+      {
+        "basin": "Kowie.River",
+        "region": "Afrotropic",
+        "area_km2": 761.7425070881303,
+        "prefix": "water/individualMonthMaps/30S_020E/",
+        "gsw_paired": true
+      },
+      {
+        "basin": "Te.Awa.Kairangi",
+        "region": "Australasia",
+        "area_km2": 604.6207048625857,
+        "prefix": "water/individualMonthMaps/40S_170E/",
+        "gsw_paired": true
+      },
+      {
+        "basin": "Vamanapuram",
+        "region": "Indo-Malay",
+        "area_km2": 708.6015022968501,
+        "prefix": "water/individualMonthMaps/10N_070E/",
+        "gsw_paired": true
+      },
+      {
+        "basin": "Alafia",
+        "region": "Nearctic",
+        "area_km2": 1128.4813538970645,
+        "prefix": "water/individualMonthMaps/30N_090W/",
+        "gsw_paired": true
+      },
+      {
+        "basin": "Tabasara",
+        "region": "Neotropic",
+        "area_km2": 1195.4220321343134,
+        "prefix": "water/individualMonthMaps/10N_090W/",
+        "gsw_paired": true
+      },
+      {
+        "basin": "Lagan.UK",
+        "region": "Palearctic",
+        "area_km2": 601.2179438681584,
+        "prefix": "water/individualMonthMaps/60N_010W/",
+        "gsw_paired": true
+      }
+    ],
+    "catalog_tiles": 280,
+    "qualified_months": 7,
+    "complete_pilot_basins": 1
+  },
+  "glad_pilot": [
+    {
+      "basin": "Kowie.River",
+      "region": "Afrotropic",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/30S_020E/2000_01_percent.tif",
+      "area_km2": 761.7425070881303,
+      "generation": "1611253004928682",
+      "bytes": 23290863,
+      "sha256": "e593ada0dc0e5c98b6f2a1fe806cadbc75f6d09a236a36a53222d46f36fdeadf",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 762.0223854123007,
+      "observed_area_km2": 586.1356526303681,
+      "observed_fraction": 0.769184296749016,
+      "water_percent_weighted_km2": 1.8167021681703854,
+      "any_water_detection_km2": 2.8169489625048074,
+      "wet_fraction_observed": 0.003099456857841138,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Kowie.River",
+      "region": "Afrotropic",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/30S_020E/2000_07_percent.tif",
+      "area_km2": 761.7425070881303,
+      "generation": "1611252977351601",
+      "bytes": 19604849,
+      "sha256": "566616662be82def4ffde200f01ac8556a46fd5733ae1049c48d66be6695fcf6",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 762.0223854123007,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Kowie.River",
+      "region": "Afrotropic",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/30S_020E/2010_01_percent.tif",
+      "area_km2": 761.7425070881303,
+      "generation": "1611253013403145",
+      "bytes": 28887091,
+      "sha256": "4718ba249bef531c33c3d10d59e8c6447d213e70d631e62e35c85f796e2494be",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 762.0223854123007,
+      "observed_area_km2": 165.91887765355884,
+      "observed_fraction": 0.2177349128185868,
+      "water_percent_weighted_km2": 0.15166583889614932,
+      "any_water_detection_km2": 0.15166583889614932,
+      "wet_fraction_observed": 0.0009140963405793398,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Kowie.River",
+      "region": "Afrotropic",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/30S_020E/2010_07_percent.tif",
+      "area_km2": 761.7425070881303,
+      "generation": "1611253026736794",
+      "bytes": 22326489,
+      "sha256": "aee94ec0184a6ff14edf5319af81fc53c6b028149080dc9a465d58c550ac9096",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 762.0223854123007,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Te.Awa.Kairangi",
+      "region": "Australasia",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/40S_170E/2000_01_percent.tif",
+      "area_km2": 604.6207048625857,
+      "generation": "1611255876982618",
+      "bytes": 17724770,
+      "sha256": "bca9727246ea3d9d1b059a996e0c014ef6e35e4f0b4bce0906b19f2ee6bb3c61",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 603.8381585107452,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Te.Awa.Kairangi",
+      "region": "Australasia",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/40S_170E/2000_07_percent.tif",
+      "area_km2": 604.6207048625857,
+      "generation": "1611255895182276",
+      "bytes": 21473077,
+      "sha256": "c22b672ef7a3a4238a22c970b99484245f4f5a5aae30356e44098904494e105c",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 603.8381585107452,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Te.Awa.Kairangi",
+      "region": "Australasia",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/40S_170E/2010_01_percent.tif",
+      "area_km2": 604.6207048625857,
+      "generation": "1611255877718767",
+      "bytes": 24005577,
+      "sha256": "e34f717222a595725ec1f0936689c5ae8ba5fad142829b63aad3758c3db4c9c6",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 603.8381585107452,
+      "observed_area_km2": 563.505648730445,
+      "observed_fraction": 0.9332064242515365,
+      "water_percent_weighted_km2": 0.6822711189950732,
+      "any_water_detection_km2": 0.8262566383975767,
+      "wet_fraction_observed": 0.001210761809632613,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Te.Awa.Kairangi",
+      "region": "Australasia",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/40S_170E/2010_07_percent.tif",
+      "area_km2": 604.6207048625857,
+      "generation": "1611255980003945",
+      "bytes": 28286552,
+      "sha256": "56d74a2b693521b1ad046030ccd6fd5d8a28d4de8c6e8bced075cb0c87f4df45",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 603.8381585107452,
+      "observed_area_km2": 110.63370547312526,
+      "observed_fraction": 0.1832174795742998,
+      "water_percent_weighted_km2": 0.016891463275236364,
+      "any_water_detection_km2": 0.01689146327523636,
+      "wet_fraction_observed": 0.00015267917858305467,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Vamanapuram",
+      "region": "Indo-Malay",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/10N_070E/2000_01_percent.tif",
+      "area_km2": 708.6015022968501,
+      "generation": "1611251793076627",
+      "bytes": 18468904,
+      "sha256": "dd492425cf4a1a7ba9440519c762016cfa3fde637840a484109b0c14dc311b4f",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 711.5664144963188,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Vamanapuram",
+      "region": "Indo-Malay",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/10N_070E/2000_07_percent.tif",
+      "area_km2": 708.6015022968501,
+      "generation": "1611251854934655",
+      "bytes": 21990067,
+      "sha256": "c19d180d2cb5a2e7fbb9b54a40fb49aca613f46dce6d2ba489840dc508f04aa1",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 711.5664144963188,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Vamanapuram",
+      "region": "Indo-Malay",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/10N_070E/2010_01_percent.tif",
+      "area_km2": 708.6015022968501,
+      "generation": "1611251802230254",
+      "bytes": 23845810,
+      "sha256": "82b1b8c43e40e37a9f32fc7c7de067ecd7a92a96d191d8fe43f4b0b4246c8f32",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 711.5664144963188,
+      "observed_area_km2": 574.0776806394396,
+      "observed_fraction": 0.8067801809417883,
+      "water_percent_weighted_km2": 0.3655239426310386,
+      "any_water_detection_km2": 0.37201671283290544,
+      "wet_fraction_observed": 0.0006367151257716513,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Vamanapuram",
+      "region": "Indo-Malay",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/10N_070E/2010_07_percent.tif",
+      "area_km2": 708.6015022968501,
+      "generation": "1611251833158123",
+      "bytes": 19277827,
+      "sha256": "84b62730b4fd9b81cf764996af6158e79a4f833be88a71bbb17f2134a26a2e98",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 711.5664144963188,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Alafia",
+      "region": "Nearctic",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/30N_090W/2000_01_percent.tif",
+      "area_km2": 1128.4813538970645,
+      "generation": "1611247893859897",
+      "bytes": 41378306,
+      "sha256": "4804dc25a1d84f980565b69a9bbd4cc935368e5e32131670fe529cafe6e8670f",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 1130.2386480500893,
+      "observed_area_km2": 1114.2487628163549,
+      "observed_fraction": 0.985852646906633,
+      "water_percent_weighted_km2": 60.66185954153456,
+      "any_water_detection_km2": 61.79701837309776,
+      "wet_fraction_observed": 0.054441935738126154,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Alafia",
+      "region": "Nearctic",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/30N_090W/2000_07_percent.tif",
+      "area_km2": 1128.4813538970645,
+      "generation": "1611247917032280",
+      "bytes": 42014419,
+      "sha256": "3ed100a299998e528a99dca8da6402baad9ae7c49374cba29220aadaedbf5427",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 1130.2386480500893,
+      "observed_area_km2": 1093.4985097929823,
+      "observed_fraction": 0.9674934684630615,
+      "water_percent_weighted_km2": 68.70893597070926,
+      "any_water_detection_km2": 88.56035842693427,
+      "wet_fraction_observed": 0.06283404627932875,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Alafia",
+      "region": "Nearctic",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/30N_090W/2010_01_percent.tif",
+      "area_km2": 1128.4813538970645,
+      "generation": "1611247943160686",
+      "bytes": 36007469,
+      "sha256": "310eda93cab7e1d8386254760c9e7bf5e929facb9b5934d1ba6a6eb083222f58",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 1130.2386480500893,
+      "observed_area_km2": 1056.6632859883528,
+      "observed_fraction": 0.9349028081912876,
+      "water_percent_weighted_km2": 45.72488061841808,
+      "any_water_detection_km2": 50.59217398946918,
+      "wet_fraction_observed": 0.043272896129488585,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Alafia",
+      "region": "Nearctic",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/30N_090W/2010_07_percent.tif",
+      "area_km2": 1128.4813538970645,
+      "generation": "1611247969835709",
+      "bytes": 38726708,
+      "sha256": "a1a9d76f53de190cf35e9ce54a2e79d1a96feb6d4c4e2baf10d3e4fd48a31433",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 1130.2386480500893,
+      "observed_area_km2": 1124.896655732965,
+      "observed_fraction": 0.9952735713591635,
+      "water_percent_weighted_km2": 55.75405330477852,
+      "any_water_detection_km2": 68.5181407439756,
+      "wet_fraction_observed": 0.04956371149352387,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Tabasara",
+      "region": "Neotropic",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/10N_090W/2000_01_percent.tif",
+      "area_km2": 1195.4220321343134,
+      "generation": "1611251549921558",
+      "bytes": 21134067,
+      "sha256": "4402e4a156bf772390bb85df5704b6ec2145cfaeb89aecea71f4631bb2828b23",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 1200.4660857770539,
+      "observed_area_km2": 188.07359651265506,
+      "observed_fraction": 0.1566671468198256,
+      "water_percent_weighted_km2": 0.27159584561545436,
+      "any_water_detection_km2": 0.27159584561545436,
+      "wet_fraction_observed": 0.001444093432844941,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Tabasara",
+      "region": "Neotropic",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/10N_090W/2000_07_percent.tif",
+      "area_km2": 1195.4220321343134,
+      "generation": "1611251595973981",
+      "bytes": 18125411,
+      "sha256": "6e5848df43837f3111e40216a72be876676c982785e672ba6955303745fff6b4",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 1200.4660857770539,
+      "observed_area_km2": 0.09794948762798524,
+      "observed_fraction": 0.00008159288195516424,
+      "water_percent_weighted_km2": 0.06274875627599957,
+      "any_water_detection_km2": 0.06274875627599959,
+      "wet_fraction_observed": 0.6406236295418004,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Tabasara",
+      "region": "Neotropic",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/10N_090W/2010_01_percent.tif",
+      "area_km2": 1195.4220321343134,
+      "generation": "1611251572959509",
+      "bytes": 21023372,
+      "sha256": "c8819505cd661df873422c3fc001f45098254a8a567c04c0c3df5b7396715f96",
+      "status": "QUALIFIED",
+      "pixel_center_area_km2": 1200.4660857770539,
+      "observed_area_km2": 972.4209364198477,
+      "observed_fraction": 0.8100361584062626,
+      "water_percent_weighted_km2": 0.23945595465569852,
+      "any_water_detection_km2": 0.23945595465569852,
+      "wet_fraction_observed": 0.0002462472224603689,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Tabasara",
+      "region": "Neotropic",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/10N_090W/2010_07_percent.tif",
+      "area_km2": 1195.4220321343134,
+      "generation": "1611251592240447",
+      "bytes": 16843236,
+      "sha256": "9036aec4c6ef2aab39f0108ce7e8bc147a5270ffa9d0d2f5fc8b20f2c149cb07",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 1200.4660857770539,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Lagan.UK",
+      "region": "Palearctic",
+      "month": "2000_01",
+      "key": "water/individualMonthMaps/60N_010W/2000_01_percent.tif",
+      "area_km2": 601.2179438681584,
+      "generation": "1611252807971615",
+      "bytes": 17886702,
+      "sha256": "168d7502ce1a13117ac94aa2695b5dbcde8188433c6fe8a094db8af63f43eca5",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 598.5645610905945,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Lagan.UK",
+      "region": "Palearctic",
+      "month": "2000_07",
+      "key": "water/individualMonthMaps/60N_010W/2000_07_percent.tif",
+      "area_km2": 601.2179438681584,
+      "generation": "1611252916625168",
+      "bytes": 39847126,
+      "sha256": "d9568c6e9f4e3353188924980d39e0609e8c62b6db486e6ee5504730193381f7",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 598.5645610905945,
+      "observed_area_km2": 285.9376119388648,
+      "observed_fraction": 0.4777055484505828,
+      "water_percent_weighted_km2": 0.5827874192000585,
+      "any_water_detection_km2": 0.5827874192000585,
+      "wet_fraction_observed": 0.002038162853946832,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Lagan.UK",
+      "region": "Palearctic",
+      "month": "2010_01",
+      "key": "water/individualMonthMaps/60N_010W/2010_01_percent.tif",
+      "area_km2": 601.2179438681584,
+      "generation": "1611252822910922",
+      "bytes": 18012121,
+      "sha256": "68b7312846f3cd748175bbf320dc7eaf7af8bcec5332a7a2609f880d23e8a243",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 598.5645610905945,
+      "observed_area_km2": 0,
+      "observed_fraction": 0,
+      "water_percent_weighted_km2": 0,
+      "any_water_detection_km2": 0,
+      "wet_fraction_observed": null,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    },
+    {
+      "basin": "Lagan.UK",
+      "region": "Palearctic",
+      "month": "2010_07",
+      "key": "water/individualMonthMaps/60N_010W/2010_07_percent.tif",
+      "area_km2": 601.2179438681584,
+      "generation": "1611252884559573",
+      "bytes": 30549791,
+      "sha256": "355529b3e4678e38b7d870a66a23a390c1c4aaea73fcf5de7d9b9f77879899a1",
+      "status": "LOW_OBSERVED_COVERAGE",
+      "pixel_center_area_km2": 598.5645610905945,
+      "observed_area_km2": 233.3689147743764,
+      "observed_fraction": 0.38988094174699284,
+      "water_percent_weighted_km2": 0.8567661378335866,
+      "any_water_detection_km2": 0.8800960458152505,
+      "wet_fraction_observed": 0.003671295033710541,
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ]
+    }
+  ]
+}

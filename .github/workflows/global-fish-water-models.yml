@@ -1,0 +1,44 @@
+name: Global fish satellite water extent and occurrence macroecology
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-water-models.yml, scripts/global_fish_water_models.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-census
+          run-id: 52461339055
+          github-token: ${{ github.token }}
+          path: gsw_global
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-macro-models
+          run-id: 52454510955
+          github-token: ${{ github.token }}
+          path: macro_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-flow-regime
+          run-id: 52457955781
+          github-token: ${{ github.token }}
+          path: flow_regime
+      - run: python -u scripts/global_fish_water_models.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-water-models
+          path: macro_water_models/
+          retention-days: 90
