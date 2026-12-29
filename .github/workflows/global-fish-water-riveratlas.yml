@@ -1,0 +1,76 @@
+name: Global fish RiverATLAS recovery and HydroRIVERS graph
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-water-riveratlas.yml, scripts/global_fish_water_riveratlas_census.py, scripts/global_fish_water_riveratlas_models.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  river_census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0 pyarrow==19.0.1 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - run: python -u scripts/global_fish_water_riveratlas_census.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          path: river_parts/
+          retention-days: 90
+  models:
+    needs: river_census
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-refuge
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_refuge
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: water-refuge-part-*
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          path: river_shards
+      - run: OPENBLAS_NUM_THREADS=2 python -u scripts/global_fish_water_riveratlas_models.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-water-riveratlas-network
+          path: water_network/
+          retention-days: 90
