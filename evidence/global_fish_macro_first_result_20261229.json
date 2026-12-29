@@ -1,0 +1,597 @@
+{
+  "date": "2026-12-29",
+  "spatial": {
+    "run": 52454051045,
+    "result": {
+      "qualified_stations": 4338,
+      "station_status": {
+        "MATCHED": 3718,
+        "NO_90PCT_CONTAINMENT": 463,
+        "INVALID_OR_WRAP_CATCHMENT": 155,
+        "GAUGE_OUTSIDE_BASIN": 2
+      },
+      "excluded_basin_geometry": [
+        "Orcas.Island",
+        "Murray.Darling"
+      ],
+      "matched_basins": 331,
+      "fish_hydro_basins": 331,
+      "thresholds": {
+        "0": {
+          "basins": 331,
+          "regions": {
+            "Palearctic": 118,
+            "Nearctic": 93,
+            "Neotropic": 51,
+            "Afrotropic": 37,
+            "Indo-Malay": 16,
+            "Australasia": 16
+          },
+          "countries": 31,
+          "traits": {
+            "MBL": 314,
+            "AgeMatMin": 201,
+            "Longevity": 201,
+            "MaxFec": 201,
+            "MaxWeight": 123
+          }
+        },
+        "0.2": {
+          "basins": 236,
+          "regions": {
+            "Palearctic": 84,
+            "Nearctic": 63,
+            "Neotropic": 41,
+            "Afrotropic": 19,
+            "Indo-Malay": 15,
+            "Australasia": 14
+          },
+          "countries": 26,
+          "traits": {
+            "MBL": 223,
+            "AgeMatMin": 140,
+            "Longevity": 141,
+            "MaxFec": 141,
+            "MaxWeight": 86
+          }
+        },
+        "0.5": {
+          "basins": 156,
+          "regions": {
+            "Palearctic": 58,
+            "Nearctic": 40,
+            "Neotropic": 32,
+            "Indo-Malay": 11,
+            "Australasia": 9,
+            "Afrotropic": 6
+          },
+          "countries": 24,
+          "traits": {
+            "MBL": 150,
+            "AgeMatMin": 94,
+            "Longevity": 94,
+            "MaxFec": 94,
+            "MaxWeight": 60
+          }
+        },
+        "0.8": {
+          "basins": 83,
+          "regions": {
+            "Palearctic": 36,
+            "Nearctic": 18,
+            "Neotropic": 17,
+            "Australasia": 5,
+            "Indo-Malay": 4,
+            "Afrotropic": 3
+          },
+          "countries": 22,
+          "traits": {
+            "MBL": 79,
+            "AgeMatMin": 50,
+            "Longevity": 50,
+            "MaxFec": 50,
+            "MaxWeight": 35
+          }
+        }
+      },
+      "errors": []
+    }
+  },
+  "model": {
+    "run": 52454510955,
+    "result": {
+      "merged_basins": 331,
+      "climate_complete": 330,
+      "models": {
+        "AgeMatMin": {
+          "primary": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage20": {
+            "n": 139,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 59
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage80": {
+            "n": 50,
+            "blocks": 20,
+            "regions": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "dam_elevation": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "leave_region_out": {
+            "Nearctic": {
+              "n": 56,
+              "blocks": 12,
+              "regions": {
+                "Palearctic": 56
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            },
+            "Palearctic": {
+              "n": 38,
+              "blocks": 12,
+              "regions": {
+                "Nearctic": 38
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            }
+          },
+          "body_size_adjusted": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "Longevity": {
+          "primary": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage20": {
+            "n": 140,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage80": {
+            "n": 50,
+            "blocks": 20,
+            "regions": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "dam_elevation": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "leave_region_out": {
+            "Nearctic": {
+              "n": 56,
+              "blocks": 12,
+              "regions": {
+                "Palearctic": 56
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            },
+            "Palearctic": {
+              "n": 38,
+              "blocks": 12,
+              "regions": {
+                "Nearctic": 38
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            }
+          },
+          "body_size_adjusted": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "MaxFec": {
+          "primary": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage20": {
+            "n": 140,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage80": {
+            "n": 50,
+            "blocks": 20,
+            "regions": {
+              "Palearctic": 34,
+              "Nearctic": 16
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "dam_elevation": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "leave_region_out": {
+            "Nearctic": {
+              "n": 56,
+              "blocks": 12,
+              "regions": {
+                "Palearctic": 56
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            },
+            "Palearctic": {
+              "n": 38,
+              "blocks": 12,
+              "regions": {
+                "Nearctic": 38
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            }
+          },
+          "body_size_adjusted": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        },
+        "MBL": {
+          "primary": {
+            "n": 150,
+            "blocks": 47,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38,
+              "Neotropic": 32,
+              "Indo-Malay": 10,
+              "Australasia": 9,
+              "Afrotropic": 5
+            },
+            "status": "FIT",
+            "parameters": 23,
+            "constant_controls": [],
+            "beta": -0.06457320306581046,
+            "se": 0.041592949139753026,
+            "ci95": [
+              -0.14829546733529897,
+              0.01914906120367804
+            ],
+            "p": 0.1273954961302386,
+            "delta_r2": 0.001700965382804287,
+            "r2": 0.8221358050800932,
+            "condition_number": 38.87728007358032
+          },
+          "coverage20": {
+            "n": 222,
+            "blocks": 57,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60,
+              "Neotropic": 41,
+              "Indo-Malay": 14,
+              "Australasia": 14,
+              "Afrotropic": 13
+            },
+            "status": "FIT",
+            "parameters": 23,
+            "constant_controls": [],
+            "beta": -0.016580757938626546,
+            "se": 0.047796297890817956,
+            "ci95": [
+              -0.11232824808369574,
+              0.07916673220644263
+            ],
+            "p": 0.7299632239614404,
+            "delta_r2": 0.00010493100308217596,
+            "r2": 0.7648625830606204,
+            "condition_number": 33.9438730157189
+          },
+          "coverage80": {
+            "n": 79,
+            "blocks": 36,
+            "regions": {
+              "Palearctic": 34,
+              "Neotropic": 17,
+              "Nearctic": 16,
+              "Australasia": 5,
+              "Indo-Malay": 4,
+              "Afrotropic": 3
+            },
+            "status": "INSUFFICIENT_OR_COLLINEAR_DESIGN",
+            "parameters": 23
+          },
+          "dam_elevation": {
+            "n": 150,
+            "blocks": 47,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38,
+              "Neotropic": 32,
+              "Indo-Malay": 10,
+              "Australasia": 9,
+              "Afrotropic": 5
+            },
+            "status": "FIT",
+            "parameters": 25,
+            "constant_controls": [],
+            "beta": -0.06260399065567487,
+            "se": 0.04303046592115549,
+            "ci95": [
+              -0.1492198261278212,
+              0.024011844816471464
+            ],
+            "p": 0.15249402271865398,
+            "delta_r2": 0.0015859475330036732,
+            "r2": 0.8223420783226356,
+            "condition_number": 40.38123950105039
+          },
+          "leave_region_out": {
+            "Afrotropic": {
+              "n": 145,
+              "blocks": 43,
+              "regions": {
+                "Palearctic": 56,
+                "Nearctic": 38,
+                "Neotropic": 32,
+                "Indo-Malay": 10,
+                "Australasia": 9
+              },
+              "status": "FIT",
+              "parameters": 22,
+              "constant_controls": [],
+              "beta": -0.06565813964671466,
+              "se": 0.04326882275862116,
+              "ci95": [
+                -0.15297815915838228,
+                0.021661879864952965
+              ],
+              "p": 0.13664565756552496,
+              "delta_r2": 0.0017383661842619302,
+              "r2": 0.8209758246450656,
+              "condition_number": 36.59162465974958
+            },
+            "Australasia": {
+              "n": 141,
+              "blocks": 44,
+              "regions": {
+                "Palearctic": 56,
+                "Nearctic": 38,
+                "Neotropic": 32,
+                "Indo-Malay": 10,
+                "Afrotropic": 5
+              },
+              "status": "FIT",
+              "parameters": 22,
+              "constant_controls": [],
+              "beta": -0.07627751584103014,
+              "se": 0.03912913736532165,
+              "ci95": [
+                -0.15518894192818827,
+                0.002633910246127996
+              ],
+              "p": 0.057791740212067996,
+              "delta_r2": 0.0026260179600183786,
+              "r2": 0.8224504963880845,
+              "condition_number": 36.20040292566789
+            },
+            "Indo-Malay": {
+              "n": 140,
+              "blocks": 43,
+              "regions": {
+                "Palearctic": 56,
+                "Nearctic": 38,
+                "Neotropic": 32,
+                "Australasia": 9,
+                "Afrotropic": 5
+              },
+              "status": "FIT",
+              "parameters": 22,
+              "constant_controls": [],
+              "beta": -0.06417089700728222,
+              "se": 0.050170725018281695,
+              "ci95": [
+                -0.16541951918381204,
+                0.03707772516924761
+              ],
+              "p": 0.2079010894806894,
+              "delta_r2": 0.001506723609506877,
+              "r2": 0.8269073028115287,
+              "condition_number": 38.08965626546474
+            },
+            "Nearctic": {
+              "n": 112,
+              "blocks": 36,
+              "regions": {
+                "Palearctic": 56,
+                "Neotropic": 32,
+                "Indo-Malay": 10,
+                "Australasia": 9,
+                "Afrotropic": 5
+              },
+              "status": "FIT",
+              "parameters": 22,
+              "constant_controls": [],
+              "beta": -0.046946367455967024,
+              "se": 0.04003258813999148,
+              "ci95": [
+                -0.12821684202734435,
+                0.034324107115410306
+              ],
+              "p": 0.2488345863642111,
+              "delta_r2": 0.0008262300147546808,
+              "r2": 0.8940912020653846,
+              "condition_number": 34.6475704561009
+            },
+            "Neotropic": {
+              "n": 118,
+              "blocks": 35,
+              "regions": {
+                "Palearctic": 56,
+                "Nearctic": 38,
+                "Indo-Malay": 10,
+                "Australasia": 9,
+                "Afrotropic": 5
+              },
+              "status": "FIT",
+              "parameters": 21,
+              "constant_controls": [],
+              "beta": -0.01744576519231784,
+              "se": 0.06085630067382574,
+              "ci95": [
+                -0.14112064809408836,
+                0.10622911770945268
+              ],
+              "p": 0.7761036155933717,
+              "delta_r2": 0.00010958836778141023,
+              "r2": 0.8053473001114344,
+              "condition_number": 39.69022451440055
+            },
+            "Palearctic": {
+              "n": 94,
+              "blocks": 35,
+              "regions": {
+                "Nearctic": 38,
+                "Neotropic": 32,
+                "Indo-Malay": 10,
+                "Australasia": 9,
+                "Afrotropic": 5
+              },
+              "status": "INSUFFICIENT_OR_COLLINEAR_DESIGN",
+              "parameters": 22
+            }
+          }
+        },
+        "MaxWeight": {
+          "primary": {
+            "n": 60,
+            "blocks": 16,
+            "regions": {
+              "Palearctic": 54,
+              "Nearctic": 6
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage20": {
+            "n": 86,
+            "blocks": 18,
+            "regions": {
+              "Palearctic": 76,
+              "Nearctic": 10
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "coverage80": {
+            "n": 35,
+            "blocks": 13,
+            "regions": {
+              "Palearctic": 33,
+              "Nearctic": 2
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "dam_elevation": {
+            "n": 60,
+            "blocks": 16,
+            "regions": {
+              "Palearctic": 54,
+              "Nearctic": 6
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "leave_region_out": {
+            "Nearctic": {
+              "n": 54,
+              "blocks": 11,
+              "regions": {
+                "Palearctic": 54
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            },
+            "Palearctic": {
+              "n": 6,
+              "blocks": 5,
+              "regions": {
+                "Nearctic": 6
+              },
+              "status": "INSUFFICIENT_SUPPORT"
+            }
+          },
+          "body_size_adjusted": {
+            "n": 60,
+            "blocks": 16,
+            "regions": {
+              "Palearctic": 54,
+              "Nearctic": 6
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          }
+        }
+      },
+      "scope": "exploratory basin-level association, standardized OLS, 10 degree spatial block cluster uncertainty, regional and climate controls, no phylogenetic adjustment or causal claim; Holm across three primary outcomes."
+    }
+  },
+  "interpretation": "Primary life history endpoints fail predefined geographic support; body length comparator null. No effect-based threshold relaxation; prioritize raw record acquisition for missing tropical species."
+}
