@@ -1,0 +1,234 @@
+{
+  "scope": "HDBSCAN returned all noise; no retuning. Landscape sampling median strata of recurrence instability and refuge distance, not natural groups. Continuous interaction model on same new-basin cohort; both interactions jointly fitted with Holm adjustment, post-result exploratory; no causal claim.",
+  "n": 2796,
+  "medians": {
+    "recurrence_instability": 0.11521319084482881,
+    "mean_log_distance": 0.7846355405965247
+  },
+  "stratum_counts": {
+    "0": 1077,
+    "1": 321,
+    "2": 321,
+    "3": 1077
+  },
+  "selected_landscapes": [
+    {
+      "basin": "Arroio.do.Salso",
+      "region": "Neotropic",
+      "cluster": 0,
+      "file": "landscape_0_0.npz",
+      "cells": 77,
+      "stable_cells": 37,
+      "dynamic_only_cells": 40,
+      "stable_km2": 5.5056273894409165,
+      "dynamic_km2": 1.5462129242573865,
+      "recurrence_instability": 0.0469347948572875,
+      "mean_log_distance": 0.23918141368486,
+      "components": 8,
+      "dynamic_only_refuge_free_fraction": 0.03101147541029946
+    },
+    {
+      "basin": "Coomera",
+      "region": "Australasia",
+      "cluster": 0,
+      "file": "landscape_0_1.npz",
+      "cells": 116,
+      "stable_cells": 54,
+      "dynamic_only_cells": 62,
+      "stable_km2": 5.549833921353584,
+      "dynamic_km2": 6.293471320962421,
+      "recurrence_instability": 0.0473656238388912,
+      "mean_log_distance": 0.2403922516809263,
+      "components": 9,
+      "dynamic_only_refuge_free_fraction": 0.24153495515007592
+    },
+    {
+      "basin": "Tangmi",
+      "region": "Palearctic",
+      "cluster": 1,
+      "file": "landscape_1_0.npz",
+      "cells": 99,
+      "stable_cells": 10,
+      "dynamic_only_cells": 89,
+      "stable_km2": 1.7938075510132754,
+      "dynamic_km2": 3.4476881229975467,
+      "recurrence_instability": 0.0843999398852922,
+      "mean_log_distance": 1.0933510223357603,
+      "components": 4,
+      "dynamic_only_refuge_free_fraction": 0.00541713269837874
+    },
+    {
+      "basin": "Albert.lake",
+      "region": "Nearctic",
+      "cluster": 1,
+      "file": "landscape_1_1.npz",
+      "cells": 333,
+      "stable_cells": 137,
+      "dynamic_only_cells": 196,
+      "stable_km2": 96.3651449680126,
+      "dynamic_km2": 84.07617567188576,
+      "recurrence_instability": 0.0863736120793514,
+      "mean_log_distance": 1.1308624577449538,
+      "components": 13,
+      "dynamic_only_refuge_free_fraction": 0.004991381624474121
+    },
+    {
+      "basin": "Apuka",
+      "region": "Palearctic",
+      "cluster": 2,
+      "file": "landscape_2_0.npz",
+      "cells": 318,
+      "stable_cells": 27,
+      "dynamic_only_cells": 291,
+      "stable_km2": 0.36326404704209486,
+      "dynamic_km2": 14.293988635703315,
+      "recurrence_instability": 0.1458332361764575,
+      "mean_log_distance": 0.5214386174256125,
+      "components": 54,
+      "dynamic_only_refuge_free_fraction": 0.048169826614500866
+    },
+    {
+      "basin": "Macmillian",
+      "region": "Australasia",
+      "cluster": 2,
+      "file": "landscape_2_1.npz",
+      "cells": 89,
+      "stable_cells": 14,
+      "dynamic_only_cells": 75,
+      "stable_km2": 0.7855601112780599,
+      "dynamic_km2": 3.2331650805934378,
+      "recurrence_instability": 0.1470255254588464,
+      "mean_log_distance": 0.5599167625396223,
+      "components": 4,
+      "dynamic_only_refuge_free_fraction": 0.016839089847310276
+    },
+    {
+      "basin": "Wapoga",
+      "region": "Australasia",
+      "cluster": 3,
+      "file": "landscape_3_0.npz",
+      "cells": 173,
+      "stable_cells": 53,
+      "dynamic_only_cells": 120,
+      "stable_km2": 3.7173483168209445,
+      "dynamic_km2": 20.629296772723386,
+      "recurrence_instability": 0.2028360563450881,
+      "mean_log_distance": 1.6022947148499556,
+      "components": 10,
+      "dynamic_only_refuge_free_fraction": 0.018773836497152675
+    },
+    {
+      "basin": "Guayas",
+      "region": "Neotropic",
+      "cluster": 3,
+      "file": "landscape_3_1.npz",
+      "cells": 792,
+      "stable_cells": 15,
+      "dynamic_only_cells": 777,
+      "stable_km2": 0.19000845368234576,
+      "dynamic_km2": 210.59416849400787,
+      "recurrence_instability": 0.2109732616113039,
+      "mean_log_distance": 1.5846493325841249,
+      "components": 7,
+      "dynamic_only_refuge_free_fraction": 0.00014116103914973578
+    }
+  ],
+  "selection_attempts": 10,
+  "models": {
+    "joint_interactions": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 144,
+      "terms": {
+        "recurrence_x_distance": {
+          "beta": -0.05232548346601386,
+          "ci95": [
+            -0.11420122843963003,
+            0.009550261507602312
+          ],
+          "p": 0.09671613481663757,
+          "delta_r2": 0.0007491772187450119,
+          "holm_p": 0.19343226963327514
+        },
+        "dynamic_x_distance": {
+          "beta": -0.012640962635133878,
+          "ci95": [
+            -0.06810272578933627,
+            0.0428208005190685
+          ],
+          "p": 0.6527649746474913,
+          "delta_r2": 0.0000464682677915329,
+          "holm_p": 0.6527649746474913
+        }
+      },
+      "r2": 0.6899928793731561
+    },
+    "recurrence_interaction": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 143,
+      "terms": {
+        "recurrence_x_distance": {
+          "beta": -0.05976028347291798,
+          "ci95": [
+            -0.10897303380575371,
+            -0.010547533140082242
+          ],
+          "p": 0.01770742367018707,
+          "delta_r2": 0.0014487591101048913
+        }
+      },
+      "r2": 0.6899464111053646
+    },
+    "dynamic_interaction": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 143,
+      "terms": {
+        "dynamic_x_distance": {
+          "beta": -0.04159867618770823,
+          "ci95": [
+            -0.08555209990613691,
+            0.002354747530720451
+          ],
+          "p": 0.06339579965681534,
+          "delta_r2": 0.0007460501591514124
+        }
+      },
+      "r2": 0.6892437021544111
+    }
+  },
+  "source_run": 52489884449,
+  "source_artifact": 18132855188,
+  "agent_simulation_status": "running at retrieval"
+}
