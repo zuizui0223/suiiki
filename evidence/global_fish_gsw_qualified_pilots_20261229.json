@@ -1,0 +1,258 @@
+{
+  "run": 52460934825,
+  "gsw": {
+    "source": "https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/",
+    "product": "GSW v1.5 corrected water occurrence 1984–2024; 30 m Landsat, EC JRC/Google",
+    "source_page": "https://global-surface-water.appspot.com/download",
+    "citation": "Pekel et al. 2016 doi:10.1038/nature20584",
+    "scope": "Qualification only, not fish inference; occurrence is observation frequency, not duration or measured wetted area. Period does not exactly match GSIM 1981–2010.",
+    "listing": [
+      {
+        "page": 0,
+        "marker": "",
+        "status": 200,
+        "bytes": 257180,
+        "count": 3536,
+        "head": [
+          "download2024/Aggregated/VER1-5/",
+          "download2024/Aggregated/VER1-5/change/"
+        ],
+        "tail": [
+          "download2024/Aggregated/VER1-5/transitions/transitions_90W_70N_v1_5_2024.tif",
+          "download2024/Aggregated/VER1-5/transitions/transitions_90W_80N_v1_5_2024.tif"
+        ]
+      },
+      {
+        "page": 1,
+        "marker": "download2024/Aggregated/VER1-5/transitions/transitions_90W_80N_v1_5_2024.tif",
+        "status": 204,
+        "bytes": 0,
+        "count": 0,
+        "head": [],
+        "tail": []
+      }
+    ],
+    "tiles": [],
+    "listed_tiles": 504,
+    "manifest": {
+      "pairs": 592,
+      "basins": 331,
+      "tiles": 126
+    },
+    "selected_pilots": [
+      {
+        "basin": "Kowie.River",
+        "region": "Afrotropic",
+        "area_km2": 761.7425070881303,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_20E_30S_v1_5_2024.tif"
+      },
+      {
+        "basin": "Te.Awa.Kairangi",
+        "region": "Australasia",
+        "area_km2": 604.6207048625857,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_170E_40S_v1_5_2024.tif"
+      },
+      {
+        "basin": "Vamanapuram",
+        "region": "Indo-Malay",
+        "area_km2": 708.6015022968501,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_70E_10N_v1_5_2024.tif"
+      },
+      {
+        "basin": "Alafia",
+        "region": "Nearctic",
+        "area_km2": 1128.4813538970645,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_90W_30N_v1_5_2024.tif"
+      },
+      {
+        "basin": "Tabasara",
+        "region": "Neotropic",
+        "area_km2": 1195.4220321343134,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_90W_10N_v1_5_2024.tif"
+      },
+      {
+        "basin": "Lagan.UK",
+        "region": "Palearctic",
+        "area_km2": 601.2179438681584,
+        "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_10W_60N_v1_5_2024.tif"
+      }
+    ],
+    "qualified_pilots": 6
+  },
+  "pilot": [
+    {
+      "basin": "Kowie.River",
+      "region": "Afrotropic",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_20E_30S_v1_5_2024.tif",
+      "area_km2": 761.7425070881303,
+      "bytes": 17502028,
+      "sha256": "526d9b508b09ed057e38f25eefc77e61983ac91ba96753aba8fea6fb92890fd7",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        20.000000000000142,
+        -40.00000000000007,
+        30.000000000000142,
+        -30.00000000000007
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 762.0223854123581,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 2.4585924487182056,
+      "occurrence_1_89_km2": 1.9370243332368458,
+      "occurrence_90_100_km2": 0.5215681154813601,
+      "occurrence_1_89_fraction": 0.7878590590509293,
+      "occurrence_weighted_mean": 52.75180466960854
+    },
+    {
+      "basin": "Te.Awa.Kairangi",
+      "region": "Australasia",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_170E_40S_v1_5_2024.tif",
+      "area_km2": 604.6207048625857,
+      "bytes": 32793788,
+      "sha256": "850cf28083987bae97d71a8c10099f6580a09d6f93d672bac7fa27eb4e24d240",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        170.00000000000023,
+        -50.000000000000085,
+        180.00000000000023,
+        -40.000000000000085
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 603.8381585107708,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 2.0068660638389217,
+      "occurrence_1_89_km2": 1.8003864826515712,
+      "occurrence_90_100_km2": 0.20647958118735074,
+      "occurrence_1_89_fraction": 0.8971134223116131,
+      "occurrence_weighted_mean": 44.96312694831396
+    },
+    {
+      "basin": "Vamanapuram",
+      "region": "Indo-Malay",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_70E_10N_v1_5_2024.tif",
+      "area_km2": 708.6015022968501,
+      "bytes": 26627933,
+      "sha256": "a4d4980fa617f3b54bb13be6aedb2a19c221bad9795ba6f0dee84fd09d96636a",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        70.00000000000017,
+        -4.263256414560601e-14,
+        80.00000000000017,
+        9.999999999999957
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 711.5664144963573,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 0.4568184117792829,
+      "occurrence_1_89_km2": 0.410216223120653,
+      "occurrence_90_100_km2": 0.046602188658629896,
+      "occurrence_1_89_fraction": 0.8979853100116588,
+      "occurrence_weighted_mean": 33.793509710585944
+    },
+    {
+      "basin": "Alafia",
+      "region": "Nearctic",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_90W_30N_v1_5_2024.tif",
+      "area_km2": 1128.4813538970645,
+      "bytes": 70779224,
+      "sha256": "97017b6af64a837376ad3457c89e9689b210438471421420fd0f281f1be6ec8e",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        -89.99999999999994,
+        19.999999999999964,
+        -79.99999999999994,
+        29.999999999999964
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 1130.238648050163,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 135.25153362958324,
+      "occurrence_1_89_km2": 128.42306075470773,
+      "occurrence_90_100_km2": 6.828472874875519,
+      "occurrence_1_89_fraction": 0.949512787828515,
+      "occurrence_weighted_mean": 31.208512590124204
+    },
+    {
+      "basin": "Tabasara",
+      "region": "Neotropic",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_90W_10N_v1_5_2024.tif",
+      "area_km2": 1195.4220321343134,
+      "bytes": 21620278,
+      "sha256": "7ca920d09423fe4e2df45c2e6adfed9b79852724bb7af6e42653f3241be2e291",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        -89.99999999999994,
+        -4.263256414560601e-14,
+        -79.99999999999994,
+        9.999999999999957
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 1200.466085777031,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 7.612328300914256,
+      "occurrence_1_89_km2": 6.6136740500240245,
+      "occurrence_90_100_km2": 0.9986542508902313,
+      "occurrence_1_89_fraction": 0.8688109325539348,
+      "occurrence_weighted_mean": 40.286616482230436
+    },
+    {
+      "basin": "Lagan.UK",
+      "region": "Palearctic",
+      "key": "download2024/Aggregated/VER1-5/occurrence/occurrence_10W_60N_v1_5_2024.tif",
+      "area_km2": 601.2179438681584,
+      "bytes": 114188632,
+      "sha256": "4cbb588e2e4d65a509884600261e6c1bee7303c6ba868989e3b67756e0438a5d",
+      "status": "QUALIFIED",
+      "raster_bounds": [
+        -9.999999999999886,
+        49.999999999999986,
+        1.1368683772161603e-13,
+        59.999999999999986
+      ],
+      "pixel_size": [
+        0.00025,
+        0.00025
+      ],
+      "nodata": null,
+      "pixel_center_area_km2": 598.5645610905426,
+      "masked_area_km2": 0,
+      "code255_area_km2": 0,
+      "water_detected_km2": 6.009236520771282,
+      "occurrence_1_89_km2": 4.686844015722562,
+      "occurrence_90_100_km2": 1.32239250504872,
+      "occurrence_1_89_fraction": 0.7799400139305896,
+      "occurrence_weighted_mean": 44.37477043316877
+    }
+  ],
+  "glad": {
+    "source": "https://glad.umd.edu/dataset/global-surface-water-dynamics/",
+    "scope": "Four fixed months, 2000-01/07 and 2010-01/07; observation-weighted wet fraction, not instantaneous wetted area; no fish outcomes opened.",
+    "selected": [],
+    "error": "AssertionError('Unexpected truncated pilot catalog')"
+  }
+}

@@ -1,0 +1,72 @@
+name: Global GSW native resolution basin census
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-gsw-census.yml, scripts/global_fish_gsw_census.py, scripts/global_fish_gsw_reduce.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  census:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 rasterio==1.4.3 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-satellite-water-preflight
+          run-id: 52460934825
+          github-token: ${{ github.token }}
+          path: preflight
+      - run: python -u scripts/global_fish_gsw_census.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gsw-census-part-${{ matrix.shard }}
+          path: |
+            gsw_parts/parts.csv
+            gsw_parts/tiles.json
+          retention-days: 90
+  reduce:
+    if: always()
+    needs: census
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-satellite-water-preflight
+          run-id: 52460934825
+          github-token: ${{ github.token }}
+          path: preflight
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: gsw-census-part-*
+          path: shards
+      - run: python -u scripts/global_fish_gsw_reduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-gsw-census
+          path: gsw_global/
+          retention-days: 90
