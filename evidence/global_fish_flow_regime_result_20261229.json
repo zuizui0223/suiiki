@@ -1,0 +1,274 @@
+{
+  "source_run": 52457955781,
+  "source_job": 162279658273,
+  "interpretation": "331 fixed station replays matched original persistence. Severity is moderately inverse correlated with persistence; exit probability and complete mean spell duration are strongly redundant with persistence. No global body-length association or interaction after multiplicity correction; other traits insufficient regional support. No direct wetted-area proxy yet.",
+  "result": {
+    "scope": "Post-result exploratory extension using original fixed gauges and specimen-independent flow features. Low deficit is threshold-relative severity, not absolute habitat contraction. Exit gain is descriptive only. Complete spells exclude censored spells. Whole-assemblage models retain >=50% measured trait coverage, with Holm across 12 planned terms per coverage cut.",
+    "replayed_stations": 331,
+    "regime_nonmissing": {
+      "basin": 331,
+      "station": 331,
+      "low_deficit": 331,
+      "low_deficit_all_months": 331,
+      "low_exit_probability": 331,
+      "exit_flow_gain": 331,
+      "complete_spells": 331,
+      "mean_complete_spell_months": 331,
+      "max_complete_spell_months": 331
+    },
+    "cuts": {
+      "0.5": {
+        "basins": 156,
+        "spearman": {
+          "low_persistence_excess": {
+            "low_persistence_excess": 1,
+            "low_deficit": -0.3892333692,
+            "low_deficit_all_months": -0.3792171998,
+            "low_exit_probability": -0.9671708505,
+            "exit_flow_gain": -0.3098105357,
+            "mean_complete_spell_months": 0.945269346
+          },
+          "low_deficit": {
+            "low_persistence_excess": -0.3892333692,
+            "low_deficit": 1,
+            "low_deficit_all_months": 0.9691422611,
+            "low_exit_probability": 0.4116217503,
+            "exit_flow_gain": 0.2879265382,
+            "mean_complete_spell_months": -0.42592199
+          },
+          "low_deficit_all_months": {
+            "low_persistence_excess": -0.3792171998,
+            "low_deficit": 0.9691422611,
+            "low_deficit_all_months": 1,
+            "low_exit_probability": 0.383820855,
+            "exit_flow_gain": 0.3329455833,
+            "mean_complete_spell_months": -0.4022997871
+          },
+          "low_exit_probability": {
+            "low_persistence_excess": -0.9671708505,
+            "low_deficit": 0.4116217503,
+            "low_deficit_all_months": 0.383820855,
+            "low_exit_probability": 1,
+            "exit_flow_gain": 0.2782334087,
+            "mean_complete_spell_months": -0.9739526944
+          },
+          "exit_flow_gain": {
+            "low_persistence_excess": -0.3098105357,
+            "low_deficit": 0.2879265382,
+            "low_deficit_all_months": 0.3329455833,
+            "low_exit_probability": 0.2782334087,
+            "exit_flow_gain": 1,
+            "mean_complete_spell_months": -0.2900860253
+          },
+          "mean_complete_spell_months": {
+            "low_persistence_excess": 0.945269346,
+            "low_deficit": -0.42592199,
+            "low_deficit_all_months": -0.4022997871,
+            "low_exit_probability": -0.9739526944,
+            "exit_flow_gain": -0.2900860253,
+            "mean_complete_spell_months": 1
+          }
+        },
+        "models": {
+          "AgeMatMin": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "Longevity": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "MaxFec": {
+            "n": 94,
+            "blocks": 24,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "MBL": {
+            "n": 150,
+            "blocks": 47,
+            "regions": {
+              "Palearctic": 56,
+              "Nearctic": 38,
+              "Neotropic": 32,
+              "Indo-Malay": 10,
+              "Australasia": 9,
+              "Afrotropic": 5
+            },
+            "status": "FIT",
+            "terms": {
+              "low_persistence_excess": {
+                "beta": -0.06870940736817732,
+                "ci95": [
+                  -0.1498010382917802,
+                  0.012382223555425578
+                ],
+                "p": 0.09483905555099072,
+                "holm_p": 1
+              },
+              "low_deficit": {
+                "beta": -0.03964009276978431,
+                "ci95": [
+                  -0.21403524796149967,
+                  0.13475506242193105
+                ],
+                "p": 0.6494424515541366,
+                "holm_p": 1
+              },
+              "persistence_x_deficit": {
+                "beta": 0.02537868837999288,
+                "ci95": [
+                  -0.05155620258824713,
+                  0.10231357934823289
+                ],
+                "p": 0.5100059224795858,
+                "holm_p": 1
+              }
+            },
+            "condition_number": 42.15063130729678,
+            "r2": 0.8231068424292695
+          }
+        }
+      },
+      "0.2": {
+        "basins": 236,
+        "spearman": {
+          "low_persistence_excess": {
+            "low_persistence_excess": 1,
+            "low_deficit": -0.3672807371,
+            "low_deficit_all_months": -0.3663554093,
+            "low_exit_probability": -0.953626681,
+            "exit_flow_gain": -0.316791421,
+            "mean_complete_spell_months": 0.9349489721
+          },
+          "low_deficit": {
+            "low_persistence_excess": -0.3672807371,
+            "low_deficit": 1,
+            "low_deficit_all_months": 0.9610127696,
+            "low_exit_probability": 0.4004747763,
+            "exit_flow_gain": 0.1714070777,
+            "mean_complete_spell_months": -0.4172442983
+          },
+          "low_deficit_all_months": {
+            "low_persistence_excess": -0.3663554093,
+            "low_deficit": 0.9610127696,
+            "low_deficit_all_months": 1,
+            "low_exit_probability": 0.3691090212,
+            "exit_flow_gain": 0.2162911039,
+            "mean_complete_spell_months": -0.392814884
+          },
+          "low_exit_probability": {
+            "low_persistence_excess": -0.953626681,
+            "low_deficit": 0.4004747763,
+            "low_deficit_all_months": 0.3691090212,
+            "low_exit_probability": 1,
+            "exit_flow_gain": 0.2692151431,
+            "mean_complete_spell_months": -0.9756713388
+          },
+          "exit_flow_gain": {
+            "low_persistence_excess": -0.316791421,
+            "low_deficit": 0.1714070777,
+            "low_deficit_all_months": 0.2162911039,
+            "low_exit_probability": 0.2692151431,
+            "exit_flow_gain": 1,
+            "mean_complete_spell_months": -0.2783952768
+          },
+          "mean_complete_spell_months": {
+            "low_persistence_excess": 0.9349489721,
+            "low_deficit": -0.4172442983,
+            "low_deficit_all_months": -0.392814884,
+            "low_exit_probability": -0.9756713388,
+            "exit_flow_gain": -0.2783952768,
+            "mean_complete_spell_months": 1
+          }
+        },
+        "models": {
+          "AgeMatMin": {
+            "n": 139,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 59
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "Longevity": {
+            "n": 140,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "MaxFec": {
+            "n": 140,
+            "blocks": 29,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60
+            },
+            "status": "INSUFFICIENT_SUPPORT"
+          },
+          "MBL": {
+            "n": 222,
+            "blocks": 57,
+            "regions": {
+              "Palearctic": 80,
+              "Nearctic": 60,
+              "Neotropic": 41,
+              "Indo-Malay": 14,
+              "Australasia": 14,
+              "Afrotropic": 13
+            },
+            "status": "FIT",
+            "terms": {
+              "low_persistence_excess": {
+                "beta": -0.015969476507608382,
+                "ci95": [
+                  -0.11622733944352051,
+                  0.08428838642830375
+                ],
+                "p": 0.7508498294367487,
+                "holm_p": 1
+              },
+              "low_deficit": {
+                "beta": 0.01876222316816393,
+                "ci95": [
+                  -0.1255268406743882,
+                  0.16305128701071606
+                ],
+                "p": 0.7954445408031934,
+                "holm_p": 1
+              },
+              "persistence_x_deficit": {
+                "beta": -0.04958727354671975,
+                "ci95": [
+                  -0.12486478950794469,
+                  0.02569024241450519
+                ],
+                "p": 0.19234247553371503,
+                "holm_p": 1
+              }
+            },
+            "condition_number": 36.17703806859486,
+            "r2": 0.7672363991447969
+          }
+        }
+      }
+    }
+  }
+}
