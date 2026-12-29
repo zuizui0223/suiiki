@@ -1,0 +1,50 @@
+name: Global fish hydrology upstream catchment spatial qualification
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-spatial.yml, scripts/global_fish_spatial.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 geopandas==1.0.1 pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-macro-sources
+          run-id: 52241360330
+          github-token: ${{ github.token }}
+          path: raw_gsim
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-gsim-features
+          run-id: 52242202356
+          github-token: ${{ github.token }}
+          path: hydro
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - run: python -u scripts/global_fish_spatial.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-fish-hydro-spatial
+          path: macro_spatial/
+          retention-days: 90
