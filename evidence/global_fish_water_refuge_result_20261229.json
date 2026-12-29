@@ -1,0 +1,392 @@
+{
+  "scope": "Exploratory spatial-configurational contrast, GSW occurrence 1984–2024. High-occurrence (>=90%) and dynamic (1–89%) classes are proxies, not observed perennity or migration routes. Area-weighted log(1+km) distance from dynamic water cells to nearest cell containing high-occurrence water, spherical centroid metric on global 0.01-degree grid and same basin; tiles joined before distance queries. Controls both water extent and dynamic share, mean occurrence, climate, and block-region fixed effects. Primary distance contrast; thresholds, minimum high-occurrence area of 0.01 km2, recurrence-controlled subset and interaction secondary. Not hydrological connectivity, causal or independent satellite replication.",
+  "expected_basins": 3103,
+  "qualified": 2951,
+  "new_qualified": 2621,
+  "replay_failed": 0,
+  "parts": {
+    "OK": 3980
+  },
+  "basin_status": {
+    "QUALIFIED": 2951,
+    "ONE_WATER_TYPE": 152
+  },
+  "distance_quantiles_km": {
+    "0.0": 0,
+    "0.25": 0.7786464350655153,
+    "0.5": 2.591362972839167,
+    "0.75": 6.961927999103141,
+    "1.0": 355.6972959560536
+  },
+  "models": {
+    "primary_local": {
+      "n": 2017,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 608,
+        "Australasia": 539,
+        "Neotropic": 283,
+        "Indo-Malay": 226,
+        "Afrotropic": 201,
+        "Nearctic": 160
+      },
+      "fixed_groups": 137,
+      "status": "FIT",
+      "parameters": 147,
+      "terms": {
+        "mean_log_distance": {
+          "beta": -0.06400381596069724,
+          "ci95": [
+            -0.12223131194709921,
+            -0.005776319974295251
+          ],
+          "p": 0.03146125665501666,
+          "delta_r2": 0.001206722031058205
+        }
+      },
+      "r2": 0.6808988187603879
+    },
+    "matched_region": {
+      "n": 2017,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 608,
+        "Australasia": 539,
+        "Neotropic": 283,
+        "Indo-Malay": 226,
+        "Afrotropic": 201,
+        "Nearctic": 160
+      },
+      "fixed_groups": 6,
+      "status": "FIT",
+      "parameters": 16,
+      "terms": {
+        "mean_log_distance": {
+          "beta": -0.08849011046838655,
+          "ci95": [
+            -0.17530691842338575,
+            -0.001673302513387348
+          ],
+          "p": 0.045805330299984424,
+          "delta_r2": 0.0029960137025957234
+        }
+      },
+      "r2": 0.3727148525966978
+    },
+    "far10_local": {
+      "n": 2017,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 608,
+        "Australasia": 539,
+        "Neotropic": 283,
+        "Indo-Malay": 226,
+        "Afrotropic": 201,
+        "Nearctic": 160
+      },
+      "fixed_groups": 137,
+      "status": "FIT",
+      "parameters": 147,
+      "terms": {
+        "isolated_share10": {
+          "beta": -0.06709166206509604,
+          "ci95": [
+            -0.11501510585626964,
+            -0.01916821827392242
+          ],
+          "p": 0.006424647981181502,
+          "delta_r2": 0.0019259484702082164
+        }
+      },
+      "r2": 0.681618045199538
+    },
+    "far5_local": {
+      "n": 2017,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 608,
+        "Australasia": 539,
+        "Neotropic": 283,
+        "Indo-Malay": 226,
+        "Afrotropic": 201,
+        "Nearctic": 160
+      },
+      "fixed_groups": 137,
+      "status": "FIT",
+      "parameters": 147,
+      "terms": {
+        "isolated_share5": {
+          "beta": -0.07132135516227271,
+          "ci95": [
+            -0.12312564028191636,
+            -0.019517070042629057
+          ],
+          "p": 0.007334198885748455,
+          "delta_r2": 0.0017700699879047432
+        }
+      },
+      "r2": 0.6814621667172345
+    },
+    "min_area_local": {
+      "n": 1952,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 597,
+        "Australasia": 518,
+        "Neotropic": 264,
+        "Indo-Malay": 224,
+        "Afrotropic": 195,
+        "Nearctic": 154
+      },
+      "fixed_groups": 137,
+      "status": "FIT",
+      "parameters": 147,
+      "terms": {
+        "mean_log_distance_min01": {
+          "beta": -0.04521702396679552,
+          "ci95": [
+            -0.10543001535769056,
+            0.014995967424099518
+          ],
+          "p": 0.1398168818679949,
+          "delta_r2": 0.0005763910454948951
+        }
+      },
+      "r2": 0.6826932498938049
+    },
+    "recurrence_controlled_local": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 142,
+      "terms": {
+        "mean_log_distance": {
+          "beta": -0.03824163485106423,
+          "ci95": [
+            -0.09384847551900563,
+            0.01736520581687718
+          ],
+          "p": 0.17598046693355837,
+          "delta_r2": 0.00045459098988587243
+        }
+      },
+      "r2": 0.6884976519952598
+    },
+    "recurrence_matched_local": {
+      "n": 1891,
+      "blocks": 129,
+      "regions": {
+        "Palearctic": 574,
+        "Australasia": 498,
+        "Neotropic": 253,
+        "Indo-Malay": 222,
+        "Afrotropic": 193,
+        "Nearctic": 151
+      },
+      "fixed_groups": 131,
+      "status": "FIT",
+      "parameters": 141,
+      "terms": {
+        "mean_log_distance": {
+          "beta": -0.041991676862588104,
+          "ci95": [
+            -0.09819482528002318,
+            0.014211471554846977
+          ],
+          "p": 0.14177173782460706,
+          "delta_r2": 0.0005508388902731864
+        }
+      },
+      "r2": 0.6876125506336831
+    },
+    "interaction_local": {
+      "n": 2017,
+      "blocks": 134,
+      "regions": {
+        "Palearctic": 608,
+        "Australasia": 539,
+        "Neotropic": 283,
+        "Indo-Malay": 226,
+        "Afrotropic": 201,
+        "Nearctic": 160
+      },
+      "fixed_groups": 137,
+      "status": "FIT",
+      "parameters": 148,
+      "terms": {
+        "mean_log_distance": {
+          "beta": -0.01649848279501845,
+          "ci95": [
+            -0.08273132643805975,
+            0.04973436084802285
+          ],
+          "p": 0.6230323329035303,
+          "delta_r2": 0.000056184019221916515
+        },
+        "distance_dynamic_interaction": {
+          "beta": -0.06102971737133256,
+          "ci95": [
+            -0.10436328697585888,
+            -0.01769614776680624
+          ],
+          "p": 0.006122066189211666,
+          "delta_r2": 0.0015563102135109919
+        }
+      },
+      "r2": 0.6824551289738989
+    },
+    "regional": {
+      "Afrotropic": {
+        "n": 211,
+        "blocks": 29,
+        "regions": {
+          "Afrotropic": 211
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.053323884877462494,
+            "ci95": [
+              -0.17908966891824635,
+              0.07244189916332137
+            ],
+            "p": 0.39249801809991325,
+            "delta_r2": 0.0010141344271612507
+          }
+        },
+        "r2": 0.6401133631189841
+      },
+      "Australasia": {
+        "n": 541,
+        "blocks": 20,
+        "regions": {
+          "Australasia": 541
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.24318809868886407,
+            "ci95": [
+              -0.3675390861200092,
+              -0.11883711125771894
+            ],
+            "p": 0.00061923012080081,
+            "delta_r2": 0.0219022315349231
+          }
+        },
+        "r2": 0.3518295808514632
+      },
+      "Indo-Malay": {
+        "n": 231,
+        "blocks": 20,
+        "regions": {
+          "Indo-Malay": 231
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.059370604074355675,
+            "ci95": [
+              -0.22151225914651132,
+              0.10277105099779996
+            ],
+            "p": 0.45286046807239233,
+            "delta_r2": 0.001774522150883695
+          }
+        },
+        "r2": 0.4602370982846917
+      },
+      "Nearctic": {
+        "n": 182,
+        "blocks": 36,
+        "regions": {
+          "Nearctic": 182
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.2872439393636097,
+            "ci95": [
+              -0.46330901550737813,
+              -0.11117886321984127
+            ],
+            "p": 0.002158116987226964,
+            "delta_r2": 0.016516239441516034
+          }
+        },
+        "r2": 0.5963727675414573
+      },
+      "Neotropic": {
+        "n": 296,
+        "blocks": 30,
+        "regions": {
+          "Neotropic": 296
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.1555423359354631,
+            "ci95": [
+              -0.28269973405167165,
+              -0.028384937819254552
+            ],
+            "p": 0.01825012970839033,
+            "delta_r2": 0.00859518930548564
+          }
+        },
+        "r2": 0.6155980416514975
+      },
+      "Oceania": {
+        "n": 2,
+        "blocks": 2,
+        "regions": {
+          "Oceania": 2
+        },
+        "fixed_groups": 1,
+        "status": "INSUFFICIENT_SUPPORT"
+      },
+      "Palearctic": {
+        "n": 640,
+        "blocks": 67,
+        "regions": {
+          "Palearctic": 640
+        },
+        "fixed_groups": 1,
+        "status": "FIT",
+        "parameters": 11,
+        "terms": {
+          "mean_log_distance": {
+            "beta": -0.1378327053053266,
+            "ci95": [
+              -0.3387552116372593,
+              0.06308980102660613
+            ],
+            "p": 0.17544086717494659,
+            "delta_r2": 0.0052088549174516
+          }
+        },
+        "r2": 0.21073710041971994
+      }
+    }
+  },
+  "source_run": 52478950662
+}
