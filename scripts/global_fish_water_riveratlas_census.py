@@ -14,8 +14,8 @@ assert len(files)==1;f=files[0];size=int(f["size"]);md5=f.get("computed_md5") or
 assert md5 and len(md5)==32 and size>2_000_000_000
 raw=Path("RiverATLAS.zip");assert shutil.disk_usage(".").free>size+1_000_000_000
 h=hashlib.md5();sha=hashlib.sha256();n=0
-print("RIVERATLAS_SOURCE "+json.dumps({"file_id":f["id"],"name":f["name"],"bytes":size,"md5":md5,"url":f["downloadUrl"]}),flush=True)
-with requests.get(f["downloadUrl"],stream=True,timeout=(60,180)) as r:
+print("RIVERATLAS_SOURCE "+json.dumps({"file_id":f["id"],"name":f["name"],"bytes":size,"md5":md5,"url":f["download_url"]}),flush=True)
+with requests.get(f["download_url"],stream=True,timeout=(60,180)) as r:
     r.raise_for_status()
     with raw.open("wb") as out:
         for c in r.iter_content(4<<20):
