@@ -1,0 +1,38 @@
+name: Historical fish station RiverATLAS network alignment
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-station-network.yml, scripts/global_fish_station_network.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 shapely==2.1.0 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-frame
+          run-id: 52515347546
+          github-token: ${{ github.token }}
+          path: historical_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: river_shards
+      - run: python -u scripts/global_fish_station_network.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-station-river-networks
+          path: station_network/
+          retention-days: 90
