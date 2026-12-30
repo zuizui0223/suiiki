@@ -1,0 +1,137 @@
+name: Historical fish network partial macro and transfer
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/global-fish-network-partial.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+          run-id: 52518256502
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: network-historical-water-*
+          path: net_shards
+          run-id: 52518256502
+          github-token: ${{ github.token }}
+      - run: python -u scripts/recover_fish_network_assemble.py --partial
+      - uses: actions/upload-artifact@v4
+        with:
+          name: network-historical-states
+          path: network_states/
+          retention-days: 90
+          if-no-files-found: error
+  simulate:
+    needs: assemble
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 hdbscan==0.8.40
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: 7d9ab71908c8277173ca9a9456b4fea6948fc5fd
+          path: boids_bridge
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+          run-id: 52518256502
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-river-networks
+          path: station_network
+          run-id: 52516651152
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-states
+          path: network_states
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u boids_bridge/validation_aquatic_bridge/aquatic_historical_station.py --shard ${{ matrix.shard }} --out sim_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-sim-${{ matrix.shard }}
+          path: sim_output/
+          retention-days: 90
+          if-no-files-found: error
+  macro:
+    needs: simulate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-frame
+          path: network_frame
+          run-id: 52518256502
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: network-historical-sim-*
+          path: net_sim_shards
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/global_fish_network_historical_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-historical-results
+          path: network_results/
+          retention-days: 90
+          if-no-files-found: error
+  transfer:
+    needs: macro
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-results
+          path: network_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-historical-water
+          run-id: 52516417504
+          github-token: ${{ github.token }}
+          path: point_results
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/global_fish_network_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-fish-network-transfer
+          path: transfer_results/
+          retention-days: 90
+          if-no-files-found: error
