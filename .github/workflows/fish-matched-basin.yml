@@ -1,0 +1,54 @@
+name: Global matched basin fish richness and dynamics without agents
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-matched-basin.yml, scripts/fish_matched_basin.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-historical-water
+          run-id: 52516417504
+          github-token: ${{ github.token }}
+          path: historical_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-dynamic-mechanism
+          run-id: 52668249318
+          github-token: ${{ github.token }}
+          path: graph_mechanism
+      - run: python -m py_compile scripts/fish_matched_basin.py
+      - run: python -u scripts/fish_matched_basin.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-matched-basin-results
+          path: matched_basin/
+          retention-days: 90
