@@ -1,0 +1,44 @@
+name: Fish migration trait resistance and reappearance transfer
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-migration-transfer.yml, scripts/fish_migration_transfer.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 pyarrow==19.0.1 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-dynamic-mechanism
+          run-id: 52668249318
+          github-token: ${{ github.token }}
+          path: graph_mechanism
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-raw-life-history
+          run-id: 52454753393
+          github-token: ${{ github.token }}
+          path: fishbase_extension
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-frame
+          run-id: 52515347546
+          github-token: ${{ github.token }}
+          path: historical_frame
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_migration_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-migration-transfer
+          path: migration_transfer/
+          retention-days: 90
+          if-no-files-found: error
