@@ -1,0 +1,2317 @@
+{
+  "run": 52731305354,
+  "job": 163201270863,
+  "head_sha": "560ac1e75e9fd20b6cf68afccee35a63edaed60c",
+  "conclusion": "success",
+  "results": {
+    "all": {
+      "region_linear": {
+        "n": 2214,
+        "blocks": 204,
+        "parameters": 23,
+        "group": "region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.12056848354904401,
+          "ci95": [
+            0.06808397836095192,
+            0.1730529887371361
+          ],
+          "p": 0.0000100775920540779
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.17975890973783315,
+          "ci95": [
+            0.10150829935420536,
+            0.25800952012146094
+          ],
+          "p": 0.000010077592054077844
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3502991295002699,
+            "support_n": 553,
+            "support_blocks": 130,
+            "isolation_q10": 0.0028628810424363603,
+            "isolation_q90": 0.6541513718896275,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.09260354836583518,
+              "ci95": [
+                -0.1885578469855627,
+                0.0033507502538923373
+              ],
+              "p": 0.05847321175571505
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5152401028456897,
+            "support_n": 554,
+            "support_blocks": 121,
+            "isolation_q10": 0,
+            "isolation_q90": 0.3977297670119037,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.0006613103197239266,
+              "ci95": [
+                -0.10209325711155293,
+                0.10077063647210507
+              ],
+              "p": 0.989756019928449
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6727799627904021,
+            "support_n": 553,
+            "support_blocks": 130,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20091223169751887,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.08715536137199796,
+              "ci95": [
+                -0.03247929467844003,
+                0.20679001742243597
+              ],
+              "p": 0.1524215654064954
+            }
+          }
+        ],
+        "persistence_sd": 0.21629539865439099,
+        "isolation_sd": 0.24576502708110684,
+        "amount_mean": -4.45844897624823,
+        "isolation_mean": 0.18680664767927901
+      },
+      "region_quadratic": {
+        "n": 2214,
+        "blocks": 204,
+        "parameters": 26,
+        "group": "region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.1073290446883083,
+          "ci95": [
+            0.03520790865342138,
+            0.1794501807231952
+          ],
+          "p": 0.0037282018030705367
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.16001986164589568,
+          "ci95": [
+            0.05249245148806908,
+            0.2675472718037223
+          ],
+          "p": 0.0037282018030705367
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3502991295002699,
+            "support_n": 553,
+            "support_blocks": 130,
+            "isolation_q10": 0.0028628810424363603,
+            "isolation_q90": 0.6541513718896275,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.06267710286549323,
+              "ci95": [
+                -0.17178767584953158,
+                0.04643347011854511
+              ],
+              "p": 0.25870676769568696
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5152401028456897,
+            "support_n": 554,
+            "support_blocks": 121,
+            "isolation_q10": 0,
+            "isolation_q90": 0.3977297670119037,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.019169100101636964,
+              "ci95": [
+                -0.08306125025122482,
+                0.12139945045449874
+              ],
+              "p": 0.7119803845751465
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6727799627904021,
+            "support_n": 553,
+            "support_blocks": 130,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20091223169751887,
+            "median_isolation": 0.0762765660755321,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.09734275878040242,
+              "ci95": [
+                -0.02394454972987678,
+                0.21863006729068163
+              ],
+              "p": 0.11510087142718603
+            }
+          }
+        ],
+        "persistence_sd": 0.21629539865439099,
+        "isolation_sd": 0.24576502708110684,
+        "amount_mean": -4.45844897624823,
+        "isolation_mean": 0.18680664767927901
+      },
+      "block_region_linear": {
+        "n": 2132,
+        "blocks": 143,
+        "parameters": 163,
+        "group": "block_region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.06778680986103484,
+          "ci95": [
+            0.03145073185725892,
+            0.10412288786481078
+          ],
+          "p": 0.00032122275583282625
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.10105306431099217,
+          "ci95": [
+            0.04688512168539505,
+            0.1552210069365893
+          ],
+          "p": 0.00032122275583282625
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.34943831519253044,
+            "support_n": 533,
+            "support_blocks": 112,
+            "isolation_q10": 0.002666454772051001,
+            "isolation_q90": 0.6514302166025304,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.09979941689836438,
+              "ci95": [
+                -0.16840533714425704,
+                -0.031193496652471744
+              ],
+              "p": 0.004653875553873982
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5128401287134702,
+            "support_n": 532,
+            "support_blocks": 105,
+            "isolation_q10": 0,
+            "isolation_q90": 0.40792944408714477,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.04848669243275159,
+              "ci95": [
+                -0.12130243259896117,
+                0.02432904773345799
+              ],
+              "p": 0.1901864718351902
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6712347924255793,
+            "support_n": 533,
+            "support_blocks": 108,
+            "isolation_q10": 0,
+            "isolation_q90": 0.1890698965529331,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.0012536474126277966,
+              "ci95": [
+                -0.08432382180074044,
+                0.08683111662599605
+              ],
+              "p": 0.9769380802061378
+            }
+          }
+        ],
+        "persistence_sd": 0.21586239630513324,
+        "isolation_sd": 0.24493130657305817,
+        "amount_mean": -4.484301068455793,
+        "isolation_mean": 0.18599850198614723
+      },
+      "block_region_quadratic": {
+        "n": 2132,
+        "blocks": 143,
+        "parameters": 166,
+        "group": "block_region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.07401504271311891,
+          "ci95": [
+            0.016511157918547376,
+            0.13151892750769045
+          ],
+          "p": 0.012015135879010798
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.11033779118095019,
+          "ci95": [
+            0.024613978831757977,
+            0.1960616035301424
+          ],
+          "p": 0.012015135879010798
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.34943831519253044,
+            "support_n": 533,
+            "support_blocks": 112,
+            "isolation_q10": 0.002666454772051001,
+            "isolation_q90": 0.6514302166025304,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.10554804925047556,
+              "ci95": [
+                -0.18817190948784868,
+                -0.022924189013102447
+              ],
+              "p": 0.0126589502142719
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5128401287134702,
+            "support_n": 532,
+            "support_blocks": 105,
+            "isolation_q10": 0,
+            "isolation_q90": 0.40792944408714477,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.0495207262235522,
+              "ci95": [
+                -0.1251997788770751,
+                0.026158326429970687
+              ],
+              "p": 0.19792805309292122
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6712347924255793,
+            "support_n": 533,
+            "support_blocks": 108,
+            "isolation_q10": 0,
+            "isolation_q90": 0.1890698965529331,
+            "median_isolation": 0.0769299873061377,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.004789741930474649,
+              "ci95": [
+                -0.08619783129209246,
+                0.09577731515304178
+              ],
+              "p": 0.9172664072923481
+            }
+          }
+        ],
+        "persistence_sd": 0.21586239630513324,
+        "isolation_sd": 0.24493130657305817,
+        "amount_mean": -4.484301068455793,
+        "isolation_mean": 0.18599850198614723
+      }
+    },
+    "not_prior_gauge": {
+      "region_linear": {
+        "n": 1893,
+        "blocks": 194,
+        "parameters": 23,
+        "group": "region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.12558830492727774,
+          "ci95": [
+            0.06744641530932166,
+            0.18373019454523382
+          ],
+          "p": 0.00003188254354493471
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.18441076280505192,
+          "ci95": [
+            0.09903664917573742,
+            0.26978487643436644
+          ],
+          "p": 0.00003188254354493471
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3386989644195579,
+            "support_n": 473,
+            "support_blocks": 117,
+            "isolation_q10": 0.0015071400313913606,
+            "isolation_q90": 0.6817537919124282,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.10583717083402382,
+              "ci95": [
+                -0.2113496205729769,
+                -0.000324721095070743
+              ],
+              "p": 0.049306019855645235
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5084185583956675,
+            "support_n": 473,
+            "support_blocks": 116,
+            "isolation_q10": 0,
+            "isolation_q90": 0.4295511402414253,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.007593006657784219,
+              "ci95": [
+                -0.11792974987098014,
+                0.1027437365554117
+              ],
+              "p": 0.892176754993723
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6572738136284388,
+            "support_n": 473,
+            "support_blocks": 121,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20267492164830087,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.07857359197102812,
+              "ci95": [
+                -0.04985223430009339,
+                0.20699941824214962
+              ],
+              "p": 0.22901946619452979
+            }
+          }
+        ],
+        "persistence_sd": 0.2169573765436993,
+        "isolation_sd": 0.2537999627652553,
+        "amount_mean": -4.4952261930376896,
+        "isolation_mean": 0.19158350829005946
+      },
+      "region_quadratic": {
+        "n": 1893,
+        "blocks": 194,
+        "parameters": 26,
+        "group": "region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.11260230215151512,
+          "ci95": [
+            0.033632895483193495,
+            0.19157170881983676
+          ],
+          "p": 0.005426507911172092
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.16534243730250137,
+          "ci95": [
+            0.04938571242752053,
+            0.2812991621774822
+          ],
+          "p": 0.005426507911172092
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3386989644195579,
+            "support_n": 473,
+            "support_blocks": 117,
+            "isolation_q10": 0.0015071400313913606,
+            "isolation_q90": 0.6817537919124282,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.07446515882407836,
+              "ci95": [
+                -0.1943579343944113,
+                0.04542761674625455
+              ],
+              "p": 0.22206396483256532
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5084185583956675,
+            "support_n": 473,
+            "support_blocks": 116,
+            "isolation_q10": 0,
+            "isolation_q90": 0.4295511402414253,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.013620424189417774,
+              "ci95": [
+                -0.09673057999123055,
+                0.12397142837006611
+              ],
+              "p": 0.8079220951250589
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6572738136284388,
+            "support_n": 473,
+            "support_blocks": 121,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20267492164830087,
+            "median_isolation": 0.0764990077877233,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.09087727847842302,
+              "ci95": [
+                -0.037704070960828326,
+                0.21945862791767434
+              ],
+              "p": 0.16492577722353757
+            }
+          }
+        ],
+        "persistence_sd": 0.2169573765436993,
+        "isolation_sd": 0.2537999627652553,
+        "amount_mean": -4.4952261930376896,
+        "isolation_mean": 0.19158350829005946
+      },
+      "block_region_linear": {
+        "n": 1811,
+        "blocks": 131,
+        "parameters": 151,
+        "group": "block_region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.06212694385559368,
+          "ci95": [
+            0.022865988525245462,
+            0.1013878991859419
+          ],
+          "p": 0.0021547537610090007
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.09049113640995575,
+          "ci95": [
+            0.03330550576567865,
+            0.14767676705423285
+          ],
+          "p": 0.002154753761009005
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3380762881083203,
+            "support_n": 452,
+            "support_blocks": 101,
+            "isolation_q10": 0.0020272447183604806,
+            "isolation_q90": 0.6610548399362927,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.10759335666188448,
+              "ci95": [
+                -0.18458149328523094,
+                -0.030605220038538036
+              ],
+              "p": 0.006523490193012863
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5045475827877453,
+            "support_n": 453,
+            "support_blocks": 100,
+            "isolation_q10": 0,
+            "isolation_q90": 0.4354695504457108,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.05982661764891219,
+              "ci95": [
+                -0.14070987979414,
+                0.021056644496315634
+              ],
+              "p": 0.14578772968765882
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6534458726028097,
+            "support_n": 452,
+            "support_blocks": 96,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20288642122433437,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.017102220251928715,
+              "ci95": [
+                -0.11003286836400966,
+                0.07582842786015223
+              ],
+              "p": 0.7163856870289967
+            }
+          }
+        ],
+        "persistence_sd": 0.21651787398147265,
+        "isolation_sd": 0.25255544990231404,
+        "amount_mean": -4.530179553101444,
+        "isolation_mean": 0.1909630709622096
+      },
+      "block_region_quadratic": {
+        "n": 1811,
+        "blocks": 131,
+        "parameters": 154,
+        "group": "block_region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.07560097614689788,
+          "ci95": [
+            0.011296963624160383,
+            0.13990498866963538
+          ],
+          "p": 0.021569353701138105
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.11011676771251301,
+          "ci95": [
+            0.016454617157868834,
+            0.2037789182671572
+          ],
+          "p": 0.021569353701138088
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.3380762881083203,
+            "support_n": 452,
+            "support_blocks": 101,
+            "isolation_q10": 0.0020272447183604806,
+            "isolation_q90": 0.6610548399362927,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.12403383778995361,
+              "ci95": [
+                -0.21758652674569284,
+                -0.030481148834214364
+              ],
+              "p": 0.00975836126801401
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5045475827877453,
+            "support_n": 453,
+            "support_blocks": 100,
+            "isolation_q10": 0,
+            "isolation_q90": 0.4354695504457108,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.06590749400699487,
+              "ci95": [
+                -0.15026613363976435,
+                0.0184511456257746
+              ],
+              "p": 0.12461670645552747
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6534458726028097,
+            "support_n": 452,
+            "support_blocks": 96,
+            "isolation_q10": 0,
+            "isolation_q90": 0.20288642122433437,
+            "median_isolation": 0.0784830291386835,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.013917070077440585,
+              "ci95": [
+                -0.11288782717275797,
+                0.0850536870178768
+              ],
+              "p": 0.7813039693846507
+            }
+          }
+        ],
+        "persistence_sd": 0.21651787398147265,
+        "isolation_sd": 0.25255544990231404,
+        "amount_mean": -4.530179553101444,
+        "isolation_mean": 0.1909630709622096
+      }
+    },
+    "strict_snap": {
+      "region_linear": {
+        "n": 1795,
+        "blocks": 177,
+        "parameters": 23,
+        "group": "region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.12049448439810828,
+          "ci95": [
+            0.05715938507658698,
+            0.1838295837196296
+          ],
+          "p": 0.00023566950295456738
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.17565978326061107,
+          "ci95": [
+            0.08332833858759356,
+            0.2679912279336286
+          ],
+          "p": 0.0002356695029545662
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.35109149581822424,
+            "support_n": 448,
+            "support_blocks": 121,
+            "isolation_q10": 0.0024512231378051807,
+            "isolation_q90": 0.6258610183978799,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.09491824004899083,
+              "ci95": [
+                -0.20114594970900262,
+                0.011309469611020972
+              ],
+              "p": 0.07956439678601204
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5105409793504951,
+            "support_n": 449,
+            "support_blocks": 109,
+            "isolation_q10": 0,
+            "isolation_q90": 0.37840074475308505,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.003195770109723093,
+              "ci95": [
+                -0.11473586622171632,
+                0.10834432600227013
+              ],
+              "p": 0.9549723072469083
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6564568194607364,
+            "support_n": 448,
+            "support_blocks": 110,
+            "isolation_q10": 0,
+            "isolation_q90": 0.18363670775755403,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.08074154321162028,
+              "ci95": [
+                -0.051823542021966346,
+                0.2133066284452069
+              ],
+              "p": 0.23096963146343732
+            }
+          }
+        ],
+        "persistence_sd": 0.20946648425938613,
+        "isolation_sd": 0.23700518353914762,
+        "amount_mean": -4.573590257542325,
+        "isolation_mean": 0.17951212444578038
+      },
+      "region_quadratic": {
+        "n": 1795,
+        "blocks": 177,
+        "parameters": 26,
+        "group": "region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.12402494210461497,
+          "ci95": [
+            0.04031171147086059,
+            0.20773817273836936
+          ],
+          "p": 0.003911724995282822
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.18080657017482982,
+          "ci95": [
+            0.05876739118149073,
+            0.3028457491681689
+          ],
+          "p": 0.003911724995282815
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.35109149581822424,
+            "support_n": 448,
+            "support_blocks": 121,
+            "isolation_q10": 0.0024512231378051807,
+            "isolation_q90": 0.6258610183978799,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.07890631878789559,
+              "ci95": [
+                -0.2026747839500614,
+                0.04486214637427023
+              ],
+              "p": 0.20998939522725846
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5105409793504951,
+            "support_n": 449,
+            "support_blocks": 109,
+            "isolation_q10": 0,
+            "isolation_q90": 0.37840074475308505,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.015503596161610303,
+              "ci95": [
+                -0.09922924725443039,
+                0.130236439577651
+              ],
+              "p": 0.7900282474414039
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6564568194607364,
+            "support_n": 448,
+            "support_blocks": 110,
+            "isolation_q10": 0,
+            "isolation_q90": 0.18363670775755403,
+            "median_isolation": 0.0745319504393591,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": 0.10190025138693425,
+              "ci95": [
+                -0.0334078115293812,
+                0.23720831430324968
+              ],
+              "p": 0.1389981619446322
+            }
+          }
+        ],
+        "persistence_sd": 0.20946648425938613,
+        "isolation_sd": 0.23700518353914762,
+        "amount_mean": -4.573590257542325,
+        "isolation_mean": 0.17951212444578038
+      },
+      "block_region_linear": {
+        "n": 1727,
+        "blocks": 127,
+        "parameters": 147,
+        "group": "block_region",
+        "nonlinear": false,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.05072512268053246,
+          "ci95": [
+            0.004501061719615326,
+            0.0969491836414496
+          ],
+          "p": 0.03175340319954253
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.07346481456019256,
+          "ci95": [
+            0.006518853914619066,
+            0.14041077520576606
+          ],
+          "p": 0.031753403199542535
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.351990092805909,
+            "support_n": 432,
+            "support_blocks": 103,
+            "isolation_q10": 0.0016796140058406306,
+            "isolation_q90": 0.6129835667852622,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.09470047352976341,
+              "ci95": [
+                -0.16856489257444246,
+                -0.020836054485084354
+              ],
+              "p": 0.012394005301762911
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5105409793504951,
+            "support_n": 431,
+            "support_blocks": 94,
+            "isolation_q10": 0,
+            "isolation_q90": 0.3822870134246219,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.056364743301694616,
+              "ci95": [
+                -0.13389236100532637,
+                0.021162874401937128
+              ],
+              "p": 0.15269601448572384
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6558296547251898,
+            "support_n": 432,
+            "support_blocks": 94,
+            "isolation_q10": 0,
+            "isolation_q90": 0.18498469824398864,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.021235658969570838,
+              "ci95": [
+                -0.11430440391732571,
+                0.07183308597818405
+              ],
+              "p": 0.6523729203865016
+            }
+          }
+        ],
+        "persistence_sd": 0.20979157363729364,
+        "isolation_sd": 0.23515397605762295,
+        "amount_mean": -4.584435621175016,
+        "isolation_mean": 0.1771529113348649
+      },
+      "block_region_quadratic": {
+        "n": 1727,
+        "blocks": 127,
+        "parameters": 150,
+        "group": "block_region",
+        "nonlinear": true,
+        "status": "FIT",
+        "interaction": {
+          "estimate": 0.06349356338177146,
+          "ci95": [
+            -0.00444647601769553,
+            0.13143360278123845
+          ],
+          "p": 0.06673579027041725
+        },
+        "slope_high_minus_low": {
+          "estimate": 0.09195725141928252,
+          "ci95": [
+            -0.006439797852114668,
+            0.1903543006906797
+          ],
+          "p": 0.06673579027041725
+        },
+        "slopes": [
+          {
+            "quantile": 0.25,
+            "persistence": 0.351990092805909,
+            "support_n": 432,
+            "support_blocks": 103,
+            "isolation_q10": 0.0016796140058406306,
+            "isolation_q90": 0.6129835667852622,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.11406412109739134,
+              "ci95": [
+                -0.20935946865777286,
+                -0.018768773537009814
+              ],
+              "p": 0.019368784076627954
+            }
+          },
+          {
+            "quantile": 0.5,
+            "persistence": 0.5105409793504951,
+            "support_n": 431,
+            "support_blocks": 94,
+            "isolation_q10": 0,
+            "isolation_q90": 0.3822870134246219,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.06607858674290197,
+              "ci95": [
+                -0.15098896737675782,
+                0.01883179389095388
+              ],
+              "p": 0.126051954159965
+            }
+          },
+          {
+            "quantile": 0.75,
+            "persistence": 0.6558296547251898,
+            "support_n": 432,
+            "support_blocks": 94,
+            "isolation_q10": 0,
+            "isolation_q90": 0.18498469824398864,
+            "median_isolation": 0.0736818803404097,
+            "slope_at_mean_amount_and_isolation": {
+              "estimate": -0.022106869678108813,
+              "ci95": [
+                -0.12272777824951489,
+                0.07851403889329728
+              ],
+              "p": 0.6644594769775235
+            }
+          }
+        ],
+        "persistence_sd": 0.20979157363729364,
+        "isolation_sd": 0.23515397605762295,
+        "amount_mean": -4.584435621175016,
+        "isolation_mean": 0.1771529113348649
+      }
+    }
+  },
+  "regional": {
+    "Afrotropic": {
+      "n": 208,
+      "blocks": 28,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": -0.09878417448359514,
+        "ci95": [
+          -0.23492528605990487,
+          0.03735693709271459
+        ],
+        "p": 0.14812564261656075,
+        "holm_p": 0.592502570466243
+      },
+      "slope_high_minus_low": {
+        "estimate": -0.1424309088303481,
+        "ci95": [
+          -0.33872451914145907,
+          0.05386270148076289
+        ],
+        "p": 0.14812564261656075
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.37302440739841086,
+          "support_n": 52,
+          "support_blocks": 20,
+          "isolation_q10": 0.02129540929827947,
+          "isolation_q90": 0.7866613935802116,
+          "median_isolation": 0.19206928705390014,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": 0.03880978093050285,
+            "ci95": [
+              -0.3431472341286399,
+              0.4207667959896456
+            ],
+            "p": 0.8364175639785337
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.5174876543754918,
+          "support_n": 52,
+          "support_blocks": 14,
+          "isolation_q10": 0.00436773638199614,
+          "isolation_q90": 0.7695353671537402,
+          "median_isolation": 0.19206928705390014,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.02537378336218863,
+            "ci95": [
+              -0.4159239097906999,
+              0.3651763430663226
+            ],
+            "p": 0.8949399382057396
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.6936054126180236,
+          "support_n": 52,
+          "support_blocks": 16,
+          "isolation_q10": 0,
+          "isolation_q90": 0.34336622844594106,
+          "median_isolation": 0.19206928705390014,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.10362112789984523,
+            "ci95": [
+              -0.52998962507025,
+              0.3227473692705596
+            ],
+            "p": 0.6220571356957224
+          }
+        }
+      ],
+      "persistence_sd": 0.22234169686764577,
+      "isolation_sd": 0.29118585613397946,
+      "amount_mean": -4.725078411966743,
+      "isolation_mean": 0.289225025664001
+    },
+    "Australasia": {
+      "n": 493,
+      "blocks": 20,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": 0.08842785127812011,
+        "ci95": [
+          -0.008877146560698643,
+          0.18573284911693888
+        ],
+        "p": 0.0724316634621234,
+        "holm_p": 0.362158317310617
+      },
+      "slope_high_minus_low": {
+        "estimate": 0.1336891708284097,
+        "ci95": [
+          -0.013420866230136691,
+          0.2807992078869561
+        ],
+        "p": 0.0724316634621234
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.3172178200770419,
+          "support_n": 123,
+          "support_blocks": 19,
+          "isolation_q10": 0.0007924900648686006,
+          "isolation_q90": 0.6497976427620232,
+          "median_isolation": 0.059032234681762,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.2936462333667679,
+            "ci95": [
+              -0.49789633018518,
+              -0.08939613654835579
+            ],
+            "p": 0.007214859112176047
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.5036023285411212,
+          "support_n": 123,
+          "support_blocks": 17,
+          "isolation_q10": 0,
+          "isolation_q90": 0.4180002843276275,
+          "median_isolation": 0.059032234681762,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.22001010820079214,
+            "ci95": [
+              -0.41774737153780406,
+              -0.022272844863780256
+            ],
+            "p": 0.031061279508694434
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.6556059459549214,
+          "support_n": 123,
+          "support_blocks": 16,
+          "isolation_q10": 0,
+          "isolation_q90": 0.17197865780013502,
+          "median_isolation": 0.059032234681762,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.15995706253835812,
+            "ci95": [
+              -0.3760268751679179,
+              0.056112750091201674
+            ],
+            "p": 0.1377650220015828
+          }
+        }
+      ],
+      "persistence_sd": 0.22382467243975246,
+      "isolation_sd": 0.24158709881153187,
+      "amount_mean": -4.811552864397623,
+      "isolation_mean": 0.1629097829619437
+    },
+    "Indo-Malay": {
+      "n": 234,
+      "blocks": 20,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": 0.0254890949246211,
+        "ci95": [
+          -0.059740628272083075,
+          0.11071881812132528
+        ],
+        "p": 0.5387971888589985,
+        "holm_p": 1
+      },
+      "slope_high_minus_low": {
+        "estimate": 0.034139066407992885,
+        "ci95": [
+          -0.08001418967080799,
+          0.14829232248679375
+        ],
+        "p": 0.5387971888589984
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.3117686982288421,
+          "support_n": 58,
+          "support_blocks": 15,
+          "isolation_q10": 0.0129694569017706,
+          "isolation_q90": 0.718798272869428,
+          "median_isolation": 0.12557352244578854,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.1070740290774844,
+            "ci95": [
+              -0.3142959066696416,
+              0.10014784851467282
+            ],
+            "p": 0.2930150672194401
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.4337806959869681,
+          "support_n": 58,
+          "support_blocks": 17,
+          "isolation_q10": 0.0013289999380179905,
+          "isolation_q90": 0.43759949394397357,
+          "median_isolation": 0.12557352244578854,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.08781177910257003,
+            "ci95": [
+              -0.3177247366067454,
+              0.1421011784016053
+            ],
+            "p": 0.4339398133546237
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.5280142406478844,
+          "support_n": 58,
+          "support_blocks": 14,
+          "isolation_q10": 0.00105286764322054,
+          "isolation_q90": 0.24630844907798946,
+          "median_isolation": 0.12557352244578854,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.07293496266949151,
+            "ci95": [
+              -0.33022716195210844,
+              0.18435723661312542
+            ],
+            "p": 0.5599694042351941
+          }
+        }
+      ],
+      "persistence_sd": 0.1614544197510527,
+      "isolation_sd": 0.21710988286913824,
+      "amount_mean": -3.9208619402837974,
+      "isolation_mean": 0.195729878096521
+    },
+    "Nearctic": {
+      "n": 259,
+      "blocks": 39,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": 0.0641463683218059,
+        "ci95": [
+          -0.06205466909470009,
+          0.19034740573831188
+        ],
+        "p": 0.3099974085546532,
+        "holm_p": 0.9299922256639596
+      },
+      "slope_high_minus_low": {
+        "estimate": 0.10272701111190777,
+        "ci95": [
+          -0.09937726559447332,
+          0.30483128781828883
+        ],
+        "p": 0.3099974085546532
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.41997978905651207,
+          "support_n": 64,
+          "support_blocks": 14,
+          "isolation_q10": 0.01343651121817986,
+          "isolation_q90": 0.40830320518091606,
+          "median_isolation": 0.0386949319553344,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.15775295584877289,
+            "ci95": [
+              -0.32761195453807307,
+              0.012106042840527298
+            ],
+            "p": 0.06777488923686235
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.6062784484765076,
+          "support_n": 65,
+          "support_blocks": 20,
+          "isolation_q10": 0,
+          "isolation_q90": 0.1928008252805642,
+          "median_isolation": 0.0386949319553344,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.10119625261875846,
+            "ci95": [
+              -0.32990394258616473,
+              0.12751143734864784
+            ],
+            "p": 0.376034508558162
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.7583641601988347,
+          "support_n": 64,
+          "support_blocks": 27,
+          "isolation_q10": 0,
+          "isolation_q90": 0.07533143106344657,
+          "median_isolation": 0.0386949319553344,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.055025944736865125,
+            "ci95": [
+              -0.3547142177952679,
+              0.24466232832153767
+            ],
+            "p": 0.7121807180694988
+          }
+        }
+      ],
+      "persistence_sd": 0.21129913418771698,
+      "isolation_sd": 0.21149955193949105,
+      "amount_mean": -3.848378603056324,
+      "isolation_mean": 0.1455409993797865
+    },
+    "Neotropic": {
+      "n": 324,
+      "blocks": 31,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": -0.028596453000434868,
+        "ci95": [
+          -0.1285448166666241,
+          0.07135191066575435
+        ],
+        "p": 0.5633741926589237,
+        "holm_p": 1
+      },
+      "slope_high_minus_low": {
+        "estimate": -0.04159305793581202,
+        "ci95": [
+          -0.18696626490292081,
+          0.10378014903129676
+        ],
+        "p": 0.5633741926589237
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.26215967889374403,
+          "support_n": 81,
+          "support_blocks": 19,
+          "isolation_q10": 0.0055268298899079,
+          "isolation_q90": 0.7570234136611251,
+          "median_isolation": 0.13862594786940852,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.1272504307366742,
+            "ci95": [
+              -0.30339861578699645,
+              0.048897754313648095
+            ],
+            "p": 0.15053778842921195
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.40963150059794273,
+          "support_n": 80,
+          "support_blocks": 23,
+          "isolation_q10": 0.00771082223505118,
+          "isolation_q90": 0.47981721864074806,
+          "median_isolation": 0.13862594786940852,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.14623240948887242,
+            "ci95": [
+              -0.3328084450769402,
+              0.04034362609919531
+            ],
+            "p": 0.1199298365829677
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.5852979620051477,
+          "support_n": 81,
+          "support_blocks": 24,
+          "isolation_q10": 0,
+          "isolation_q90": 0.4036011762070783,
+          "median_isolation": 0.13862594786940852,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": -0.16884348867248622,
+            "ci95": [
+              -0.39424281574058495,
+              0.05655583839561251
+            ],
+            "p": 0.13653418206010942
+          }
+        }
+      ],
+      "persistence_sd": 0.22216709191944792,
+      "isolation_sd": 0.25230071155901684,
+      "amount_mean": -4.427989999917234,
+      "isolation_mean": 0.23563321868250045
+    },
+    "Palearctic": {
+      "n": 696,
+      "blocks": 70,
+      "parameters": 18,
+      "group": null,
+      "nonlinear": false,
+      "status": "FIT",
+      "interaction": {
+        "estimate": 0.17175719323968613,
+        "ci95": [
+          0.06356424886398383,
+          0.27995013761538845
+        ],
+        "p": 0.002294333944819656,
+        "holm_p": 0.013766003668917937
+      },
+      "slope_high_minus_low": {
+        "estimate": 0.23923300318702417,
+        "ci95": [
+          0.08853583284769581,
+          0.3899301735263525
+        ],
+        "p": 0.002294333944819656
+      },
+      "slopes": [
+        {
+          "quantile": 0.25,
+          "persistence": 0.42752256892917273,
+          "support_n": 174,
+          "support_blocks": 38,
+          "isolation_q10": 0,
+          "isolation_q90": 0.502496313609387,
+          "median_isolation": 0.05204643184504115,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": 0.1262266359970976,
+            "ci95": [
+              -0.06038343622050396,
+              0.31283670821469917
+            ],
+            "p": 0.1816134533440551
+          }
+        },
+        {
+          "quantile": 0.5,
+          "persistence": 0.5709962558759016,
+          "support_n": 174,
+          "support_blocks": 43,
+          "isolation_q10": 0,
+          "isolation_q90": 0.2934796264027689,
+          "median_isolation": 0.05204643184504115,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": 0.24851377474403,
+            "ci95": [
+              0.07394747443082308,
+              0.4230800750572369
+            ],
+            "p": 0.005923230590289494
+          }
+        },
+        {
+          "quantile": 0.75,
+          "persistence": 0.7082032795770201,
+          "support_n": 174,
+          "support_blocks": 36,
+          "isolation_q10": 0,
+          "isolation_q90": 0.14007381966781796,
+          "median_isolation": 0.05204643184504115,
+          "slope_at_mean_amount_and_isolation": {
+            "estimate": 0.3654596391841218,
+            "ci95": [
+              0.17203066670815603,
+              0.5588886116600875
+            ],
+            "p": 0.00034172808683792364
+          }
+        }
+      ],
+      "persistence_sd": 0.20151455031355628,
+      "isolation_sd": 0.23966761691943955,
+      "amount_mean": -4.550594323829439,
+      "isolation_mean": 0.16275217881679963
+    }
+  },
+  "support": [
+    {
+      "region": "ALL",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 45,
+      "blocks": 27
+    },
+    {
+      "region": "ALL",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 313,
+      "blocks": 102
+    },
+    {
+      "region": "ALL",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 272,
+      "blocks": 90
+    },
+    {
+      "region": "ALL",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 17,
+      "blocks": 13
+    },
+    {
+      "region": "Afrotropic",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 0,
+      "blocks": 0
+    },
+    {
+      "region": "Afrotropic",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 32,
+      "blocks": 17
+    },
+    {
+      "region": "Afrotropic",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 16,
+      "blocks": 9
+    },
+    {
+      "region": "Afrotropic",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 6,
+      "blocks": 3
+    },
+    {
+      "region": "Australasia",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 17,
+      "blocks": 12
+    },
+    {
+      "region": "Australasia",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 63,
+      "blocks": 16
+    },
+    {
+      "region": "Australasia",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 58,
+      "blocks": 12
+    },
+    {
+      "region": "Australasia",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 2,
+      "blocks": 2
+    },
+    {
+      "region": "Indo-Malay",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 6,
+      "blocks": 3
+    },
+    {
+      "region": "Indo-Malay",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 31,
+      "blocks": 16
+    },
+    {
+      "region": "Indo-Malay",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 7,
+      "blocks": 6
+    },
+    {
+      "region": "Indo-Malay",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 1,
+      "blocks": 1
+    },
+    {
+      "region": "Nearctic",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 1,
+      "blocks": 1
+    },
+    {
+      "region": "Nearctic",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 30,
+      "blocks": 11
+    },
+    {
+      "region": "Nearctic",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 68,
+      "blocks": 26
+    },
+    {
+      "region": "Nearctic",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 1,
+      "blocks": 1
+    },
+    {
+      "region": "Neotropic",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 10,
+      "blocks": 5
+    },
+    {
+      "region": "Neotropic",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 77,
+      "blocks": 16
+    },
+    {
+      "region": "Neotropic",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 24,
+      "blocks": 11
+    },
+    {
+      "region": "Neotropic",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 1,
+      "blocks": 1
+    },
+    {
+      "region": "Palearctic",
+      "persistence": "low",
+      "isolation": "low",
+      "n": 11,
+      "blocks": 6
+    },
+    {
+      "region": "Palearctic",
+      "persistence": "low",
+      "isolation": "high",
+      "n": 80,
+      "blocks": 29
+    },
+    {
+      "region": "Palearctic",
+      "persistence": "high",
+      "isolation": "low",
+      "n": 99,
+      "blocks": 26
+    },
+    {
+      "region": "Palearctic",
+      "persistence": "high",
+      "isolation": "high",
+      "n": 6,
+      "blocks": 5
+    }
+  ],
+  "cv": [
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.008386081704120567,
+      "ci95": [
+        -0.01308114122155354,
+        0.02884885403126801
+      ]
+    },
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.0025042422854233666,
+      "ci95": [
+        -0.02292480001015759,
+        0.030871284519876734
+      ]
+    },
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.02360252028428834,
+      "ci95": [
+        -0.003337211000415698,
+        0.053573105260992064
+      ]
+    },
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.000486607722268109,
+      "ci95": [
+        -0.03582831132947465,
+        0.026113752214162355
+      ]
+    },
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.020639883164942117,
+      "ci95": [
+        -0.0161438098947709,
+        0.05433096306972334
+      ]
+    },
+    {
+      "split": "fixed_fold0",
+      "region": "ALL",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 483,
+      "blocks": 44,
+      "gain": 0.014518280568856939,
+      "ci95": [
+        -0.03050529623840703,
+        0.053578165589880676
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 2214,
+      "blocks": 204,
+      "gain": 0.0011531396364762286,
+      "ci95": [
+        -0.014060649031952149,
+        0.01652304955873655
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 2214,
+      "blocks": 204,
+      "gain": -0.00151820579538893,
+      "ci95": [
+        -0.011601745001132686,
+        0.00869872377372936
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 2214,
+      "blocks": 204,
+      "gain": 0.025219778854050478,
+      "ci95": [
+        0.003340085581232851,
+        0.04775253448049768
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 2214,
+      "blocks": 204,
+      "gain": 0.004502195829802844,
+      "ci95": [
+        -0.0075184128952157595,
+        0.016823271384574203
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 2214,
+      "blocks": 204,
+      "gain": 0.01901866497853386,
+      "ci95": [
+        -0.005341251228994803,
+        0.04549676056722731
+      ]
+    },
+    {
+      "split": "block_cv",
+      "region": "ALL",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 2214,
+      "blocks": 204,
+      "gain": 0.009819609487756363,
+      "ci95": [
+        -0.013829884142854581,
+        0.036020448966271504
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 208,
+      "blocks": 28,
+      "gain": -0.02520881658383442,
+      "ci95": [
+        -0.08939534435698332,
+        0.03999395984133583
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 208,
+      "blocks": 28,
+      "gain": 0.00016846565682422654,
+      "ci95": [
+        -0.04203106679603833,
+        0.03982574553302673
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 208,
+      "blocks": 28,
+      "gain": 0.02101454765834638,
+      "ci95": [
+        -0.10666656025272371,
+        0.19354171727241362
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 208,
+      "blocks": 28,
+      "gain": 0.02858554170666292,
+      "ci95": [
+        -0.010954491156521582,
+        0.06973453596722734
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 208,
+      "blocks": 28,
+      "gain": 0.05596472315350199,
+      "ci95": [
+        -0.0712515928776577,
+        0.19593788332216214
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Afrotropic",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 208,
+      "blocks": 28,
+      "gain": 0.044311714288739035,
+      "ci95": [
+        -0.05693548495099728,
+        0.14876264388931817
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.03905399265842613,
+      "ci95": [
+        0.004052766273469829,
+        0.08008188111402331
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.010672904719700858,
+      "ci95": [
+        -0.01570507189569508,
+        0.037615734755289475
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.024565889681147823,
+      "ci95": [
+        0.0008053307741715101,
+        0.050408747932848975
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.004016092865772359,
+      "ci95": [
+        -0.01727626573444521,
+        0.027235358713964822
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.0703702686615277,
+      "ci95": [
+        0.021124455431637695,
+        0.12709420548302042
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Australasia",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 493,
+      "blocks": 20,
+      "gain": 0.07426689426791358,
+      "ci95": [
+        0.02271054791857086,
+        0.1305928677214915
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 234,
+      "blocks": 20,
+      "gain": 0.013102870642634684,
+      "ci95": [
+        -0.005116732221776259,
+        0.028577123019526855
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 234,
+      "blocks": 20,
+      "gain": -0.005934956160488181,
+      "ci95": [
+        -0.02478707171227839,
+        0.013503337113649967
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 234,
+      "blocks": 20,
+      "gain": 0.019206181316855604,
+      "ci95": [
+        -0.010564961868325931,
+        0.05355311733312535
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 234,
+      "blocks": 20,
+      "gain": 0.01679689745181807,
+      "ci95": [
+        -0.012821253115413656,
+        0.05208914412701598
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 234,
+      "blocks": 20,
+      "gain": 0.05302826021984415,
+      "ci95": [
+        0.012777877113529056,
+        0.09824934576393014
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Indo-Malay",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 234,
+      "blocks": 20,
+      "gain": 0.06500752666892778,
+      "ci95": [
+        0.027845800126955724,
+        0.1020026610959188
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.0439066027938686,
+      "ci95": [
+        0.023930313048856126,
+        0.0680349539496
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.005296884236346571,
+      "ci95": [
+        0.00019144565067080366,
+        0.011182314632401304
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.08236274323989533,
+      "ci95": [
+        0.043759591915601984,
+        0.12703908596975305
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.01043551874598276,
+      "ci95": [
+        -0.0018640442137257828,
+        0.023421337408909493
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.05048731505722541,
+      "ci95": [
+        0.015494231092270215,
+        0.08303426956818154
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Nearctic",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 259,
+      "blocks": 39,
+      "gain": 0.04159643095950089,
+      "ci95": [
+        0.007111751222930382,
+        0.07337092155415342
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.029190501267647762,
+      "ci95": [
+        -0.09679942674195009,
+        0.03249546128819173
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.00028179375987016247,
+      "ci95": [
+        -0.027276572801947195,
+        0.02517387612953575
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.02508479756732886,
+      "ci95": [
+        -0.07907888070043881,
+        0.03815637841529522
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.017620597793191067,
+      "ci95": [
+        -0.06472251552174509,
+        0.02811622613908991
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.08494374539193872,
+      "ci95": [
+        -0.1510092114778218,
+        -0.02746806836736957
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Neotropic",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 324,
+      "blocks": 31,
+      "gain": -0.09151643840366595,
+      "ci95": [
+        -0.16966770720144855,
+        -0.025819549855217196
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "linear_full",
+      "reference": "linear_no_pi",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.035689475574996674,
+      "ci95": [
+        0.015981045843163746,
+        0.05777272606216037
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "smooth_full",
+      "reference": "smooth_no_pi",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.01090133318326401,
+      "ci95": [
+        -0.0033721314869861073,
+        0.028007286433953928
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "smooth",
+      "reference": "linear",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.09037200740325102,
+      "ci95": [
+        0.045720781325079014,
+        0.14192992266697727
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "smooth_full",
+      "reference": "smooth",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.03044840133699799,
+      "ci95": [
+        0.013476657623997187,
+        0.05011387550347257
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "smooth_full",
+      "reference": "amount",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.07865609259986756,
+      "ci95": [
+        0.02617470105502665,
+        0.14264918254478234
+      ]
+    },
+    {
+      "split": "leave_realm_out",
+      "region": "Palearctic",
+      "candidate": "linear_full",
+      "reference": "amount",
+      "n": 696,
+      "blocks": 70,
+      "gain": 0.05131674034068164,
+      "ci95": [
+        0.0013681960206145397,
+        0.10676755751585423
+      ]
+    }
+  ],
+  "source": {
+    "job": 163201270580,
+    "conclusion": "success",
+    "artifact": 18232607288,
+    "log": [
+      "2026-12-30T10:31:02.1994236Z BIOTIME_FILE {\"file\": \"biotime_v2_metadata_15April25.csv\", \"status\": \"VERIFIED\", \"bytes\": 2545416, \"sha256\": \"dbaf9a0f24ee6131e5068bdc55596f7e246dc53f38d71b2a4e1794af9f94ba0a\", \"md5\": \"3daed71ed554888309f9f2443a847bea\"}",
+      "2026-12-30T10:31:02.8533882Z BIOTIME_FILE {\"file\": \"references_biotime_v2_15April25.csv\", \"status\": \"VERIFIED\", \"bytes\": 647723, \"sha256\": \"5f137018a8d42265e57873004f1053d41881d1801787ec93f4f18342e73dc0cc\", \"md5\": \"3c963064177e4369ccb730cee536651e\"}",
+      "2026-12-30T10:32:07.2499344Z BIOTIME_FILE {\"file\": \"biotime_v2_query_15April25.rds\", \"status\": \"VERIFIED\", \"bytes\": 173851491, \"sha256\": \"bb188977aa3a9d72a553de64f4bbc9083bd42f25cf5e53868693cde05ea9c990\", \"md5\": \"2fed9f6c8028d4c44d80769c594be056\"}",
+      "2026-12-30T10:32:07.2965749Z BIOTIME_CANDIDATES {\"metadata_rows\": 708, \"candidate_rows\": 64, \"candidate_studies\": 64, \"habitats\": {\"Freshwaters\": 21, \"Rivers\": 17, \"lakes\": 7, \"Mountain stream\": 1, \"Pool / riffle in tallgrass prairie\": 1, \"Streams in deciduous forest\": 1, \"River headwater \": 1, \"pool riffle upland-lowland\": 1, \"Headwater creeks\": 1, \"Freshwater stream\": 1, \"Lake shoreline\": 1, \"Reservoir\": 1, \"shallow, hyper-eutrophic lake\": 1, \"small rivers\": 1, \"Limnetic and flooded forest habitats of an Amazonian lake\": 1, \"river stream\": 1, \"Shallow, headwater streams \": 1, \"one artificial and five natural wetlands\": 1, \"Mediterranean stream with dry summers and occasional flash floods\": 1, \"A wide variety of freshwater river habitats, including small streams and large rivers, and man-made \": 1, \"Pristine streams, primarily surrounded by forests. Some streams are impacted by agriculture/dairy fa\": 1, \"River / Riffle\": 1}, \"columns\": [\"STUDY_ID\", \"REALM\", \"CLIMATE\", \"GENERAL_TREAT\", \"TREATMENT\", \"TREAT_COMMENTS\", \"TREAT_DATE\", \"CEN_LATITUDE\", \"CEN_LONGITUDE\", \"HABITAT\", \"PROTECTED_AREA\", \"AREA\", \"BIOME_MAP\", \"TAXA\", \"ORGANISMS\", \"TITLE\", \"AB_BIO\", \"DATA_POINTS\", \"START_YEAR\", \"END_YEAR\", \"CENT_LAT\", \"CENT_LONG\", \"NUMBER_OF_SPECIES\", \"NUMBER_OF_SAMPLES\", \"NUMBER_LAT_LONG\", \"TOTAL\", \"GRAIN_SIZE_TEXT\", \"AREA_SQ_KM\", \"CONTACT_1\", \"CONTACT_2\", \"CONT_1_MAIL\", \"CONT_2_MAIL\", \"PERMISSIONS\", \"WEB_LINK\", \"DATA_SOURCE\", \"DATE_TO_DB\", \"METHODS\", \"SUMMARY_METHODS\", \"LINK_ID\", \"COMMENTS\", \"DATES_CHANGED\", \"CURATOR\", \"LOC_ADDED\", \"DATE_STUDY_ADDED\", \"ABUNDANCE_TYPE\", \"BIOMASS_TYPE\", \"SAMPLE_DESC_NAME\"], \"scope\": \"Candidate freshwater fish studies; protocol, repeated-site support, basin overlaps and source independence not yet qualified.\"}",
+      "2026-12-30T10:32:53.6070804Z BIOTIME_SCHEMA 11989233 ID_ALL_RAW_DATA|ABUNDANCE|BIOMASS|ID_SPECIES|SAMPLE_DESC|LATITUDE|LONGITUDE|DEPTH|DAY|MONTH|YEAR|STUDY_ID|newID|valid_name|resolution|taxon ",
+      "2026-12-30T10:32:58.3626358Z BIOTIME_RAW 778404 64 "
+    ]
+  }
+}
