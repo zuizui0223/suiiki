@@ -1,4 +1,4 @@
-"""JRC GSW v1.5 monthly pixel classifications on frozen donor-corridor geometry.
+"""JRC GSW historical VER5-0 / v1.5 monthly pixel classifications on frozen donor-corridor geometry.
 No fish outcomes used. Same three reach points and 3x3 neighborhood as GLAD.
 0=no observation, 1=non-water, 2=water. Never treat no observation as dry.
 """
@@ -32,9 +32,18 @@ def candidates(t,month):
     x,y=tile_bounds(t);label=f"{abs(x)}{'E' if x>=0 else 'W'}_{abs(y)}{'N' if y>=0 else 'S'}";year=int(month[:4])
     name=f'monthlyhistory_{label}_v1_5_{month}.tif'
     rel=f'{year}/{month}/{name}'
-    urls=['https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/monthlyhistory/VER1-5/'+rel]
-    # Same edition byte-for-byte mirror, only months actually mirrored.
-    if 2022<=year<=2024:urls.append('https://data.source.coop/epoch/jrc-global-surface-water-monthly/v1_5/'+rel)
+    if year<=2021:
+        # JRC historical VER5-0 uses global pixel offsets from (-180,80).
+        oy=(80-y)*4000;ox=(x+180)*4000
+        if oy<0 or ox<0:return []
+        stem=f'{oy:010d}-{ox:010d}.tif'
+        file=stem if year==2021 else f'{month}-{stem}'
+        rel=f'{year}/{month}/{file}'
+        urls=['https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GSWE/MonthlyHistory/VER5-0/tiles/'+rel]
+        if year>=2017:urls.insert(0,'https://data.source.coop/epoch/jrc-global-surface-water-monthly/tiles/'+rel)
+    else:
+        urls=['https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/monthlyhistory/VER1-5/'+rel]
+        if 2022<=year<=2024:urls.append('https://data.source.coop/epoch/jrc-global-surface-water-monthly/v1_5/'+rel)
     return urls
 def sample(uri,w,t):
     x,y=tile_bounds(t)
@@ -64,7 +73,7 @@ for r in m.itertuples(index=False):
             try:
                 t=sample(uri,w,r.tile);assert len(t)==r.n
                 t['tile']=r.tile;t['month']=r.month;rows.extend(t.to_dict('records'))
-                z.update(status='OK',url=uri,rows=len(t));break
+                z.update(status='OK',url=uri,edition='VER5-0' if int(r.month[:4])<=2021 else 'V1.5',rows=len(t));break
             except Exception as e:z['errors'].append(str(e)[:400])
     ledger.append(z)
     if a.pilot or len(ledger)%25==0:print('JRC_TILE',json.dumps(z),flush=True)
@@ -72,4 +81,4 @@ pd.DataFrame(rows,columns=['reach_id','valid','wet','total','tile','month']).to_
 (o/'ledger.json').write_text(json.dumps(ledger))
 s=dict(pilot=a.pilot,shard=a.shard,requests=len(m),ok=sum(z['status']=='OK' for z in ledger),rows=len(rows),codes={k:sum(z['status']==k for z in ledger) for k in ['OK','ERROR','OUTSIDE_PERIOD']})
 print('JRC_REACH_SHARD '+json.dumps(s),flush=True)
-if a.pilot:assert s['ok']>=2 and s['rows']>0,'JRC v1.5 data access not established'
+if a.pilot:assert s['ok']>=2 and s['rows']>0,'JRC monthly data access not established'
