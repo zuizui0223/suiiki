@@ -32,7 +32,7 @@ down=raw.NEXT_DOWN.to_numpy(np.int64);j=np.searchsorted(ids,down);valid=(j<n)&(i
 i=np.flatnonzero(valid);j=j[valid];length=raw.LENGTH_KM.to_numpy(float);w=np.maximum(.001,(length[i]+length[j])/2)
 # River graph has one downstream edge per reach; reciprocal duplicates are not summed.
 assert not np.any(down[j]==ids[i])
-A=csr_matrix((np.r_[w,w],(np.r_[i,j],np.r_[j,i])),shape=(n,n));A.sort_indices()
+A=csr_matrix((np.r_[w,w],(np.r_[i,j],np.r_[j,i])),shape=(n,n));A.sort_indices();graph_edge_count=len(i)
 print('CORRIDOR_TOPOLOGY',n,len(i),flush=True)
 def lookup(r):
     k=int(np.searchsorted(ids,int(r)));assert k<n and ids[k]==int(r);return k
@@ -125,6 +125,7 @@ for f in files:
             points.append((int(r),k,float(lon),float(lat),tile))
     seen.update(map(int,g.HYRIV_ID))
 assert seen==need
+pd.DataFrame({'reach_id':need_arr,'length_km':length[np.searchsorted(ids,need_arr)]}).to_csv(o/'reach_lengths.csv',index=False)
 pts=pd.DataFrame(points,columns=['reach_id','point','lon','lat','tile']);assert not pts.duplicated(['reach_id','point']).any()
 pts.to_csv(o/'reach_points.csv',index=False)
 r=pd.DataFrame(sorted(req),columns=['reach_id','month']);r.to_csv(o/'reach_months.csv',index=False)
@@ -145,5 +146,5 @@ report=[]
 for (mode,region),g in ad.groupby(['mode','region']):
     t=g[g.connected.gt(0)]
     report.append(dict(mode=mode,region=region,target_pairs=len(g),root_matched=int(g.root_matched.sum()),observed=int(g.observed.gt(0).sum()),donor_snapped=int(g.donor_snapped.gt(0).sum()),connected=len(t),prior_pairs=int(t.prior_pair.sum()),new_pairs=int((~t.prior_pair).sum()),fresh_block_pairs=int(t.fresh_block.sum()),blocks=t.river_block.nunique(),risk=int(t.risk.sum()),positive_risk=int(t.positive_risk.sum())))
-s=dict(graph_nodes=n,graph_edges=len(i),pairs=len(pf),donor_links=len(ep),reaches=len(need),reach_months=len(r),reused=len(reuse),new_reach_months=len(new),tile_months=len(tm),max_shard_requests=max(load),by_region=report,hops_gt4=int((ep.hops>4).sum()),max_hops=int(ep.hops.max()),max_km=float(ep.network_km.max()),scope='Underlying basin-clipped RiverATLAS artifact; paths may cross retained partitions, but absent reaches not reconstructed. Same-reach donors excluded. Full post-donor-quarter to pre-outcome-quarter monthly window; survey dates within quarter unknown. Fresh blocks relative to prior 1430 pair analysis.')
+s=dict(graph_nodes=n,graph_edges=graph_edge_count,pairs=len(pf),donor_links=len(ep),reaches=len(need),reach_months=len(r),reused=len(reuse),new_reach_months=len(new),tile_months=len(tm),max_shard_requests=max(load),by_region=report,hops_gt4=int((ep.hops>4).sum()),max_hops=int(ep.hops.max()),max_km=float(ep.network_km.max()),scope='Underlying basin-clipped RiverATLAS artifact; paths may cross retained partitions, but absent reaches not reconstructed. Same-reach donors excluded. Full post-donor-quarter to pre-outcome-quarter monthly window; survey dates within quarter unknown. Fresh blocks relative to prior 1430 pair analysis.')
 (o/'summary.json').write_text(json.dumps(s,indent=2,default=lambda x:x.item()));print('CORRIDOR_FRAME '+json.dumps(s,default=lambda x:x.item()),flush=True)

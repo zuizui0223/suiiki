@@ -49,6 +49,7 @@ jobs:
           path: river_shards
       - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fish_donor_corridor_frame.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: fish-donor-corridor-frame
           path: corridor_frame/
