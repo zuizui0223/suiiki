@@ -1,0 +1,60 @@
+name: Historical fish boids incremental attribution on common support
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-network-attribution.yml, scripts/fish_network_attribution.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  attribution:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-results
+          run-id: 52651513252
+          github-token: ${{ github.token }}
+          path: full_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-results
+          run-id: 52651513255
+          github-token: ${{ github.token }}
+          path: partial_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-network-transfer
+          run-id: 52651513252
+          github-token: ${{ github.token }}
+          path: full_transfer
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-fish-network-transfer
+          run-id: 52651513255
+          github-token: ${{ github.token }}
+          path: partial_transfer
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-historical-water
+          run-id: 52516417504
+          github-token: ${{ github.token }}
+          path: point_results
+      - run: |
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -u scripts/fish_network_attribution.py --dataset full
+          python -u scripts/fish_network_attribution.py --dataset partial --matched
+          python -u scripts/fish_network_attribution.py --dataset full --matched
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-network-attribution
+          path: attribution_results/
+          if-no-files-found: error
+          retention-days: 90
