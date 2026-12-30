@@ -15,6 +15,7 @@ o=Path('reopen');o.mkdir(exist_ok=True)
 a=pd.read_csv('fine_results/fine_point_month.csv')
 v=pd.read_csv('coarse_results/risk_panel.csv',dtype={'series':str,'river_block':str})
 v=v[v['mode'].eq('recent')]
+nodes={k:set().union(*(set(map(int,x.split(';'))) for x in z.path)) for k,z in pd.read_csv('coarse_frame/donors.csv').groupby('pairid')}
 f=pd.read_csv('fine_boids/features.csv')
 c=pd.read_csv('glad_states/reach_states.csv')[['reach_id','month','state']].rename(columns={'reach_id':'original_reach','state':'glad_coarse'})
 a=a.merge(c,on=['original_reach','month'],validate='many_to_one')
