@@ -1,0 +1,101 @@
+name: Fish direct water chronology interactions and spatial transfer
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_habitat_interaction.py', '.github/workflows/fish-habitat-interaction.yml']
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Global fish fixed-pixel water chronology 2022-2024']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        if: github.event_name == 'workflow_run'
+        with:
+          name: fish-chronology-results
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: chronology_results
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          name: fish-chronology-frame
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_frame
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          pattern: chronology-shard-*
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_shards
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          name: global-fish-water-recurrence
+          run-id: 52474759345
+          github-token: ${{ github.token }}
+          path: water_recurrence
+      - name: Freeze provisional completed shards
+        if: github.event_name != 'workflow_run'
+        run: |
+          python - <<'PY'
+          import pathlib,shutil
+          root=pathlib.Path("chronology_shards")
+          keep={0,1,2,3,4,5,6,7,8,9,10,11,12,15,17,19}
+          for p in root.iterdir():
+              if p.is_dir() and int(p.name.rsplit('-',1)[1]) not in keep:shutil.rmtree(p)
+          assert {int(p.name.rsplit('-',1)[1]) for p in root.iterdir()}==keep
+          PY
+          python -u scripts/fish_habitat_chronology_reduce.py
+      - name: Analyze same panel
+        env:
+          STAGE: ${{ github.event_name == 'workflow_run' && 'all_shards_reduced' || 'provisional_fixed16' }}
+        run: |
+          mkdir -p interaction_results
+          cp chronology_results/summary.json interaction_results/chronology_summary.json
+          if test -f chronology_results/direct_common_panel.csv; then
+            python -u scripts/fish_habitat_interaction.py chronology_results/direct_common_panel.csv interaction_results --stage "$STAGE"
+          else
+            echo "No eligible direct panel"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-chronology-interaction-results
+          retention-days: 90
+          path: |
+            interaction_results/
+            chronology_results/direct_common_panel.csv
+            chronology_results/sampled_metrics.csv
