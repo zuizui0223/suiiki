@@ -1,0 +1,32 @@
+name: Fish compact observed donor decomposition
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-donor-compact.yml, scripts/fish_donor_compact.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-observed-donor
+          run-id: 52673860676
+          github-token: ${{ github.token }}
+          path: donor_result
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_donor_compact.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-donor-compact
+          path: donor_compact/
+          retention-days: 90
+          if-no-files-found: error
