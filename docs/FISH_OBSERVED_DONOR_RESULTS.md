@@ -38,3 +38,29 @@ Neotropics: zero distinct-reach mapped donor pairs despite 45 observed-neighbor 
 | recent | boids | boids_reverse | 0.000960 | insufficient blocks | 0.300693 |
 
 Annual donor-positive raw reappearance 478/1308 vs 517/2806 without recorded positive donor. Both groups have coobserved mapped sources; no positive observation is not true absence. Full boids is adverse against donor dynamic at species-risk level; community gain interval crosses zero. No support against water baseline. Leave-Palearctic-out point estimate adverse. Compact donor-only decomposition is exploratory, same support, not a fresh confirmatory test. Next gate: enlarge graph and continuous exposure coverage; explicitly account for donor observation gap and detection.
+
+## Compact explanatory follow-up (exploratory, same data)
+
+Run [52674205593](https://github.com/zuizui0223/suiiki/actions/runs/52674205593), success. Pair and species fixed effects, adjustment for past target frequency and recency, two-way block/species clustered interval; within-pair donor status variation required.
+
+- annual, ALL: n=3642, 26 blocks, donor observed beta=0.091703, 95% CI 0.071410 to 0.111997.
+- annual, Palearctic: n=938, 21 blocks, donor observed beta=0.099273, 95% CI 0.031132 to 0.167414.
+
+Compact donor presence vs water/history comparator plus number of surveyed donor nodes:
+
+| mode | split | region | blocks | Brier gain | 95% CI |
+|---|---|---|---:|---:|---|
+| annual | river_block | ALL | 28 | 0.000404 | -0.003785 to 0.004770 |
+| annual | source | ALL | 9 | 0.004221 | insufficient blocks |
+| annual | species_name | ALL | 180 | 0.002743 | -0.000506 to 0.005915 |
+| annual | realm | Palearctic | 23 | 0.011715 | 0.000892 to 0.022471 |
+| annual | realm | Nearctic | 2 | -0.004973 | insufficient blocks |
+| annual | realm | Australasia | 3 | -0.001542 | insufficient blocks |
+| recent | river_block | ALL | 9 | 0.002910 | insufficient blocks |
+| recent | source | ALL | 7 | 0.000443 | insufficient blocks |
+| recent | species_name | ALL | 150 | 0.003022 | -0.000142 to 0.006065 |
+| recent | realm | Nearctic | 1 | 0.001118 | insufficient blocks |
+| recent | realm | Palearctic | 5 | 0.004523 | insufficient blocks |
+| recent | realm | Australasia | 3 | -0.001098 | insufficient blocks |
+
+Annual strict Palearctic transfer positive for observed donor status, Brier 0.190624 to 0.181059, but annual global river-block gain uncertain. Compact boids remains adverse vs dynamic (gain -0.001917, CI -0.003744 to -0.000499). These secondary comparisons were specified after seeing full-model results; require independent confirmation. Source occurrence supports spatial community correspondence, not confirmed migration.
