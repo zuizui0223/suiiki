@@ -1,0 +1,59 @@
+name: Global fish equal-flexibility area and regional contrasts
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_habitat_fair.py', '.github/workflows/fish-habitat-fair.yml']
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Global fish fixed-pixel water chronology 2022-2024']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        if: github.event_name != 'workflow_run'
+        with:
+          name: fish-habitat-amount-results
+          run-id: 52745226311
+          github-token: ${{ github.token }}
+          path: input
+      - uses: actions/download-artifact@v4
+        if: github.event_name == 'workflow_run'
+        with:
+          name: fish-chronology-results
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: input
+      - name: Matched baseline comparison
+        if: github.event_name != 'workflow_run'
+        run: python -u scripts/fish_habitat_fair.py input/common_panel.csv fair_results
+      - name: Direct chronology comparison
+        if: github.event_name == 'workflow_run'
+        run: |
+          if test -f input/direct_common_panel.csv; then
+            python -u scripts/fish_habitat_fair.py input/direct_common_panel.csv fair_results --direct
+          else
+            mkdir -p fair_results
+            cp input/summary.json fair_results/chronology_insufficient.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-habitat-fair-results
+          path: fair_results/
+          retention-days: 90
