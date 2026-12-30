@@ -1,0 +1,116 @@
+name: Global fish fixed-pixel water chronology 2022-2024
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-habitat-chronology.yml, 'scripts/fish_habitat_chronology_*.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: water-refuge-part-*
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_shards
+      - run: python -u scripts/fish_habitat_chronology_frame.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-chronology-frame
+          path: chronology_frame/
+          retention-days: 90
+  monthly:
+    needs: frame
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 rasterio==1.4.3 requests==2.32.3 shapely==2.1.0 pyogrio==0.10.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-chronology-frame
+          path: chronology_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - run: python -u scripts/fish_habitat_chronology_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chronology-shard-${{ matrix.shard }}
+          path: chronology_shard/
+          retention-days: 90
+  reduce:
+    needs: monthly
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-chronology-frame
+          path: chronology_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-shard-*
+          path: chronology_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-recurrence
+          run-id: 52474759345
+          github-token: ${{ github.token }}
+          path: water_recurrence
+      - run: python -u scripts/fish_habitat_chronology_reduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-chronology-results
+          path: chronology_results/
+          retention-days: 90
