@@ -1,0 +1,49 @@
+name: Fish donor JRC matched-panel validation
+on:
+  workflow_run:
+    workflows: ["Fish donor corridor JRC monthly cross-product recovery"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      jrc_run:
+        required: true
+        default: '52688647893'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paired:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-donor-corridor-frame
+          run-id: 52676871087
+          github-token: ${{ github.token }}
+          path: corridor_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-continuous-donor-results
+          run-id: 52680446735
+          github-token: ${{ github.token }}
+          path: glad_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: jrc-fused-donor-results
+          run-id: ${{ github.event.workflow_run.id || inputs.jrc_run }}
+          github-token: ${{ github.token }}
+          path: fused_results
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_donor_jrc_matched.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jrc-matched-donor-validation
+          path: jrc_matched/
+          retention-days: 90
