@@ -1,0 +1,100 @@
+name: Fish root reach 100m observed water resolution pilot
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-fine-water.yml, scripts/fish_fine_water_frame.py, scripts/fish_fine_water_reduce.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 shapely==2.1.0 pyarrow==19.0.1 pyproj
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-donor-corridor-frame
+          run-id: 52676871087
+          github-token: ${{ github.token }}
+          path: coarse_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: jrc-fused-donor-results
+          run-id: 52688647893
+          github-token: ${{ github.token }}
+          path: coarse_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-river-networks
+          run-id: 52516651152
+          github-token: ${{ github.token }}
+          path: station_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: river_shards
+      - run: python -u scripts/fish_fine_water_frame.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-fine-frame
+          path: fine_frame/
+  sample:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 rasterio==1.4.3 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-fine-frame
+          path: corridor_frame
+      - run: python -u scripts/fish_donor_corridor_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-fine-shard-${{ matrix.shard }}
+          path: net_obs/
+  summarize:
+    needs: sample
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-fine-frame
+          path: corridor_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: jrc-fused-states
+          run-id: 52688647893
+          github-token: ${{ github.token }}
+          path: coarse_states
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-fine-shard-*
+          path: fine_shards
+      - run: python -u scripts/fish_fine_water_reduce.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-fine-water-results
+          path: fine_results/
