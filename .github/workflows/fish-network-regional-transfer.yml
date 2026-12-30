@@ -1,0 +1,86 @@
+name: Historical fish network regional and held-out realm transfer
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-network-regional-transfer.yml, scripts/fish_network_regional_transfer.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  partial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-results
+          run-id: 52651513255
+          github-token: ${{ github.token }}
+          path: network_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-historical-water
+          run-id: 52516417504
+          github-token: ${{ github.token }}
+          path: point_results
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_network_regional_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-network-regional-partial
+          path: regional_results/
+          if-no-files-found: error
+          retention-days: 90
+  wait_full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Wait for recovered source results
+        run: |
+          for i in $(seq 1 340); do
+            s=$(gh api repos/${{ github.repository }}/actions/runs/52651513252 --jq '.status')
+            c=$(gh api repos/${{ github.repository }}/actions/runs/52651513252 --jq '.conclusion // ""')
+            echo "Recovered run: $s $c"
+            if [ "$s" = "completed" ]; then
+              test "$c" = "success"
+              exit
+            fi
+            sleep 60
+          done
+          exit 1
+  full:
+    needs: wait_full
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-results
+          run-id: 52651513252
+          github-token: ${{ github.token }}
+          path: network_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-historical-water
+          run-id: 52516417504
+          github-token: ${{ github.token }}
+          path: point_results
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_network_regional_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-network-regional-full
+          path: regional_results/
+          if-no-files-found: error
+          retention-days: 90
