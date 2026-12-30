@@ -1,0 +1,48 @@
+name: Global fish habitat amount definitions and temporal structure
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-habitat-amount.yml, scripts/fish_habitat_amount.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matched:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-riveratlas-network
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: water_network
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-water-recurrence
+          run-id: 52474759345
+          github-token: ${{ github.token }}
+          path: water_recurrence
+      - run: python -m py_compile scripts/fish_habitat_amount.py
+      - run: python -u scripts/fish_habitat_amount.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-habitat-amount-results
+          path: habitat_amount/
+          retention-days: 90
