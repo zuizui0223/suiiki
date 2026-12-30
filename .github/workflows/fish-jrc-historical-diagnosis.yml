@@ -1,0 +1,23 @@
+name: JRC historical monthly source diagnosis
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-jrc-historical-diagnosis.yml, scripts/fish_jrc_historical_diagnosis.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python -u scripts/fish_jrc_historical_diagnosis.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jrc-historical-directory-receipt
+          path: jrc_diagnostic/
