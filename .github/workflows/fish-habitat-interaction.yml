@@ -33,35 +33,30 @@ jobs:
           github-token: ${{ github.token }}
           path: chronology_results
       - uses: actions/download-artifact@v4
-        if: github.event_name != 'workflow_run'
         with:
           name: fish-chronology-frame
-          run-id: 52745763062
+          run-id: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || 52745763062 }}
           github-token: ${{ github.token }}
           path: chronology_frame
       - uses: actions/download-artifact@v4
-        if: github.event_name != 'workflow_run'
         with:
           pattern: chronology-shard-*
-          run-id: 52745763062
+          run-id: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || 52745763062 }}
           github-token: ${{ github.token }}
           path: chronology_shards
       - uses: actions/download-artifact@v4
-        if: github.event_name != 'workflow_run'
         with:
           name: global-fish-water-riveratlas-network
           run-id: 52491009292
           github-token: ${{ github.token }}
           path: water_network
       - uses: actions/download-artifact@v4
-        if: github.event_name != 'workflow_run'
         with:
           name: global-fish-gsw-all-census
           run-id: 52465896727
           github-token: ${{ github.token }}
           path: gsw_all
       - uses: actions/download-artifact@v4
-        if: github.event_name != 'workflow_run'
         with:
           name: global-fish-water-recurrence
           run-id: 52474759345
@@ -90,6 +85,16 @@ jobs:
           else
             echo "No eligible direct panel"
           fi
+      - name: Coverage-aware paired observations
+        env:
+          STAGE: ${{ github.event_name == 'workflow_run' && 'all_shards_pooled' || 'provisional_fixed16_pooled' }}
+        run: |
+          python -u scripts/fish_habitat_pooled.py
+          mkdir -p interaction_pooled
+          cp chronology_results/pooled_summary.json interaction_pooled/
+          if test -f chronology_results/pooled_common_panel.csv; then
+            python -u scripts/fish_habitat_interaction.py chronology_results/pooled_common_panel.csv interaction_pooled --stage "$STAGE"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -97,5 +102,8 @@ jobs:
           retention-days: 90
           path: |
             interaction_results/
+            interaction_pooled/
+            chronology_results/pooled_common_panel.csv
+            chronology_results/pooled_metrics.csv
             chronology_results/direct_common_panel.csv
             chronology_results/sampled_metrics.csv

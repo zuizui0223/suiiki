@@ -10,7 +10,7 @@ p=argparse.ArgumentParser();p.add_argument("panel");p.add_argument("out");p.add_
 o=Path(a.out);o.mkdir(parents=True,exist_ok=True)
 z=pd.read_csv(a.panel).reset_index(drop=True)
 T=["recurrence","continuity","graph_far20"]
-B=C+["within_pixel_variance","variable_draw_share","mean_amount","straight_far20"]
+B=C+["within_pixel_variance","variable_draw_share","mean_amount","straight_far20"]+(["observed_fraction"] if "observed_fraction" in z else [])
 P=list(itertools.combinations(T,2))
 M=[("mean_amount",t) for t in T]
 names=lambda pairs:[i+"*"+j for i,j in pairs]
