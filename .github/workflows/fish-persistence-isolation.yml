@@ -1,0 +1,58 @@
+name: Fish persistence-isolation conditional slope and new source audit
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-persistence-isolation.yml, scripts/fish_persistence_isolation.py, scripts/fish_biotime_source.py, scripts/fish_biotime_extract.R]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  slopes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 geopandas==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-matched-basin-results
+          run-id: 52723859332
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -m py_compile scripts/fish_persistence_isolation.py
+      - run: python -u scripts/fish_persistence_isolation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-persistence-isolation-results
+          path: persistence_isolation/
+          retention-days: 90
+  biotime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 requests==2.32.3
+      - run: python -u scripts/fish_biotime_source.py
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - run: Rscript scripts/fish_biotime_extract.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-biotime-source-audit
+          path: |
+            biotime_source/*.json
+            biotime_source/*.csv
+          retention-days: 90
