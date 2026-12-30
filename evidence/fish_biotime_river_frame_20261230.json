@@ -1,0 +1,506 @@
+{
+  "run": 52742674607,
+  "head_sha": "36fb303e5b0e84aaa69d8aa1ef1595040e4b13bd",
+  "BIO_FRAME": {
+    "source_rows": 778404,
+    "habitat_studies": {
+      "OTHER_OR_UNSPECIFIED": 33,
+      "LOTIC_CANDIDATE": 30,
+      "MIXED_REVIEW": 1
+    },
+    "stages": {
+      "lotic_rows": 483239,
+      "dated_located_rows": 434934
+    },
+    "event_exclusions": {
+      "invalid_abundance_taxon_or_sample": 2968,
+      "multiple_or_ambiguous_visits": 859
+    },
+    "events": 35406,
+    "events_by_study": {
+      "229": 397,
+      "332": 24,
+      "402": 88,
+      "611": 303,
+      "641": 92,
+      "778": 298,
+      "779": 60,
+      "783": 367,
+      "784": 3617,
+      "821": 877,
+      "823": 37,
+      "824": 1332,
+      "825": 808,
+      "826": 359,
+      "827": 1134,
+      "828": 718,
+      "829": 72,
+      "830": 188,
+      "831": 17215,
+      "832": 1051,
+      "833": 2643,
+      "918": 3726
+    },
+    "pairs": 11360,
+    "sites": 2642,
+    "studies": 21
+  },
+  "BIO_GEO": {
+    "matched_basin": 2311,
+    "within_10km_rivt": 2108,
+    "unused_candidate_sites": 26,
+    "unused_candidate_basins": 3,
+    "unused_candidate_studies": 2,
+    "prior_panel_sites": 2284,
+    "old_source": {
+      "RivFishTIME_SurveyTable.csv.zip": {
+        "url": "https://raw.githubusercontent.com/genner-lab/freshwater_fish_climate/0da01df14c38b250ca6a3d75cd2a089228c71e6f/assets/RivFishTIME_SurveyTable.csv.zip",
+        "bytes": 3831929,
+        "git_blob_sha": "a2b6176e93545965448278b65cfd9c5e4b7a656c",
+        "sha256": "1dc4f88d3e9e08a11ef8416cca2ebb990e6baa0c37aee37211f220385701c9c9"
+      },
+      "RivFishTIME_TimeseriesTable.csv": {
+        "url": "https://raw.githubusercontent.com/genner-lab/freshwater_fish_climate/0da01df14c38b250ca6a3d75cd2a089228c71e6f/assets/RivFishTIME_TimeseriesTable.csv",
+        "bytes": 1317534,
+        "git_blob_sha": "4fabd7af431ce8bcd93f76cf20efee2c4e5dc076",
+        "sha256": "747b074c7e483a06d2bef448adc6141d714018d4968a69a30d78b62ad21c71ad"
+      }
+    }
+  },
+  "BIO_COMMON_SUPPORT": [
+    {
+      "scope": "global",
+      "pre_n": 1108,
+      "pre_strata": {
+        "high": 554,
+        "low": 554
+      },
+      "bounds": {
+        "amount": [
+          -5.227452868351939,
+          -3.2457020112800583
+        ],
+        "isolation": [
+          0.013336402488475473,
+          0.13351652097899974
+        ]
+      },
+      "n": 148,
+      "blocks": 66,
+      "strata": {
+        "high": 93,
+        "low": 55
+      },
+      "group": "region",
+      "n_fit": 148,
+      "blocks_fit": 66,
+      "strata_fit": {
+        "high": 93,
+        "low": 55
+      },
+      "status": "FIT",
+      "beta": -0.029657256515569427,
+      "ci95": [
+        -0.15109002640026992,
+        0.09177551336913105
+      ],
+      "p": 0.6273634732305856
+    },
+    {
+      "scope": "global",
+      "pre_n": 1108,
+      "pre_strata": {
+        "high": 554,
+        "low": 554
+      },
+      "bounds": {
+        "amount": [
+          -5.227452868351939,
+          -3.2457020112800583
+        ],
+        "isolation": [
+          0.013336402488475473,
+          0.13351652097899974
+        ]
+      },
+      "n": 148,
+      "blocks": 66,
+      "strata": {
+        "high": 93,
+        "low": 55
+      },
+      "group": "block_region",
+      "n_fit": 22,
+      "blocks_fit": 5,
+      "strata_fit": {
+        "low": 12,
+        "high": 10
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Afrotropic",
+      "pre_n": 100,
+      "pre_strata": {
+        "high": 58,
+        "low": 42
+      },
+      "bounds": {
+        "amount": [
+          -4.991879550940609,
+          -3.9401010299465775
+        ],
+        "isolation": [
+          0.11135905726185714,
+          0.2793708311265162
+        ]
+      },
+      "n": 6,
+      "blocks": 6,
+      "strata": {
+        "high": 4,
+        "low": 2
+      },
+      "group": "region",
+      "n_fit": 6,
+      "blocks_fit": 6,
+      "strata_fit": {
+        "high": 4,
+        "low": 2
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Afrotropic",
+      "pre_n": 100,
+      "pre_strata": {
+        "high": 58,
+        "low": 42
+      },
+      "bounds": {
+        "amount": [
+          -4.991879550940609,
+          -3.9401010299465775
+        ],
+        "isolation": [
+          0.11135905726185714,
+          0.2793708311265162
+        ]
+      },
+      "n": 6,
+      "blocks": 6,
+      "strata": {
+        "high": 4,
+        "low": 2
+      },
+      "group": "block_region",
+      "n_fit": 0,
+      "blocks_fit": 0,
+      "strata_fit": {},
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Australasia",
+      "pre_n": 260,
+      "pre_strata": {
+        "low": 145,
+        "high": 115
+      },
+      "bounds": {
+        "amount": [
+          -5.8904459487512115,
+          -3.383752556738392
+        ],
+        "isolation": [
+          0.0037736296423148807,
+          0.11486147680188415
+        ]
+      },
+      "n": 61,
+      "blocks": 16,
+      "strata": {
+        "high": 31,
+        "low": 30
+      },
+      "group": "region",
+      "n_fit": 61,
+      "blocks_fit": 16,
+      "strata_fit": {
+        "high": 31,
+        "low": 30
+      },
+      "status": "DESIGN",
+      "parameters": 21
+    },
+    {
+      "scope": "Australasia",
+      "pre_n": 260,
+      "pre_strata": {
+        "low": 145,
+        "high": 115
+      },
+      "bounds": {
+        "amount": [
+          -5.8904459487512115,
+          -3.383752556738392
+        ],
+        "isolation": [
+          0.0037736296423148807,
+          0.11486147680188415
+        ]
+      },
+      "n": 61,
+      "blocks": 16,
+      "strata": {
+        "high": 31,
+        "low": 30
+      },
+      "group": "block_region",
+      "n_fit": 36,
+      "blocks_fit": 6,
+      "strata_fit": {
+        "high": 19,
+        "low": 17
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Indo-Malay",
+      "pre_n": 94,
+      "pre_strata": {
+        "low": 74,
+        "high": 20
+      },
+      "bounds": {
+        "amount": [
+          -4.534365489800826,
+          -2.6931405383133207
+        ],
+        "isolation": [
+          0.009140952979365465,
+          0.15826915820023002
+        ]
+      },
+      "n": 15,
+      "blocks": 8,
+      "strata": {
+        "low": 9,
+        "high": 6
+      },
+      "group": "region",
+      "n_fit": 15,
+      "blocks_fit": 8,
+      "strata_fit": {
+        "low": 9,
+        "high": 6
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Indo-Malay",
+      "pre_n": 94,
+      "pre_strata": {
+        "low": 74,
+        "high": 20
+      },
+      "bounds": {
+        "amount": [
+          -4.534365489800826,
+          -2.6931405383133207
+        ],
+        "isolation": [
+          0.009140952979365465,
+          0.15826915820023002
+        ]
+      },
+      "n": 15,
+      "blocks": 8,
+      "strata": {
+        "low": 9,
+        "high": 6
+      },
+      "group": "block_region",
+      "n_fit": 0,
+      "blocks_fit": 0,
+      "strata_fit": {},
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Nearctic",
+      "pre_n": 145,
+      "pre_strata": {
+        "high": 104,
+        "low": 41
+      },
+      "bounds": {
+        "amount": [
+          -4.2202220319658625,
+          -3.5840896675062464
+        ],
+        "isolation": [
+          0.2009308724529443,
+          0.06748919746197557
+        ]
+      },
+      "n": 0,
+      "blocks": 0,
+      "strata": {},
+      "group": "region",
+      "n_fit": 0,
+      "blocks_fit": 0,
+      "strata_fit": {},
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Nearctic",
+      "pre_n": 145,
+      "pre_strata": {
+        "high": 104,
+        "low": 41
+      },
+      "bounds": {
+        "amount": [
+          -4.2202220319658625,
+          -3.5840896675062464
+        ],
+        "isolation": [
+          0.2009308724529443,
+          0.06748919746197557
+        ]
+      },
+      "n": 0,
+      "blocks": 0,
+      "strata": {},
+      "group": "block_region",
+      "n_fit": 0,
+      "blocks_fit": 0,
+      "strata_fit": {},
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Neotropic",
+      "pre_n": 184,
+      "pre_strata": {
+        "low": 133,
+        "high": 51
+      },
+      "bounds": {
+        "amount": [
+          -4.961044640549024,
+          -3.181668741521237
+        ],
+        "isolation": [
+          0.01510995812619514,
+          0.1732510289017444
+        ]
+      },
+      "n": 18,
+      "blocks": 10,
+      "strata": {
+        "low": 14,
+        "high": 4
+      },
+      "group": "region",
+      "n_fit": 18,
+      "blocks_fit": 10,
+      "strata_fit": {
+        "low": 14,
+        "high": 4
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Neotropic",
+      "pre_n": 184,
+      "pre_strata": {
+        "low": 133,
+        "high": 51
+      },
+      "bounds": {
+        "amount": [
+          -4.961044640549024,
+          -3.181668741521237
+        ],
+        "isolation": [
+          0.01510995812619514,
+          0.1732510289017444
+        ]
+      },
+      "n": 18,
+      "blocks": 10,
+      "strata": {
+        "low": 14,
+        "high": 4
+      },
+      "group": "block_region",
+      "n_fit": 4,
+      "blocks_fit": 1,
+      "strata_fit": {
+        "high": 3,
+        "low": 1
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Palearctic",
+      "pre_n": 325,
+      "pre_strata": {
+        "high": 206,
+        "low": 119
+      },
+      "bounds": {
+        "amount": [
+          -5.053287826293783,
+          -3.866215979651257
+        ],
+        "isolation": [
+          0.011191014841505285,
+          0.13452639387967036
+        ]
+      },
+      "n": 30,
+      "blocks": 12,
+      "strata": {
+        "high": 28,
+        "low": 2
+      },
+      "group": "region",
+      "n_fit": 30,
+      "blocks_fit": 12,
+      "strata_fit": {
+        "high": 28,
+        "low": 2
+      },
+      "status": "INSUFFICIENT"
+    },
+    {
+      "scope": "Palearctic",
+      "pre_n": 325,
+      "pre_strata": {
+        "high": 206,
+        "low": 119
+      },
+      "bounds": {
+        "amount": [
+          -5.053287826293783,
+          -3.866215979651257
+        ],
+        "isolation": [
+          0.011191014841505285,
+          0.13452639387967036
+        ]
+      },
+      "n": 30,
+      "blocks": 12,
+      "strata": {
+        "high": 28,
+        "low": 2
+      },
+      "group": "block_region",
+      "n_fit": 0,
+      "blocks_fit": 0,
+      "strata_fit": {},
+      "status": "INSUFFICIENT"
+    }
+  ]
+}
