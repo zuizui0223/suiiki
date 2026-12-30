@@ -39,11 +39,18 @@ specs=[
     ('agent_niche','actual_4_niche',source_geometry+graph+neutral+['actual_4_ever'],True),
 ]
 def residualize(X,g,h):
-    a=X.astype(float).copy()
-    for _ in range(4000):
-        old=a.copy();a-=a.groupby(g).transform('mean');a-=a.groupby(h).transform('mean')
-        if np.max(np.abs((a-old).to_numpy()))<1e-9:return a
-    raise ValueError('two-way residualization failed to converge')
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.linalg import lsmr
+    gi,gu=pd.factorize(g);hi,hu=pd.factorize(h);n=len(X)
+    D=csr_matrix((np.ones(2*n),(np.r_[np.arange(n),np.arange(n)],np.r_[gi,hi+len(gu)])),shape=(n,len(gu)+len(hu)))
+    out={}
+    for col in X:
+        y=X[col].to_numpy(float);coef=lsmr(D,y,atol=1e-12,btol=1e-12,maxiter=10000)[0]
+        out[col]=y-D@coef
+    a=pd.DataFrame(out,index=X.index)
+    err=max(float(a.groupby(g).mean().abs().max().max()),float(a.groupby(h).mean().abs().max().max()))
+    if err>1e-7:raise ValueError(f'two-way residualization orthogonality error {err}')
+    return a
 results=[]
 for mode,base in v.groupby('mode'):
   scopes=[('ALL',base),('FRESH_BLOCK',base[base.fresh_block])]
