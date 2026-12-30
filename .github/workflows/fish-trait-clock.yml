@@ -1,0 +1,87 @@
+name: Fish fixed-clock trait-conditioned boids
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-trait-clock.yml, scripts/fish_trait_clock_sim.py, scripts/fish_trait_clock_score.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  simulation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 hdbscan==0.8.40
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/boids
+          ref: 7d9ab71908c8277173ca9a9456b4fea6948fc5fd
+          path: boids_bridge
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-dynamic-mechanism
+          run-id: 52668249318
+          github-token: ${{ github.token }}
+          path: graph_mechanism
+      - uses: actions/download-artifact@v4
+        with:
+          name: network-historical-states
+          run-id: 52651513252
+          github-token: ${{ github.token }}
+          path: network_states
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-station-river-networks
+          run-id: 52516651152
+          github-token: ${{ github.token }}
+          path: station_network
+      - run: PYTHONPATH=boids_bridge/validation_aquatic_bridge OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_trait_clock_sim.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trait-clock-shard-${{ matrix.shard }}
+          path: trait_clock/
+          retention-days: 90
+          if-no-files-found: error
+  score:
+    needs: simulation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: trait-clock-shard-*
+          merge-multiple: true
+          path: trait_clock
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-dynamic-mechanism
+          run-id: 52668249318
+          github-token: ${{ github.token }}
+          path: graph_mechanism
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-migration-transfer
+          run-id: 52671397902
+          github-token: ${{ github.token }}
+          path: migration_transfer
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_trait_clock_score.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-trait-clock
+          path: trait_clock_result/
+          retention-days: 90
+          if-no-files-found: error
