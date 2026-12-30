@@ -1,0 +1,104 @@
+name: BioTIME independent-candidate river frame and common support audit
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-biotime-river.yml, 'scripts/fish_biotime_river*.py', scripts/fish_common_support.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0 requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-biotime-source-audit
+          run-id: 52731305354
+          github-token: ${{ github.token }}
+          path: bio
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-matched-basin-results
+          run-id: 52723859332
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -u scripts/fish_biotime_river_frame.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biotime-river-frame
+          path: |
+            bio_frame/*.csv
+            bio_frame/*.json
+          retention-days: 90
+  network:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 geopandas==1.0.1 shapely==2.1.0 pyogrio==0.10.0 pyarrow==19.0.1 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: biotime-river-frame
+          path: bio_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: river_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-matched-basin-results
+          run-id: 52723859332
+          github-token: ${{ github.token }}
+          path: prior
+      - run: python -u scripts/fish_biotime_river_snap.py
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fish_biotime_river_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biotime-river-network
+          path: |
+            bio_network/
+            bio_macro/
+          retention-days: 90
+  common-support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 geopandas==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-matched-basin-results
+          run-id: 52723859332
+          github-token: ${{ github.token }}
+          path: prior
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fish_common_support.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-common-support
+          path: support_audit/
+          retention-days: 90
