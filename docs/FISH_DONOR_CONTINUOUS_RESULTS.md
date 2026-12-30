@@ -95,3 +95,16 @@ Global boids increment not supported. Recent Palearctic leave-realm-out gain aga
 - recent, ALL, agent_niche: 464 records, 9 clusters, INSUFFICIENT
 - recent, Palearctic, source_presence: 487 records, 16 clusters, beta 0.042210 CI -0.020821 to 0.105241
 Independent source effect uncertain; movement contrasts not estimable under frozen support gates. Not evidence of zero ecological response. Next exploratory audit examines continuous path water support, reach-cluster purge, matched exposure windows, and relaxed quality gate coverage only. No post-result confirmatory claim.
+
+
+## Exploratory donor-corridor support audit (2026-12-30)
+Run: https://github.com/zuizui0223/suiiki/actions/runs/52682027659 (success).
+Post-outcome exploration, not prospective confirmation. Partial water fraction and source-side contiguous prefix are not verified passability; wet-only lower and unknown-permitted upper are extrema. Shared-reach connected clusters are kept apart. No fits at relaxed coverage gates.
+- Exact annual/recent common keys: 3483.
+- Source indicator, recent newly recovered pairs: beta 0.055714, CI [0.005359, 0.106068], 2952 risk rows, 360 pairs, 25 clusters; same-key matched-window recent estimate 0.025238 [-0.030372, 0.080848], 3271 informative rows, 10 clusters. New pairs are not necessarily independent untouched basins.
+- Positive-donor recent neutral-arrival association: beta 1.308122 [1.114265, 1.501978], 460 informative rows, 62 pairs, 10 clusters; conditional linear probability association, not causal or independent predictive gain. Recent observed-wet route fraction beta -0.442218 [-0.748970,-0.135466], upper -0.527217 [-0.732310,-0.322124]; interpretation uncertain and metric-specific.
+- Positive-donor boids arrival zero in 99.65% annual and 99.61% recent rows; informative within-pair rows 18/0. Niche informative rows 402/464, only 7/9 clusters. Partial water fraction informative 1328/1043, source-side prefix 775/521.
+- Palearctic coverage gate (mean/min month 0.65/0.40) annual 38/4456, recent 139/937 pairs. Relaxed 0.40/0.10 potential 141/4456 and 212/937, not fitted.
+- Shared-reach purge, positive-donor recent n=2578, 29 clusters: path vs dynamic +0.000362 [-0.002062,0.002794]; neutral vs path +0.001268 [-0.000230,0.003523]; boids arrival vs neutral -0.000658 [-0.002064,0.000068]; niche vs arrival -0.000345 [-0.000989,0.000101]. Annual n=2590, 20 clusters: all these intervals include 0.
+- Fresh block plus project positive-donor recent n=54, 8 clusters: path vs dynamic +0.010471, arrival vs neutral -0.000039, niche vs arrival -0.001248; no intervals under support gate. Annual n=259, 5 clusters likewise no intervals. No confirmed generalization.
+Next priority: independently verified wet/dry and movement calibration on predeclared separate basins; do not tune to the exploratory positive result or reinterpret unknown as dry.
