@@ -1,0 +1,56 @@
+name: Fish observed local redetection and persistent refuge connectivity
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-fine-reopen.yml, scripts/fish_fine_reopen.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-fine-macro-water
+          run-id: 52709279087
+          github-token: ${{ github.token }}
+          path: fine_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-fine-boids-results
+          run-id: 52709279087
+          github-token: ${{ github.token }}
+          path: fine_boids
+      - uses: actions/download-artifact@v4
+        with:
+          name: jrc-fused-donor-results
+          run-id: 52688647893
+          github-token: ${{ github.token }}
+          path: coarse_results
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-donor-corridor-frame
+          run-id: 52676871087
+          github-token: ${{ github.token }}
+          path: coarse_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-donor-corridor-states
+          run-id: 52676871087
+          github-token: ${{ github.token }}
+          path: glad_states
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u scripts/fish_fine_reopen.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-fine-reopen-results
+          path: reopen/
+          retention-days: 90
+          if-no-files-found: error
