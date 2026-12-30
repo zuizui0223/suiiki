@@ -1,0 +1,39 @@
+name: Fish donor empirical movement scale support
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fish-donor-movement-calibration.yml, scripts/fishmove_extract.R, scripts/fishmove_donor_support.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  empirical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: cran/fishmove
+          ref: 6a99aa7a619e42b57da08d260f9bf7a0e6edf657
+          path: fishmove_source
+      - uses: r-lib/actions/setup-r@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-continuous-donor-results
+          run-id: 52680446735
+          github-token: ${{ github.token }}
+          path: corridor_results
+      - run: Rscript scripts/fishmove_extract.R
+      - run: python -u scripts/fishmove_donor_support.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: empirical-movement-calibration-support
+          path: movement_calibration/
+          retention-days: 90
+          if-no-files-found: error
