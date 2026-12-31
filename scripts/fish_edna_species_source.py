@@ -11,11 +11,18 @@ FILES={
 out=Path("edna_species_source");out.mkdir(exist_ok=True)
 records=[]
 for name,(fid,n,sha) in FILES.items():
-    r=requests.get(ROOT+str(fid)+"/download",timeout=(20,90))
-    r.raise_for_status();b=r.content
-    assert len(b)==n and hashlib.sha256(b).hexdigest()==sha,(name,len(b),hashlib.sha256(b).hexdigest())
+    attempts=[];b=None
+    for url in [ROOT+str(fid)+"/download",f"https://datadryad.org/stash/downloads/file_stream/{fid}"]:
+        try:
+            r=requests.get(url,timeout=(20,90));data=r.content
+            h=hashlib.sha256(data).hexdigest()
+            attempts.append({"url":url,"status":r.status_code,"bytes":len(data),"sha256":h})
+            if r.ok and len(data)==n and h==sha:b=data;break
+        except Exception as ex:attempts.append({"url":url,"error":repr(ex)[:180]})
+    if b is None:
+        records.append({"name":name,"status":"UNAVAILABLE","attempts":attempts});continue
     (out/name).write_bytes(b)
-    item={"name":name,"file_id":fid,"bytes":n,"sha256":sha,"contents":[]}
+    item={"name":name,"status":"VERIFIED","file_id":fid,"bytes":n,"sha256":sha,"contents":[],"attempts":attempts}
     if name.endswith(".zip"):
         with zipfile.ZipFile(io.BytesIO(b)) as z:
             assert sum(v.file_size for v in z.infolist())<100_000_000
@@ -33,3 +40,5 @@ for name,(fid,n,sha) in FILES.items():
     records.append(item)
 (out/"receipt.json").write_text(json.dumps(records,indent=2))
 print("EDNA_DRYAD_COMPACT "+json.dumps(records),flush=True)
+
+assert any(x.get("status")=="VERIFIED" and x["name"]=="3_Data.zip" for x in records), "Source compact matrix archive not recovered"
