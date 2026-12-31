@@ -1,0 +1,84 @@
+name: Fish water mosaic asynchrony and contemporaneous river endpoints
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_habitat_mosaic.py', 'scripts/fish_habitat_endpoint.py', 'scripts/fish_mosaic_eval.py', '.github/workflows/fish-habitat-mosaic.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mosaic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-shard-*
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_shards
+      - run: python -u scripts/fish_habitat_mosaic.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-mosaic-results
+          path: mosaic_results/
+          retention-days: 90
+  endpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 geopandas==1.0.1 pyarrow==19.0.1 shapely==2.1.0 pyproj==3.7.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-shard-*
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: river_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - run: python -u scripts/fish_habitat_endpoint.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-endpoint-results
+          path: endpoint_results/
+          retention-days: 90
