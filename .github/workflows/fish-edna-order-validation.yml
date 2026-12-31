@@ -1,0 +1,91 @@
+name: Independent fish eDNA amount and temporal configuration
+on:
+  push:
+    branches: ['research/fish-edna-order-validation-20270101', main]
+    paths:
+      - 'scripts/fish_edna_order_validation.py'
+      - '.github/workflows/fish-edna-order-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.3 rasterio==1.4.3
+      - run: python scripts/fish_edna_order_validation.py test
+      - run: python -u scripts/fish_edna_order_validation.py frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-edna-order-frame
+          path: edna_frame/
+          retention-days: 90
+      - run: python -u scripts/fish_edna_order_validation.py preflight
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-order-preflight
+          path: edna_observations/
+          retention-days: 90
+  acquire:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.3 rasterio==1.4.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-order-frame
+          path: edna_frame
+      - run: python -u scripts/fish_edna_order_validation.py acquire --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-order-shard-${{ matrix.shard }}
+          path: edna_observations/
+          retention-days: 90
+          if-no-files-found: error
+  reduce:
+    needs: [frame, acquire]
+    if: needs.frame.result == 'success' && (needs.acquire.result == 'success' || needs.acquire.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-order-frame
+          path: edna_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-edna-order-shard-*
+          path: edna_shards
+      - run: python -u scripts/fish_edna_order_validation.py reduce
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-order-results
+          path: edna_results/
+          retention-days: 90

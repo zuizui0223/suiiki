@@ -1,0 +1,52 @@
+name: Independent eDNA FDis observed-interval validation
+on:
+  push:
+    branches: ['research/fish-edna-order-validation-20270101', main]
+    paths:
+      - 'scripts/fish_edna_observed_support.py'
+      - '.github/workflows/fish-edna-observed-support.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  observed_support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-order-frame
+          run-id: 53032774210
+          github-token: ${{ github.token }}
+          path: edna_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-edna-order-shard-*
+          run-id: 53032774210
+          github-token: ${{ github.token }}
+          path: edna_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-fdis-metrics
+          run-id: 53034213440
+          github-token: ${{ github.token }}
+          path: edna_fdis_results
+      - run: python scripts/fish_edna_observed_support.py test
+      - run: python -u scripts/fish_edna_observed_support.py exposures
+      - run: python -u scripts/fish_edna_observed_support.py fit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-observed-support-results
+          path: edna_observed_results/
+          retention-days: 90

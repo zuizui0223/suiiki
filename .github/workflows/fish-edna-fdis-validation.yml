@@ -1,0 +1,106 @@
+name: Independent eDNA same-trait functional dispersion
+on:
+  push:
+    branches: ['research/fish-edna-order-validation-20270101', main]
+    paths:
+      - 'scripts/fish_edna_tech_matrices.R'
+      - 'scripts/fish_edna_fdis_validation.py'
+      - '.github/workflows/fish-edna-fdis-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 requests==2.32.3
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - name: Retrieve version-pinned public companion matrices
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p tech_raw
+          root=https://raw.githubusercontent.com/Laura61616/GRiversFisheDNA_Tech/2b52f4b05307beda08c6d5bed9639f7227080c9c/data
+          while read -r sha name; do
+            curl -fsSL --retry 3 "$root/$name" -o "tech_raw/$name"
+            test "$(git hash-object "tech_raw/$name")" = "$sha"
+            echo "VERIFIED $name $sha"
+          done <<'EOF'
+          b9841851fb59f04aefa3c63547658820ebb2f8ff 1_Original_SR.csv
+          6922d2a1364244ef63403de48e79d51ffe603cae 1_Original_SpeTableStan.RDS
+          2c208334999a8a5c74acac91793f6f137bad127c 2_Format_SeperateDataset_SR.csv
+          64aa27dedb740fddbdb57f5cfb8777cf1ab2e7f7 2_Format_SeperateDataset_Spetb_LocalAssign_Basin.RDS
+          EOF
+      - run: Rscript scripts/fish_edna_tech_matrices.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: edna-technical-presence
+          path: edna_tech/
+          retention-days: 90
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-morphological-fd-results
+          run-id: 52926300910
+          github-token: ${{ github.token }}
+          path: morph_raw
+      - run: python scripts/fish_edna_fdis_validation.py test
+      - run: python -u scripts/fish_edna_fdis_validation.py metrics
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-fdis-metrics
+          path: edna_fdis_results/
+          retention-days: 90
+  compare:
+    needs: source
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 requests==2.32.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-fdis-metrics
+          path: edna_fdis_results
+      - name: Wait for frozen water history result (no acquisition duplication)
+        shell: bash
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 80); do
+            state="$(gh api repos/zuizui0223/suiiki/actions/runs/53032774210 --jq '.status')"
+            n="$(gh api repos/zuizui0223/suiiki/actions/runs/53032774210/artifacts --jq '[.artifacts[]|select(.name=="fish-edna-order-results" and .expired==false)]|length')"
+            if [ "$n" -ge 1 ]; then echo "Frozen water artifact available"; exit 0; fi
+            if [ "$state" = completed ]; then echo "Frozen water workflow completed without result"; exit 1; fi
+            sleep 30
+          done
+          echo "Water workflow pending after wait budget"; exit 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-edna-order-results
+          run-id: 53032774210
+          github-token: ${{ github.token }}
+          path: water_results
+      - run: python -u scripts/fish_edna_fdis_validation.py fit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-edna-fdis-validation-results
+          path: edna_fdis_results/
+          retention-days: 90
