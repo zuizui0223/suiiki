@@ -38,6 +38,12 @@ jobs:
           run-id: 52878905405
           github-token: ${{ github.token }}
           path: spell_input
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-morphological-fd-results
+          run-id: 52926124771
+          github-token: ${{ github.token }}
+          path: morph_raw
       - run: python -u scripts/fish_morphological_fd.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -46,6 +52,7 @@ jobs:
           path: fishmorph_results/
           retention-days: 90
   ecology_inventory:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:

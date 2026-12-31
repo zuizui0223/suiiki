@@ -13,11 +13,11 @@ from fish_habitat_amount import C,safe
 o=Path("fishmorph_results");o.mkdir(exist_ok=True)
 for name,md5 in [("FISHMORPH_Database.csv","3ccac8902244dccf51b3050301df1dd0"),("FISHMORPH_Readme.csv","5de12601b765ceac938bbb5f240a4e99")]:
     url="https://rodare.hzdr.de/record/1316/files/"+name+"?download=1"
-    r=requests.get(url,timeout=120);r.raise_for_status()
-    assert hashlib.md5(r.content).hexdigest()==md5,(name,len(r.content))
-    (o/name).write_bytes(r.content)
-    print("SOURCE "+json.dumps(dict(url=url,md5=md5,sha256=hashlib.sha256(r.content).hexdigest(),bytes=len(r.content))),flush=True)
-m=pd.read_csv(o/"FISHMORPH_Database.csv",sep=None,engine="python",encoding="utf-8-sig")
+    raw=(Path("morph_raw")/name).read_bytes()
+    assert hashlib.md5(raw).hexdigest()==md5,(name,len(raw))
+    (o/name).write_bytes(raw)
+    print("SOURCE "+json.dumps(dict(url=url,md5=md5,sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw))),flush=True)
+m=pd.read_csv(o/"FISHMORPH_Database.csv",sep=None,engine="python",encoding="latin-1")
 print("MORPH_SCHEMA "+json.dumps(dict(rows=len(m),columns=list(m.columns),sample=json.loads(m.head(2).to_json(orient="records")))),flush=True)
 def norm(k):return re.sub(r"[^a-z0-9]","",str(k).lower())
 m=m.rename(columns={k:norm(k) for k in m})
