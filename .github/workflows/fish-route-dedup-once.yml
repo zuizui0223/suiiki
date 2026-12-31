@@ -1,0 +1,27 @@
+name: Cancel duplicate frozen river acquisition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fish-route-dedup-once.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  cancel-only-duplicate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Cancel only the verified duplicate of completed acquisition
+        run: |
+          set -euo pipefail
+          repo="${GITHUB_REPOSITORY}"
+          id=52884466124
+          data=$(gh api "repos/$repo/actions/runs/$id")
+          test "$(jq -r .head_sha <<<"$data")" = "df55ec23e47f155299046bfeac647c19e91a57a2"
+          test "$(jq -r .name <<<"$data")" = "Fish observed river route water continuity"
+          test "$(gh api "repos/$repo/actions/runs/52881234045" --jq .conclusion)" = "success"
+          if test "$(jq -r .status <<<"$data")" != "completed"; then
+            gh run cancel "$id" --repo "$repo"
+          fi

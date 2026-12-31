@@ -2,7 +2,7 @@ name: Fish observed river route water continuity
 on:
   push:
     branches: [main]
-    paths: ['scripts/fish_route_*.py', '.github/workflows/fish-route-water.yml']
+    paths: ['scripts/fish_route_frame.py', 'scripts/fish_route_reduce.py', 'scripts/global_fish_river_month_acquire.py']
   workflow_dispatch:
 permissions:
   contents: read
