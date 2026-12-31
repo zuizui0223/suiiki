@@ -1,0 +1,48 @@
+name: Fish manuscript submission package
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/fish_submission_package.py'
+      - 'docs/fish_supplement_v0_1.md'
+      - '.github/workflows/fish-submission-package.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: frozen/synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-paper-results
+          run-id: 52950437219
+          github-token: ${{ github.token }}
+          path: frozen/paper
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-morph-context-results
+          run-id: 52946463788
+          github-token: ${{ github.token }}
+          path: frozen/context
+      - run: python -u scripts/fish_submission_package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-fish-submission-v0-1
+          path: suiiki_fish_submission_v0_1.zip
+          if-no-files-found: error
+          retention-days: 90
