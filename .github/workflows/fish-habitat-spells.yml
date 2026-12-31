@@ -1,0 +1,47 @@
+name: Fish observed dry and wet spells and refuge isolation
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_habitat_spells.py', '.github/workflows/fish-habitat-spells.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spells:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-chronology-interaction-results
+          run-id: 52759365884
+          github-token: ${{ github.token }}
+          path: early
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-chronology-interaction-results
+          run-id: 52761902600
+          github-token: ${{ github.token }}
+          path: final
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-shard-*
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_shards
+      - run: python -u scripts/fish_habitat_spells.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-spell-results
+          path: spell_results/
+          retention-days: 90
