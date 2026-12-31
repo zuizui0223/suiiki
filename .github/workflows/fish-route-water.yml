@@ -1,0 +1,109 @@
+name: Fish observed river route water continuity
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_route_*.py', '.github/workflows/fish-route-water.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 geopandas==1.0.1 pyarrow==19.0.1 shapely==2.1.0 pyproj==3.7.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-shard-*
+          run-id: 52745763062
+          github-token: ${{ github.token }}
+          path: chronology_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: riveratlas-verified-reaches
+          run-id: 52491009292
+          github-token: ${{ github.token }}
+          path: river_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-gsw-all-census
+          run-id: 52465896727
+          github-token: ${{ github.token }}
+          path: gsw_all
+      - run: python -u scripts/fish_route_frame.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-route-frame
+          path: route_frame/
+          retention-days: 90
+  acquire:
+    needs: frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests rasterio==1.4.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-route-frame
+          path: monthly_points
+      - run: python -u scripts/global_fish_river_month_acquire.py --shard ${{ matrix.shard }} --shards 24
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-route-shard-${{ matrix.shard }}
+          path: monthly_shard/
+          retention-days: 90
+  reduce:
+    needs: [frame, acquire]
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-route-frame
+          path: route_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-route-shard-*
+          path: route_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - run: python -u scripts/fish_route_reduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-route-results
+          path: route_results/
+          retention-days: 90
