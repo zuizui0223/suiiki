@@ -1,0 +1,59 @@
+name: Fish water temporal ordering and functional trait composition
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_trait_water_order.py', '.github/workflows/fish-trait-water-order.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  traits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 pyarrow==19.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-native-panel
+          run-id: 52242386109
+          github-token: ${{ github.token }}
+          path: fish_panel
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-raw-life-history
+          run-id: 52454753393
+          github-token: ${{ github.token }}
+          path: fishbase_extension
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-habitat-sources
+          run-id: 52457027689
+          github-token: ${{ github.token }}
+          path: habitat_sources
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-route-gate-results
+          run-id: 52884466079
+          github-token: ${{ github.token }}
+          path: gate_input
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - run: python -u scripts/fish_trait_water_order.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-trait-water-order-results
+          path: trait_order_results/
+          retention-days: 90
