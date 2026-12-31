@@ -58,7 +58,7 @@ for j,frame in enumerate(["static","route"]):
     for i,k in enumerate(ms):
         t=q[q.model.eq(k)].set_index("outcome").reindex(outcomes)
         yy=yp+off[i];a.errorbar(t.gain,yy,xerr=np.vstack([t.gain-t.lo,t.hi-t.gain]),fmt="o",color=cm(.15+.7*i/max(1,len(ms)-1)),capsize=2,ms=3.6,label=models[k])
-    a.axvline(0,color="#888",lw=.8,ls="--");a.set_yticks(yp,[labels[k] for k in outcomes]);a.invert_yaxis();a.set_xlabel("Block MSE gain vs amount (95% CI)");a.legend(fontsize=7,frameon=False,ncol=2,loc="lower right");title(a,chr(99+j),"Disjoint transfer: "+("82 basins" if j==0 else "48 basins"))
+    a.axvline(0,color="#888",lw=.8,ls="--");a.set_yticks(yp,[labels[k] for k in outcomes]);a.invert_yaxis();a.set_xlabel("Block MSE gain vs amount (95% CI)");a.legend(fontsize=8,frameon=False,ncol=2,loc="upper center",bbox_to_anchor=(.5,-.24));title(a,chr(99+j),"Disjoint transfer: "+("82 basins" if j==0 else "48 basins"))
 axs[0,0].legend(frameon=False,fontsize=8,ncol=2);save(fig,"Fig2_nested_models")
 # Fig 3: full effect spectrum, all endpoints shown rather than selecting significant cells.
 fig,axs=plt.subplots(1,2,figsize=(13.8,6),layout="constrained")
@@ -108,7 +108,7 @@ for i,(k,t,pairs) in enumerate([("locomotion_fdis","continuity",[]),("local_nnd_
     xx=np.linspace(rx.min(),rx.max(),100);lo,hi=fit.conf_int().loc[t];ax.plot(xx,xx*fit.params[t],color=pal[k],lw=2)
     ax.fill_between(xx,np.minimum(xx*lo,xx*hi),np.maximum(xx*lo,xx*hi),color=pal[k],alpha=.15)
     ax.axhline(0,color="#aaa",lw=.5);ax.axvline(0,color="#aaa",lw=.5)
-    ax.set_xlabel(terms[t]+" (partial residual)");ax.set_ylabel(labels[k]+" (partial residual)")
+    ax.set_xlabel(terms[t]+" (residualized)");ax.set_ylabel(labels[k]+" (partial residual)")
     title(ax,chr(97+i),f"β = {fit.params[t]:.2f} [{lo:.2f}, {hi:.2f}]")
     # The plotted coefficient must reproduce the frozen output (same frame, same standardization).
     z=ef[(ef.frame=="static")&(ef.scope=="global")&(ef.model==("M3i_interaction" if pairs else "M3_isolation"))&(ef.outcome==k)&(ef.term==t)]
@@ -125,7 +125,7 @@ for j,(frame,model,base) in enumerate([("static","M2_time","M1_amount"),("static
             val=z.iloc[i,k]
             if np.isfinite(val):ax.text(k,i,f"{val:.1f}"+("*" if lo.iloc[i,k]>0 or hi.iloc[i,k]<0 else ""),ha="center",va="center",fontsize=8,color="white" if abs(val)>18 else "#222")
     ax.set_xticks(range(len(rs)),rs,rotation=45,ha="right");ax.set_yticks(range(len(ys)),[labels[k] for k in ys]);title(ax,chr(97+j),models[model]+" vs "+models[base])
-fig.colorbar(im,ax=axs,shrink=.7,label="MSE improvement (%)");save(fig,"Fig5_realm_transfer")
+fig.colorbar(im,ax=axs,shrink=.7,extend="both",label="MSE improvement (%)");save(fig,"Fig5_realm_transfer")
 # Sensitivity: remove trait coverage (derived from both species counts), fixed observations and model stages.
 records=[];trans=[]
 for frame,d0 in [("static",s),("route",r)]:
