@@ -1,0 +1,35 @@
+name: Fish matched dry spell horizons and independent transfer
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_habitat_spell_matched.py', '.github/workflows/fish-habitat-spell-matched.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matched:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: input
+      - run: python -u scripts/fish_habitat_spell_matched.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-spell-matched-results
+          path: spell_matched/
+          retention-days: 90
