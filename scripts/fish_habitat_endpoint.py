@@ -24,7 +24,7 @@ def derive(g,fs):
     s=s[s.basin.isin(g.basin)].copy();s["wet"]=s.state.map({1:0.,2:1.})
     a=s.pivot(index=["basin","draw"],columns="month",values="wet").reindex(columns=months);p=p.set_index(["basin","draw"]);rows=[]
     for basin,h in a.groupby(level=0):
-        rec={"basin":basin,"status":"NO_SUPPORT"}
+        rec={"basin":basin,"endpoint_status":"NO_SUPPORT"}
         v=h.to_numpy();q=np.isfinite(v).sum(1)>=12;v=v[q];ll=p.loc[h.index].iloc[np.flatnonzero(q)]
         fs0=reaches.get(bid[basin],[])
         if not fs0:rows.append(rec);continue
@@ -57,13 +57,13 @@ def derive(g,fs):
             known=w&(wet|allobs);potential+=int(w.sum());den+=int(known.sum());num+=int((w&wet).sum())
         rec.update(endpoint_events=den,potential_events=potential)
         if den>=12 and den>=.5*potential:
-            rec.update(status="QUALIFIED",endpoint_co_wet=num/den,endpoint_observed_share=den/potential)
+            rec.update(endpoint_status="QUALIFIED",endpoint_co_wet=num/den,endpoint_observed_share=den/potential)
         rows.append(rec)
     m=pd.DataFrame(rows);return g.merge(m,on="basin",validate="one_to_one")
 z=qualified(pd.read_csv("spell_input/full_spell_panel.csv"));e=qualified(pd.read_csv("spell_input/early_spell_panel.csv"));assert len(z)==541 and len(e)==365
 z=derive(z,files);e=derive(e,[p for p in files if int(p.parent.name.rsplit("-",1)[1]) in keep]);out=Path("endpoint_results");out.mkdir(exist_ok=True)
 z.to_csv(out/"full_endpoint.csv",index=False);e.to_csv(out/"early_endpoint.csv",index=False)
-print("ENDPOINT_SUPPORT "+json.dumps(safe({"full":z.status.value_counts().to_dict(),"early":e.status.value_counts().to_dict(),"co_wet_quantiles":z.endpoint_co_wet.quantile([0,.25,.5,.75,1]).to_dict() if "endpoint_co_wet" in z else {}})),flush=True)
+print("ENDPOINT_SUPPORT "+json.dumps(safe({"full":z.endpoint_status.value_counts().to_dict(),"early":e.endpoint_status.value_counts().to_dict(),"co_wet_quantiles":z.endpoint_co_wet.quantile([0,.25,.5,.75,1]).to_dict() if "endpoint_co_wet" in z else {}})),flush=True)
 if "endpoint_co_wet" not in z or "endpoint_co_wet" not in e:raise SystemExit()
 for g in [z,e]:g["low_precip"]=-np.log1p(g.bio12)
 # Controls match endpoint availability and static sample access, not comparisons against graph geometry alone.

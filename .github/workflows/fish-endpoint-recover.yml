@@ -1,0 +1,41 @@
+name: Fish endpoint recovery from frozen graph calculations
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_endpoint_recover.py', '.github/workflows/fish-endpoint-recover.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-endpoint-results
+          run-id: 52879837425
+          github-token: ${{ github.token }}
+          path: endpoint_input
+      - run: python -u scripts/fish_endpoint_recover.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-endpoint-recovered-results
+          path: endpoint_results/
+          retention-days: 90

@@ -9,6 +9,7 @@ permissions:
   actions: read
 jobs:
   mosaic:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[endpoint-recovery]')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -40,6 +41,7 @@ jobs:
           path: mosaic_results/
           retention-days: 90
   endpoint:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[endpoint-recovery]')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
