@@ -98,6 +98,7 @@ def frame():
             if link:
                 r=S.get("https://datadryad.org"+link if link.startswith("/") else link,timeout=(15,45));r.raise_for_status()
                 dump(FRAME/"dryad_file_index.json",r.json())
+                print("EDNA_DRYAD_FILE_INDEX "+json.dumps([{"path":x.get("path"),"size":x.get("size"),"id":x.get("id")} for x in r.json().get("_embedded",{}).get("stash:files",[])]),flush=True)
         summary["dryad_metadata"]="OK"
     except Exception as ex:summary["dryad_metadata"]="UNAVAILABLE: "+repr(ex)[:180]
     dump(FRAME/"summary.json",summary);print("EDNA_FRAME "+json.dumps(summary,default=str),flush=True)
@@ -121,10 +122,15 @@ def catalog():
     picks=[p for p in roots if "individual" in p.lower() and "month" in p.lower()]
     if len(picks)!=1:
         raise RuntimeError(f"Collection 2 individual-month root unresolved: {roots}")
-    _, folders=listing(picks[0],"/")
+    root=picks[0]
+    _, folders=listing(root,"/")
+    # C2 nests the 10-degree rasters one level deeper than the legacy product.
+    if len(folders)==1 and folders[0].rstrip("/").endswith("10deg"):
+        root=folders[0];_,folders=listing(root,"/")
+    print("EDNA_C2_CATALOG "+json.dumps({"root":root,"folder_sample":folders[:12],"total":len(folders)}),flush=True)
     result={}
     for p in folders:
-        m=re.fullmatch(r"(\d+)([NS])_(\d+)([EW])/",p[len(picks[0]):])
+        m=re.fullmatch(r"(\d+)([NS])_(\d+)([EW])/",p[len(root):])
         if not m:continue
         y=int(m[1])*(-1 if m[2]=="S" else 1);x=int(m[3])*(-1 if m[4]=="W" else 1)
         key=f"{abs(y)}{'N' if y>=0 else 'S'}_{abs(x)}{'E' if x>=0 else 'W'}"
