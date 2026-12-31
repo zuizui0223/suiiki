@@ -1,0 +1,50 @@
+name: Fish annual water ordering and dynamic river connectivity joint analysis
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fish_ordering_route_joint.py', '.github/workflows/fish-ordering-route-joint.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  joint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the frozen 24-shard river-route acquisition
+        run: gh run watch 52881234045 --interval 30
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-route-results
+          run-id: 52881234045
+          github-token: ${{ github.token }}
+          path: route_input
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-ordering-results
+          run-id: 52881962984
+          github-token: ${{ github.token }}
+          path: ordering_input
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: spell_input
+      - run: python -u scripts/fish_ordering_route_joint.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fish-ordering-route-joint-results
+          path: joint_results/
+          retention-days: 90
