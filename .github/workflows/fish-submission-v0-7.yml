@@ -1,12 +1,6 @@
 name: Fish manuscript v0.7 editorial and numerical preflight
+# Historical package generator: replay explicitly when needed.
 on:
-  push:
-    branches: ['manuscript/fish-nc-v0.2-20270101', main]
-    paths:
-      - 'docs/fish_*v0_7.*'
-      - 'scripts/fish_submission_v0_7.py'
-      - 'scripts/fish_nc_core_replay.py'
-      - '.github/workflows/fish-submission-v0-7.yml'
   workflow_dispatch:
 permissions:
   contents: read

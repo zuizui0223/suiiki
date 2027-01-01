@@ -4,7 +4,14 @@ Independent macroecology project motivated by [EOG's frozen macro design](https:
 
 **Does the order of the same observed water landscapes facilitate or inhibit coherent movement opportunities, and how does it change the minimum total distance and per-window distance capacity?** This is a structural connectivity question, not an empirical animal movement or hydrological flow-rate estimate.
 
-## Current biological primary question
+
+## Current manuscript candidate — v0.8
+
+[**Temporal habitat configuration reveals contrasting facets of freshwater fish diversity**](docs/fish_manuscript_v0_8.md) — 361 drainage basins, five figures, 35 references. The manuscript examines how the temporal configuration of aquatic habitat at comparable water availability relates to contrasting dimensions of fish diversity. [Frozen submission candidate and verified archive index](docs/fish_submission_candidate.md) identifies the manuscript, supplement, supporting files and reproducibility receipts. Independent eDNA work is separate from this manuscript. Repository integration is not journal submission or a data deposit.
+
+## Earlier biological and structural research
+
+### Earlier biological primary question
 
 Does temporal hydrological history change observed fish movement or community redistribution beyond current water availability? The structural-water analysis below is model development, not evidence of biological movement.
 

@@ -1,11 +1,6 @@
 name: Fish manuscript v0.6 submission files
+# Historical package generator: replay explicitly when needed.
 on:
-  push:
-    branches: ['manuscript/fish-nc-v0.2-20270101', main]
-    paths:
-      - 'docs/fish_*v0_6.*'
-      - 'scripts/fish_submission_v0_6.py'
-      - '.github/workflows/fish-submission-v0-6.yml'
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,13 +1,6 @@
 name: Fish manuscript v0.2 Nature Communications package
+# Historical package generator: replay explicitly when needed.
 on:
-  push:
-    branches: ['manuscript/fish-nc-v0.2-20270101', main]
-    paths:
-      - 'docs/fish_manuscript_v0_2.md'
-      - 'docs/fish_supplement_v0_2.md'
-      - 'docs/fish_nc_*'
-      - 'scripts/fish_nc_*'
-      - '.github/workflows/fish-nc-manuscript.yml'
   workflow_dispatch:
 permissions:
   contents: read
