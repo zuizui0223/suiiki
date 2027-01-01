@@ -64,6 +64,14 @@ r = unique("S6_coverage_transfer",frame="route",mode="without_coverage",split="d
 approx(r,"pct_gain",6.37,.02)
 assert float(r["lo"]) > 0
 
+# Figure 5 simple slopes in the manuscript come from the identical frozen design.
+with open("nc_results/source_data/Fig5a_conditional_slopes.csv", newline="", encoding="utf-8") as fp:
+    slope_rows=list(csv.DictReader(fp))
+assert len(slope_rows)==101
+for row,vals in [(slope_rows[0],(0.0,.096,-.220,.413)),(slope_rows[-1],(.745,-.655,-1.034,-.276))]:
+    for field,value in zip(("graph_far20","calendar_slope","lo","hi"),vals):
+        approx(row,field,value,.001)
+
 figs = root / "figures"
 figs.mkdir()
 for stem in ["Fig1_temporal_architecture","Fig2_amount_time_isolation","Fig3_response_spectrum","Fig4_temporal_associations","Fig5_network_isolation"]:
