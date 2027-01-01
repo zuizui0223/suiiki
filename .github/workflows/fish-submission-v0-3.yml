@@ -1,0 +1,48 @@
+name: Fish manuscript v0.3 submission files
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101', main]
+    paths:
+      - 'docs/fish_*v0_3.*'
+      - 'scripts/fish_submission_v0_3.py'
+      - '.github/workflows/fish-submission-v0-3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install python-docx==1.2.0 Pillow==11.3.0
+      - name: Ensure Word to PDF renderer
+        run: |
+          if ! command -v libreoffice; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
+          fi
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-2
+          run-id: 53076061962
+          github-token: ${{ github.token }}
+          path: frozen_v02
+      - run: python -u scripts/fish_submission_v0_3.py --input frozen_v02/suiiki_fish_submission_v0_2.zip --output submission_v03
+      - run: |
+          cd submission_v03
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-3
+          path: |
+            suiiki_fish_submission_v0_3.zip
+            submission_v03/*.docx
+            submission_v03/*.pdf
+            submission_v03/receipt.json
+          if-no-files-found: error
+          retention-days: 90
