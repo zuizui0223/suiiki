@@ -1,0 +1,135 @@
+name: Fish v0.8 minimum model-input reproduction and source restoration
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101', main]
+    paths:
+      - 'scripts/fish_nc_reproduction_kit.py'
+      - 'scripts/fish_nc_climate_restore.py'
+      - 'docs/fish_nc_data_rights_v0_8.md'
+      - 'docs/fish_nc_data_dictionary_v0_8.md'
+      - 'docs/fish_nc_reproduction_README_v0_8.md'
+      - '.github/workflows/fish-reproduction-kit-v0-8.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1 matplotlib==3.10.3 basemap==2.0.0 requests==2.32.3 geopandas==1.0.1 rasterio==1.4.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-8
+          run-id: 53112704796
+          github-token: ${{ github.token }}
+          path: frozen_v08
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: early_spell
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-morph-context-results
+          run-id: 52946463788
+          github-token: ${{ github.token }}
+          path: context
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-basin-climate
+          run-id: 52453879845
+          github-token: ${{ github.token }}
+          path: original_climate
+      - name: Prepare climate-free minimum model-input kit
+        run: |
+          python -u scripts/fish_nc_reproduction_kit.py build \
+            --panel synthesis/panel.csv --context context/analysis_panel.csv \
+            --early early_spell/early_spell_panel.csv \
+            --submission frozen_v08/suiiki_fish_submission_v0_8.zip \
+            --climate-receipt original_climate/source.json \
+            --rights docs/fish_nc_data_rights_v0_8.md \
+            --dictionary docs/fish_nc_data_dictionary_v0_8.md \
+            --readme docs/fish_nc_reproduction_README_v0_8.md \
+            --output minimum_kit
+      - name: Check primary Figshare file-level metadata and licensing
+        run: |
+          mkdir -p audit
+          python - <<'PY'
+          import json,requests
+          from pathlib import Path
+          records=[]
+          for article,version,fileid,md5 in [(5245072,1,8964583,"d8ac4d0662178e340dedd11957068d43"),(9890531,1,None,None)]:
+              url=f"https://api.figshare.com/v2/articles/{article}/versions/{version}"
+              record={"metadata_url":url,"article":article,"version":version}
+              try:
+                  r=requests.get(url,timeout=(20,45));r.raise_for_status();j=r.json()
+                  assert j["id"]==article
+                  record.update(status="metadata_retrieved",doi=j.get("doi"),title=j.get("title"),license=j.get("license"),file_id=fileid)
+                  if fileid:
+                      f=next(v for v in j["files"] if v["id"]==fileid)
+                      assert (f.get("supplied_md5") or f.get("computed_md5"))==md5
+                      record.update(file_md5=md5,file_name=f["name"],pinned_file_verified=True)
+              except Exception as exc:
+                  record.update(status="unconfirmed",error=str(exc)[:400])
+              records.append(record)
+          result={"source_metadata":records,"public_deposit":False,"scope":"Metadata verification only; no source licence granted by this audit."}
+          Path("audit/figshare_rights_receipt.json").write_text(json.dumps(result,indent=2)+"\n")
+          print("FIGSHARE_RIGHTS",json.dumps(result),flush=True)
+          PY
+      - name: Re-fetch exact original geometry and climate archives and reconstruct covariates locally
+        run: |
+          python -u scripts/fish_nc_climate_restore.py \
+            --basins minimum_kit/data/basin_model_inputs.csv \
+            --source-receipt minimum_kit/provenance/worldclim_original.json \
+            --output private_climate/basin_climate.csv \
+            --receipt audit/climate_source_receipt.json
+      - name: Recompute and verify every supplementary model table
+        run: |
+          python -u scripts/fish_nc_reproduction_kit.py replay \
+            --kit minimum_kit --climate private_climate/basin_climate.csv \
+            --frozen-panel synthesis/panel.csv --output audit
+      - name: Verify and archive candidate kit
+        run: |
+          cd minimum_kit
+          sha256sum -c SHA256SUMS
+          cd ..
+          python - <<'PY'
+          import json,zipfile
+          from pathlib import Path
+          root=Path("minimum_kit")
+          assert json.loads(Path("audit/model_replay_receipt.json").read_text())["status"]=="passed"
+          # Only non-climate-derived model input columns and already archived
+          # result/figure summaries; no original raster/source or joined panel.
+          with zipfile.ZipFile("suiiki_v0_8_minimum_reproduction_candidate.zip","w",zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(root.rglob("*")):
+                  if p.is_file() and "__pycache__" not in p.parts:
+                      z.write(p,p.relative_to(root))
+          PY
+      - name: Remove private climate working files
+        if: always()
+        run: rm -rf private_climate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-v0-8-minimum-reproduction-candidate
+          path: |
+            suiiki_v0_8_minimum_reproduction_candidate.zip
+            audit/*.json
+          if-no-files-found: error
+          retention-days: 90
