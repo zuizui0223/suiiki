@@ -3,6 +3,7 @@ from pathlib import Path
 import json, hashlib
 import numpy as np
 import pandas as pd
+import statsmodels.api as sm
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -21,6 +22,10 @@ v=pd.read_csv("frozen/synthesis/transfer.csv").query("frame == 'static'").copy()
 ce=pd.read_csv("frozen/paper/coverage_effects.csv").query("frame == 'static'").copy()
 cv=pd.read_csv("frozen/paper/coverage_transfer.csv").query("frame == 'static'").copy()
 assert len(s)==361 and s.basin.is_unique and s.block.nunique()==66 and s.region.nunique()==6
+s=s.reset_index(drop=True)
+early=pd.read_csv("frozen/spell/early_spell_panel.csv")
+ref=s[s.basin.isin(early.basin)].copy()
+assert len(ref)==256
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":9,"axes.titlesize":10,"axes.labelsize":9,"axes.spines.top":False,"axes.spines.right":False,"pdf.fonttype":42,"svg.fonttype":"none","figure.dpi":150,"legend.fontsize":8,"xtick.labelsize":8,"ytick.labelsize":8})
 palette={"native_richness":"#253f68","richness":"#537795","all_fdis":"#008275","locomotion_fdis":"#217d45","feeding_fdis":"#ba6b26","local_nnd_ses":"#7862a2","rich_minus_loco":"#9b4c6e","red_minus_unique":"#9b4c6e"}
 labels={"native_richness":"Native richness","richness":"Matched richness","all_fdis":"Overall FDis","locomotion_fdis":"Locomotion FDis","feeding_fdis":"Feeding FDis","local_nnd_ses":"NND SES","rich_minus_loco":"Richness − locomotion","red_minus_unique":"Feeding red. − distinct."}
@@ -105,43 +110,82 @@ for i,(ax,t) in enumerate(zip(axes,terms)):
 axes[0].invert_yaxis();axes[-1].legend(handles=[Line2D([],[],marker="o",mfc="#333",mec="#333",color="none",label="Holm P < 0.05"),Line2D([],[],marker="o",mfc="white",mec="#333",color="none",label="Other estimate")],frameon=False,loc="upper center",bbox_to_anchor=(.5,-.22))
 save(fig,"Fig3_response_spectrum");write(q,"Fig3_effects")
 
-# Figure 4: only frozen focal model coefficients, plus independent coverage specification.
-fig,axes=plt.subplots(2,2,figsize=(8.7,6.1),sharex=True,layout="constrained")
-specs=[("Monthly continuity","continuity","M3_isolation",["locomotion_fdis"]),("Concentrated inundation","wet3_excess","M3_isolation",["all_fdis","local_nnd_ses"]),("Extended drying","dry6_excess","M3_isolation",["richness","locomotion_fdis","rich_minus_loco"]),("Calendar repeat × isolation","calendar_excess*graph_far20","M3i_interaction",["red_minus_unique"])]
-ss=[]
-for i,(ax,(name,t,model,keys)) in enumerate(zip(axes.flat,specs)):
-    for j,k in enumerate(keys):
-        frozen=exactly(e,model=model,term=t,outcome=k)
-        for mode,dy,face in [("with_coverage",-.11,palette[k]),("without_coverage",.11,"white")]:
-            if mode=="with_coverage":row=frozen
-            else:row=exactly(ce,model=model,term=t,outcome=k,mode=mode)
-            ss.append({"panel":chr(97+i),"mode":mode,**row.to_dict()})
-            ax.errorbar(row.beta,j+dy,xerr=[[row.beta-row.lo],[row.hi-row.beta]],fmt="o",mfc=face,mec=palette[k],color=palette[k],ms=5,capsize=2)
-    ax.axvline(0,color="#999",ls="--",lw=.8);ax.set_yticks(range(len(keys)),[labels[k] for k in keys]);ax.set_ylim(len(keys)-.45,-.55);ax.set_xlim(-.55,.65);panel(ax,chr(97+i),name)
-    if i>=2:ax.set_xlabel("Standardized β (95% CI)")
-axes[0,1].legend(handles=[Line2D([],[],marker="o",mfc="#555",mec="#555",color="none",label="With trait coverage"),Line2D([],[],marker="o",mfc="white",mec="#555",color="none",label="Without trait coverage")],loc="upper center",bbox_to_anchor=(.5,-.05),frameon=False,ncol=2)
-save(fig,"Fig4_focal_associations");write(pd.DataFrame(ss),"Fig4_focal_associations")
+# Figures 4–5 reconstruct the *identical* standardized OLS design solely
+# to display partial residuals and its model-implied interaction. All reported
+# coefficients are checked against the frozen data, not selected or re-estimated as new models.
+B=["log_area","abs_lat","bio1","bio4","bio15","log_river_density","stable_snap_coverage","dynamic_snap_coverage","low_precip","coverage","observed_fraction","within_pixel_variance","variable_draw_share","dry6_null","wet3_null","interannual_variance","mean_amount","mean_fraction"]
+T=["recurrence","continuity","dry6_excess","wet3_excess","calendar_excess"]
+S=["straight_far20","graph_far20"]
+I=[("calendar_excess","graph_far20"),("dry6_excess","graph_far20"),("wet3_excess","graph_far20")]
+def response(k):
+    if k=="rich_minus_loco":return response("richness")-response("locomotion_fdis")
+    if k=="red_minus_unique":return response("red_ses")-response("unique_ses")
+    return (s[k]-ref[k].mean())/ref[k].std(ddof=0)
+def design(pairs):
+    cols=B+T+S;mean=ref[cols].mean();sd=ref[cols].std(ddof=0).replace(0,1)
+    a=(ref[cols]-mean)/sd;b=(s[cols]-mean)/sd
+    product_sd={}
+    for x,y in pairs:
+        k=x+"*"+y;ap=a[x]*a[y];bp=b[x]*b[y];z=ap.std(ddof=0) or 1;product_sd[k]=z;b[k]=(bp-ap.mean())/z
+    b=b.loc[:,b.std()>1e-10]
+    b=pd.concat([b,pd.get_dummies(s.region,drop_first=True,dtype=float)],axis=1)
+    X=sm.add_constant(b,has_constant="add")
+    assert np.linalg.matrix_rank(X)==X.shape[1]
+    return X,mean,sd,product_sd
+def reconstruct(k,pairs):
+    X,m,sd,ps=design(pairs);y=response(k)
+    fit=sm.OLS(y,X).fit(cov_type="cluster",cov_kwds={"groups":s.block},use_t=True)
+    model="M3i_interaction" if pairs else "M3_isolation"
+    z=e[(e.model==model)&(e.outcome==k)]
+    for _,row in z.iterrows():
+        if row.term in fit.params:
+            assert abs(fit.params[row.term]-row.beta)<1e-8,(model,k,row.term)
+            assert np.allclose(fit.conf_int().loc[row.term],[row.lo,row.hi],atol=1e-8,rtol=0),(model,k,row.term)
+    return X,y,fit,m,sd,ps
+def added_plot(ax,k,t,X,y,fit,tag,name):
+    other=X.drop(columns=t);rx=sm.OLS(X[t],other).fit().resid;ry=sm.OLS(y,other).fit().resid
+    col=palette[k];ax.scatter(rx,ry,s=12,alpha=.35,color=col,edgecolor="none")
+    xx=np.linspace(rx.min(),rx.max(),100);lo,hi=fit.conf_int().loc[t];beta=fit.params[t]
+    ax.plot(xx,xx*beta,color=col,lw=1.8);ax.fill_between(xx,np.minimum(xx*lo,xx*hi),np.maximum(xx*lo,xx*hi),color=col,alpha=.14)
+    ax.axhline(0,color="#aaa",lw=.5);ax.axvline(0,color="#aaa",lw=.5)
+    ax.set_xlabel(name+" (adjusted)");ax.set_ylabel(labels[k]+" (adjusted)")
+    ax.text(.03,.97,f"β = {beta:+.3f}",transform=ax.transAxes,va="top",fontweight="bold",color=col)
+    return pd.DataFrame({"panel":tag,"basin":s.basin,"x":rx,"y":ry,"beta":beta,"lo":lo,"hi":hi,"outcome":k,"term":t})
+fig,axes=plt.subplots(2,2,figsize=(8.4,6.7),layout="constrained")
+spec=[("locomotion_fdis","continuity","Continuity","Movement-related shape"),("all_fdis","wet3_excess","Wet-spell excess","Overall shape diversity"),("local_nnd_ses","wet3_excess","Wet-spell excess","Morphological packing"),("rich_minus_loco","dry6_excess","Dry-spell excess","Richness–locomotion contrast")]
+data=[]
+for i,(ax,(k,t,xname,name)) in enumerate(zip(axes.flat,spec)):
+    X,y,fit,*_=reconstruct(k,[])
+    data.append(added_plot(ax,k,t,X,y,fit,chr(97+i),xname));panel(ax,chr(97+i),name)
+save(fig,"Fig4_temporal_associations");write(pd.concat(data,ignore_index=True),"Fig4_added_variable_data")
 
-# Figure 5: static-frame realm transfer, complete positive and negative comparisons.
-fig,axes=plt.subplots(1,2,figsize=(8.8,4.5),layout="constrained",sharey=True)
-q=v[v.split.str.startswith("leave_region:")&v.model.isin(stages[1:3])&(v.reference=="M1_amount")&v.outcome.isin(ys)].copy()
-q["region"]=q.split.str.split(":").str[1];rs=[r for r in realms if r in q.region.unique()]
-short={"Afrotropic":"Afrotropic","Australasia":"Australasia","Indo-Malay":"Indo-Malay","Nearctic":"Nearctic","Neotropic":"Neotropic","Palearctic":"Palearctic"}
-for i,(ax,mod) in enumerate(zip(axes,stages[1:3])):
-    z=q[q.model==mod].pivot(index="outcome",columns="region",values="pct_gain").reindex(index=ys,columns=rs)
-    lo=q[q.model==mod].pivot(index="outcome",columns="region",values="lo").reindex(index=ys,columns=rs)
-    hi=q[q.model==mod].pivot(index="outcome",columns="region",values="hi").reindex(index=ys,columns=rs)
-    im=ax.imshow(z,cmap="BrBG",norm=colors.TwoSlopeNorm(vmin=-25,vcenter=0,vmax=25),aspect="auto")
-    for j in range(len(ys)):
-        for k in range(len(rs)):
-            val=z.iloc[j,k]
-            if np.isfinite(val):ax.text(k,j,f"{val:.1f}"+("*" if lo.iloc[j,k]>0 or hi.iloc[j,k]<0 else ""),ha="center",va="center",fontsize=7,color="white" if abs(val)>18 else "#222")
-    ax.set_xticks(range(len(rs)),[short[k] for k in rs],rotation=45,ha="right");ax.set_yticks(range(len(ys)),[labels[k] for k in ys]);panel(ax,chr(97+i),["Time vs amount","Time + isolation vs amount"][i])
-fig.colorbar(im,ax=axes,shrink=.68,extend="both",label="MSE improvement (%)")
-save(fig,"Fig5_realm_transfer");write(q,"Fig5_realm_transfer")
+# Figure 5: visualize the negative interaction through its conditional slope
+# over the observed isolation support, with cluster-robust model uncertainty.
+from scipy.stats import t as student_t
+k="red_minus_unique";term="calendar_excess*graph_far20"
+X,y,fit,m,sd,ps=reconstruct(k,I)
+fig,axes=plt.subplots(1,2,figsize=(8.5,3.8),layout="constrained")
+ax=axes[0];vals=np.linspace(s.graph_far20.quantile(.05),s.graph_far20.quantile(.95),101)
+g=(vals-m.graph_far20)/sd.graph_far20
+w=g/ps[term];cov=fit.cov_params().loc[["calendar_excess",term],["calendar_excess",term]].to_numpy()
+A=np.column_stack([np.ones(len(w)),w]);sl=A@fit.params[["calendar_excess",term]].to_numpy()
+se=np.sqrt(np.einsum("ij,jk,ik->i",A,cov,A))
+crit=student_t.ppf(.975,s.block.nunique()-1)
+lo=sl-crit*se;hi=sl+crit*se
+col=palette[k];ax.plot(100*vals,sl,color=col,lw=2);ax.fill_between(100*vals,lo,hi,color=col,alpha=.18)
+ax.axhline(0,color="#888",lw=.7,ls="--")
+ax.plot(100*s.graph_far20.to_numpy(),np.full(len(s),.02),"|",color="#aaa",alpha=.45,markersize=5,transform=ax.get_xaxis_transform(),clip_on=True)
+ax.set_xlim(0,100);ax.set_xlabel("Dynamic water >20 km from high-occurrence water (%)")
+ax.set_ylabel("Calendar-repeat slope on feeding contrast")
+panel(ax,"a","Calendar repeat across network isolation")
+ax=axes[1];q=added_plot(ax,k,term,X,y,fit,"b","Calendar repeat × graph isolation")
+panel(ax,"b","Feeding morphology representation")
+save(fig,"Fig5_network_isolation")
+write(pd.DataFrame({"graph_far20":vals,"calendar_slope":sl,"lo":lo,"hi":hi}),"Fig5a_conditional_slopes")
+write(s[["basin","graph_far20"]],"Fig5a_isolation_support");write(q,"Fig5b_interaction_partial_residuals")
 
 files=sorted(out.glob("*"));assert len(files)==15 and all(p.stat().st_size>1000 for p in files)
-summary={"basins":len(s),"blocks":s.block.nunique(),"realms":s.region.nunique(),"figures":5,"refitted_models":0,
+summary={"basins":len(s),"blocks":s.block.nunique(),"realms":s.region.nunique(),"figures":5,"new_biological_models":0,"frozen_ols_reconstructions_for_visualization":5,
          "frozen_runs":[52948705297,52950437219],"files":[{"name":p.name,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()} for p in files]}
 (root/"figure_receipt.json").write_text(json.dumps(summary,indent=2)+"\n")
 print("NC_FIGURES "+json.dumps(summary),flush=True)

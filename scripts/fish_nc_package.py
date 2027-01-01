@@ -66,7 +66,7 @@ assert float(r["lo"]) > 0
 
 figs = root / "figures"
 figs.mkdir()
-for stem in ["Fig1_temporal_architecture","Fig2_amount_time_isolation","Fig3_response_spectrum","Fig4_focal_associations","Fig5_realm_transfer"]:
+for stem in ["Fig1_temporal_architecture","Fig2_amount_time_isolation","Fig3_response_spectrum","Fig4_temporal_associations","Fig5_network_isolation"]:
     for ext in ("pdf","png","svg"):
         src = Path("nc_results/figures") / (stem+"."+ext)
         b = src.read_bytes()
@@ -99,8 +99,8 @@ receipt = {
     "context_run":52946463788,"context_artifact":18321872542,
     "upstream_artifacts":[18314357470,18293827791,18319029596],
     "table_rows":{k:len(v) for k,v in data.items()},
-    "figure_sets":5,"figure_files":15,"scope_note":"361-basin manuscript, no independent eDNA analysis; secondary route/context results retained in SI", "checks":"all passed", "refitted_models":0,
-    "scope":"Derived frozen estimates and newly rendered figures. No new fitted models; not a permanent repository.",
+    "figure_sets":5,"figure_files":15,"scope_note":"361-basin manuscript, no independent eDNA analysis; secondary route/context results retained in SI", "checks":"all passed", "new_biological_models":0,"frozen_ols_reconstructions_for_visualization":5,
+    "scope":"Derived frozen estimates and newly rendered figures. Frozen OLS reconstructed for visualization only; no new biological models. Not a permanent repository.",
 }
 (root/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
 entries=[]

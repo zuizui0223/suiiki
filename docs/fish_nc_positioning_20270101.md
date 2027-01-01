@@ -22,10 +22,10 @@ These references were checked against DOI/publisher records or indexed abstracts
 1. Temporal architecture: illustrative same-amount sequences and global analytical frame.
 2. Complementary information beyond amount: nested fit, paired disjoint MSE, and richness coverage comparison.
 3. Temporal response spectrum on the same 361 basins, including direct standardized difference.
-4. Four focal associations and their identical-cohort coverage sensitivity.
-5. Static-model geographical transfer across eligible realms; both favourable and unfavourable estimates retained.
+4. Four added-variable plots of the 361 actual basin observations, emphasizing the distinct biological relationships.
+5. Network isolation and feeding morphology: model-implied calendar-repeat slope over the observed isolation distribution and the fitted interaction.
 
-No extra fitted models. Route availability/timing and contextual moderator rows remain in the Supplementary Information. Figure source data are generated from the frozen CSVs and included with the five figure sets. The earlier v0.1 manuscript and figures remain intact.
+No new biological models. The frozen OLS design is reconstructed only for added-variable and interaction visualizations, checked against archived coefficients and intervals. Coverage sensitivity, realm transfer, route availability/timing and contextual moderator rows remain in the Supplementary Information. Figure source data are generated from the frozen CSVs and included with the five figure sets. The earlier v0.1 manuscript and figures remain intact.
 
 ## Editorial and submission checklist
 
