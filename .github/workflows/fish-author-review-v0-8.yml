@@ -1,0 +1,51 @@
+name: Fish v0.8 consolidated author-review handoff
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101']
+    paths:
+      - 'scripts/fish_nc_author_handoff.py'
+      - 'docs/fish_nc_author_review_20270101.md'
+      - '.github/workflows/fish-author-review-v0-8.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  author-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-8
+          run-id: 53112704796
+          github-token: ${{ github.token }}
+          path: manuscript
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-v0-8-minimum-reproduction-candidate
+          run-id: 53136299615
+          github-token: ${{ github.token }}
+          path: kit
+      - name: Combine canonical artifacts, check inventories and exact equality
+        run: |
+          python scripts/fish_nc_author_handoff.py \
+            --manuscript manuscript/suiiki_fish_submission_v0_8.zip \
+            --kit kit/suiiki_v0_8_minimum_reproduction_candidate.zip \
+            --audit kit/audit \
+            --receipt evidence/fish_nc_reproduction_v0_8_20270101.json \
+            --handoff docs/fish_nc_author_review_20270101.md \
+            --output handoff --archive suiiki_v0_8_author_review.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-v0-8-author-review
+          path: |
+            suiiki_v0_8_author_review.zip
+            handoff/verification/handoff_receipt.json
+            handoff/START_HERE.md
+          if-no-files-found: error
+          retention-days: 90

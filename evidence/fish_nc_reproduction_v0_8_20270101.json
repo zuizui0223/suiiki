@@ -1,0 +1,123 @@
+{
+  "manuscript": "v0.8",
+  "run": 53136299615,
+  "job": 164543802043,
+  "artifact": 18400202357,
+  "kit": {
+    "basins": 361,
+    "columns": 46,
+    "climate_values_excluded": [
+      "bio1",
+      "bio4",
+      "bio12",
+      "bio15",
+      "low_precip"
+    ],
+    "tables": 9,
+    "figure_source_files": 10
+  },
+  "rights": {
+    "source_metadata": [
+      {
+        "metadata_url": "https://api.figshare.com/v2/articles/5245072/versions/1",
+        "article": 5245072,
+        "version": 1,
+        "status": "metadata_retrieved",
+        "doi": "10.6084/m9.figshare.c.3739145_D5.v1",
+        "title": "A global database on freshwater fish species occurrences in drainage basins",
+        "license": {
+          "value": 2,
+          "name": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        "file_id": 8964583,
+        "file_md5": "d8ac4d0662178e340dedd11957068d43",
+        "file_name": "data to Figshare.zip",
+        "pinned_file_verified": true
+      },
+      {
+        "metadata_url": "https://api.figshare.com/v2/articles/9890531/versions/1",
+        "article": 9890531,
+        "version": 1,
+        "status": "metadata_retrieved",
+        "doi": "10.6084/m9.figshare.9890531.v1",
+        "title": "HydroATLAS version 1.0",
+        "license": {
+          "value": null,
+          "name": null,
+          "url": null
+        },
+        "file_id": null
+      }
+    ],
+    "public_deposit": false,
+    "scope": "Metadata verification only; no source licence granted by this audit."
+  },
+  "climate": {
+    "status": "passed",
+    "basins": 361,
+    "sources": {
+      "basins": {
+        "url": "https://ndownloader.figshare.com/files/8964583",
+        "bytes": 31226902,
+        "sha256": "27a98c143876a446136c7dbeb9d091981ad5b9ad14de16bcf350746c3e47ffba"
+      },
+      "climate": {
+        "url": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip",
+        "bytes": 49869449,
+        "sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf"
+      }
+    },
+    "method": "Original WorldClim 2.1 10-arcmin raster centre-in-polygon, cosine latitude weighting; same original archives; 361-basin subset",
+    "source_restoration_only": true
+  },
+  "replay": {
+    "status": "passed",
+    "scope": "Model-level replay on the frozen 361-basin data; contextual pool score precomputed; not independent biological replication",
+    "tables": {
+      "S1_frames.csv": {
+        "rows": 2,
+        "max_abs_delta": 0
+      },
+      "S2_fits.csv": {
+        "rows": 546,
+        "max_abs_delta": 9.992007221626409e-16
+      },
+      "S3_effects.csv": {
+        "rows": 14238,
+        "max_abs_delta": 9.301448500309561e-13
+      },
+      "S4_transfer.csv": {
+        "rows": 1246,
+        "max_abs_delta": 1.4566126083082054e-13
+      },
+      "S5_coverage_effects.csv": {
+        "rows": 1170,
+        "max_abs_delta": 3.11972669919669e-14
+      },
+      "S6_coverage_transfer.csv": {
+        "rows": 432,
+        "max_abs_delta": 9.625633623500107e-14
+      },
+      "S7_context_effects.csv": {
+        "rows": 48,
+        "max_abs_delta": 9.43689570931383e-15
+      },
+      "S8_context_slopes.csv": {
+        "rows": 144,
+        "max_abs_delta": 5.995204332975845e-15
+      },
+      "S9_context_transfer.csv": {
+        "rows": 57,
+        "max_abs_delta": 1.5987211554602254e-14
+      }
+    },
+    "total_table_rows": 17883,
+    "climate_reconstitution_comparison": {
+      "rows": 361,
+      "max_abs_delta": 4.547473508864641e-13
+    },
+    "kit_inventory_verified": 35
+  },
+  "public_deposit": false
+}

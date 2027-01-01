@@ -1,0 +1,63 @@
+name: Fish manuscript v0.2 Nature Communications package
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101', main]
+    paths:
+      - 'docs/fish_manuscript_v0_2.md'
+      - 'docs/fish_supplement_v0_2.md'
+      - 'docs/fish_nc_*'
+      - 'scripts/fish_nc_*'
+      - '.github/workflows/fish-nc-manuscript.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 matplotlib==3.10.3 basemap==2.0.0 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: frozen/synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-paper-results
+          run-id: 52950437219
+          github-token: ${{ github.token }}
+          path: frozen/paper
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-morph-context-results
+          run-id: 52946463788
+          github-token: ${{ github.token }}
+          path: frozen/context
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: frozen/spell
+      - run: python -u scripts/fish_nc_figures.py
+      - run: python -u scripts/fish_nc_package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-2
+          path: |
+            suiiki_fish_submission_v0_2.zip
+            nc_results/
+          if-no-files-found: error
+          retention-days: 90

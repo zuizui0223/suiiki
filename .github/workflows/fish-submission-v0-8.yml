@@ -1,0 +1,63 @@
+name: Fish manuscript v0.8 ecological framing and submission package
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101', main]
+    paths:
+      - 'docs/fish_*v0_8.*'
+      - 'scripts/fish_submission_v0_8.py'
+      - '.github/workflows/fish-submission-v0-8.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install python-docx==1.2.0 Pillow==11.3.0
+      - name: Ensure Word to PDF renderer
+        run: |
+          if ! command -v libreoffice; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
+          fi
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-7
+          run-id: 53108282627
+          github-token: ${{ github.token }}
+          path: frozen_v07
+      - name: Verify v0.7 numerical replay and preserve its results
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          receipt=json.loads(Path("frozen_v07/core_replay/core_replay_receipt.json").read_text())
+          assert receipt["status"]=="passed"
+          assert (receipt["static_n"],receipt["blocks"],receipt["disjoint_n"])==(361,66,82)
+          counts={"S3_static_effects":5264,"S2_static_fits":224,"S5_static_coverage_effects":504,"S4_disjoint_native_richness":2,"S6_disjoint_native_richness":4}
+          for key,n in counts.items():
+              assert receipt[key]["rows"]==n and receipt[key]["max_abs_delta"]<2e-9
+          print("v0.7 numerical replay verified for",sum(counts.values()),"same-data comparisons")
+          PY
+      - name: Build revised submission files
+        run: python -u scripts/fish_submission_v0_8.py --input frozen_v07/suiiki_fish_submission_v0_7.zip --output submission_v08
+      - name: Verify evidence inventory
+        run: |
+          cd submission_v08
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-8
+          path: |
+            suiiki_fish_submission_v0_8.zip
+            submission_v08/initial_submission/
+            submission_v08/receipt.json
+            frozen_v07/core_replay/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,68 @@
+name: Fish manuscript v0.7 editorial and numerical preflight
+on:
+  push:
+    branches: ['manuscript/fish-nc-v0.2-20270101', main]
+    paths:
+      - 'docs/fish_*v0_7.*'
+      - 'scripts/fish_submission_v0_7.py'
+      - 'scripts/fish_nc_core_replay.py'
+      - '.github/workflows/fish-submission-v0-7.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install python-docx==1.2.0 Pillow==11.3.0 numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4 scikit-learn==1.6.1
+      - name: Ensure Word to PDF renderer
+        run: |
+          if ! command -v libreoffice; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
+          fi
+      - uses: actions/download-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-6
+          run-id: 53090485824
+          github-token: ${{ github.token }}
+          path: frozen_v06
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: early_spell
+      - name: Build journal submission files
+        run: python -u scripts/fish_submission_v0_7.py --input frozen_v06/suiiki_fish_submission_v0_6.zip --output submission_v07
+      - name: Recompute frozen static results and transfer checks
+        run: python -u scripts/fish_nc_core_replay.py --panel synthesis/panel.csv --early early_spell/early_spell_panel.csv --tables submission_v07/tables --output core_replay
+      - name: Verify manuscript inventory
+        run: |
+          cd submission_v07
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suiiki-fish-NC-manuscript-v0-7
+          path: |
+            suiiki_fish_submission_v0_7.zip
+            submission_v07/initial_submission/
+            submission_v07/receipt.json
+            core_replay/
+          if-no-files-found: error
+          retention-days: 90
