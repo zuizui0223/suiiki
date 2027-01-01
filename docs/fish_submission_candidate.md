@@ -42,6 +42,13 @@ The original reproduction run matched all 17,883 model-table rows; the handoff c
 
 The central advance is the contrast between species richness, locomotion-related morphological dispersion, richness-conditioned trait packing, and feeding-related representation at comparable wet-month frequency. The main four findings and five figures are frozen. The extended-dry-spell direct standardized response contrast of roughly +0.29 is stable across pooled models; adjusted significance lies near 0.05 and disjoint-region estimates are less precise. Species inventories and satellite observations support comparative basin-scale patterns. Independent eDNA results remain excluded.
 
+## Post-merge verification on main
+
+- [v0.8 manuscript package, run 53141275348](https://github.com/zuizui0223/suiiki/actions/runs/53141275348): success; recreated upload files and verified v0.8 evidence inventory. [Artifact 18401348901](https://github.com/zuizui0223/suiiki/actions/runs/53141275348/artifacts/18401348901).
+- [Minimum-input replay, run 53141275350](https://github.com/zuizui0223/suiiki/actions/runs/53141275350): success; 361 restored climate vectors matched (max absolute delta 4.55e-13); 17,883 supplementary rows matched (max 8.49e-13), 35 kit inventory files verified. [Artifact 18402337455](https://github.com/zuizui0223/suiiki/actions/runs/53141275350/artifacts/18402337455).
+- Historical v0.4 automatic run 53141275347 failed during artifact download (server error), before its generator executed. The original successful v0.4 provenance is retained, and this historical rerun does not alter the validated v0.8 inputs or outputs. All legacy v0.2–v0.7 workflows are now manual-only.
+- No changes to source manuscript, supplement, cover letter, reference ledger, reporting worksheet or the two frozen numerical receipts after the merge; Git blob equality checked for all seven files.
+
 ## Remaining submission steps
 
 1. Corresponding author: provide approved publication names, order, affiliations, email and contributions; verify funding and acknowledgements, competing interests, related-work declarations and all-author approval.
