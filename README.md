@@ -5,17 +5,21 @@ Independent macroecology project motivated by [EOG's frozen macro design](https:
 **Does the order of the same observed water landscapes facilitate or inhibit coherent movement opportunities, and how does it change the minimum total distance and per-window distance capacity?** This is a structural connectivity question, not an empirical animal movement or hydrological flow-rate estimate.
 
 
-## Current manuscript candidate — v0.8
+## Current scientific submission candidate — v1.0 (2027-01-02)
+
+[**Manuscript, five figures, supplementary information and cover letter (Word/PDF)**](docs/fish_v1_0_submission/README.md). The candidate prioritizes two distinct associations across 361 basins: prolonged drying separates species richness from locomotion-related morphology, and seasonal recurrence is associated with relative feeding-form representation depending on isolation from persistent water. New figures show the original effects, matched 24/96/240 water-observation density and nonoverlapping windows, and full versus reduced models. Original ancillary results are preserved in SI. Intended first target: Nature Communications. Author approvals, declarations, persistent data deposit, and actual submission remain pending. Independent eDNA results remain excluded.
+
+## Archived manuscript candidate — v0.8
 
 [**Temporal habitat configuration reveals contrasting facets of freshwater fish diversity**](docs/fish_manuscript_v0_8.md) — 361 drainage basins, five figures, 35 references. The manuscript examines how the temporal configuration of aquatic habitat at comparable water availability relates to contrasting dimensions of fish diversity. [Frozen submission candidate and verified archive index](docs/fish_submission_candidate.md) identifies the manuscript, supplement, supporting files and reproducibility receipts. Independent eDNA work is separate from this manuscript. Repository integration is not journal submission or a data deposit.
 
-## Latest supervisor-review manuscript — v0.9.1 (2027-01-02)
+## Archived supervisor-review manuscript — v0.9.1 (2027-01-02)
 
-[**Read the v0.9.1 manuscript, Word/PDF and SI**](docs/fish_v0_9_1_supervisor/README.md). This editorial revision foregrounds the two principal contrasts (prolonged drying and network-conditioned seasonal recurrence) and their implications for environmental-flow design and climate adaptation. The continuity association is consistently a secondary, predictor-sensitive finding; all original coefficients, five main figures, supplementary tables and the VIF audit are preserved. Two verified references were added. Independent eDNA results remain excluded. v0.8 is still the frozen formal submission candidate pending author review.
+[**Read the v0.9.1 manuscript, Word/PDF and SI**](docs/fish_v0_9_1_supervisor/README.md). This editorial revision foregrounds the two principal contrasts (prolonged drying and network-conditioned seasonal recurrence) and their implications for environmental-flow design and climate adaptation. The continuity association is consistently a secondary, predictor-sensitive finding; all original coefficients, five main figures, supplementary tables and the VIF audit are preserved. Two verified references were added. Independent eDNA results remain excluded. v0.8 was the frozen candidate before the v1.0 revision.
 
 ## Archived supervisor-review update — v0.9 (2027-01-02)
 
-[**v0.9 review packet: manuscript, supplementary information, Word/PDF and complete audit**](docs/fish_v0_9_supervisor/README.md). The original 361-basin analysis and five main figures are retained; the update incorporates the 24/96/240-location and 2019–2021 versus 2022–2024 water remeasurement, matched-support precision analysis, and post hoc VIF and reduced temporal model sensitivity. Long dry-spell richness–locomotion contrasts and calendar-repeat-by-isolation feeding morphology form the central story. v0.8 remains the frozen formal submission candidate pending author review. No independent eDNA results are included.
+[**v0.9 review packet: manuscript, supplementary information, Word/PDF and complete audit**](docs/fish_v0_9_supervisor/README.md). The original 361-basin analysis and five main figures are retained; the update incorporates the 24/96/240-location and 2019–2021 versus 2022–2024 water remeasurement, matched-support precision analysis, and post hoc VIF and reduced temporal model sensitivity. Long dry-spell richness–locomotion contrasts and calendar-repeat-by-isolation feeding morphology form the central story. v0.8 was the frozen candidate before the v1.0 revision. No independent eDNA results are included.
 
 ## Earlier biological and structural research
 
