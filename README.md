@@ -5,7 +5,11 @@ Independent macroecology project motivated by [EOG's frozen macro design](https:
 **Does the order of the same observed water landscapes facilitate or inhibit coherent movement opportunities, and how does it change the minimum total distance and per-window distance capacity?** This is a structural connectivity question, not an empirical animal movement or hydrological flow-rate estimate.
 
 
-## Current scientific submission candidate — v1.0 (2027-01-02)
+## Current scientific submission candidate — v1.1 (2027-01-02)
+
+[**Manuscript, five figures, SI, complete derived result tables and cover letter (Word/PDF)**](docs/fish_v1_1_submission/README.md). *Habitat timing and network isolation reveal functional structure beyond freshwater fish richness.* Three linked findings are brought together across 361 basins: prolonged drying distinguishes species richness from locomotion-related dispersion, concentrated wet periods correspond to closer morphological packing at matched richness, and seasonal recurrence × isolation shows opposing associations with similar and distinctive feeding-form representation. The two principal contrasts are supported most consistently under reduced models; packing attenuates. All existing results and sensitivities remain available, with full derived tables archived. No independent eDNA results or new biological fits. Intended first target: Nature Communications; author approvals, declarations, persistent data deposit and submission remain pending.
+
+## Archived scientific submission candidate — v1.0 (2027-01-02)
 
 [**Manuscript, five figures, supplementary information and cover letter (Word/PDF)**](docs/fish_v1_0_submission/README.md). The candidate prioritizes two distinct associations across 361 basins: prolonged drying separates species richness from locomotion-related morphology, and seasonal recurrence is associated with relative feeding-form representation depending on isolation from persistent water. New figures show the original effects, matched 24/96/240 water-observation density and nonoverlapping windows, and full versus reduced models. Original ancillary results are preserved in SI. Intended first target: Nature Communications. Author approvals, declarations, persistent data deposit, and actual submission remain pending. Independent eDNA results remain excluded.
 
