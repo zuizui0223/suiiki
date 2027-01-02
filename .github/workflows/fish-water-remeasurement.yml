@@ -1,0 +1,127 @@
+name: Fish v0.8 fixed-basin water remeasurement (24-96-240; 2019-24)
+on:
+  push:
+    branches: ['research/fish-water-remeasurement-20270102']
+    paths:
+      - 'scripts/fish_water_remeasurement_*.py'
+      - '.github/workflows/fish-water-remeasurement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: fish-water-remeasurement-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: python -u scripts/fish_water_remeasurement_reduce.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: early_spell
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: water-refuge-part-*
+          run-id: 52478950662
+          github-token: ${{ github.token }}
+          path: water_shards
+      - run: python -u scripts/fish_water_remeasurement_frame.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remeasure-frame
+          path: remeasure_frame/
+          if-no-files-found: error
+          retention-days: 90
+  monthly:
+    needs: frame
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 geopandas==1.0.1 rasterio==1.4.3 requests==2.32.3 shapely==2.1.0 pyogrio==0.10.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: remeasure-frame
+          path: remeasure_frame
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-fish-figshare
+          run-id: 52241891998
+          github-token: ${{ github.token }}
+          path: raw_fish
+      - run: python -u scripts/fish_water_remeasurement_acquire.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remeasure-shard-${{ matrix.shard }}
+          path: |
+            remeasure_shard/*.npz
+            remeasure_shard/*.json
+          if-no-files-found: warn
+          retention-days: 90
+  reduce:
+    needs: [frame, monthly]
+    if: always() && needs.frame.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: early_spell
+      - uses: actions/download-artifact@v4
+        with:
+          name: remeasure-frame
+          path: remeasure_frame
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: remeasure-shard-*
+          path: remeasure_shards
+      - run: python -u scripts/fish_water_remeasurement_reduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remeasure-results
+          path: remeasure_results/
+          if-no-files-found: warn
+          retention-days: 90
