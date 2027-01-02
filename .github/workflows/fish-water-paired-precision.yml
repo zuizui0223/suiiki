@@ -1,0 +1,47 @@
+name: Fish water remeasurement paired uncertainty and precision
+on:
+  push:
+    branches: ['research/fish-water-remeasurement-20270102']
+    paths: ['.github/workflows/fish-water-paired-precision.yml', 'scripts/fish_water_paired_precision.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-macro-synthesis-results
+          run-id: 52948705297
+          github-token: ${{ github.token }}
+          path: synthesis
+      - uses: actions/download-artifact@v4
+        with:
+          name: fish-spell-results
+          run-id: 52878905405
+          github-token: ${{ github.token }}
+          path: early_spell
+      - uses: actions/download-artifact@v4
+        with:
+          name: remeasure-results
+          run-id: 53226471345
+          github-token: ${{ github.token }}
+          path: remeasure_results
+      - run: python -u scripts/fish_water_paired_precision.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-precision-results
+          path: paired_precision_results/
+          if-no-files-found: error
+          retention-days: 90
